@@ -38,6 +38,7 @@ const CityDetailPage = lazy(() => import('./components/CityDetailPage').then(m =
 const SeoArticlePage = lazy(() => import('./components/SeoArticlePage').then(m => ({ default: m.SeoArticlePage })));
 const NotFoundPage = lazy(() => import('./components/NotFoundPage').then(m => ({ default: m.NotFoundPage })));
 const B2BOutreachLandingPage = lazy(() => import('./components/B2BOutreachLandingPage').then(m => ({ default: m.B2BOutreachLandingPage })));
+const HealthcareGeoLandingPage = lazy(() => import('./components/HealthcareGeoLandingPage').then(m => ({ default: m.HealthcareGeoLandingPage })));
 
 const ServicesDirectoryPage = lazy(() => import('./components/ServicesDirectoryPage').then(m => ({ default: m.ServicesDirectoryPage })));
 
@@ -428,6 +429,7 @@ export const App: React.FC = () => {
             <Route path="/saglik-reklam-ajansi" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-reklam-ajansi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-seo" element={<ServicePageWrapper serviceIdProp="uluslararasi-seo-hizmeti" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-geo" element={<ServicePageWrapper serviceIdProp="geo-generative-engine-optimization" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/saglik-turizmi-yapay-zeka-gorunurluk-testi" element={<HealthcareGeoLandingPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-google-ads" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-google-ads" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-meta-ads" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-meta-reklamlari" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-meta-reklamlari" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-meta-reklamlari" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />

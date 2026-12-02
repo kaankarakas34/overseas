@@ -175,6 +175,7 @@ function generateBreadcrumbSchema(route) {
 }
 
 const NOINDEX_URLS = new Set([
+  '/saglik-turizmi-yapay-zeka-gorunurluk-testi',
   '/saglik-turizmi-isletmeciligi/taban-puanlari',
   '/saglik-turizmi-isletmeciligi/dgs',
   '/cumhuriyet-universitesi-saglik-turizmi-isletmeciligi',
@@ -188,6 +189,22 @@ const NOINDEX_URLS = new Set([
 // 27 Core Route definitions with rich static SEO content for non-JS bots (AI & Search Engines)
 const ROUTES = [
   ...serviceDirectoryRoutes,
+  {
+    path: '/saglik-turizmi-yapay-zeka-gorunurluk-testi',
+    title: 'Doktorlar ve Sağlık Turizmi İçin Yapay Zekâ Görünürlük Testi | Overseas Marketing',
+    description: 'Doktor ve klinik web siteleri için ücretsiz GEO ön analizi. Örnek hasta sorgularını ve yapay zekâ görünürlüğü için iyileştirme önerilerini görün.',
+    h1: 'Doktorlar ve klinikler için yapay zekâ görünürlük testi',
+    content: `
+      <section>
+        <h2>Ücretsiz GEO ön analizi</h2>
+        <p>Web siteniz için örnek hasta sorgularını ve sağlık turizmine özel görünürlük önerilerini inceleyin. Formu kullanmak için JavaScript’i etkinleştirin.</p>
+        <p>Rapor, örnek yapay zekâ yanıtlarının simülasyonudur. Canlı platform ölçümü için <a href="/hizmetler/geo-generative-engine-optimization">GEO hizmetimizi</a> inceleyin.</p>
+      </section>
+      <section>
+        <h2>Sağlık alanındaki çalışmalarımız</h2>
+        <p><a href="/referanslar">Overseas Marketing’in doktor, klinik ve sağlık kuruluşu referanslarını</a> inceleyin.</p>
+      </section>`,
+  },
   // 1. Ana Sayfa
   {
     path: '/',
