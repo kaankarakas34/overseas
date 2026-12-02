@@ -1,6 +1,17 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
+import deploymentConfig from './vercel.json' with { type: 'json' };
+
+const visibilityRewrite = deploymentConfig.rewrites.find(({ source }) => source === '/api/geo-visibility')!;
+const visibilityApi = new URL(visibilityRewrite.destination);
+const proxy = {
+  [visibilityRewrite.source]: {
+    target: visibilityApi.origin,
+    changeOrigin: true,
+    rewrite: () => visibilityApi.pathname,
+  },
+};
 
 export default defineConfig({
   plugins: [
@@ -10,5 +21,7 @@ export default defineConfig({
   server: {
     port: 3000,
     open: false,
-  }
+    proxy,
+  },
+  preview: { proxy },
 });

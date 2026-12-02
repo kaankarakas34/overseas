@@ -28,6 +28,10 @@
   ],
   "rewrites": [
     {
+      "source": "/api/geo-visibility",
+      "destination": "https://www.yapayzekadareklam.com/api/analyze"
+    },
+    {
       "source": "/api/contact",
       "destination": "/api/contact.ts"
     }

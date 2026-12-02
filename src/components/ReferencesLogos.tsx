@@ -1,25 +1,24 @@
 import React from 'react';
 import { Award } from 'lucide-react';
 
-export const ReferencesLogos: React.FC = () => {
-  // 14 webp logo files from public/referanslar/
-  const REFERENCE_LOGOS = [
-    { id: '1', src: '/referanslar/1-663cc1a6a52c1.webp', alt: 'Referans Klinik 1' },
-    { id: '2', src: '/referanslar/2-663cc1a57c365.webp', alt: 'Referans Klinik 2' },
-    { id: '3', src: '/referanslar/3-663cc1a742b79.webp', alt: 'Referans Klinik 3' },
-    { id: '4', src: '/referanslar/4-663cc1a842b62.webp', alt: 'Referans Klinik 4' },
-    { id: '5', src: '/referanslar/5-663cc1a8a1e5c.webp', alt: 'Referans Klinik 5' },
-    { id: '6', src: '/referanslar/6-663cc1a9bb6ba.webp', alt: 'Referans Klinik 6' },
-    { id: '7', src: '/referanslar/7-663cc1aa15847.webp', alt: 'Referans Klinik 7' },
-    { id: '8', src: '/referanslar/8-663cc1aae2590.webp', alt: 'Referans Klinik 8' },
-    { id: '9', src: '/referanslar/9-663cc1ab95922.webp', alt: 'Referans Klinik 9' },
-    { id: '10', src: '/referanslar/10-663cc1aca0ee2.webp', alt: 'Referans Klinik 10' },
-    { id: '11', src: '/referanslar/11-663cc1ad20881.webp', alt: 'Referans Klinik 11' },
-    { id: '12', src: '/referanslar/12-663cc1ae6444c.webp', alt: 'Referans Klinik 12' },
-    { id: '13', src: '/referanslar/13-663cc1afb0f3d.webp', alt: 'Referans Klinik 13' },
-    { id: '14', src: '/referanslar/14-663cc1b005271.webp', alt: 'Referans Klinik 14' }
-  ];
+export const REFERENCE_LOGOS = [
+  { id: '1', src: '/referanslar/1-663cc1a6a52c1.webp', alt: 'Referans Klinik 1' },
+  { id: '2', src: '/referanslar/2-663cc1a57c365.webp', alt: 'Referans Klinik 2' },
+  { id: '3', src: '/referanslar/3-663cc1a742b79.webp', alt: 'Referans Klinik 3' },
+  { id: '4', src: '/referanslar/4-663cc1a842b62.webp', alt: 'Referans Klinik 4' },
+  { id: '5', src: '/referanslar/5-663cc1a8a1e5c.webp', alt: 'Referans Klinik 5' },
+  { id: '6', src: '/referanslar/6-663cc1a9bb6ba.webp', alt: 'Referans Klinik 6' },
+  { id: '7', src: '/referanslar/7-663cc1aa15847.webp', alt: 'Referans Klinik 7' },
+  { id: '8', src: '/referanslar/8-663cc1aae2590.webp', alt: 'Referans Klinik 8' },
+  { id: '9', src: '/referanslar/9-663cc1ab95922.webp', alt: 'Referans Klinik 9' },
+  { id: '10', src: '/referanslar/10-663cc1aca0ee2.webp', alt: 'Referans Klinik 10' },
+  { id: '11', src: '/referanslar/11-663cc1ad20881.webp', alt: 'Referans Klinik 11' },
+  { id: '12', src: '/referanslar/12-663cc1ae6444c.webp', alt: 'Referans Klinik 12' },
+  { id: '13', src: '/referanslar/13-663cc1afb0f3d.webp', alt: 'Referans Klinik 13' },
+  { id: '14', src: '/referanslar/14-663cc1b005271.webp', alt: 'Referans Klinik 14' }
+];
 
+export const ReferencesLogos: React.FC = () => {
   return (
     <section id="referanslar" className="py-16 lg:py-24 bg-[#F8FAFC] border-b border-[#DDE2E8] text-left">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">

@@ -1,0 +1,466 @@
+.health-geo {
+  --geo-ink: #132847;
+  --geo-muted: #4c5e77;
+  --geo-line: #cfdbec;
+  --geo-paper: #fff;
+  --geo-blue: #214e9c;
+  --geo-mist: #eaf1fb;
+  color: var(--geo-ink);
+  background: var(--geo-paper);
+}
+
+.health-geo :focus-visible {
+  outline: 2px solid var(--geo-blue);
+  outline-offset: 3px;
+}
+
+.health-geo-shell {
+  width: min(100% - 2rem, 36rem);
+  margin-inline: auto;
+}
+
+.health-geo-hero {
+  padding-block: 6rem 1.75rem;
+  background: radial-gradient(ellipse at 12% 36%, #dceafe 0, transparent 64%), #f3f7fd;
+}
+
+.health-geo-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.health-geo-audience {
+  font-size: .9rem;
+  font-weight: 700;
+  color: var(--geo-blue);
+}
+
+.health-geo h1 {
+  margin-block: .7rem .75rem;
+  font-size: clamp(2.05rem, 8vw, 3.45rem);
+  font-weight: 760;
+  line-height: .99;
+  letter-spacing: -.049em;
+}
+
+.health-geo-lede {
+  max-width: 43ch;
+  color: var(--geo-muted);
+  font-size: clamp(1rem, 1.5vw, 1.14rem);
+  line-height: 1.6;
+}
+
+.health-geo-example {
+  display: none;
+  gap: .85rem;
+  padding: 1rem 1.15rem;
+  margin-top: 1.6rem;
+  max-width: 29rem;
+  border: 1px solid var(--geo-line);
+  border-left: 3px solid var(--geo-blue);
+  border-radius: 0 .8rem .8rem 0;
+  background: #f9fbff;
+}
+
+.health-geo-example svg {
+  flex: none;
+  color: var(--geo-blue);
+  margin-top: .12rem;
+}
+
+.health-geo-example p {
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--geo-muted);
+  margin-bottom: .3rem;
+}
+
+.health-geo-example blockquote {
+  font-size: .95rem;
+  line-height: 1.5;
+}
+
+.health-geo-panel {
+  min-width: 0;
+  scroll-margin-top: 7rem;
+  overflow: clip;
+  background: var(--geo-paper);
+  border: 1px solid var(--geo-line);
+  border-radius: 1.35rem;
+  box-shadow: 0 20px 42px -28px #214e9c71;
+}
+
+.health-geo-panel-top {
+  display: flex;
+  gap: .65rem;
+  align-items: center;
+  padding: 1rem 1.35rem;
+  background: var(--geo-ink);
+  color: var(--geo-paper);
+}
+
+.health-geo-panel-top svg {
+  flex: none;
+  color: #b9d3fd;
+}
+
+.health-geo-panel-top h2 {
+  font-weight: 700;
+  font-size: clamp(1.12rem, 2vw, 1.4rem);
+  scroll-margin-top: 7rem;
+}
+
+.health-geo-panel-top h2:focus-visible {
+  outline-color: #b9d3fd;
+}
+
+.health-geo-panel-body {
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.health-geo-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .8rem .9rem;
+  min-width: 0;
+}
+
+.health-geo-fields[hidden] {
+  display: none;
+}
+
+.health-geo-site-fields {
+  margin-bottom: .9rem;
+}
+
+.health-geo-site-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25rem 1rem;
+  padding-bottom: .7rem;
+  margin-bottom: .85rem;
+  border-bottom: 1px solid var(--geo-line);
+  overflow-wrap: anywhere;
+}
+
+.health-geo-fields label {
+  display: block;
+  font-size: .84rem;
+  font-weight: 650;
+}
+
+.health-geo-fields label span {
+  color: var(--geo-muted);
+  font-weight: 450;
+  white-space: nowrap;
+}
+
+.health-geo-wide {
+  grid-column: 1 / -1;
+}
+
+.health-geo-fields input {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  margin-top: .35rem;
+  padding: .55rem .75rem;
+  border: 1px solid #8297b3;
+  border-radius: .55rem;
+  background: #fbfdff;
+  color: var(--geo-ink);
+  font-size: 1rem;
+  font-weight: 450;
+}
+
+.health-geo-fields input::placeholder {
+  color: var(--geo-muted);
+  opacity: 1;
+  font-size: .88rem;
+}
+
+.health-geo-fields input:focus {
+  background: var(--geo-paper);
+  outline-offset: 1px;
+}
+
+.health-geo-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  min-height: 3rem;
+  padding: .75rem 1.15rem;
+  border-radius: .65rem;
+  background: var(--geo-blue);
+  color: var(--geo-paper);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.health-geo-button:not(:disabled):hover {
+  background: #163d83;
+}
+
+.health-geo-panel-body .health-geo-button {
+  width: 100%;
+}
+
+.health-geo-button:disabled {
+  cursor: wait;
+  opacity: .75;
+}
+
+.health-geo-note,
+.health-geo-error {
+  margin-block: .85rem;
+  font-size: .79rem;
+  line-height: 1.5;
+  color: var(--geo-muted);
+}
+
+.health-geo-note a {
+  color: var(--geo-blue);
+  text-underline-offset: .14em;
+  text-decoration: underline;
+}
+
+.health-geo-method {
+  margin-bottom: 0;
+}
+
+.health-geo-error {
+  padding: .65rem .75rem;
+  border: 1px solid #eda9a9;
+  border-radius: .55rem;
+  background: #fff3f3;
+  color: #8a1f1f;
+}
+
+.health-geo-score {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .4rem 1rem;
+  padding: .65rem 1rem;
+  border-radius: .6rem;
+  background: var(--geo-mist);
+  font-size: .9rem;
+}
+
+.health-geo-score strong {
+  font-size: 2.4rem;
+  line-height: 1.1;
+}
+
+.health-geo-report details {
+  border-top: 1px solid var(--geo-line);
+  padding-block: .74rem;
+  font-size: .89rem;
+  overflow-wrap: anywhere;
+}
+
+.health-geo-report summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.health-geo-report details ul,
+.health-geo-report details ol {
+  list-style: revert;
+  padding-left: 1.4rem;
+  margin-top: .6rem;
+}
+
+.health-geo-report li + li {
+  margin-top: .45rem;
+}
+
+.health-geo-report .health-geo-scores {
+  list-style: none;
+  padding-left: 0;
+}
+
+.health-geo-scores li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .1rem 1rem;
+}
+
+.health-geo-report p {
+  color: var(--geo-muted);
+}
+
+.health-geo-references {
+  padding-block: 1.75rem 2rem;
+  border-block: 1px solid var(--geo-line);
+}
+
+.health-geo-reference-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .45rem 1rem;
+}
+
+.health-geo-references h2 {
+  font-size: 1.18rem;
+  font-weight: 740;
+}
+
+.health-geo-text-link {
+  display: inline-flex;
+  gap: .45rem;
+  align-items: center;
+  color: var(--geo-blue);
+  font-size: .9rem;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+
+.health-geo-text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.health-geo-text-link:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.health-geo-references ul {
+  margin-top: .9rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .2rem .6rem;
+}
+
+.health-geo-references li {
+  display: grid;
+  place-items: center;
+  min-height: 4.5rem;
+  padding: .3rem;
+}
+
+.health-geo-references img {
+  display: block;
+  width: min(100%, 8.3rem);
+  height: 4.15rem;
+  object-fit: contain;
+}
+
+.health-geo-information {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2rem, 7vw, 6rem);
+  padding-block: clamp(3rem, 6vw, 5.5rem);
+}
+
+.health-geo-information h2,
+.health-geo-next h2 {
+  font-size: clamp(1.85rem, 3.5vw, 3.35rem);
+  line-height: 1.05;
+  font-weight: 750;
+  text-wrap: balance;
+}
+
+.health-geo-information p,
+.health-geo-next p {
+  color: var(--geo-muted);
+  line-height: 1.65;
+  margin-top: .65rem;
+}
+
+.health-geo-information .health-geo-text-link {
+  margin-top: 1.1rem;
+}
+
+.health-geo-information li {
+  display: flex;
+  gap: 1rem;
+  padding-block: 1.1rem;
+  border-top: 1px solid var(--geo-line);
+}
+
+.health-geo-information li svg {
+  flex: none;
+  color: var(--geo-blue);
+}
+
+.health-geo-information h3 {
+  font-size: 1.12rem;
+  line-height: 1.3;
+  font-weight: 730;
+}
+
+.health-geo-information li p {
+  margin-top: .3rem;
+  font-size: .96rem;
+}
+
+.health-geo-next {
+  padding-block: 2.5rem 3rem;
+  background: var(--geo-mist);
+}
+
+.health-geo-next .health-geo-shell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.health-geo-next h2 {
+  font-size: clamp(1.65rem, 3.1vw, 2.6rem);
+}
+
+@media (min-width: 31rem) {
+  .health-geo-fields:not(.health-geo-site-fields) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 52rem) {
+  .health-geo-shell {
+    width: min(100% - 3rem, 75rem);
+  }
+
+  .health-geo-hero {
+    padding-block: clamp(6.5rem, 9vw, 7.75rem) clamp(2rem, 4vw, 3.25rem);
+  }
+
+  .health-geo-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr);
+    gap: clamp(2rem, 5.5vw, 5.75rem);
+  }
+
+  .health-geo-intro {
+    padding-top: clamp(.4rem, 1.25vw, 1rem);
+  }
+
+  .health-geo h1 {
+    font-size: clamp(2.75rem, 4.9vw, 4.45rem);
+    text-wrap: balance;
+  }
+
+  .health-geo-example {
+    display: flex;
+  }
+
+  .health-geo-references ul {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: .75rem;
+  }
+
+  .health-geo-information {
+    grid-template-columns: minmax(0, .75fr) minmax(0, 1fr);
+  }
+}
