@@ -153,12 +153,6 @@
   font-weight: 650;
 }
 
-.health-geo-fields label span {
-  color: var(--geo-muted);
-  font-weight: 450;
-  white-space: nowrap;
-}
-
 .health-geo-wide {
   grid-column: 1 / -1;
 }

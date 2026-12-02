@@ -197,7 +197,7 @@ const ROUTES = [
     content: `
       <section>
         <h2>Ücretsiz GEO ön analizi</h2>
-        <p>Web siteniz, branşınız ve hedef pazarınız için örnek hasta sorgularını ve iyileştirme önerilerini inceleyin. Formu kullanmak için JavaScript’i etkinleştirin.</p>
+        <p>Web siteniz için örnek hasta sorgularını ve sağlık turizmine özel görünürlük önerilerini inceleyin. Formu kullanmak için JavaScript’i etkinleştirin.</p>
         <p>Rapor, örnek yapay zekâ yanıtlarının simülasyonudur. Canlı platform ölçümü için <a href="/hizmetler/geo-generative-engine-optimization">GEO hizmetimizi</a> inceleyin.</p>
       </section>
       <section>

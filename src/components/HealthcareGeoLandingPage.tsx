@@ -62,7 +62,10 @@ function VisibilityAnalysis() {
           /^\d+(\.\d+){3}$/.test(website.hostname)
         ) throw new Error('Invalid website');
 
-        setSiteDetails({ website: website.origin + website.pathname, companyName: get('companyName') });
+        setSiteDetails({
+          website: website.origin + website.pathname,
+          companyName: website.hostname.replace(/^www\./, ''),
+        });
         setStep('contact');
         focusPanel();
       } catch {
@@ -72,12 +75,6 @@ function VisibilityAnalysis() {
       }
       return;
     }
-
-    const specialty = get('specialty');
-    const market = get('market');
-    const sector = ['Sağlık turizmi ve sağlık hizmetleri', specialty, market && `Hedef pazar: ${market}`]
-      .filter(Boolean)
-      .join(' / ');
 
     setPending(true);
     setError('');
@@ -90,7 +87,7 @@ function VisibilityAnalysis() {
           fullName: get('fullName'),
           phone: get('phone'),
           email: get('email'),
-          sector,
+          sector: 'Sağlık turizmi ve sağlık hizmetleri',
         }),
         signal: AbortSignal.timeout(55000),
       });
@@ -161,14 +158,9 @@ function VisibilityAnalysis() {
           <fieldset hidden={step !== 'website'} disabled={step !== 'website'} className="health-geo-fields health-geo-site-fields">
             <legend className="sr-only">Web sitesi bilgileri</legend>
             <label>
-              Web sitesi adresi
+              Web siteniz
               <input name="website" inputMode="url" autoComplete="url" placeholder="kliniginiz.com" required maxLength={300}
                 defaultValue={siteDetails.website} onChange={(event) => event.currentTarget.setCustomValidity('')} />
-            </label>
-            <label>
-              Doktor veya kurum adı
-              <input name="companyName" placeholder="Dr. Ad Soyad veya klinik adı" required pattern=".*\S.*"
-                maxLength={120} defaultValue={siteDetails.companyName} />
             </label>
           </fieldset>
           <div hidden={step !== 'contact'}>
@@ -181,26 +173,18 @@ function VisibilityAnalysis() {
               }}>Site bilgilerini düzenle</button>
             </div>
             <fieldset disabled={step !== 'contact' || pending} className="health-geo-fields">
-              <legend className="sr-only">Branş, hedef pazar ve iletişim bilgileri</legend>
-              <label>
-                Branş veya hizmet <span>(isteğe bağlı)</span>
-                <input name="specialty" placeholder="Örn. ağız ve diş sağlığı" maxLength={100} />
-              </label>
-              <label>
-                Hedef pazar <span>(isteğe bağlı)</span>
-                <input name="market" placeholder="Örn. Almanya" maxLength={100} />
-              </label>
+              <legend className="sr-only">İletişim bilgileri</legend>
               <label className="health-geo-wide">
                 Ad soyad
                 <input name="fullName" autoComplete="name" required pattern=".*\S.*" maxLength={120} />
               </label>
               <label>
-                E-posta
-                <input name="email" type="email" autoComplete="email" required maxLength={254} />
-              </label>
-              <label>
                 Telefon
                 <input name="phone" type="tel" autoComplete="tel" required pattern="(?:[+\s\(\).\-]*[0-9]){7,15}[\s\(\).\-]*" maxLength={30} />
+              </label>
+              <label>
+                E-posta adresi
+                <input name="email" type="email" autoComplete="email" required maxLength={254} />
               </label>
             </fieldset>
             <p className="health-geo-note">
@@ -259,7 +243,7 @@ export function HealthcareGeoLandingPage({ onOpenConsultation }: { onOpenConsult
           <div className="health-geo-intro">
             <p className="health-geo-audience">Doktorlar ve sağlık turizmi ekipleri için</p>
             <h1 id="health-geo-title">Kliniğiniz yapay zekâ aramalarında görünüyor mu?</h1>
-            <p className="health-geo-lede">Web sitenizi test edin ve branşınıza, hedef pazarınıza özel GEO önerileri alın.</p>
+            <p className="health-geo-lede">Web sitenizi test edin ve sağlık turizmine özel GEO önerileri alın.</p>
             <div className="health-geo-example">
               <ScanSearch size={20} aria-hidden="true" />
               <div>
