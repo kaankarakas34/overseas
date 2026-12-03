@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { 
   FileCheck, 
   Send, 
@@ -26,14 +26,18 @@ export const GetQuotePage: React.FC = () => {
     monthlyBudget: '100.000 TL – 250.000 TL',
     notes: ''
   });
-  const [status, setStatus] = useState<'idle' | 'loading' | 'success'>('idle');
+  const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
+
+  const submitting = useRef(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (submitting.current) return;
+    submitting.current = true;
     setStatus('loading');
 
     try {
-      await fetch('/api/contact', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -42,15 +46,21 @@ export const GetQuotePage: React.FC = () => {
           submittedAt: new Date().toISOString()
         })
       });
-      setStatus('success');
-      if (typeof window !== 'undefined' && (window as any).gtag) {
-        (window as any).gtag('event', 'generate_lead', {
-          event_category: 'Proposal',
-          event_label: formData.specialty
-        });
+      if (!response.ok || (await response.json())?.success !== true) {
+        throw new Error('Unconfirmed submission');
       }
     } catch {
-      setStatus('success');
+      submitting.current = false;
+      setStatus('error');
+      return;
+    }
+
+    setStatus('success');
+    if (typeof (window as any).gtag === 'function') {
+      (window as any).gtag('event', 'generate_lead', {
+        event_category: 'Proposal',
+        event_label: formData.specialty
+      });
     }
   };
 
@@ -233,6 +243,12 @@ export const GetQuotePage: React.FC = () => {
                 <span>{isEn ? "Your data is strictly confidential and protected under KVKK/GDPR." : "Verileriniz gizlilik sözleşmesi ve KVKK kapsamında korunur; 3. taraflarla paylaşılmaz."}</span>
               </div>
 
+              {status === 'error' && (
+                <p role="alert" className="text-red-700">
+                  {isEn ? "We couldn’t confirm your request. Your details are still here. Please try again."
+                    : "Talebinizin iletildiğini doğrulayamadık. Bilgileriniz formda duruyor. Lütfen tekrar deneyin."}
+                </p>
+              )}
               <button
                 type="submit"
                 disabled={status === 'loading'}
