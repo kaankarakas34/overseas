@@ -26,10 +26,12 @@ assert(fs.existsSync(serviceRelationsPath), 'src/data/serviceRelations.ts dosyas
 
 const serviceRelationsContent = fs.readFileSync(serviceRelationsPath, 'utf8');
 assert(serviceRelationsContent.includes('SERVICE_RELATIONS'), 'SERVICE_RELATIONS haritası tanımlı');
-assert(serviceRelationsContent.includes("'performans-pazarlama'"), 'Performans Pazarlama hub kaydı mevcut');
-assert(serviceRelationsContent.includes("'saglik-turizmi-google-ads'"), 'Google Ads alt hizmet kaydı mevcut');
-assert(serviceRelationsContent.includes("'saglik-turizmi-meta-reklamlari'"), 'Meta Ads alt hizmet kaydı mevcut');
-assert(serviceRelationsContent.includes("'doktor-marka-yonetimi'"), 'Doktor Marka Yönetimi kaydı mevcut');
+const relationDataPath = path.resolve(rootDir, 'src/data/serviceRelationsData.json');
+const relations = JSON.parse(fs.readFileSync(relationDataPath, 'utf8'));
+assert(relations['performans-pazarlama']?.isHub, 'Performans Pazarlama hub kaydı mevcut');
+assert(relations['saglik-turizmi-google-ads']?.serviceId === 'saglik-turizmi-google-ads', 'Google Ads alt hizmet kaydı mevcut');
+assert(relations['saglik-turizmi-meta-reklamlari']?.serviceId === 'saglik-turizmi-meta-reklamlari', 'Meta Ads alt hizmet kaydı mevcut');
+assert(relations['doktor-marka-yonetimi']?.serviceId === 'doktor-marka-yonetimi', 'Doktor Marka Yönetimi kaydı mevcut');
 
 // 2. ServiceDetailPage.tsx kontrolü
 const serviceDetailPagePath = path.resolve(rootDir, 'src/components/ServiceDetailPage.tsx');
@@ -57,8 +59,8 @@ assert(servicesDirectoryContent.includes('/ulkeler'), 'ServicesDirectoryPage /ul
 const prerenderPath = path.resolve(rootDir, 'scripts/prerender.js');
 const prerenderContent = fs.readFileSync(prerenderPath, 'utf8');
 assert(prerenderContent.includes('/hizmetler/performans-pazarlama'), 'prerender.js performans pazarlama hub linki içeriyor');
-assert(prerenderContent.includes('/hizmetler/saglik-turizmi-google-ads'), 'prerender.js google ads linki içeriyor');
-assert(prerenderContent.includes('/hizmetler/saglik-turizmi-meta-reklamlari'), 'prerender.js meta reklamları linki içeriyor');
+assert(prerenderContent.includes('href="/saglik-turizmi-google-ads"'), 'prerender.js google ads linki içeriyor');
+assert(prerenderContent.includes('href="/saglik-turizmi-meta-reklamlari"'), 'prerender.js meta reklamları linki içeriyor');
 assert(prerenderContent.includes('/hizmetler/web-sitesi-landing-page'), 'prerender.js web & landing page hub linki içeriyor');
 assert(prerenderContent.includes('/hizmetler/crm-otomasyon'), 'prerender.js crm-otomasyon hub linki içeriyor');
 assert(prerenderContent.includes('/hizmetler/icerik-marka-yonetimi'), 'prerender.js icerik-marka-yonetimi hub linki içeriyor');
