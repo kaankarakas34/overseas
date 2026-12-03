@@ -1,0 +1,111 @@
+paket,kaynak,hedef,iliski,onerilen_anchor,statik_ileri,statik_geri,react_ileri,react_geri
+CNT-01,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,/blog/saglik-turizminde-dijital-pazarlama-rehberi,Pillar → cluster,Sağlık Turizminde Dijital Pazarlama Rehberi: 2026 Entegre Büyüme Modeli,False,False,False,False
+CNT-01,/blog/saglik-turizminde-dijital-pazarlama-rehberi,/saglik-turizmi-dijital-pazarlama,Cluster → hizmet,Sağlık Turizmi Dijital Pazarlama,False,False,False,False
+CNT-01,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,/blog/saglik-turizminde-hasta-nasil-bulunur,Pillar → cluster,Sağlık Turizminde Hasta Nasıl Bulunur? İşletme Modeli ve Edinme Kanalları,False,False,False,False
+CNT-01,/blog/saglik-turizminde-hasta-nasil-bulunur,/saglik-turizmi-dijital-pazarlama,Cluster → hizmet,Sağlık Turizmi Dijital Pazarlama,False,False,False,False
+CNT-02,/saglik-turizmi/seo-geo-stratejisi,/blog/klinik-entity-seo-nedir,Pillar → cluster,Klinik Entity SEO Nedir? Sağlık Kuruluşları İçin Semantik Otorite,False,False,False,True
+CNT-02,/blog/klinik-entity-seo-nedir,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,False,True,False
+CNT-02,/saglik-turizmi/seo-geo-stratejisi,/blog/geo-ile-seo-arasindaki-fark,Pillar → cluster,GEO ile SEO Arasındaki Fark Nedir? 2026 Karşılaştırma Rehberi,False,False,False,True
+CNT-02,/blog/geo-ile-seo-arasindaki-fark,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,False,True,False
+CNT-03,/hizmetler/uluslararasi-seo-hizmeti,/blog/almanya-saglik-turizmi-seo-stratejisi,Pillar → cluster,Almanya Sağlık Turizmi SEO Stratejisi: Google.de Sıralama Rehberi,False,True,False,True
+CNT-03,/blog/almanya-saglik-turizmi-seo-stratejisi,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,False,True,False
+CNT-03,/hizmetler/uluslararasi-seo-hizmeti,/saglik-turizmi/cok-dilli-web-sitesi,Pillar → cluster,Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı,False,True,False,True
+CNT-03,/saglik-turizmi/cok-dilli-web-sitesi,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,False,True,False
+CNT-04,/hizmetler/geo-generative-engine-optimization,/blog/chatgptde-klinik-nasil-gorunur,Pillar → cluster,ChatGPT’de Klinik Nasıl Görünür? Sağlık Kuruluşları İçin AI Rehberi,False,True,False,True
+CNT-04,/blog/chatgptde-klinik-nasil-gorunur,/hizmetler/geo-generative-engine-optimization,Cluster → hizmet,Generative Engine Optimization (GEO),True,False,True,False
+CNT-04,/hizmetler/geo-generative-engine-optimization,/blog/perplexityde-klinik-nasil-gorunur,Pillar → cluster,Perplexity’de Klinik Nasıl Görünür? Akademik ve Medikal AI Arama,False,True,False,True
+CNT-04,/blog/perplexityde-klinik-nasil-gorunur,/hizmetler/geo-generative-engine-optimization,Cluster → hizmet,Generative Engine Optimization (GEO),True,False,True,False
+CNT-04,/hizmetler/geo-generative-engine-optimization,/blog/geminide-klinik-nasil-gorunur,Pillar → cluster,Gemini’de Klinik Nasıl Görünür? Google Ekosisteminde AI Otoritesi,False,True,False,True
+CNT-04,/blog/geminide-klinik-nasil-gorunur,/hizmetler/geo-generative-engine-optimization,Cluster → hizmet,Generative Engine Optimization (GEO),True,False,True,False
+CNT-05,/hizmetler/icerik-marka-yonetimi,/doktorlar-icin-youtube-instagram-icerik-pazarlamasi,Pillar → cluster,Doktorlar İçin YouTube ve Instagram İçerik Pazarlaması,False,True,False,True
+CNT-05,/doktorlar-icin-youtube-instagram-icerik-pazarlamasi,/hizmetler/icerik-produksiyon,Cluster → hizmet,Sağlık Turizmi İçerik ve Prodüksiyon,False,True,True,True
+CNT-05,/hizmetler/icerik-marka-yonetimi,/blog/doktor-sosyal-medya-kurallari,Pillar → cluster,Doktorların Sosyal Medya Kuralları: Ne Paylaşılabilir?,False,True,False,True
+CNT-05,/blog/doktor-sosyal-medya-kurallari,/hizmetler/icerik-produksiyon,Cluster → hizmet,Sağlık Turizmi İçerik ve Prodüksiyon,False,False,True,False
+CNT-06,/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,/blog/almanya-saglik-turizmi-google-ads-rehberi,Pillar → cluster,Almanya Sağlık Turizmi Google Ads Rehberi: DACH PPC Yönetimi,False,True,False,True
+CNT-06,/blog/almanya-saglik-turizmi-google-ads-rehberi,/saglik-turizmi-google-ads,Cluster → hizmet,Sağlık Turizmi Google Ads Ajansı ve Uluslararası Arama Reklamları,False,False,False,False
+CNT-06,/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,/blog/ingiltere-saglik-turizmi-google-ads-rehberi,Pillar → cluster,İngiltere Sağlık Turizmi Google Ads Rehberi: UK Kampanya Kurulumu,False,True,False,True
+CNT-06,/blog/ingiltere-saglik-turizmi-google-ads-rehberi,/saglik-turizmi-google-ads,Cluster → hizmet,Sağlık Turizmi Google Ads Ajansı ve Uluslararası Arama Reklamları,False,False,False,False
+CNT-07,/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir,/blog/doktor-instagram-reklami-verebilir-mi,Pillar → cluster,Doktorlar Instagram'da Reklam Verebilir mi? 2026 Kuralları,False,False,False,False
+CNT-07,/blog/doktor-instagram-reklami-verebilir-mi,/saglik-turizmi-meta-reklamlari,Cluster → hizmet,Sağlık Turizmi Meta Reklamları: Instagram ve Facebook Hasta Edinimi,False,False,False,False
+CNT-07,/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir,/blog/doktor-oncesi-sonrasi-fotograf,Pillar → cluster,Doktor Öncesi–Sonrası Fotoğraf Paylaşabilir mi? 2026 Görsel Kuralları,False,False,False,False
+CNT-07,/blog/doktor-oncesi-sonrasi-fotograf,/saglik-turizmi-meta-reklamlari,Cluster → hizmet,Sağlık Turizmi Meta Reklamları: Instagram ve Facebook Hasta Edinimi,False,False,False,False
+CNT-08,/hizmetler/web-sitesi-landing-page,/blog/saglik-turizmi-landing-page-nasil-olmali,Pillar → cluster,Sağlık Turizmi Landing Page Nasıl Olmalı? Yüksek Dönüşümlü Sayfa Mimarisi,True,True,False,True
+CNT-08,/blog/saglik-turizmi-landing-page-nasil-olmali,/saglik-turizmi-landing-page,Cluster → hizmet,Sağlık Turizmi İçin Dönüşüm Odaklı Landing Page Tasarımı,False,True,False,False
+CNT-08,/hizmetler/web-sitesi-landing-page,/saglik-turizmi/cok-dilli-web-sitesi,Pillar → cluster,Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı,False,True,False,True
+CNT-08,/saglik-turizmi/cok-dilli-web-sitesi,/saglik-turizmi-landing-page,Cluster → hizmet,Sağlık Turizmi İçin Dönüşüm Odaklı Landing Page Tasarımı,False,False,False,False
+CNT-09,/hizmetler/crm-otomasyon,/blog/saglik-turizminde-lead-kalitesi,Pillar → cluster,Sağlık Turizminde Lead Kalitesi Nasıl Artırılır? CRM ve İletişim Rehberi,False,True,False,True
+CNT-09,/blog/saglik-turizminde-lead-kalitesi,/hizmetler/saglik-turizmi-crm-yazilimi,Cluster → hizmet,Sağlık Turizmi CRM Yazılımı,True,True,True,True
+CNT-09,/hizmetler/crm-otomasyon,/blog/saglik-turizminde-chatbot,Pillar → cluster,"Sağlık Turizminde Chatbot ve AI Call Agent: Randevu, Dil ve KVKK",False,True,False,True
+CNT-09,/blog/saglik-turizminde-chatbot,/hizmetler/saglik-turizmi-crm-yazilimi,Cluster → hizmet,Sağlık Turizmi CRM Yazılımı,True,False,True,True
+CNT-10,/blog/saglik-turizminde-hasta-kazanma-maliyeti,/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir,Pillar → cluster,Sağlık Turizmi Reklam Bütçesi Nasıl Belirlenir? 2026 Matematiksel Model,False,True,False,True
+CNT-10,/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir,/hizmetler/performans-pazarlama,Cluster → hizmet,Sağlık Turizmi Performans Pazarlama,True,False,True,False
+CNT-10,/blog/saglik-turizminde-hasta-kazanma-maliyeti,/blog/saglik-turizminde-lead-kalitesi,Pillar → cluster,Sağlık Turizminde Lead Kalitesi Nasıl Artırılır? CRM ve İletişim Rehberi,True,True,True,True
+CNT-10,/blog/saglik-turizminde-lead-kalitesi,/hizmetler/performans-pazarlama,Cluster → hizmet,Sağlık Turizmi Performans Pazarlama,True,False,True,False
+CNT-11,/saglik-turizmi/nasil-yapilir,/saglik-turizmi/baslangic-rehberi,Pillar → cluster,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,True,True,True,True
+CNT-11,/saglik-turizmi/baslangic-rehberi,/saglik-turizmi-danismanlik,Cluster → hizmet,Sağlık Turizmi Danışmanlık Hizmeti Neleri Kapsar?,False,False,False,False
+CNT-11,/saglik-turizmi/nasil-yapilir,/saglik-turizmi/sorular,Pillar → cluster,Sağlık Turizmi Hakkında Sık Sorulan Sorular,False,False,False,False
+CNT-11,/saglik-turizmi/sorular,/saglik-turizmi-danismanlik,Cluster → hizmet,Sağlık Turizmi Danışmanlık Hizmeti Neleri Kapsar?,False,False,False,False
+CNT-12,/saglik-turizmi-yonetmeligi,/blog/saglik-turizmi-reklam-mevzuati-2026,Pillar → cluster,Sağlık turizmi reklamları nasıl planlanır? 2026 tanıtım kuralları,False,False,False,True
+CNT-12,/blog/saglik-turizmi-reklam-mevzuati-2026,/doktor-reklam-ajansi,Cluster → hizmet,Doktor Reklam Ajansı,False,False,True,False
+CNT-12,/saglik-turizmi-yonetmeligi,/blog/doktor-reklam-yasagi-2026,Pillar → cluster,Doktor Reklam Yasağı 2026: Hekimler İnternette Neler Yapabilir?,False,False,False,True
+CNT-12,/blog/doktor-reklam-yasagi-2026,/doktor-reklam-ajansi,Cluster → hizmet,Doktor Reklam Ajansı,True,False,True,False
+CNT-13,/saglik-turizmi-tesvikleri,/saglik-turizmi-yetki-belgesi,Pillar → cluster,Sağlık Turizmi Yetki Belgesi Nasıl Alınır? 2026 Başvuru Rehberi,False,False,True,True
+CNT-13,/saglik-turizmi-tesvikleri,/blog/saglik-turizmi-sirketi-kurmak,Pillar → cluster,"Sağlık Turizmi Şirketi Kurmak: İş Modeli, Belge ve Pazarlama Yol Haritası",False,False,False,True
+CNT-14,/doktor-marka-yonetimi,/blog/doktor-kisisel-marka-reklam-yasagi,Pillar → cluster,Doktor Kişisel Markası: Reklam Yasağı İçinde Görünürlük,False,True,False,True
+CNT-14,/blog/doktor-kisisel-marka-reklam-yasagi,/doktor-pr-medya-tanitimi,Cluster → hizmet,"Doktor PR ve Medya Tanıtımı: Reklam Değil, Editoryal Uzmanlık Görünürlüğü",False,False,False,False
+CNT-14,/doktor-marka-yonetimi,/blog/doktor-entity-seo-nedir,Pillar → cluster,Doktor Entity SEO Nedir? Hekimlerin Dijital Kimlik ve Bilgi Grafiği,False,False,False,True
+CNT-14,/blog/doktor-entity-seo-nedir,/doktor-pr-medya-tanitimi,Cluster → hizmet,"Doktor PR ve Medya Tanıtımı: Reklam Değil, Editoryal Uzmanlık Görünürlüğü",False,False,False,False
+CNT-15,/saglik-turizmi/araci-kurumlar,/saglik-turizmi/acente-araci-kurum-farki,Pillar → cluster,Sağlık Turizmi Acenteleri ile Aracı Kuruluşlar Arasındaki Fark,False,False,False,False
+CNT-15,/saglik-turizmi/acente-araci-kurum-farki,/saglik-turizmi-araci-kurulus-pazarlama,Cluster → hizmet,Sağlık Turizmi Aracı Kuruluş Pazarlama ve Acente Büyüme Yönetimi,False,False,True,False
+CNT-15,/saglik-turizmi/araci-kurumlar,/saglik-turizmi/acentalari,Pillar → cluster,Sağlık Turizmi Acentaları Nasıl Çalışır?,False,False,False,False
+CNT-15,/saglik-turizmi/acentalari,/saglik-turizmi-araci-kurulus-pazarlama,Cluster → hizmet,Sağlık Turizmi Aracı Kuruluş Pazarlama ve Acente Büyüme Yönetimi,False,False,True,False
+CNT-16,/saglik-turizmi/dental,/saglik-turizmi/dis-klinikleri,Pillar → cluster,Sağlık Turizmi Yapan Diş Klinikleri Nasıl Bulunur?,False,False,False,False
+CNT-16,/saglik-turizmi/dis-klinikleri,/dis-klinigi-reklam-ajansi,Cluster → hizmet,Diş Kliniği Reklam Ajansı,True,False,True,False
+CNT-16,/saglik-turizmi/dental,/blog/ingilterede-dis-hastasina-nasil-ulasilir,Pillar → cluster,İngiltere’de Diş Hastasına Nasıl Ulaşılır? Dental Turizm Büyüme Modeli,False,False,False,False
+CNT-16,/blog/ingilterede-dis-hastasina-nasil-ulasilir,/dis-klinigi-reklam-ajansi,Cluster → hizmet,Diş Kliniği Reklam Ajansı,True,False,True,False
+CNT-17,/sac-ekimi-reklam-ajansi,/blog/ingiltere-sac-ekimi-reklam-stratejisi,Pillar → cluster,İngiltere Saç Ekimi Reklam Stratejisi: DHI & Sapphire FUE Pazarlaması,False,True,False,True
+CNT-17,/blog/ingiltere-sac-ekimi-reklam-stratejisi,/saglik-turizmi-google-ads,Cluster → hizmet,Sağlık Turizmi Google Ads Ajansı ve Uluslararası Arama Reklamları,False,False,False,False
+CNT-17,/sac-ekimi-reklam-ajansi,/ingiltere-saglik-turizmi-reklamlari,Pillar → cluster,İngiltere Sağlık Turizmi Reklamları,True,True,True,True
+CNT-17,/ingiltere-saglik-turizmi-reklamlari,/saglik-turizmi-google-ads,Cluster → hizmet,Sağlık Turizmi Google Ads Ajansı ve Uluslararası Arama Reklamları,False,True,False,True
+CNT-18,/sektorler,/plastik-cerrahi-reklam-ajansi,Pillar → cluster,Plastik Cerrahi Reklam Ajansı,True,False,True,True
+CNT-18,/plastik-cerrahi-reklam-ajansi,/estetik-klinigi-reklam-ajansi,Cluster → hizmet,Estetik Kliniği Reklam Ajansı,True,True,True,True
+CNT-18,/sektorler,/medikal-estetik-reklam-ajansi,Pillar → cluster,Medikal Estetik Reklam Ajansı: Ameliyatsız Tedavi Pazarlaması,True,False,True,True
+CNT-18,/medikal-estetik-reklam-ajansi,/estetik-klinigi-reklam-ajansi,Cluster → hizmet,Estetik Kliniği Reklam Ajansı,True,False,True,True
+CNT-19,/sektorler,/obezite-cerrahisi-reklam-ajansi,Pillar → cluster,Obezite Cerrahisi Reklam Ajansı,True,False,True,True
+CNT-19,/obezite-cerrahisi-reklam-ajansi,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,True,True,True
+CNT-20,/sektorler,/tup-bebek-reklam-ajansi,Pillar → cluster,Tüp Bebek (IVF) Reklam Ajansı,True,False,True,True
+CNT-20,/tup-bebek-reklam-ajansi,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,True,True,True
+CNT-21,/ingiltere-saglik-turizmi-reklamlari,/blog/ingilterede-dis-hastasina-nasil-ulasilir,Pillar → cluster,İngiltere’de Diş Hastasına Nasıl Ulaşılır? Dental Turizm Büyüme Modeli,False,True,False,True
+CNT-21,/blog/ingilterede-dis-hastasina-nasil-ulasilir,/saglik-turizmi-google-ads,Cluster → hizmet,Sağlık Turizmi Google Ads Ajansı ve Uluslararası Arama Reklamları,False,False,False,False
+CNT-21,/ingiltere-saglik-turizmi-reklamlari,/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,Pillar → cluster,İngiltere’den Türkiye’ye Hasta Nasıl Getirilir? UK Sağlık Turizmi Rehberi,False,True,False,True
+CNT-21,/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,/saglik-turizmi-google-ads,Cluster → hizmet,Sağlık Turizmi Google Ads Ajansı ve Uluslararası Arama Reklamları,False,False,False,False
+CNT-22,/almanya-saglik-turizmi-reklamlari,/blog/almanya-saglik-turizmi-seo-stratejisi,Pillar → cluster,Almanya Sağlık Turizmi SEO Stratejisi: Google.de Sıralama Rehberi,False,True,False,True
+CNT-22,/blog/almanya-saglik-turizmi-seo-stratejisi,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,False,True,False
+CNT-22,/almanya-saglik-turizmi-reklamlari,/blog/almanyada-turkce-ve-almanca-saglik-reklami,Pillar → cluster,Almanya’da Türkçe ve Almanca Sağlık Reklamı: İkili Kampanya Stratejisi,False,True,False,True
+CNT-22,/blog/almanyada-turkce-ve-almanca-saglik-reklami,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,False,True,False
+CNT-23,/ulkeler,/fransa-saglik-turizmi-reklamlari,Pillar → cluster,Fransa Sağlık Turizmi Reklamları,True,False,True,True
+CNT-23,/fransa-saglik-turizmi-reklamlari,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,True,True,True
+CNT-23,/ulkeler,/hollanda-saglik-turizmi-reklamlari,Pillar → cluster,Hollanda Sağlık Turizmi Reklamları,True,False,True,True
+CNT-23,/hollanda-saglik-turizmi-reklamlari,/hizmetler/uluslararasi-seo-hizmeti,Cluster → hizmet,Uluslararası Sağlık Turizmi SEO Hizmeti,True,True,True,True
+CNT-24,/ulkeler,,Körfez için özgün küme bulunamadı,,,,,
+CNT-25,/ulkeler,/amerika-saglik-turizmi,Pillar → cluster,Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları,False,False,False,True
+CNT-26,/hizmetler/crm-otomasyon,/blog/saglik-turizminde-chatbot,Pillar → cluster,"Sağlık Turizminde Chatbot ve AI Call Agent: Randevu, Dil ve KVKK",False,True,False,True
+CNT-26,/blog/saglik-turizminde-chatbot,/hizmetler/yapay-zeka-otomasyon,Cluster → hizmet,Sağlık Turizmi Yapay Zekâ ve Otomasyon,True,False,True,True
+CNT-26,/hizmetler/crm-otomasyon,/blog/saglik-turizminde-lead-kalitesi,Pillar → cluster,Sağlık Turizminde Lead Kalitesi Nasıl Artırılır? CRM ve İletişim Rehberi,False,True,False,True
+CNT-26,/blog/saglik-turizminde-lead-kalitesi,/hizmetler/yapay-zeka-otomasyon,Cluster → hizmet,Sağlık Turizmi Yapay Zekâ ve Otomasyon,True,False,True,False
+CNT-27,/b2b-linkedin-outreach,/doktorlar-icin-linkedin-pazarlamasi,Pillar → cluster,"Doktorlar İçin LinkedIn Pazarlaması: Uzmanlık, Ağ ve Düşünce Liderliği",False,False,False,False
+CNT-27,/doktorlar-icin-linkedin-pazarlamasi,/saglik-turizmi-araci-kurulus-pazarlama,Cluster → hizmet,Sağlık Turizmi Aracı Kuruluş Pazarlama ve Acente Büyüme Yönetimi,False,False,True,False
+CNT-27,/b2b-linkedin-outreach,/saglik-turizmi/firmalari,Pillar → cluster,Sağlık Turizmi Firmaları Nasıl Karşılaştırılır?,False,False,False,False
+CNT-27,/saglik-turizmi/firmalari,/saglik-turizmi-araci-kurulus-pazarlama,Cluster → hizmet,Sağlık Turizmi Aracı Kuruluş Pazarlama ve Acente Büyüme Yönetimi,False,False,True,False
+CNT-28,/hizmetler/icerik-marka-yonetimi,/blog/saglik-markalari-icin-brand-mention-stratejisi,Pillar → cluster,Sağlık Markaları İçin Brand Mention Stratejisi: Bağlantısız Otorite,False,True,False,True
+CNT-28,/blog/saglik-markalari-icin-brand-mention-stratejisi,/doktor-marka-yonetimi,Cluster → hizmet,Doktor Marka Yönetimi ve Uluslararası Dijital Otorite,False,False,True,False
+CNT-28,/hizmetler/icerik-marka-yonetimi,/blog/klinik-entity-seo-nedir,Pillar → cluster,Klinik Entity SEO Nedir? Sağlık Kuruluşları İçin Semantik Otorite,False,True,False,True
+CNT-28,/blog/klinik-entity-seo-nedir,/doktor-marka-yonetimi,Cluster → hizmet,Doktor Marka Yönetimi ve Uluslararası Dijital Otorite,False,False,True,False
+CNT-29,/saglik-turizmi/istatistikler,/saglik-turizmi/gelen-turist-sayisi,Pillar → cluster,Türkiye’ye Sağlık Turizmi İçin Gelen Turist Sayısı,False,False,False,False
+CNT-29,/saglik-turizmi/istatistikler,/saglik-turizmi/dunyada,Pillar → cluster,Dünyada Sağlık Turizmi: Öne Çıkan Pazarlar ve Modeller,False,False,False,False
+CNT-30,/sektorler,/ortopedi-reklam-ajansi,Pillar → cluster,Ortopedi Reklam Ajansı: Eklem Protezi ve Cerrahi Hasta Kazanımı,True,False,True,True
+CNT-30,/ortopedi-reklam-ajansi,/hizmetler/performans-pazarlama,Cluster → hizmet,Sağlık Turizmi Performans Pazarlama,True,False,True,True
+CNT-30,/sektorler,/dermatoloji-reklam-ajansi,Pillar → cluster,Dermatoloji Reklam Ajansı: Cilt Klinikleri İçin Hasta Kazanımı,True,False,True,True
+CNT-30,/dermatoloji-reklam-ajansi,/hizmetler/performans-pazarlama,Cluster → hizmet,Sağlık Turizmi Performans Pazarlama,True,False,True,True
+CNT-30,/sektorler,/goz-klinigi-reklam-ajansi,Pillar → cluster,Göz Kliniği Reklam Ajansı,True,False,True,True
+CNT-30,/goz-klinigi-reklam-ajansi,/hizmetler/performans-pazarlama,Cluster → hizmet,Sağlık Turizmi Performans Pazarlama,True,False,True,True
