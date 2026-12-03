@@ -1,3 +1,4 @@
+import geoEvidence from '../data/geoEvidence.json';
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { 
@@ -54,6 +55,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
     kvkk: false
   });
 
+  const geoCase = isEn ? geoEvidence.en : geoEvidence.tr;
   const servicesList = isEn ? MASTER_SERVICES_EN : MASTER_SERVICES;
   const service: ServiceItem | undefined = servicesList.find(s => s.id === serviceId) || servicesList[0];
   const relations = SERVICE_RELATIONS[service.id];
@@ -311,6 +313,20 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           </div>
 
         </div>
+
+        {service.id === 'geo-generative-engine-optimization' && (
+          <section id="geo-kanit" className="space-y-4 rounded-2xl border border-[#DDE2E8] bg-white p-6 sm:p-10">
+            <h2 className="text-2xl font-bold">{geoCase.heading}</h2>
+            <p>{geoCase.sample}</p><p>{geoCase.result}</p><p>{geoCase.limit}</p>
+            <ul className="list-disc pl-6">
+              <li><Link className="underline" to="/blog/saglik-turizmi-reklam-mevzuati-2026">{geoCase.examples[0]}</Link></li>
+              <li><Link className="underline" to="/saglik-turizmi/nedir">{geoCase.examples[1]}</Link></li>
+            </ul>
+            <h3 className="text-xl font-bold">{geoCase.method}</h3><p>{geoCase.steps}</p>
+            <ul className="list-disc pl-6">{geoCase.questions.map(question => <li key={question}>{question}</li>)}</ul>
+            <Link className="underline" to={isEn ? '/teklif-al?lang=en' : '/teklif-al'}>{geoCase.cta}</Link>
+          </section>
+        )}
 
         {/* 2. Structured Sub-Headings (Specific layout for Sağlık Turizmi Reklam Yönetimi) */}
         {serviceId === 'performans-pazarlama' ? (

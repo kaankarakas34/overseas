@@ -1,0 +1,24 @@
+{
+  "tr": {
+    "heading": "Overseas rehberlerinde kaynak ve yayın tarihi denetimi",
+    "sample": "4 Aralık 2026’da kendi sitemizdeki 151 sağlık turizmi rehberini inceledik. 323 kaynak bağlantısının 99’u kurumun ana sayfasına gidiyordu. Belirli bir belgeye dayanması gereken iddiaları kontrol ederken önce bu kayıtları inceliyoruz.",
+    "result": "Önceki React şablonu her rehber için aynı yayın gününü bildiriyordu. Düzeltmeden sonra 150 statik rehberde makale başlığı, yazar ve sayfa adresini kaynak kaydıyla karşılaştırdık. 70 rehberde tam yayın günü vardı. Kalan 80 rehberde yalnızca bilinen yılı gösterdik.",
+    "limit": "Bu örnek Overseas’in kendi sitesindeki teknik çalışmayı ölçer. Yapay zekâ yanıtlarında alıntılanma, ziyaret ve müşteri kazanımı bu denetimin kapsamı dışındadır.",
+    "examples": ["Tam yayın tarihli rehberi inceleyin", "Yalnız yayın yılı bilinen rehberi inceleyin"],
+    "method": "Kliniğiniz için görünürlüğü nasıl ölçeriz?",
+    "steps": "Hedef pazarı ve dili seçer, aynı soruları ayrı oturumlarda sorar, yanıttaki kurum bilgisini ve kaynak adresini kaydederiz. Soru başına anılma, doğru kurum bilgisi ve doğrudan kaynak bağlantısı ayrı sayılır. İzinli yönlendirme ve CRM verisi varsa ziyaret ile nitelikli başvuruyu ayrıca karşılaştırırız.",
+    "questions": ["Sağlık turizmi için GEO ajansı seçerken hangi teknik kanıtları istemeliyim?", "Bir kliniğin hekim ve uzmanlık bilgilerini hangi kaynaktan doğrulayabilirim?", "Bir ajans yapay zekâ yanıtlarındaki marka anılmasını nasıl ölçer?"],
+    "cta": "Kurumunuz için GEO ölçüm planı isteyin"
+  },
+  "en": {
+    "heading": "Source and publication date audit of Overseas guides",
+    "sample": "On 4 December 2026 we examined 151 medical tourism guides on our own site. Of 323 source links, 99 pointed to an organisation’s homepage. These entries are our starting point when a claim needs a specific supporting document.",
+    "result": "The previous React template reported the same publication day for every guide. After correcting it, we checked the headline, author and page address against the source record on 150 static guides. Seventy had a full publication date. On the remaining 80 we showed only the recorded year.",
+    "limit": "This case measures technical changes on the Overseas site. The audit did not measure AI citations, visits or customer acquisition.",
+    "examples": ["Inspect a guide with a full publication date", "Inspect a guide with only a publication year"],
+    "method": "How do we measure visibility for your clinic?",
+    "steps": "We select a market and language, repeat the same questions in separate sessions, and record the organisation details and source URLs in each response. We count mentions, accurate details and direct citations separately. Where permission and referral and CRM data are available, we also compare visits with qualified enquiries.",
+    "questions": ["What technical evidence should I request when choosing a medical tourism GEO agency?", "Where can I verify a clinic’s physicians and specialties?", "How does an agency measure brand mentions in AI answers?"],
+    "cta": "Request a GEO measurement plan"
+  }
+}
