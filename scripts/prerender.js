@@ -1,11 +1,13 @@
 import { serviceDirectoryRoutes } from './serviceDirectoryRoutes.mjs';
 import fs from 'fs';
+import { DICTIONARY_TERMS, dictionaryGuides } from '../src/data/dictionaryTerms.mjs';
 import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
+const navEscape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
@@ -1149,28 +1151,14 @@ const ROUTES = [
         <p>Klinikler, hekimler ve sağlık turizmi profesyonelleri için uluslararası hasta kazanımı, performans reklamları, medikal SEO, GEO ve sağlık CRM terminolojisi rehberi.</p>
       </section>
       <section style="margin-top: 24px;">
-        <dl style="line-height: 1.8;">
-          <dt style="font-weight: bold; font-size: 18px; color: #16202E; margin-top: 16px;">Sağlık Turizmi Pazarlaması (Medical Tourism Marketing)</dt>
-          <dd style="margin-left: 0; margin-bottom: 12px; color: #475569;">Klinik, hastane ve hekimlerin uluslararası hasta adaylarına ulaşmak, medikal uzmanlıklarını sınır ötesi pazarlarda tanıtmak ve çok dilli iletişim kanallarıyla nitelikli tedavi randevusu oluşturmak amacıyla yürüttüğü stratejik dijital büyüme, reklam ve marka faaliyetlerinin bütünüdür.</dd>
-          
-          <dt style="font-weight: bold; font-size: 18px; color: #16202E; margin-top: 16px;">Uluslararası Hasta Kazanımı (International Patient Acquisition)</dt>
-          <dd style="margin-left: 0; margin-bottom: 12px; color: #475569;">Sınır ötesinden tedavi arayışında olan hastaların çok dilli dijital kanallarda keşif aşamasından randevu oluşturma, konsültasyon, kliniğe kabul ve tedavi sonrası takibe kadar geçen tüm basamaklarının planlı, ölçülebilir ve mevzuata uygun yönetilmesidir.</dd>
-          
-          <dt style="font-weight: bold; font-size: 18px; color: #16202E; margin-top: 16px;">Sağlıkta Lead (Healthcare Lead)</dt>
-          <dd style="margin-left: 0; margin-bottom: 12px; color: #475569;">Belirli bir tedavi, klinik branş veya hekim hakkında bilgi almak, fiyat veya tedavi planı öğrenmek amacıyla dijital reklamlar, web formları veya telefon aramaları üzerinden iletişim bilgilerini bırakan potansiyel hasta adayıdır.</dd>
-
-          <dt style="font-weight: bold; font-size: 18px; color: #16202E; margin-top: 16px;">Nitelikli Hasta Adayı (Qualified Patient Lead - MQL/SQL)</dt>
-          <dd style="margin-left: 0; margin-bottom: 12px; color: #475569;">Kliniğin sunduğu spesifik cerrahi prosedüre tıbbi olarak uygun, pasaport ve seyahat engeli bulunmayan, operasyon bütçesi tedavi maliyetiyle örtüşen ve belirli zaman aralığında tedavi olma kararlılığı taşıyan ön filtreden geçmiş hasta adayıdır.</dd>
-
-          <dt style="font-weight: bold; font-size: 18px; color: #16202E; margin-top: 16px;">CPPA (Edinilen Hasta Başına Maliyet - Cost Per Patient Acquisition)</dt>
-          <dd style="margin-left: 0; margin-bottom: 12px; color: #475569;">Bir hastanın kliniğe gelerek tedavisini fiilen yaptırmasını sağlamak için harcanan toplam pazarlama ve reklam maliyetidir. Sağlık turizmi yatırımlarının gerçek kârlılığını (ROI) belirleyen en kritik finansal göstergedir.</dd>
-
-          <dt style="font-weight: bold; font-size: 18px; color: #16202E; margin-top: 16px;">Sağlık CRM'i (Healthcare CRM)</dt>
-          <dd style="margin-left: 0; margin-bottom: 12px; color: #475569;">Uluslararası hasta adaylarının ilk temasından konsültasyona, teklif sunumundan seyahat planlamasına ve tedavi sonrası takibe kadar tüm iletişim, doküman ve satış aşamalarını KVKK ve GDPR uyumlu şekilde yöneten sağlık turizmine özel müşteri ilişkileri yazılımıdır.</dd>
-
-          <dt style="font-weight: bold; font-size: 18px; color: #16202E; margin-top: 16px;">GEO (Generative Engine Optimization)</dt>
-          <dd style="margin-left: 0; margin-bottom: 12px; color: #475569;">Yapay zekâ destekli arama motorları ve dil modellerinin (ChatGPT Search, Perplexity, Google Gemini) klinik ve hekim marka varlıklarını anlamasını, otoriter bir bilgi kaynağı olarak tanımasını ve tedavi aramalarında kaynak (citation) olarak önermesini sağlayan yeni nesil optimizasyon disiplinidir.</dd>
-        </dl>
+        <dl>${DICTIONARY_TERMS.map(term => `
+          <dt id="${navEscape(term.slug)}">${navEscape(term.termTr)} (${navEscape(term.termEn)})</dt>
+          <dd>${navEscape(term.shortAnswer)}
+            <p>İlgili terimler: ${term.relatedTerms.map(item => `<a href="#${navEscape(item.slug)}">${navEscape(item.term)}</a>`).join(' · ')}</p>
+            <a href="${navEscape(term.relatedService.url)}">${navEscape(term.relatedService.anchorText)}</a>
+          </dd>`).join('')}</dl>
+        <h2>İlgili rehberler</h2>
+        <ul>${dictionaryGuides.map(item => `<li><a href="${navEscape(item.url)}">${navEscape(item.title)}</a></li>`).join('')}</ul>
       </section>
     `
   },
@@ -1446,7 +1434,6 @@ console.log('🚀 2026 Statik Pre-rendering (Zengin Retrieval & Mesh Katmanı) B
 
 // Navigation Header HTML for rich discovery
 const headerNavigation = JSON.parse(fs.readFileSync(new URL('../src/data/headerNavigation.json', import.meta.url), 'utf8'));
-const navEscape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const navHeaderHtml = `
   <header style="padding:16px 24px;border-bottom:1px solid #dde2e8;background:white">
     <a href="/">Overseas Marketing</a>
