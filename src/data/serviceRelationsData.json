@@ -7,14 +7,14 @@
       {
         "title": "Google Ads Yönetimi",
         "titleEn": "Google Ads Management",
-        "url": "/hizmetler/saglik-turizmi-google-ads",
+        "url": "/saglik-turizmi-google-ads",
         "desc": "Arama ağı, negatif kelime filtreleme ve yüksek niyetli hasta edinimi.",
         "descEn": "Search network, negative keyword filtering, and high-intent patient acquisition."
       },
       {
         "title": "Meta Reklam Yönetimi",
         "titleEn": "Meta Advertising",
-        "url": "/hizmetler/saglik-turizmi-meta-reklamlari",
+        "url": "/saglik-turizmi-meta-reklamlari",
         "desc": "Instagram & Facebook video hunileri ve çok dilli kreatif testleri.",
         "descEn": "Instagram & Facebook video funnels and multilingual creative testing."
       }
@@ -112,7 +112,7 @@
       {
         "title": "Meta Reklam Yönetimi",
         "titleEn": "Meta Advertising",
-        "url": "/hizmetler/saglik-turizmi-meta-reklamlari"
+        "url": "/saglik-turizmi-meta-reklamlari"
       }
     ],
     "relatedFamilies": [
@@ -176,7 +176,7 @@
       {
         "title": "Google Ads Yönetimi",
         "titleEn": "Google Ads Management",
-        "url": "/hizmetler/saglik-turizmi-google-ads"
+        "url": "/saglik-turizmi-google-ads"
       }
     ],
     "relatedFamilies": [
@@ -369,7 +369,7 @@
       {
         "title": "Sağlık Turizmi Landing Page",
         "titleEn": "Medical Tourism Landing Page",
-        "url": "/hizmetler/saglik-turizmi-landing-page",
+        "url": "/saglik-turizmi-landing-page",
         "desc": "Yüksek dönüşümlü kampanya açılış sayfası ve form hunisi.",
         "descEn": "High-converting campaign landing pages and form funnels."
       }

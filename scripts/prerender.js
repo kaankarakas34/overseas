@@ -309,12 +309,12 @@ const ROUTES = [
       <section style="margin-top: 30px;">
         <h2>Meta Reklamlarında Tek Ülke ve Niş Kitleler</h2>
         <p>Bütün Avrupa'yı tek seferde hedeflemek Meta algoritmasının öğrenme sürecini bozar. İngiltere, Almanya veya Fransa için ayrı ayrı kampanyalar kurulmalı, yerel dilde aksansız video kreatifler kullanılmalı ve eldeki geçmiş hasta verisiyle Lookalike (benzer kitleler) üretilmelidir.</p>
-        <p><a href="/hizmetler/saglik-turizmi-meta-reklamlari">Sağlık Turizmi Meta Reklamları</a> hizmetimizi inceleyebilirsiniz.</p>
+        <p><a href="/saglik-turizmi-meta-reklamlari">Sağlık Turizmi Meta Reklamları</a> hizmetimizi inceleyebilirsiniz.</p>
       </section>
       <section style="margin-top: 30px;">
         <h2>Google Ads Eşleme Türleri ve Negatif Stratejisi</h2>
         <p>Jenerik tekil kelimeler yerine 'hair transplant in Istanbul' gibi long-tail cerrahi aramalara odaklanılmalı; sıralı eşleme ve tam eşleme dengesi kurulmalıdır. 'Ücretsiz', 'bedava', 'iş ilanları' ve kamu hastaneleri gibi alakasız aramalar negatif anahtar kelimeler ile elenmelidir.</p>
-        <p><a href="/hizmetler/saglik-turizmi-google-ads">Sağlık Turizmi Google Ads Yönetimi</a> ve <a href="/hizmetler/saglik-turizmi-crm-yazilimi">Sağlık Turizmi CRM Yazılımı</a> sayfalarımızdan detaylı bilgi alabilirsiniz.</p>
+        <p><a href="/saglik-turizmi-google-ads">Sağlık Turizmi Google Ads Yönetimi</a> ve <a href="/hizmetler/saglik-turizmi-crm-yazilimi">Sağlık Turizmi CRM Yazılımı</a> sayfalarımızdan detaylı bilgi alabilirsiniz.</p>
       </section>
     `
   },
@@ -334,7 +334,7 @@ const ROUTES = [
       </section>
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Alt Hizmetler ve Çapraz Çözümler</h3>
-        <p><strong>Alt Hizmetler:</strong> <a href="/hizmetler/saglik-turizmi-google-ads">Google Ads Yönetimi</a> | <a href="/hizmetler/saglik-turizmi-meta-reklamlari">Meta Reklam Yönetimi</a></p>
+        <p><strong>Alt Hizmetler:</strong> <a href="/saglik-turizmi-google-ads">Google Ads Yönetimi</a> | <a href="/saglik-turizmi-meta-reklamlari">Meta Reklam Yönetimi</a></p>
         <p><strong>Kardeş Hizmet Merkezleri:</strong> <a href="/hizmetler/web-sitesi-landing-page">Web & Landing Page</a> | <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> | <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a> | <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a></p>
         <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Tüm Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/obezite-cerrahisi-reklam-ajansi">Obezite</a>, <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Tüm Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>, <a href="/fransa-saglik-turizmi-reklamlari">Fransa</a>)</p>
@@ -359,7 +359,7 @@ const ROUTES = [
         <p><strong>Tamamlayıcı Çözümler:</strong> <a href="/hizmetler/geo-generative-engine-optimization">GEO (Yapay Zekâ Görünürlüğü)</a> | <a href="/hizmetler/web-sitesi-landing-page">Web Sitesi & Landing Page</a> | <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a></p>
         <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar Merkezi</a> (<a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Hedef Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>, <a href="/fransa-saglik-turizmi-reklamlari">Fransa</a>)</p>
-        <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-seo-ve-geo-entegrasyonu">SEO ve GEO Entegrasyonu</a></p>
+        <p><strong>İlgili Rehber:</strong> <a href="/saglik-turizmi/seo-geo-stratejisi">Sağlık Turizmi İçin SEO ve GEO Stratejisi</a></p>
       </section>
     `
   },
@@ -379,7 +379,7 @@ const ROUTES = [
         <p><strong>Tamamlayıcı Çözümler:</strong> <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a> | <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a> | <a href="/hizmetler/performans-pazarlama">Performans Pazarlama</a></p>
         <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Hedef Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>)</p>
-        <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-geo-nedir">GEO Nedir ve Nasıl Yapılır?</a></p>
+        <p><strong>İlgili Rehber:</strong> <a href="/blog/geo-ile-seo-arasindaki-fark">GEO ile SEO Arasındaki Fark</a></p>
       </section>
     `
   },
@@ -396,11 +396,11 @@ const ROUTES = [
       </section>
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Alt Hizmetler ve Çapraz Çözümler</h3>
-        <p><strong>Alt Hizmetler:</strong> <a href="/hizmetler/klinik-web-tasarim">Klinik Web Tasarım</a> | <a href="/hizmetler/saglik-turizmi-landing-page">Sağlık Turizmi Landing Page</a></p>
+        <p><strong>Alt Hizmetler:</strong> <a href="/saglik-turizmi-web-tasarim">Klinik Web Tasarım</a> | <a href="/saglik-turizmi-landing-page">Sağlık Turizmi Landing Page</a></p>
         <p><strong>Kardeş Hizmet Merkezleri:</strong> <a href="/hizmetler/performans-pazarlama">Performans Pazarlama</a> | <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> | <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a></p>
         <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/obezite-cerrahisi-reklam-ajansi">Obezite</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Hedef Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>)</p>
-        <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-landing-page-rehberi">Yüksek Dönüşümlü Landing Page Kılavuzu</a></p>
+        <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-landing-page-nasil-olmali">Yüksek Dönüşümlü Landing Page Kılavuzu</a></p>
       </section>
     `
   },
@@ -419,7 +419,7 @@ const ROUTES = [
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon Merkezi</a></p>
         <p><strong>Kardeş Çözüm:</strong> <a href="/hizmetler/yapay-zeka-otomasyon">Yapay Zekâ ve Otomasyon (AI Call Agent)</a></p>
-        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizmi-crm-secimi">CRM Seçim Rehberi</a></p>
+        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizminde-lead-kalitesi">CRM ve Lead Kalitesi Rehberi</a></p>
       </section>
     `
   },
@@ -438,7 +438,7 @@ const ROUTES = [
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon Merkezi</a></p>
         <p><strong>Kardeş Çözüm:</strong> <a href="/hizmetler/saglik-turizmi-crm-yazilimi">Sağlık Turizmi CRM Yazılımı</a></p>
-        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizminde-yapay-zeka-kullanimi">Sağlık Turizminde Yapay Zekâ</a></p>
+        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/ai-sistemleri-klinik-bilgilerini-nereden-alir">AI Sistemlerinin Klinik Veri Kaynakları</a></p>
       </section>
     `
   },
@@ -457,7 +457,7 @@ const ROUTES = [
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka Yönetimi Merkezi</a></p>
         <p><strong>Kardeş Çözümler:</strong> <a href="/hizmetler/icerik-produksiyon">İçerik ve Prodüksiyon</a> | <a href="/doktor-marka-yonetimi">Doktor Marka Yönetimi</a></p>
-        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizmi-sosyal-medya-yonetimi">Sosyal Medya Yönetimi Rehberi</a></p>
+        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir">Sağlık Turizminde Instagram Reklam Rehberi</a></p>
       </section>
     `
   },
@@ -476,7 +476,7 @@ const ROUTES = [
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka Yönetimi Merkezi</a></p>
         <p><strong>Kardeş Çözümler:</strong> <a href="/hizmetler/sosyal-medya-yonetimi">Sosyal Medya Yönetimi</a> | <a href="/doktor-marka-yonetimi">Doktor Marka Yönetimi</a></p>
-        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizmi-video-produksiyon">Video Prodüksiyon Rehberi</a></p>
+        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/doktorlar-icin-youtube-instagram-icerik-pazarlamasi">Doktorlar İçin YouTube ve Instagram İçerik Rehberi</a></p>
       </section>
     `
   },
@@ -1036,7 +1036,7 @@ const ROUTES = [
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/web-sitesi-landing-page">Web & Landing Page Hub</a></p>
         <p><strong>Kardeş Çözüm:</strong> <a href="/hizmetler/web-sitesi-landing-page">Klinik Web Tasarım</a></p>
-        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizmi-landing-page-rehberi">Landing Page Kılavuzu</a></p>
+        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizmi-landing-page-nasil-olmali">Landing Page Kılavuzu</a></p>
       </section>
     `
   },
@@ -1639,7 +1639,9 @@ console.log(`✅ ${generatedCount} adet sayfa için zengin statik HTML retrieval
 
 // Synchronize and write sitemap.xml for all indexable canonical URLs
 const today = '2026-10-19';
-const indexableRoutes = ROUTES.filter(r => !NOINDEX_URLS.has(r.path));
+// Keep the last entry per path, matching the HTML write loop above.
+const uniqueRoutes = [...new Map(ROUTES.map(route => [route.path, route])).values()];
+const indexableRoutes = uniqueRoutes.filter(r => !NOINDEX_URLS.has(r.path));
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
