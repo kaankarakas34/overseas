@@ -1641,7 +1641,13 @@ console.log(`✅ ${generatedCount} adet sayfa için zengin statik HTML retrieval
 const today = '2026-10-19';
 // Keep the last entry per path, matching the HTML write loop above.
 const uniqueRoutes = [...new Map(ROUTES.map(route => [route.path, route])).values()];
-const indexableRoutes = uniqueRoutes.filter(r => !NOINDEX_URLS.has(r.path));
+// Keep permanent redirect sources out of the sitemap without touching the redirects.
+const { redirects = [] } = JSON.parse(fs.readFileSync(path.resolve(__dirname, '../vercel.json'), 'utf8'));
+const permanentRedirectSources = new Set(redirects
+  .filter(rule => rule.permanent === true || rule.statusCode === 301 || rule.statusCode === 308)
+  .map(rule => rule.source));
+const indexableRoutes = uniqueRoutes.filter(r =>
+  !NOINDEX_URLS.has(r.path) && !permanentRedirectSources.has(r.path));
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
