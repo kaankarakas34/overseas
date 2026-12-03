@@ -208,13 +208,13 @@ const ROUTES = [
   // 1. Ana Sayfa
   {
     path: '/',
-    title: 'Sağlık Turizmi Reklam Ajansı | Yurt Dışı Hasta Büyümesi – Overseas Marketing',
-    description: 'Yetkili klinik ve hastaneler için hedef ülke araştırması, çok dilli reklam ve içerik, açılış sayfası, CRM ve dönüşüm ölçümünü tek plan içinde kuruyoruz.',
-    h1: 'Sağlık turizmi için reklam, SEO, GEO ve hasta iletişim sistemi',
+    title: 'Sağlık Turizmi Reklam Ajansı | Klinik ve Hastaneler İçin Overseas',
+    description: 'Overseas, klinik ve hastaneler için hedef pazar araştırmasını, çok dilli reklamları ve CRM takibini birlikte planlar. Sağlık turizmi ajansı hizmetlerini inceleyin.',
+    h1: 'Klinik ve hastaneler için sağlık turizmi reklam ajansı',
     content: `
       <section>
         <h2>Sağlık Turizminde Entegre Büyüme ve Hasta Edinimi Modeli</h2>
-        <p>Yetkili klinik ve hastaneler için hedef ülke araştırması, çok dilli reklam ve içerik, açılış sayfası, CRM ve dönüşüm ölçümünü tek plan içinde kuruyoruz.</p>
+        <p>Overseas, klinik ve hastaneler için hedef pazar araştırmasını, çok dilli reklamları ve CRM takibini birlikte planlar. Sağlık turizmi ajansı hizmetlerini inceleyin.</p>
         <p>Google Ads arama niyetleri, Meta video kreatifleri, çok dilli açılış sayfaları ve özel WhatsApp CRM altyapısı tek çatı altında sunulur. Her kampanyada kuruluşun yetkisini, hedef ülkeyi, kreatifleri ve açılış sayfasını yürürlükteki kurallara göre kontrol ederek planlarız.</p>
       </section>
       <section style="margin-top: 30px;">
