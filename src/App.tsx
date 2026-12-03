@@ -274,10 +274,10 @@ const HomePage: React.FC<{
       <SEOHead
         title={isEn
           ? "Health Tourism Advertising Agency | International Patient Growth – Overseas Marketing"
-          : "Sağlık Turizmi Reklam Ajansı | Yurt Dışı Hasta Büyümesi – Overseas Marketing"}
+          : "Sağlık Turizmi Reklam Ajansı | Klinik ve Hastaneler İçin Overseas"}
         description={isEn
           ? "We build target country research, multilingual advertising and content, landing pages, CRM, and conversion tracking into a single unified plan for authorized clinics and hospitals."
-          : "Yetkili klinik ve hastaneler için hedef ülke araştırması, çok dilli reklam ve içerik, açılış sayfası, CRM ve dönüşüm ölçümünü tek plan içinde kuruyoruz."}
+          : "Overseas, klinik ve hastaneler için hedef pazar araştırmasını, çok dilli reklamları ve CRM takibini birlikte planlar. Sağlık turizmi ajansı hizmetlerini inceleyin."}
         canonicalUrl="https://www.overseas.marketing/"
       />
       <JsonLdSchema type="home" />
