@@ -92,10 +92,10 @@ for (const a of articles) {
 }
 
 console.log(` - Analiz Edilen Kütüphane Makalesi: ${articles.length}`);
-console.log(` - Doğrudan Yanıt (Direct Snippet) Durumu: ${missingDirectAnswer === 0 ? '✅ 86/86 Tam' : missingDirectAnswer + ' eksik'}`);
-console.log(` - E-E-A-T Resmî Devlet Kaynak Bağlantıları: ${missingSources === 0 ? '✅ 86/86 Tam' : missingSources + ' eksik'}`);
+console.log(` - Doğrudan Yanıt (Direct Snippet) Durumu: ${missingDirectAnswer === 0 ? '✅ ' + articles.length + '/' + articles.length + ' Tam' : missingDirectAnswer + ' eksik'}`);
+console.log(` - E-E-A-T Resmî Devlet Kaynak Bağlantıları: ${missingSources === 0 ? '✅ ' + articles.length + '/' + articles.length + ' Tam' : missingSources + ' eksik'}`);
 console.log(` - Sıkça Sorulan Sorular (FAQ) Havuzu: ✅ Toplam ${totalFaqCount} adet soru-cevap`);
-console.log(` - Karşılaştırma & Süreç Tabloları: ${missingTables === 0 ? '✅ 86/86 Tablo İçeriyor' : missingTables + ' tablosuz'}`);
+console.log(` - Karşılaştırma & Süreç Tabloları: ${missingTables === 0 ? '✅ ' + articles.length + '/' + articles.length + ' Tablo İçeriyor' : missingTables + ' tablosuz'}`);
 
 // 4. YAPILANDIRILMIŞ VERİ (JSON-LD SCHEMA)
 console.log('\n4️⃣  YAPILANDIRILMIŞ VERİ (SCHEMA.ORG) KONTROLÜ:');
