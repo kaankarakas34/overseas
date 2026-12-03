@@ -1,0 +1,15 @@
+kaynak,hedef,statik_govde_link_metni,react_govde_link_metni
+/hizmetler/icerik-marka-yonetimi,/hizmetler,Tüm hizmet aileleri,Altı hizmet ailesinin tamamını inceleyin
+/hizmetler,/hizmetler/icerik-marka-yonetimi,İçerik & Marka merkezini incele,İçerik & Marka merkezini incele
+/hizmetler/icerik-marka-yonetimi,/hizmetler/sosyal-medya-yonetimi,Sosyal Medya Yönetimi,Sosyal Medya Yönetimi
+/hizmetler/sosyal-medya-yonetimi,/hizmetler/icerik-marka-yonetimi,İçerik & Marka / İçerik & Marka Yönetimi Merkezi,Ana Aileyi İncele
+/hizmetler/icerik-marka-yonetimi,/hizmetler/icerik-produksiyon,İçerik ve Prodüksiyon,İçerik ve Prodüksiyon
+/hizmetler/icerik-produksiyon,/hizmetler/icerik-marka-yonetimi,İçerik & Marka / İçerik & Marka Yönetimi Merkezi,Ana Aileyi İncele
+/hizmetler/icerik-marka-yonetimi,/doktor-marka-yonetimi,Doktor Marka Yönetimi,Doktor Marka Yönetimi
+/doktor-marka-yonetimi,/hizmetler/icerik-marka-yonetimi,İçerik & Marka / İçerik & Marka Yönetimi Merkezi,İçerik & Marka Merkezini İncele
+/hizmetler/crm-otomasyon,/hizmetler,Tüm hizmet aileleri,Altı hizmet ailesinin tamamını inceleyin
+/hizmetler,/hizmetler/crm-otomasyon,CRM & Otomasyon merkezini incele,CRM & Otomasyon merkezini incele
+/hizmetler/crm-otomasyon,/hizmetler/saglik-turizmi-crm-yazilimi,Sağlık Turizmi CRM Yazılımı,Sağlık Turizmi CRM Yazılımı
+/hizmetler/saglik-turizmi-crm-yazilimi,/hizmetler/crm-otomasyon,CRM & Otomasyon / CRM & Otomasyon Merkezi,Ana Aileyi İncele
+/hizmetler/crm-otomasyon,/hizmetler/yapay-zeka-otomasyon,Yapay Zekâ ve Otomasyon,Yapay Zekâ ve Otomasyon
+/hizmetler/yapay-zeka-otomasyon,/hizmetler/crm-otomasyon,CRM & Otomasyon / CRM & Otomasyon Merkezi,Ana Aileyi İncele

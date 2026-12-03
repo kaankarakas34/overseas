@@ -1,0 +1,686 @@
+source,target,target_role,anchor,selection,static_link,return_link,source_eligible,target_eligible
+/almanya-saglik-turizmi-reklamlari,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/ankara-saglik-turizmi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/antalya-saglik-turizmi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/aydinlatma-metni,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/b2b-linkedin-outreach,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/basari-hikayeleri,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/blog,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/cerez-politikasi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/dermatoloji-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/dis-klinigi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/doktor-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/ekibimiz,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/ekip,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/ekip/kaan-karakas,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/estetik-klinigi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/fizik-tedavi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/fransa-saglik-turizmi-reklamlari,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/gizlilik-politikasi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/goz-klinigi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/hakkimizda,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/hastane-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/hollanda-saglik-turizmi-reklamlari,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/iletisim,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/ingiltere-saglik-turizmi-reklamlari,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/istanbul-saglik-turizmi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/izmir-saglik-turizmi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/kaynaklar,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/klinik-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/kvkk,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/medikal-estetik-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/metodoloji,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/obezite-cerrahisi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/ortopedi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/plastik-cerrahi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/referanslar,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/sac-ekimi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-araci-kurulus-pazarlama,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-crm,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-dijital-pazarlama,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-geo,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-icerik-pazarlamasi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-otomasyon,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-performans-pazarlama,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-seo,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-sosyal-medya-yonetimi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizmi-web-tasarim,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/saglik-turizminde-yapay-zeka,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/sozluk,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/teklif-al,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/tup-bebek-reklam-ajansi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/uluslararasi-hasta-kazanimi,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/yayin-ilkeleri,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/yazarlar,,,,Mevcut bağlamsal hedef saptanmadı,,,True,
+/,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama:,Gövde bağlantısı,True,True,True,True
+/,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO Hizmeti:,Gövde bağlantısı,True,True,True,True
+/,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO):,Gövde bağlantısı,True,True,True,True
+/,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Dönüşüm Odaklı Web Sitesi & Landing Page:,Gövde bağlantısı,True,True,True,True
+/,/hizmetler/saglik-turizmi-crm-yazilimi,Ana teknoloji hizmeti,Sağlık Turizmi CRM Yazılımı:,Gövde bağlantısı,True,True,True,True
+/,/hizmetler/yapay-zeka-otomasyon,Alt teknoloji hizmeti,Yapay Zekâ ve Otomasyon (AI Call Agent):,Gövde bağlantısı,True,True,True,True
+/,/hizmetler/sosyal-medya-yonetimi,Alt içerik hizmeti,Sosyal Medya Yönetimi:,Gövde bağlantısı,True,True,True,True
+/,/hizmetler/icerik-produksiyon,Alt içerik hizmeti,İçerik ve Prodüksiyon:,Gövde bağlantısı,True,True,True,True
+/,/sac-ekimi-reklam-ajansi,Branş,Saç Ekimi,Gövde bağlantısı,True,True,True,True
+/,/dis-klinigi-reklam-ajansi,Branş,Diş Kliniği & Dental Turizm,Gövde bağlantısı,True,True,True,True
+/,/estetik-klinigi-reklam-ajansi,Branş,Estetik Kliniği,Gövde bağlantısı,True,True,True,True
+/,/plastik-cerrahi-reklam-ajansi,Branş,Plastik Cerrahi,Gövde bağlantısı,True,True,True,True
+/,/obezite-cerrahisi-reklam-ajansi,Branş,Obezite Cerrahisi,Gövde bağlantısı,True,True,True,True
+/,/tup-bebek-reklam-ajansi,Branş,Tüp Bebek (IVF),Gövde bağlantısı,True,True,True,True
+/,/goz-klinigi-reklam-ajansi,Branş,Göz Cerrahisi,Gövde bağlantısı,True,True,True,True
+/,/hastane-reklam-ajansi,Branş,A Plus Hastane,Gövde bağlantısı,True,True,True,True
+/,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Hekim Muayenehane,Gövde bağlantısı,True,True,True,True
+/almanya-saglik-turizmi,/amerika-saglik-turizmi,Rehber,Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları,Editoryal içerik kaydı,True,True,True,True
+/almanya-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Brezilya Sağlık Turizmi Pazarı,Editoryal içerik kaydı,True,False,True,True
+/almanya-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Hindistan Sağlık Turizmi ile Türkiye Karşılaştırması,Editoryal içerik kaydı,True,False,True,True
+/amerika-saglik-turizmi,/almanya-saglik-turizmi,Rehber,Almanya’da Sağlık Turizmi: Türkiye’den Hizmet Alma Rehberi,Editoryal içerik kaydı,True,True,True,True
+/amerika-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Brezilya Sağlık Turizmi Pazarı,Editoryal içerik kaydı,True,False,True,True
+/amerika-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Hindistan Sağlık Turizmi ile Türkiye Karşılaştırması,Editoryal içerik kaydı,True,False,True,True
+/ankara-saglik-turizmi,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/ankara-saglik-turizmi,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,False,True,True
+/ankara-saglik-turizmi,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi,/antalya-saglik-turizmi-reklam-ajansi,Şehir / yerel hizmet,Antalya Sağlık Turizmi Reklam Ajansı (Hizmet),Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi,/antalya-saglik-turizmi/acentalari,Rehber,Antalya Sağlık Turizmi Acentaları Rehberi,Editoryal içerik kaydı,True,True,True,True
+/antalya-saglik-turizmi,/blog/antalya-saglik-turizmi-danismanligi,Rehber,Antalya Sağlık Turizmi Danışmanlığı,Editoryal içerik kaydı,True,True,True,True
+/antalya-saglik-turizmi,/blog/antalya-saglik-turizmi-web-sitesi,Rehber,Antalya Sağlık Turizmi Web Sitesi Tasarımı,Editoryal içerik kaydı,True,True,True,True
+/antalya-saglik-turizmi,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,Rehber,Sağlık Turizmi Pazarlaması 2026,Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi-fuari,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi-fuari,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi-fuari,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi/acenta-klinik,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,True,True,True
+/antalya-saglik-turizmi/acenta-klinik,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,True,True,True
+/antalya-saglik-turizmi/acenta-klinik,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi/acentalari,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Ekosistemi,Editoryal içerik kaydı,True,True,True,True
+/antalya-saglik-turizmi/acentalari,/blog/turkiyede-saglik-turizmi-yapan-acentalar,Rehber,Türkiye'de Sağlık Turizmi Yapan Acentalar,Editoryal içerik kaydı,True,True,True,True
+/antalya-saglik-turizmi/acentalari,/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,Aracı Kuruluş Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi/acentalari,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Aracı Kuruluşlar İçin Büyüme Ajansı,Editoryal içerik kaydı,True,False,True,True
+/antalya-saglik-turizmi/acentalari,/antalya-saglik-turizmi-reklam-ajansi,Şehir / yerel hizmet,Antalya Sağlık Turizmi Reklam Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/ai-sistemleri-klinik-bilgilerini-nereden-alir,/blog/chatgpt-klinik-onerilerini-nasil-olusturur,Rehber,ChatGPT Klinik Önerilerini Nasıl Oluşturur?,Editoryal içerik kaydı,True,True,True,True
+/blog/ai-sistemleri-klinik-bilgilerini-nereden-alir,/blog/saglik-markalari-icin-brand-mention-stratejisi,Rehber,Sağlık Markaları İçin Brand Mention Stratejisi,Editoryal içerik kaydı,True,True,True,True
+/blog/almanya-saglik-turizmi-google-ads-rehberi,/blog/almanyadan-turkiyeye-hasta-nasil-getirilir,Rehber,Almanya’dan Türkiye’ye Hasta Nasıl Getirilir?,Editoryal içerik kaydı,True,True,True,True
+/blog/almanya-saglik-turizmi-google-ads-rehberi,/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,Rehber,Sağlık Turizmi İçin Google Ads Nasıl Yapılır?,Editoryal içerik kaydı,True,False,True,True
+/blog/almanya-saglik-turizmi-seo-stratejisi,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası Sağlık Turizmi SEO Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/almanya-saglik-turizmi-seo-stratejisi,/blog/almanyadan-turkiyeye-hasta-nasil-getirilir,Rehber,Almanya’dan Türkiye’ye Hasta Nasıl Getirilir?,Editoryal içerik kaydı,True,True,True,True
+/blog/almanyada-turkce-ve-almanca-saglik-reklami,/blog/almanyadan-turkiyeye-hasta-nasil-getirilir,Rehber,Almanya’dan Türkiye’ye Hasta Nasıl Getirilir?,Editoryal içerik kaydı,True,True,True,True
+/blog/almanyada-turkce-ve-almanca-saglik-reklami,/blog/almanya-saglik-turizmi-seo-stratejisi,Rehber,Almanya Sağlık Turizmi SEO Stratejisi,Editoryal içerik kaydı,True,False,True,True
+/blog/almanyadan-turkiyeye-hasta-nasil-getirilir,/blog/almanya-saglik-turizmi-google-ads-rehberi,Rehber,Almanya Sağlık Turizmi Google Ads Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/almanyadan-turkiyeye-hasta-nasil-getirilir,/blog/almanyada-turkce-ve-almanca-saglik-reklami,Rehber,Almanya’da Türkçe ve Almanca Sağlık Reklamı,Editoryal içerik kaydı,True,True,True,True
+/blog/almanyadan-turkiyeye-hasta-nasil-getirilir,/blog/almanya-saglik-turizmi-seo-stratejisi,Rehber,Almanya Sağlık Turizmi SEO Stratejisi,Editoryal içerik kaydı,True,True,True,True
+/blog/antalya-saglik-turizmi-danismanligi,/antalya-saglik-turizmi-reklam-ajansi,Şehir / yerel hizmet,Antalya Sağlık Turizmi Reklam Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/antalya-saglik-turizmi-danismanligi,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Ekosistemi,Editoryal içerik kaydı,True,True,True,True
+/blog/antalya-saglik-turizmi-danismanligi,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,Rehber,Sağlık Turizmi Pazarlaması 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/antalya-saglik-turizmi-danismanligi,/saglik-turizmi-yetki-belgesi,Rehber,Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,False,True,True
+/blog/antalya-saglik-turizmi-web-sitesi,/antalya-saglik-turizmi-reklam-ajansi,Şehir / yerel hizmet,Antalya Sağlık Turizmi Reklam Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/antalya-saglik-turizmi-web-sitesi,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/antalya-saglik-turizmi-web-sitesi,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO),Editoryal içerik kaydı,True,False,True,True
+/blog/antalya-saglik-turizmi-web-sitesi,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Ekosistemi,Editoryal içerik kaydı,True,True,True,True
+/blog/antalya-saglik-turizmi-web-sitesi,/blog/saglik-turizminde-chatbot,Rehber,Sağlık Turizminde Chatbot ve CRM,Editoryal içerik kaydı,True,True,True,True
+/blog/chatgpt-klinik-onerilerini-nasil-olusturur,/blog/chatgptde-klinik-nasil-gorunur,Rehber,ChatGPT’de Klinik Nasıl Görünür?,Editoryal içerik kaydı,True,True,True,True
+/blog/chatgpt-klinik-onerilerini-nasil-olusturur,/blog/ai-sistemleri-klinik-bilgilerini-nereden-alir,Rehber,AI Sistemleri Klinik Bilgilerini Nereden Alır?,Editoryal içerik kaydı,True,True,True,True
+/blog/chatgpt-seo-nedir,/blog/geo-ile-seo-arasindaki-fark,Rehber,GEO ile SEO Arasındaki Fark,Editoryal içerik kaydı,True,True,True,True
+/blog/chatgpt-seo-nedir,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO) Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/chatgptde-klinik-nasil-gorunur,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO) Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/chatgptde-klinik-nasil-gorunur,/blog/chatgpt-klinik-onerilerini-nasil-olusturur,Rehber,ChatGPT Klinik Önerilerini Nasıl Oluşturur?,Editoryal içerik kaydı,True,True,True,True
+/blog/chatgptde-klinik-nasil-gorunur,/blog/klinik-entity-seo-nedir,Rehber,Klinik Entity SEO Nedir?,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-chatgptde-nasil-gorunur,/doktor-marka-yonetimi,Alt içerik hizmeti,Doktor Marka Yönetimi,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-chatgptde-nasil-gorunur,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-chatgptde-nasil-gorunur,/blog/doktor-yurt-disina-reklam-verebilir-mi,Rehber,Doktorlar Yurt Dışına Reklam Verebilir mi?,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-chatgptde-nasil-gorunur,/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi,Rehber,Sağlık Turizminde ChatGPT Reklamı Verilebilir mi?,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-entity-seo-nedir,/blog/klinik-entity-seo-nedir,Rehber,Klinik Entity SEO Nedir?,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-entity-seo-nedir,/blog/schema-markup-ai-gorunurlugunu-etkiler-mi,Rehber,Schema Markup AI Görünürlüğünü Etkiler mi?,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-google-ads-verebilir-mi,/blog/doktor-reklam-yasagi-2026,Rehber,Doktor Reklam Yasağı 2026,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-google-ads-verebilir-mi,/blog/doktor-yurt-disina-reklam-verebilir-mi,Rehber,Doktorlar Yurt Dışına Reklam Verebilir mi?,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-google-ads-verebilir-mi,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-google-ads-verebilir-mi,/blog/reklam-vermeden-doktor-googleda-nasil-gorunur,Rehber,Reklam Vermeden Doktor Google'da Nasıl Görünür?,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-hasta-yorumu-paylasabilir-mi,/blog/doktor-reklam-yasagi-2026,Rehber,Doktor Reklam Yasağı 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-hasta-yorumu-paylasabilir-mi,/blog/doktor-oncesi-sonrasi-fotograf,Rehber,Öncesi–Sonrası Fotoğraf Kuralları,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-hasta-yorumu-paylasabilir-mi,/blog/doktor-yurt-disina-reklam-verebilir-mi,Rehber,Doktorlar Yurt Dışına Reklam Verebilir mi?,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-hasta-yorumu-paylasabilir-mi,/blog/doktor-sosyal-medya-kurallari,Rehber,Doktorların Sosyal Medya Kuralları,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-instagram-reklami-verebilir-mi,/blog/doktor-sosyal-medya-kurallari,Rehber,Doktorların Sosyal Medya Kuralları,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-instagram-reklami-verebilir-mi,/blog/doktor-oncesi-sonrasi-fotograf,Rehber,Öncesi–Sonrası Fotoğraf Kuralları,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-instagram-reklami-verebilir-mi,/blog/doktor-yurt-disina-reklam-verebilir-mi,Rehber,Doktorlar Yurt Dışına Reklam Verebilir mi?,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-instagram-reklami-verebilir-mi,/blog/doktor-reklam-yasagi-2026,Rehber,Doktor Reklam Yasağı 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-kisisel-marka-reklam-yasagi,/blog/doktor-reklam-yasagi-2026,Rehber,Doktor Reklam Yasağı 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-kisisel-marka-reklam-yasagi,/blog/reklam-vermeden-doktor-googleda-nasil-gorunur,Rehber,Reklam Vermeden Doktor Google'da Nasıl Görünür?,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-kisisel-marka-reklam-yasagi,/doktor-marka-yonetimi,Alt içerik hizmeti,Doktor Marka Yönetimi Hizmet Sayfası,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-kisisel-marka-reklam-yasagi,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-oncesi-sonrasi-fotograf,/blog/doktor-sosyal-medya-kurallari,Rehber,Doktorların Sosyal Medya Kuralları,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-oncesi-sonrasi-fotograf,/blog/doktor-hasta-yorumu-paylasabilir-mi,Rehber,Doktor Hasta Yorumlarını Paylaşabilir mi?,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-oncesi-sonrasi-fotograf,/blog/doktor-yurt-disina-reklam-verebilir-mi,Rehber,Doktorlar Yurt Dışına Reklam Verebilir mi?,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-oncesi-sonrasi-fotograf,/blog/doktor-reklam-yasagi-2026,Rehber,Doktor Reklam Yasağı 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-reklam-yasagi-2026,/blog/doktor-google-ads-verebilir-mi,Rehber,Doktorlar Google Ads Verebilir mi?,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-reklam-yasagi-2026,/blog/doktor-sosyal-medya-kurallari,Rehber,Doktorların Sosyal Medya Kuralları,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-reklam-yasagi-2026,/doktor-marka-yonetimi,Alt içerik hizmeti,Doktor Marka Yönetimi,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-reklam-yasagi-2026,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-sosyal-medya-kurallari,/blog/doktor-instagram-reklami-verebilir-mi,Rehber,Doktorlar Instagram'da Reklam Verebilir mi?,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-sosyal-medya-kurallari,/blog/doktor-hasta-yorumu-paylasabilir-mi,Rehber,Doktor Hasta Yorumlarını Paylaşabilir mi?,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-sosyal-medya-kurallari,/blog/doktor-oncesi-sonrasi-fotograf,Rehber,Öncesi–Sonrası Fotoğraf Kuralları,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-sosyal-medya-kurallari,/blog/doktor-reklam-yasagi-2026,Rehber,Doktor Reklam Yasağı 2026,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-yurt-disina-reklam-verebilir-mi,/blog/doktor-reklam-yasagi-2026,Rehber,Doktor Reklam Yasağı 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-yurt-disina-reklam-verebilir-mi,/blog/doktor-google-ads-verebilir-mi,Rehber,Doktorlar Google Ads Verebilir mi?,Editoryal içerik kaydı,True,True,True,True
+/blog/doktor-yurt-disina-reklam-verebilir-mi,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama,Editoryal içerik kaydı,True,False,True,True
+/blog/doktor-yurt-disina-reklam-verebilir-mi,/blog/saglik-turizmi-reklam-mevzuati-2026,Rehber,Sağlık Turizmi Reklam Mevzuatı 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/geminide-klinik-nasil-gorunur,/blog/chatgptde-klinik-nasil-gorunur,Rehber,ChatGPT’de Klinik Nasıl Görünür?,Editoryal içerik kaydı,True,False,True,True
+/blog/geminide-klinik-nasil-gorunur,/blog/klinik-entity-seo-nedir,Rehber,Klinik Entity SEO Nedir?,Editoryal içerik kaydı,True,False,True,True
+/blog/geo-ile-seo-arasindaki-fark,/blog/chatgpt-seo-nedir,Rehber,ChatGPT SEO Nedir?,Editoryal içerik kaydı,True,True,True,True
+/blog/geo-ile-seo-arasindaki-fark,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO) Hizmeti,Editoryal içerik kaydı,True,True,True,True
+/blog/google-ai-overviews-saglik-turizmini-nasil-degistiriyor,/blog/geo-ile-seo-arasindaki-fark,Rehber,GEO ile SEO Arasındaki Fark,Editoryal içerik kaydı,True,False,True,True
+/blog/google-ai-overviews-saglik-turizmini-nasil-degistiriyor,/blog/schema-markup-ai-gorunurlugunu-etkiler-mi,Rehber,Schema Markup AI Görünürlüğünü Etkiler mi?,Editoryal içerik kaydı,True,False,True,True
+/blog/ingiltere-sac-ekimi-reklam-stratejisi,/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,Rehber,İngiltere’den Türkiye’ye Hasta Nasıl Getirilir?,Editoryal içerik kaydı,True,False,True,True
+/blog/ingiltere-sac-ekimi-reklam-stratejisi,/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir,Rehber,Sağlık Turizmi İçin Instagram Reklamları Nasıl Verilir?,Editoryal içerik kaydı,True,False,True,True
+/blog/ingiltere-saglik-turizmi-google-ads-rehberi,/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,Rehber,İngiltere’den Türkiye’ye Hasta Nasıl Getirilir?,Editoryal içerik kaydı,True,True,True,True
+/blog/ingiltere-saglik-turizmi-google-ads-rehberi,/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,Rehber,Sağlık Turizmi İçin Google Ads Nasıl Yapılır?,Editoryal içerik kaydı,True,False,True,True
+/blog/ingilterede-dis-hastasina-nasil-ulasilir,/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,Rehber,İngiltere’den Türkiye’ye Hasta Nasıl Getirilir?,Editoryal içerik kaydı,True,True,True,True
+/blog/ingilterede-dis-hastasina-nasil-ulasilir,/blog/saglik-turizmi-landing-page-nasil-olmali,Rehber,Sağlık Turizmi Landing Page Nasıl Olmalı?,Editoryal içerik kaydı,True,False,True,True
+/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,/blog/ingiltere-saglik-turizmi-google-ads-rehberi,Rehber,İngiltere Sağlık Turizmi Google Ads Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,/blog/ingilterede-dis-hastasina-nasil-ulasilir,Rehber,İngiltere'de Diş Hastasına Nasıl Ulaşılır?,Editoryal içerik kaydı,True,True,True,True
+/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,/ulkeler,Ülke merkezi,Hedef Pazarlar ve Ülke Dinamikleri,Editoryal içerik kaydı,True,False,True,True
+/blog/klinik-entity-seo-nedir,/blog/doktor-entity-seo-nedir,Rehber,Doktor Entity SEO Nedir?,Editoryal içerik kaydı,True,True,True,True
+/blog/klinik-entity-seo-nedir,/blog/schema-markup-ai-gorunurlugunu-etkiler-mi,Rehber,Schema Markup AI Görünürlüğünü Etkiler mi?,Editoryal içerik kaydı,True,True,True,True
+/blog/perplexityde-klinik-nasil-gorunur,/blog/chatgptde-klinik-nasil-gorunur,Rehber,ChatGPT’de Klinik Nasıl Görünür?,Editoryal içerik kaydı,True,False,True,True
+/blog/perplexityde-klinik-nasil-gorunur,/blog/geminide-klinik-nasil-gorunur,Rehber,Gemini’de Klinik Nasıl Görünür?,Editoryal içerik kaydı,True,False,True,True
+/blog/reklam-vermeden-doktor-googleda-nasil-gorunur,/blog/doktor-reklam-yasagi-2026,Rehber,Doktor Reklam Yasağı 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/reklam-vermeden-doktor-googleda-nasil-gorunur,/doktor-marka-yonetimi,Alt içerik hizmeti,Doktor Marka Yönetimi,Editoryal içerik kaydı,True,False,True,True
+/blog/reklam-vermeden-doktor-googleda-nasil-gorunur,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/reklam-vermeden-doktor-googleda-nasil-gorunur,/blog/doktor-chatgptde-nasil-gorunur,Rehber,Doktor ChatGPT'de Nasıl Görünür?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026,/blog/saglik-turizmi-reklam-mevzuati-2026,Rehber,Sağlık Turizmi Reklam Mevzuatı 2026,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026,/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,Aracı Kuruluş Yetki Şartları,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-markalari-icin-brand-mention-stratejisi,/blog/ai-sistemleri-klinik-bilgilerini-nereden-alir,Rehber,AI Sistemleri Klinik Bilgilerini Nereden Alır?,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-markalari-icin-brand-mention-stratejisi,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO) Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,/saglik-turizmi-acentesi-acmak,Rehber,Sağlık Turizmi Acentası Nasıl Kurulur?,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,/blog/tursab-saglik-turizmi-belgesi-farki,Rehber,TÜRSAB ile Sağlık Turizmi Belgesi Farkı,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,Rehber,Yetki Belgesi Başvuru Formları (EK-1/B),Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Aracı Kuruluşlar İçin Büyüme Ajansı Çözümleri,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,/blog/saglik-turizmi-landing-page-nasil-olmali,Rehber,Sağlık Turizmi Landing Page Nasıl Olmalı?,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,/blog/saglik-turizminde-lead-kalitesi,Rehber,Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir,/blog/saglik-turizminde-lead-kalitesi,Rehber,Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir,/blog/saglik-turizmi-landing-page-nasil-olmali,Rehber,Sağlık Turizmi Landing Page Nasıl Olmalı?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-landing-page-nasil-olmali,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Dönüşüm Odaklı Web Sitesi & Landing Page Hizmeti,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-landing-page-nasil-olmali,/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,Rehber,Sağlık Turizmi İçin Google Ads Nasıl Yapılır?,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-landing-page-nasil-olmali,/blog/saglik-turizminde-lead-kalitesi,Rehber,Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO) Çözümleri,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,/blog/saglik-turizmi-performans-pazarlama,Rehber,Performans Pazarlama Metrikleri ve CAC Hesabı,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,/blog/saglik-turizminde-chatbot,Rehber,Sağlık Turizminde Chatbot ve AI Entegrasyonu,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,/blog/saglik-turizmi-reklam-mevzuati-2026,Rehber,2026 Sağlık Turizmi Reklam Mevzuatı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-performans-pazarlama,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama Hizmetimiz,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-performans-pazarlama,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,Rehber,2026 Sağlık Turizmi Pazarlama Stratejisi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-performans-pazarlama,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Yetkili Aracı Kuruluşlar İçin Büyüme Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-performans-pazarlama,/blog/saglik-turizminde-chatbot,Rehber,Sağlık Turizminde Chatbot ve CRM Otomasyonu,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-performans-pazarlama,/blog/saglik-turizmi-reklam-mevzuati-2026,Rehber,2026 Sağlık Turizmi Reklam Mevzuatı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir,/blog/saglik-turizminde-hasta-kazanma-maliyeti,Rehber,Sağlık Turizminde Hasta Kazanma Maliyeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir,/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,Rehber,Sağlık Turizmi İçin Google Ads Nasıl Yapılır?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir,/teklif-al,Kurumsal / güven / dönüşüm,Overseas Marketing Teklif ve Bütçe Simülasyonu,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir,/saglik-turizmi-google-ads,Alt hizmet,Sağlık turizmi Google Ads kampanya yönetimi,Bağlamsal fırsat,False,False,True,True
+/blog/saglik-turizmi-reklam-mevzuati-2026,/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026,Rehber,Sağlık Bakanlığı Sağlık Turizmi Mevzuatı 2026,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-reklam-mevzuati-2026,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-reklam-mevzuati-2026,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Sağlık Turizmi Performans Pazarlama Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-sirketi-kurmak,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-sirketi-kurmak,/saglik-turizmi-acentesi-acmak,Rehber,Sağlık Turizmi Acentası Nasıl Kurulur?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-sirketi-kurmak,/blog/tursab-saglik-turizmi-belgesi-farki,Rehber,TÜRSAB Belgesi ile Sağlık Belgesi Farkı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-sirketi-kurmak,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Yetkili Aracı Kuruluşlar İçin Büyüme Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi İçin Gerekli Şartlar ve Belgeler,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,/blog/saglik-turizmi-yetki-belgesi-ucreti,Rehber,Yetki Belgesi Ücretleri ve Maliyet Analizi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-yetki-belgesi-ucreti,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-yetki-belgesi-ucreti,/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,Rehber,Başvuru Formları (EK-1 ve EK-3),Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizmi-yetki-belgesi-ucreti,/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,Aracı Kuruluş Yetki Şartları,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-chatbot,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Yetkili Aracı Kuruluşlar İçin Büyüme Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-chatbot,/blog/saglik-turizmi-performans-pazarlama,Rehber,Sağlık Turizmi Performans Pazarlama,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizminde-chatbot,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,Rehber,Sağlık Turizmi Pazarlaması 2026,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizminde-chatbot,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO),Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-chatbot,/blog/antalya-saglik-turizmi-web-sitesi,Rehber,Antalya Sağlık Turizmi Web Sitesi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO) Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi,/blog/saglik-turizminde-chatbot,Rehber,Sağlık Turizminde Chatbot ve AI Entegrasyonu,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-dijital-pazarlama-rehberi,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Sağlık Turizmi SEO Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-dijital-pazarlama-rehberi,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,Generative Engine Optimization (GEO),Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-dijital-pazarlama-rehberi,/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,Rehber,Sağlık Turizmi Google Ads Rehberi,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-hasta-kazanma-maliyeti,/blog/yurt-disindan-hasta-nasil-bulunur,Rehber,Yurt Dışından Hasta Nasıl Bulunur?,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizminde-hasta-kazanma-maliyeti,/blog/saglik-turizminde-lead-kalitesi,Rehber,Lead Kalitesi ve CRM Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizminde-hasta-kazanma-maliyeti,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-hasta-kazanma-maliyeti,/hizmetler/saglik-turizmi-crm-yazilimi,Ana teknoloji hizmeti,Sağlık Turizmi CRM Yazılımı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-hasta-kazanma-maliyeti,/saglik-turizmi-google-ads,Alt hizmet,Google Ads kampanyalarında dönüşüm takibi,Bağlamsal fırsat,False,False,True,True
+/blog/saglik-turizminde-hasta-nasil-bulunur,/blog/yurt-disindan-hasta-nasil-bulunur,Rehber,Yurt Dışından Hasta Nasıl Bulunur?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-hasta-nasil-bulunur,/hizmetler/saglik-turizmi-crm-yazilimi,Ana teknoloji hizmeti,Sağlık Turizmi CRM Yazılımı,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-hasta-nasil-bulunur,/blog/saglik-turizminde-lead-kalitesi,Rehber,Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-lead-kalitesi,/blog/yurt-disindan-hasta-nasil-bulunur,Rehber,Yurt Dışından Hasta Nasıl Bulunur?,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizminde-lead-kalitesi,/blog/saglik-turizminde-hasta-kazanma-maliyeti,Rehber,Hasta Kazanma Maliyeti Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizminde-lead-kalitesi,/hizmetler/saglik-turizmi-crm-yazilimi,Ana teknoloji hizmeti,Sağlık Turizmi CRM Yazılımı,Editoryal içerik kaydı,True,True,True,True
+/blog/saglik-turizminde-lead-kalitesi,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/saglik-turizminde-lead-kalitesi,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Web Sitesi ve Landing Page,Editoryal içerik kaydı,True,False,True,True
+/blog/schema-markup-ai-gorunurlugunu-etkiler-mi,/blog/doktor-entity-seo-nedir,Rehber,Doktor Entity SEO Nedir?,Editoryal içerik kaydı,True,True,True,True
+/blog/schema-markup-ai-gorunurlugunu-etkiler-mi,/blog/klinik-entity-seo-nedir,Rehber,Klinik Entity SEO Nedir?,Editoryal içerik kaydı,True,True,True,True
+/blog/turkiyede-saglik-turizmi,/blog/turkiyede-saglik-turizmi-merkezleri,Rehber,Türkiye'de Sağlık Turizmi Merkezleri,Editoryal içerik kaydı,True,True,True,True
+/blog/turkiyede-saglik-turizmi,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Ekosistemi,Editoryal içerik kaydı,True,False,True,True
+/blog/turkiyede-saglik-turizmi,/blog/turkiyede-saglik-turizmi-yapan-acentalar,Rehber,Türkiye'de Sağlık Turizmi Yapan Acentalar,Editoryal içerik kaydı,True,True,True,True
+/blog/turkiyede-saglik-turizmi,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,Rehber,Sağlık Turizmi Pazarlama Stratejisi 2026,Editoryal içerik kaydı,True,False,True,True
+/blog/turkiyede-saglik-turizmi-merkezleri,/blog/turkiyede-saglik-turizmi,Rehber,Türkiye'de Sağlık Turizmi Sektör Yapısı,Editoryal içerik kaydı,True,True,True,True
+/blog/turkiyede-saglik-turizmi-merkezleri,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Ekosistemi,Editoryal içerik kaydı,True,False,True,True
+/blog/turkiyede-saglik-turizmi-merkezleri,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,False,True,True
+/blog/turkiyede-saglik-turizmi-merkezleri,/blog/turkiyede-saglik-turizmi-yapan-acentalar,Rehber,Yetkili Aracı Kuruluş Doğrulama Rehberi,Editoryal içerik kaydı,True,False,True,True
+/blog/turkiyede-saglik-turizmi-yapan-acentalar,/antalya-saglik-turizmi/acentalari,Rehber,Antalya Sağlık Turizmi Acentaları,Editoryal içerik kaydı,True,True,True,True
+/blog/turkiyede-saglik-turizmi-yapan-acentalar,/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,Aracı Kuruluş Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,True,True
+/blog/turkiyede-saglik-turizmi-yapan-acentalar,/saglik-turizmi-acentesi-acmak,Rehber,Sağlık Turizmi Acentası Nasıl Kurulur?,Editoryal içerik kaydı,True,False,True,True
+/blog/turkiyede-saglik-turizmi-yapan-acentalar,/blog/turkiyede-saglik-turizmi,Rehber,Türkiye'de Sağlık Turizmi Sektör Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/turkiyede-saglik-turizmi-yapan-acentalar,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Yetkili Aracı Kuruluşlar İçin Büyüme Ajansı,Editoryal içerik kaydı,True,False,True,True
+/blog/tursab-saglik-turizmi-belgesi-farki,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,False,True,True
+/blog/tursab-saglik-turizmi-belgesi-farki,/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,Aracı Kuruluş Yetki Şartları,Editoryal içerik kaydı,True,True,True,True
+/blog/tursab-saglik-turizmi-belgesi-farki,/saglik-turizmi-acentesi-acmak,Rehber,Sağlık Turizmi Acentası Nasıl Kurulur?,Editoryal içerik kaydı,True,True,True,True
+/blog/yurt-disindan-hasta-nasil-bulunur,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama Hizmeti,Editoryal içerik kaydı,True,False,True,True
+/blog/yurt-disindan-hasta-nasil-bulunur,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO Hizmet Yaklaşımı,Editoryal içerik kaydı,True,False,True,True
+/blog/yurt-disindan-hasta-nasil-bulunur,/hizmetler/saglik-turizmi-crm-yazilimi,Ana teknoloji hizmeti,Sağlık Turizmi CRM Yazılımı,Editoryal içerik kaydı,True,False,True,True
+/blog/yurt-disindan-hasta-nasil-bulunur,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Web Sitesi ve Landing Page,Editoryal içerik kaydı,True,False,True,True
+/blog/yurt-disindan-hasta-nasil-bulunur,/ingiltere-saglik-turizmi-reklamlari,Ülke / pazar,İngiltere Sağlık Turizmi Reklamları,Editoryal içerik kaydı,True,False,True,True
+/blog/yurt-disindan-hasta-nasil-bulunur,/blog/saglik-turizminde-hasta-kazanma-maliyeti,Rehber,Hasta Kazanma Maliyeti Rehberi,Editoryal içerik kaydı,True,True,True,True
+/blog/yurt-disindan-hasta-nasil-bulunur,/blog/saglik-turizminde-lead-kalitesi,Rehber,Lead Kalitesi ve CRM Rehberi,Editoryal içerik kaydı,True,True,True,True
+/brezilya-saglik-turizmi,/almanya-saglik-turizmi,Rehber,Almanya’da Sağlık Turizmi: Türkiye’den Hizmet Alma Rehberi,Editoryal içerik kaydı,True,False,False,True
+/brezilya-saglik-turizmi,/amerika-saglik-turizmi,Rehber,Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları,Editoryal içerik kaydı,True,False,False,True
+/brezilya-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Hindistan Sağlık Turizmi ile Türkiye Karşılaştırması,Editoryal içerik kaydı,True,False,False,True
+/bursa-saglik-turizmi,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/bursa-saglik-turizmi,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,False,True,True
+/bursa-saglik-turizmi,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/bursa-saglik-turizmi-dernegi,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/bursa-saglik-turizmi-dernegi,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,False,True,True
+/bursa-saglik-turizmi-dernegi,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/cumhuriyet-universitesi-saglik-turizmi-isletmeciligi,/saglik-turizmi-is-ilanlari,Rehber,Sağlık Turizmi İş İlanlarında Aranan Pozisyonlar,Editoryal içerik kaydı,True,True,False,False
+/cumhuriyet-universitesi-saglik-turizmi-isletmeciligi,/saglik-turizmi-isletmeciligi/taban-puanlari,Rehber,Sağlık Turizmi İşletmeciliği Taban Puanları,Editoryal içerik kaydı,True,True,False,False
+/cumhuriyet-universitesi-saglik-turizmi-isletmeciligi,/saglik-turizmi-isletmeciligi/dgs,Rehber,Sağlık Turizmi İşletmeciliği DGS Geçiş Bölümleri,Editoryal içerik kaydı,True,True,False,False
+/doktor-marka-yonetimi,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,False,True,True
+/doktor-marka-yonetimi,/hizmetler/sosyal-medya-yonetimi,Alt içerik hizmeti,Sosyal Medya Yönetimi,Gövde bağlantısı,True,True,True,True
+/doktor-marka-yonetimi,/hizmetler/icerik-produksiyon,Alt içerik hizmeti,İçerik ve Prodüksiyon,Gövde bağlantısı,True,True,True,True
+/doktor-marka-yonetimi,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Gövde bağlantısı,True,False,True,True
+/doktor-marka-yonetimi,/sektorler,Branş merkezi,Klinik Branşlar (15 Branş),Gövde bağlantısı,True,False,True,True
+/doktor-marka-yonetimi,/ulkeler,Ülke merkezi,Hedef Pazarlar ve Koridorlar,Gövde bağlantısı,True,False,True,True
+/doktor-pr-medya-tanitimi,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Editoryal içerik kaydı,False,False,True,True
+/doktor-pr-medya-tanitimi,/doktorlar-icin-linkedin-pazarlamasi,Rehber,Doktorlar İçin LinkedIn Pazarlaması,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklam-cezasi,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklam-cezasi,/doktor-reklam-yasagi,Rehber,Doktor Reklam Yasağı,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklam-yasagi,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı Ana Sayfası,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklam-yasagi,/doktor-reklam-yonetmeligi,Rehber,Doktor Reklam Yönetmeliği Detayları,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklam-yasagi,/doktor-reklami-nasil-yapilir,Rehber,Doktor Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklam-yonetmeligi,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı Çözümlerimiz,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklam-yonetmeligi,/doktor-reklam-cezasi,Rehber,Doktor Reklam Cezası ve Yaptırımlar,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklam-yonetmeligi,/saglik-turizmi-reklami-nasil-verilir,Rehber,Sağlık Turizmi Reklamı Nasıl Verilir?,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklami-nasil-yapilir,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklami-nasil-yapilir,/doktorlar-icin-seo-ve-geo,Rehber,Doktorlar İçin SEO ve GEO Rehberi,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklami-yasak-mi,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Editoryal içerik kaydı,False,False,True,True
+/doktor-reklami-yasak-mi,/doktor-reklami-nasil-yapilir,Rehber,Doktor Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,False,False,True,True
+/doktorlar-icin-linkedin-pazarlamasi,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Editoryal içerik kaydı,False,False,True,True
+/doktorlar-icin-linkedin-pazarlamasi,/doktor-pr-medya-tanitimi,Rehber,Doktor PR ve Medya Tanıtımı,Editoryal içerik kaydı,False,False,True,True
+/doktorlar-icin-seo-ve-geo,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Editoryal içerik kaydı,False,False,True,True
+/doktorlar-icin-seo-ve-geo,/doktor-reklami-nasil-yapilir,Rehber,Doktor Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,False,False,True,True
+/doktorlar-icin-youtube-instagram-icerik-pazarlamasi,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı,Editoryal içerik kaydı,False,False,True,True
+/doktorlar-icin-youtube-instagram-icerik-pazarlamasi,/doktor-reklam-yonetmeligi,Rehber,Doktor Reklam Yönetmeliği,Editoryal içerik kaydı,False,False,True,True
+/hindistan-saglik-turizmi,/almanya-saglik-turizmi,Rehber,Almanya’da Sağlık Turizmi: Türkiye’den Hizmet Alma Rehberi,Editoryal içerik kaydı,True,False,False,True
+/hindistan-saglik-turizmi,/amerika-saglik-turizmi,Rehber,Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları,Editoryal içerik kaydı,True,False,False,True
+/hindistan-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Brezilya Sağlık Turizmi Pazarı,Editoryal içerik kaydı,True,False,False,True
+/hizmetler,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama merkezini incele,Gövde bağlantısı,True,True,True,True
+/hizmetler,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO merkezini incele,Gövde bağlantısı,True,True,True,True
+/hizmetler,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO & AI Görünürlüğü merkezini incele,Gövde bağlantısı,True,True,True,True
+/hizmetler,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Web & Landing Page merkezini incele,Gövde bağlantısı,True,True,True,True
+/hizmetler,/sektorler,Branş merkezi,Klinik Branşlar Merkezi (15 Branş),Gövde bağlantısı,True,True,True,True
+/hizmetler,/ulkeler,Ülke merkezi,Hedef Pazarlar ve Ülke Koridorları,Gövde bağlantısı,True,True,True,True
+/hizmetler/crm-otomasyon,/hizmetler/saglik-turizmi-crm-yazilimi,Ana teknoloji hizmeti,Sağlık Turizmi CRM Yazılımı,Gövde bağlantısı,True,True,True,True
+/hizmetler/crm-otomasyon,/hizmetler/yapay-zeka-otomasyon,Alt teknoloji hizmeti,Yapay Zekâ ve Otomasyon,Gövde bağlantısı,True,True,True,True
+/hizmetler/crm-otomasyon,/sektorler,Branş merkezi,Klinik Branşlar Merkezi (15 Branş),Gövde bağlantısı,True,True,True,True
+/hizmetler/crm-otomasyon,/ulkeler,Ülke merkezi,Hedef Pazarlar ve Ülke Koridorları,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/dis-klinigi-reklam-ajansi,Branş,Diş,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/sac-ekimi-reklam-ajansi,Branş,Saç Ekimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/plastik-cerrahi-reklam-ajansi,Branş,Plastik Cerrahi,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/ingiltere-saglik-turizmi-reklamlari,Ülke / pazar,İngiltere,Gövde bağlantısı,True,True,True,True
+/hizmetler/geo-generative-engine-optimization,/almanya-saglik-turizmi-reklamlari,Ülke / pazar,Almanya,Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-marka-yonetimi,/hizmetler/sosyal-medya-yonetimi,Alt içerik hizmeti,Sosyal Medya Yönetimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-marka-yonetimi,/hizmetler/icerik-produksiyon,Alt içerik hizmeti,İçerik ve Prodüksiyon,Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-marka-yonetimi,/doktor-marka-yonetimi,Alt içerik hizmeti,Doktor Marka Yönetimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-marka-yonetimi,/sektorler,Branş merkezi,Klinik Branşlar Merkezi (15 Branş),Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-marka-yonetimi,/ulkeler,Ülke merkezi,Hedef Pazarlar ve Ülke Koridorları,Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-produksiyon,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-produksiyon,/hizmetler/sosyal-medya-yonetimi,Alt içerik hizmeti,Sosyal Medya Yönetimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-produksiyon,/doktor-marka-yonetimi,Alt içerik hizmeti,Doktor Marka Yönetimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/icerik-produksiyon,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,False,True,True
+/hizmetler/icerik-produksiyon,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,False,True,True
+/hizmetler/performans-pazarlama,/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir,Rehber,Sağlık turizminde reklam bütçesi nasıl belirlenir?,Bağlamsal fırsat,False,True,True,True
+/hizmetler/performans-pazarlama,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/saglik-turizmi-google-ads,Alt hizmet,Google Ads Yönetimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/saglik-turizmi-meta-reklamlari,Alt hizmet,Meta Reklam Yönetimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Web & Landing Page,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/sektorler,Branş merkezi,Tüm Branşlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/dis-klinigi-reklam-ajansi,Branş,Diş,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/sac-ekimi-reklam-ajansi,Branş,Saç Ekimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/obezite-cerrahisi-reklam-ajansi,Branş,Obezite,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/plastik-cerrahi-reklam-ajansi,Branş,Plastik Cerrahi,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/ulkeler,Ülke merkezi,Tüm Pazarlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/ingiltere-saglik-turizmi-reklamlari,Ülke / pazar,İngiltere,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/almanya-saglik-turizmi-reklamlari,Ülke / pazar,Almanya,Gövde bağlantısı,True,True,True,True
+/hizmetler/performans-pazarlama,/fransa-saglik-turizmi-reklamlari,Ülke / pazar,Fransa,Gövde bağlantısı,True,True,True,True
+/hizmetler/saglik-turizmi-crm-yazilimi,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,True,True,True
+/hizmetler/saglik-turizmi-crm-yazilimi,/hizmetler/yapay-zeka-otomasyon,Alt teknoloji hizmeti,Yapay Zekâ ve Otomasyon (AI Call Agent),Gövde bağlantısı,True,True,True,True
+/hizmetler/saglik-turizmi-crm-yazilimi,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/saglik-turizmi-crm-yazilimi,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/sosyal-medya-yonetimi,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,True,True,True
+/hizmetler/sosyal-medya-yonetimi,/hizmetler/icerik-produksiyon,Alt içerik hizmeti,İçerik ve Prodüksiyon,Gövde bağlantısı,True,True,True,True
+/hizmetler/sosyal-medya-yonetimi,/doktor-marka-yonetimi,Alt içerik hizmeti,Doktor Marka Yönetimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/sosyal-medya-yonetimi,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,False,True,True
+/hizmetler/sosyal-medya-yonetimi,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,False,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO (Yapay Zekâ Görünürlüğü),Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Web Sitesi & Landing Page,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/sektorler,Branş merkezi,Klinik Branşlar Merkezi,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/sac-ekimi-reklam-ajansi,Branş,Saç Ekimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/dis-klinigi-reklam-ajansi,Branş,Diş,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/plastik-cerrahi-reklam-ajansi,Branş,Plastik Cerrahi,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/ingiltere-saglik-turizmi-reklamlari,Ülke / pazar,İngiltere,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/almanya-saglik-turizmi-reklamlari,Ülke / pazar,Almanya,Gövde bağlantısı,True,True,True,True
+/hizmetler/uluslararasi-seo-hizmeti,/fransa-saglik-turizmi-reklamlari,Ülke / pazar,Fransa,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/saglik-turizmi-web-tasarim,Ana hizmet merkezi,Klinik Web Tasarım,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/saglik-turizmi-landing-page,Alt hizmet,Sağlık Turizmi Landing Page,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/dis-klinigi-reklam-ajansi,Branş,Diş,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/sac-ekimi-reklam-ajansi,Branş,Saç Ekimi,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/obezite-cerrahisi-reklam-ajansi,Branş,Obezite,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/ingiltere-saglik-turizmi-reklamlari,Ülke / pazar,İngiltere,Gövde bağlantısı,True,True,True,True
+/hizmetler/web-sitesi-landing-page,/almanya-saglik-turizmi-reklamlari,Ülke / pazar,Almanya,Gövde bağlantısı,True,True,True,True
+/hizmetler/yapay-zeka-otomasyon,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,True,True,True
+/hizmetler/yapay-zeka-otomasyon,/hizmetler/saglik-turizmi-crm-yazilimi,Ana teknoloji hizmeti,Sağlık Turizmi CRM Yazılımı,Gövde bağlantısı,True,True,True,True
+/hizmetler/yapay-zeka-otomasyon,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,True,True,True
+/hizmetler/yapay-zeka-otomasyon,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,True,True,True
+/hollanda-saglik-turizmi,/almanya-saglik-turizmi,Rehber,Almanya’da Sağlık Turizmi: Türkiye’den Hizmet Alma Rehberi,Editoryal içerik kaydı,True,False,True,True
+/hollanda-saglik-turizmi,/amerika-saglik-turizmi,Rehber,Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları,Editoryal içerik kaydı,True,False,True,True
+/hollanda-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Brezilya Sağlık Turizmi Pazarı,Editoryal içerik kaydı,True,False,True,True
+/istanbul-saglik-turizmi,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,True,True,True
+/istanbul-saglik-turizmi,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/istanbul-saglik-turizmi,/antalya-saglik-turizmi/acenta-klinik,Rehber,Sağlık Turizmi Antalya İçin Klinik ve Acenta Seçimi,Editoryal içerik kaydı,True,True,True,True
+/istanbul-saglik-turizmi/firmalar,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,True,True,True
+/istanbul-saglik-turizmi/firmalar,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/istanbul-saglik-turizmi/firmalar,/antalya-saglik-turizmi/acenta-klinik,Rehber,Sağlık Turizmi Antalya İçin Klinik ve Acenta Seçimi,Editoryal içerik kaydı,True,True,True,True
+/izmir-saglik-turizmi/acentalari,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/izmir-saglik-turizmi/acentalari,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,False,True,True
+/izmir-saglik-turizmi/acentalari,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/izmir-saglik-turizmi/pazarlama,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/izmir-saglik-turizmi/pazarlama,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,False,True,True
+/izmir-saglik-turizmi/pazarlama,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/konya-saglik-turizmi-dernegi,/istanbul-saglik-turizmi,Rehber,İstanbul Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/konya-saglik-turizmi-dernegi,/istanbul-saglik-turizmi/firmalar,Rehber,İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?,Editoryal içerik kaydı,True,False,True,True
+/konya-saglik-turizmi-dernegi,/antalya-saglik-turizmi,Rehber,Antalya Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,False,True,True
+/kuba-saglik-turizmi,/almanya-saglik-turizmi,Rehber,Almanya’da Sağlık Turizmi: Türkiye’den Hizmet Alma Rehberi,Editoryal içerik kaydı,True,False,False,True
+/kuba-saglik-turizmi,/amerika-saglik-turizmi,Rehber,Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları,Editoryal içerik kaydı,True,False,False,True
+/kuba-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Brezilya Sağlık Turizmi Pazarı,Editoryal içerik kaydı,True,False,False,True
+/kuba-saglik-turizmi/nasil-yapiliyor,/almanya-saglik-turizmi,Rehber,Almanya’da Sağlık Turizmi: Türkiye’den Hizmet Alma Rehberi,Editoryal içerik kaydı,True,False,False,True
+/kuba-saglik-turizmi/nasil-yapiliyor,/amerika-saglik-turizmi,Rehber,Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları,Editoryal içerik kaydı,True,False,False,True
+/kuba-saglik-turizmi/nasil-yapiliyor,/saglik-turizmi/dunyada,Rehber,Brezilya Sağlık Turizmi Pazarı,Editoryal içerik kaydı,True,False,False,True
+/longevita-saglik-turizmi,/almanya-saglik-turizmi,Rehber,Almanya’da Sağlık Turizmi: Türkiye’den Hizmet Alma Rehberi,Editoryal içerik kaydı,True,False,False,True
+/longevita-saglik-turizmi,/amerika-saglik-turizmi,Rehber,Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları,Editoryal içerik kaydı,True,False,False,True
+/longevita-saglik-turizmi,/saglik-turizmi/dunyada,Rehber,Brezilya Sağlık Turizmi Pazarı,Editoryal içerik kaydı,True,False,False,True
+/saglik-bakanligi-saglik-turizmi-yetki-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-bakanligi-saglik-turizmi-yetki-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-bakanligi-saglik-turizmi-yetki-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-acentesi-acmak,/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,Aracı Kuruluş Yetki Belgesi Şartları,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-acentesi-acmak,/blog/tursab-saglik-turizmi-belgesi-farki,Rehber,TÜRSAB Sağlık Turizmi Belgesi Farkı,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-acentesi-acmak,/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,Rehber,Yetki Belgesi Başvuru Formları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-acentesi-acmak,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Aracı Kuruluşlar İçin Büyüme Ajansı,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-ajansi,/saglik-turizmi-reklam,Rehber,Sağlık Turizmi Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-ajansi,/saglik-turizmi-web-sitesi,Rehber,Sağlık Turizmi Web Sitesi Nasıl Olmalı?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-ajansi,/saglik-turizmi/seo-geo-stratejisi,Rehber,Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-daire-baskanligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-daire-baskanligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-daire-baskanligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-dairesi-baskanligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-dairesi-baskanligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-dairesi-baskanligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-danismanlik,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-danismanlik,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-danismanlik,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-fiyat-listesi,/saglik-turizmi-ajansi,Rehber,Sağlık Turizmi Ajansı Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-fiyat-listesi,/saglik-turizmi-reklam,Rehber,Sağlık Turizmi Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-fiyat-listesi,/saglik-turizmi-web-sitesi,Rehber,Sağlık Turizmi Web Sitesi Nasıl Olmalı?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-fuari,/saglik-turizmi-slayt,Rehber,Sağlık Turizmi Slayt ve Sunum Örneği,Editoryal içerik kaydı,True,True,True,False
+/saglik-turizmi-fuari,/saglik-turizmi-tezleri,Rehber,Sağlık Turizmi Tezleri İçin Araştırma Konuları,Editoryal içerik kaydı,True,True,True,False
+/saglik-turizmi-fuari,/saglik-turizmi/sorular,Rehber,Sağlık Turizmi Hakkında Sık Sorulan Sorular,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-google-ads,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-google-ads,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama,Gövde bağlantısı,True,True,True,True
+/saglik-turizmi-google-ads,/saglik-turizmi-meta-reklamlari,Alt hizmet,Sağlık Turizmi Meta Reklamları,Gövde bağlantısı,True,True,True,True
+/saglik-turizmi-google-ads,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-google-ads,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-hukuku,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-hukuku,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-hukuku,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-is-ilanlari,/saglik-turizmi-isletmeciligi/taban-puanlari,Rehber,Sağlık Turizmi İşletmeciliği Taban Puanları,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-is-ilanlari,/saglik-turizmi-isletmeciligi/dgs,Rehber,Sağlık Turizmi İşletmeciliği DGS Geçiş Bölümleri,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-is-ilanlari,/cumhuriyet-universitesi-saglik-turizmi-isletmeciligi,Rehber,Cumhuriyet Üniversitesi Sağlık Turizmi İşletmeciliği Bölümü,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-isletmeciligi,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-isletmeciligi,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-isletmeciligi,/saglik-turizmi-isletmeciligi/maaslari,Rehber,Sağlık Turizmi İşletmeciliği Maaşları,Editoryal içerik kaydı,True,True,True,False
+/saglik-turizmi-isletmeciligi/dgs,/saglik-turizmi-is-ilanlari,Rehber,Sağlık Turizmi İş İlanlarında Aranan Pozisyonlar,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-isletmeciligi/dgs,/saglik-turizmi-isletmeciligi/taban-puanlari,Rehber,Sağlık Turizmi İşletmeciliği Taban Puanları,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-isletmeciligi/dgs,/cumhuriyet-universitesi-saglik-turizmi-isletmeciligi,Rehber,Cumhuriyet Üniversitesi Sağlık Turizmi İşletmeciliği Bölümü,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-isletmeciligi/maaslari,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,True,False,True
+/saglik-turizmi-isletmeciligi/maaslari,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,True,False,True
+/saglik-turizmi-isletmeciligi/maaslari,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,True,False,True
+/saglik-turizmi-isletmeciligi/ne-is-yapar,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-isletmeciligi/ne-is-yapar,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-isletmeciligi/ne-is-yapar,/saglik-turizmi-isletmeciligi/maaslari,Rehber,Sağlık Turizmi İşletmeciliği Maaşları,Editoryal içerik kaydı,True,True,True,False
+/saglik-turizmi-isletmeciligi/nedir,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-isletmeciligi/nedir,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-isletmeciligi/nedir,/saglik-turizmi-isletmeciligi/maaslari,Rehber,Sağlık Turizmi İşletmeciliği Maaşları,Editoryal içerik kaydı,True,True,True,False
+/saglik-turizmi-isletmeciligi/taban-puanlari,/saglik-turizmi-is-ilanlari,Rehber,Sağlık Turizmi İş İlanlarında Aranan Pozisyonlar,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-isletmeciligi/taban-puanlari,/saglik-turizmi-isletmeciligi/dgs,Rehber,Sağlık Turizmi İşletmeciliği DGS Geçiş Bölümleri,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-isletmeciligi/taban-puanlari,/cumhuriyet-universitesi-saglik-turizmi-isletmeciligi,Rehber,Cumhuriyet Üniversitesi Sağlık Turizmi İşletmeciliği Bölümü,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-landing-page,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-landing-page,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Web & Landing Page,Gövde bağlantısı,True,True,True,True
+/saglik-turizmi-landing-page,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-landing-page,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-meta-reklamlari,/,Ana ticari giriş,Ana Sayfa,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-meta-reklamlari,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama,Gövde bağlantısı,True,True,True,True
+/saglik-turizmi-meta-reklamlari,/saglik-turizmi-google-ads,Alt hizmet,Sağlık Turizmi Google Ads Yönetimi,Gövde bağlantısı,True,True,True,True
+/saglik-turizmi-meta-reklamlari,/sektorler,Branş merkezi,Klinik Branşlar,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-meta-reklamlari,/ulkeler,Ülke merkezi,Hedef Pazarlar,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-reklam,/saglik-turizmi-ajansi,Rehber,Sağlık Turizmi Ajansı Ne İş Yapar?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-reklam,/saglik-turizmi-web-sitesi,Rehber,Sağlık Turizmi Web Sitesi Nasıl Olmalı?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-reklam,/saglik-turizmi/seo-geo-stratejisi,Rehber,Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-reklami-nasil-verilir,/saglik-turizmi-reklam-ajansi,Ana ticari giriş (örtüşme adayı),Sağlık Turizmi Reklam Ajansı,Editoryal içerik kaydı,False,False,True,True
+/saglik-turizmi-reklami-nasil-verilir,/hizmetler/saglik-turizmi-google-ads,Alt hizmet,Sağlık Turizmi Google Ads Yönetimi,Editoryal içerik kaydı,False,False,True,False
+/saglik-turizmi-reklami-nasil-verilir,/hizmetler/saglik-turizmi-meta-reklamlari,Alt hizmet,Sağlık Turizmi Meta Reklamları,Editoryal içerik kaydı,False,False,True,False
+/saglik-turizmi-reklami-nasil-verilir,/hizmetler/saglik-turizmi-crm-yazilimi,Ana teknoloji hizmeti,Sağlık Turizmi CRM Yazılımı,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-reklami-nasil-verilir,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Doktor Reklam Ajansı Ana Sayfası,Editoryal içerik kaydı,False,False,True,True
+/saglik-turizmi-reklami-nasil-verilir,/saglik-turizmi-meta-reklamlari,Alt hizmet,Sağlık Turizmi Meta Reklamları,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-reklami-nasil-verilir,/saglik-turizmi-google-ads,Alt hizmet,Sağlık Turizmi Google Ads Yönetimi,Gövde bağlantısı,True,False,True,True
+/saglik-turizmi-sertifikasi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-sertifikasi,/saglik-turizmi-yetki-belgesi,Rehber,Gerekli Şartlar ve Belgeler,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-sertifikasi,/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026,Rehber,Sağlık Bakanlığı 2026 Mevzuatı,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-slayt,/saglik-turizmi-fuari,Rehber,Sağlık Turizmi Fuarları Rehberi,Editoryal içerik kaydı,True,True,False,True
+/saglik-turizmi-slayt,/saglik-turizmi-tezleri,Rehber,Sağlık Turizmi Tezleri İçin Araştırma Konuları,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-slayt,/saglik-turizmi/sorular,Rehber,Sağlık Turizmi Hakkında Sık Sorulan Sorular,Editoryal içerik kaydı,True,True,False,True
+/saglik-turizmi-tesvik-basvurusu,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Nelerdir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tesvik-basvurusu,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tesvik-basvurusu,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Teşvikleri Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tesvik-danismanligi,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Nelerdir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tesvik-danismanligi,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tesvik-danismanligi,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Teşvikleri Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tesvikleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Rehberi,Editoryal içerik kaydı,False,False,True,True
+/saglik-turizmi-tesvikleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Teşvikleri Nasıl Alınır?,Editoryal içerik kaydı,False,False,True,True
+/saglik-turizmi-tesvikleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Destekleri Nelerdir?,Editoryal içerik kaydı,False,False,True,True
+/saglik-turizmi-tesvikleri/rehber,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Nelerdir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tesvikleri/rehber,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Teşvikleri Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tesvikleri/rehber,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Destekleri Nelerdir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-tezleri,/saglik-turizmi-fuari,Rehber,Sağlık Turizmi Fuarları Rehberi,Editoryal içerik kaydı,True,True,False,True
+/saglik-turizmi-tezleri,/saglik-turizmi-slayt,Rehber,Sağlık Turizmi Slayt ve Sunum Örneği,Editoryal içerik kaydı,True,True,False,False
+/saglik-turizmi-tezleri,/saglik-turizmi/sorular,Rehber,Sağlık Turizmi Hakkında Sık Sorulan Sorular,Editoryal içerik kaydı,True,True,False,True
+/saglik-turizmi-web-sitesi,/saglik-turizmi-ajansi,Rehber,Sağlık Turizmi Ajansı Ne İş Yapar?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-web-sitesi,/saglik-turizmi-reklam,Rehber,Sağlık Turizmi Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-web-sitesi,/saglik-turizmi/seo-geo-stratejisi,Rehber,Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-yapay-zeka-gorunurluk-testi,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO hizmetimizi,Gövde bağlantısı,True,False,False,True
+/saglik-turizmi-yetki-belgesi,/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,Aracı Kuruluş Yetki Belgesi Şartları,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-yetki-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Gerekli Şartlar ve Belgeler,Editoryal içerik kaydı,False,False,True,True
+/saglik-turizmi-yetki-belgesi,/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,Rehber,Sağlık Turizmi Yetki Belgesi Başvuru Formları,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-yetki-belgesi,/blog/saglik-turizmi-yetki-belgesi-ucreti,Rehber,Yetki Belgesi Ücretleri ve Maliyet Analizi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-yetki-belgesi,/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026,Rehber,Sağlık Bakanlığı 2026 Mevzuatı,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi-yetki-belgesi,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Yetkili Aracı Kuruluşlar İçin Büyüme Ajansı,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-yetki-belgesi/nasil-alinir,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-yetki-belgesi/nasil-alinir,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-yetki-belgesi/nasil-alinir,/saglik-turizmi-yetki-belgesi,Rehber,Uluslararası Sağlık Turizmi Yetki Belgesi Başvuru Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-yetki-belgesi/sartlari,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-yetki-belgesi/sartlari,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-yetki-belgesi/sartlari,/saglik-turizmi-yetki-belgesi,Rehber,Uluslararası Sağlık Turizmi Yetki Belgesi Başvuru Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi-yonetmeligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-yonetmeligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi-yonetmeligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/a-dan-zye-rehber,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/a-dan-zye-rehber,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/a-dan-zye-rehber,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/acentalari,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/acentalari,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/acentalari,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/acente-araci-kurum-farki,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/acente-araci-kurum-farki,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/acente-araci-kurum-farki,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/akreditasyon,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/akreditasyon,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/akreditasyon,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/araci-kurumlar,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/araci-kurumlar,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/araci-kurumlar,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/baslangic-rehberi,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/baslangic-rehberi,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/baslangic-rehberi,/saglik-turizmi/a-dan-zye-rehber,Rehber,A’dan Z’ye Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/cesitleri,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/cesitleri,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/cesitleri,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/cok-dilli-web-sitesi,/saglik-turizmi-ajansi,Rehber,Sağlık Turizmi Ajansı Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/cok-dilli-web-sitesi,/saglik-turizmi-reklam,Rehber,Sağlık Turizmi Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/cok-dilli-web-sitesi,/saglik-turizmi-web-sitesi,Rehber,Sağlık Turizmi Web Sitesi Nasıl Olmalı?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/danismanlik-sirketleri,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/danismanlik-sirketleri,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/danismanlik-sirketleri,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/dental,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/dental,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/dental,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/devlet-destekleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Nelerdir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/devlet-destekleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/devlet-destekleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Teşvikleri Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/devlet-tesvikleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Nelerdir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/devlet-tesvikleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/devlet-tesvikleri,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Destekleri Nelerdir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/dis-fiyatlari,/saglik-turizmi/dis-klinikleri,Rehber,Sağlık Turizmi Yapan Diş Klinikleri Nasıl Bulunur?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/dis-fiyatlari,/saglik-turizmi/dis-hekimligi,Rehber,Sağlık Turizminde Diş Hekimliği Hizmetleri,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/dis-hekimligi,/saglik-turizmi/dis-klinikleri,Rehber,Sağlık Turizmi Yapan Diş Klinikleri Nasıl Bulunur?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/dis-hekimligi,/saglik-turizmi/dis-fiyatlari,Rehber,"Diş Sağlık Turizminde Fiyat, Tedavi ve Klinik Seçimi",Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/dis-klinikleri,/saglik-turizmi/dis-hekimligi,Rehber,Sağlık Turizminde Diş Hekimliği Hizmetleri,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/dis-klinikleri,/saglik-turizmi/dis-fiyatlari,Rehber,"Diş Sağlık Turizminde Fiyat, Tedavi ve Klinik Seçimi",Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/dis-saglik-turizmi,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/dis-saglik-turizmi,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/dis-saglik-turizmi,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/dunyada,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/dunyada,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/dunyada,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/firmalari,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/firmalari,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/firmalari,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/gelen-turist-sayisi,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/gelen-turist-sayisi,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/gelen-turist-sayisi,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/gerekli-belgeler,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Ana Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/gerekli-belgeler,/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,Aracı Kuruluş Yetki Şartları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/gerekli-belgeler,/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,Rehber,Başvuru Formları (EK-1 ve EK-3 Ayrımı),Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/gerekli-belgeler,/blog/saglik-turizmi-yetki-belgesi-ucreti,Rehber,Yetki Belgesi Ücretleri ve Maliyet Kalemleri,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/gerekli-sartlar,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/gerekli-sartlar,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/gerekli-sartlar,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/google-ads,/saglik-turizmi-ajansi,Rehber,Sağlık Turizmi Ajansı Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/google-ads,/saglik-turizmi-reklam,Rehber,Sağlık Turizmi Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/google-ads,/saglik-turizmi-web-sitesi,Rehber,Sağlık Turizmi Web Sitesi Nasıl Olmalı?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/istatistikler,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/istatistikler,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/istatistikler,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/maaslari,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/maaslari,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/maaslari,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/medikal,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/medikal,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/medikal,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/nasil-yapilir,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/nasil-yapilir,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/nasil-yapilir,/saglik-turizmi/a-dan-zye-rehber,Rehber,A’dan Z’ye Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/nedir,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/nedir,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/nedir,/saglik-turizmi/a-dan-zye-rehber,Rehber,A’dan Z’ye Sağlık Turizmi Rehberi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/seo-geo-stratejisi,/saglik-turizmi-ajansi,Rehber,Sağlık Turizmi Ajansı Ne İş Yapar?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/seo-geo-stratejisi,/saglik-turizmi-reklam,Rehber,Sağlık Turizmi Reklamı Nasıl Yapılır?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/seo-geo-stratejisi,/saglik-turizmi-web-sitesi,Rehber,Sağlık Turizmi Web Sitesi Nasıl Olmalı?,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/seyahat-acentalari,/saglik-turizmi-isletmeciligi/nedir,Rehber,Sağlık Turizmi İşletmeciliği Nedir?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/seyahat-acentalari,/saglik-turizmi-isletmeciligi/ne-is-yapar,Rehber,Sağlık Turizmi İşletmeciliği Ne İş Yapar?,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/seyahat-acentalari,/saglik-turizmi-isletmeciligi,Rehber,Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/sorular,/saglik-turizmi-fuari,Rehber,Sağlık Turizmi Fuarları Rehberi,Editoryal içerik kaydı,True,True,True,True
+/saglik-turizmi/sorular,/saglik-turizmi-slayt,Rehber,Sağlık Turizmi Slayt ve Sunum Örneği,Editoryal içerik kaydı,True,True,True,False
+/saglik-turizmi/sorular,/saglik-turizmi-tezleri,Rehber,Sağlık Turizmi Tezleri İçin Araştırma Konuları,Editoryal içerik kaydı,True,True,True,False
+/saglik-turizmi/termal-turizm,/saglik-turizmi/nedir,Rehber,"Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/termal-turizm,/saglik-turizmi/nasil-yapilir,Rehber,Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/termal-turizm,/saglik-turizmi/baslangic-rehberi,Rehber,Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi,Editoryal içerik kaydı,True,False,True,True
+/saglik-turizmi/vergi-muafiyeti,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Nelerdir?,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/vergi-muafiyeti,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Teşvikleri Rehberi,Editoryal içerik kaydı,True,False,False,True
+/saglik-turizmi/vergi-muafiyeti,/saglik-turizmi-tesvikleri,Rehber,Sağlık Turizmi Devlet Teşvikleri Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/sektorler,/sac-ekimi-reklam-ajansi,Branş,Saç ekimi merkezleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/plastik-cerrahi-reklam-ajansi,Branş,Plastik cerrahi klinikleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/obezite-cerrahisi-reklam-ajansi,Branş,Obezite cerrahisi klinikleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/ortopedi-reklam-ajansi,Branş,Ortopedi klinikleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/goz-klinigi-reklam-ajansi,Branş,Göz klinikleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/dis-klinigi-reklam-ajansi,Branş,Diş klinikleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/estetik-klinigi-reklam-ajansi,Branş,Estetik klinikleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/medikal-estetik-reklam-ajansi,Branş,Medikal estetik klinikleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/dermatoloji-reklam-ajansi,Branş,Dermatoloji klinikleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/tup-bebek-reklam-ajansi,Branş,Tüp bebek (IVF) merkezleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/fizik-tedavi-reklam-ajansi,Branş,Fizik tedavi merkezleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/hastane-reklam-ajansi,Branş,Hastaneler,Gövde bağlantısı,True,False,True,True
+/sektorler,/doktor-reklam-ajansi,Branş / uzmanlık ticari sayfası,Hekimler,Gövde bağlantısı,True,False,True,True
+/sektorler,/klinik-reklam-ajansi,Branş,Klinikler ve tıp merkezleri,Gövde bağlantısı,True,False,True,True
+/sektorler,/saglik-turizmi-araci-kurulus-pazarlama,Branş,Sağlık turizmi aracı kuruluşları,Gövde bağlantısı,True,False,True,True
+/sektorler,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama,Gövde bağlantısı,True,True,True,True
+/sektorler,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO,Gövde bağlantısı,True,True,True,True
+/sektorler,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO & AI Görünürlüğü,Gövde bağlantısı,True,True,True,True
+/sektorler,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Web & Landing Page,Gövde bağlantısı,True,True,True,True
+/ulkeler,/dis-klinigi-reklam-ajansi,Branş,Diş klinikleri,Gövde bağlantısı,True,False,True,True
+/ulkeler,/sac-ekimi-reklam-ajansi,Branş,Saç ekimi merkezleri,Gövde bağlantısı,True,False,True,True
+/ulkeler,/ingiltere-saglik-turizmi-reklamlari,Ülke / pazar,Ülke rehberini inceleyin: İngiltere / Birleşik Krallık,Gövde bağlantısı,True,False,True,True
+/ulkeler,/hastane-reklam-ajansi,Branş,Hastaneler,Gövde bağlantısı,True,False,True,True
+/ulkeler,/ortopedi-reklam-ajansi,Branş,Ortopedi klinikleri,Gövde bağlantısı,True,False,True,True
+/ulkeler,/almanya-saglik-turizmi-reklamlari,Ülke / pazar,Ülke rehberini inceleyin: Almanya,Gövde bağlantısı,True,False,True,True
+/ulkeler,/plastik-cerrahi-reklam-ajansi,Branş,Plastik cerrahi klinikleri,Gövde bağlantısı,True,False,True,True
+/ulkeler,/dermatoloji-reklam-ajansi,Branş,Dermatoloji klinikleri,Gövde bağlantısı,True,False,True,True
+/ulkeler,/fransa-saglik-turizmi-reklamlari,Ülke / pazar,Ülke rehberini inceleyin: Fransa,Gövde bağlantısı,True,False,True,True
+/ulkeler,/tup-bebek-reklam-ajansi,Branş,Tüp bebek (IVF) merkezleri,Gövde bağlantısı,True,False,True,True
+/ulkeler,/hollanda-saglik-turizmi-reklamlari,Ülke / pazar,Ülke rehberini inceleyin: Hollanda,Gövde bağlantısı,True,False,True,True
+/ulkeler,/sektorler,Branş merkezi,Tüm uzmanlık alanlarını inceleyin,Gövde bağlantısı,True,False,True,True
+/ulkeler,/hizmetler/performans-pazarlama,Ana hizmet merkezi,Performans Pazarlama,Gövde bağlantısı,True,True,True,True
+/ulkeler,/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet merkezi,Uluslararası SEO,Gövde bağlantısı,True,True,True,True
+/ulkeler,/hizmetler/geo-generative-engine-optimization,Ana hizmet merkezi,GEO & AI Görünürlüğü,Gövde bağlantısı,True,True,True,True
+/ulkeler,/hizmetler/web-sitesi-landing-page,Ana hizmet merkezi,Web & Landing Page,Gövde bağlantısı,True,True,True,True
+/uluslararasi-saglik-turizmi-yetki-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/uluslararasi-saglik-turizmi-yetki-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/uluslararasi-saglik-turizmi-yetki-belgesi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/uluslararasi-saglik-turizmi-yetki-belgesi/nasil-alinir,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,False,True
+/uluslararasi-saglik-turizmi-yetki-belgesi/nasil-alinir,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,False,True
+/uluslararasi-saglik-turizmi-yetki-belgesi/nasil-alinir,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,False,True
+/uluslararasi-saglik-turizmi-yonetmeligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nedir?,Editoryal içerik kaydı,True,False,True,True
+/uluslararasi-saglik-turizmi-yonetmeligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Nasıl Alınır?,Editoryal içerik kaydı,True,False,True,True
+/uluslararasi-saglik-turizmi-yonetmeligi,/saglik-turizmi-yetki-belgesi,Rehber,Sağlık Turizmi Yetki Belgesi Şartları,Editoryal içerik kaydı,True,False,True,True

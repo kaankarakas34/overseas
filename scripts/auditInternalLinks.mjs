@@ -105,7 +105,20 @@ const results = {
   unreachableFromHomepage: indexableCanonical.filter(route => !depths.has(route)),
   unresolvedPaths: Object.fromEntries([...unresolved].map(([key, value]) => [key, [...value]])),
 };
-console.log(JSON.stringify(results, null, 2));
+if (process.argv.includes('--page-map')) {
+  const eligible = new Set(indexableCanonical);
+  const pageMap = [...pages].map(([route, page]) => ({
+    route,
+    sitemap: sitemap.has(route),
+    noindex: /\bnoindex\b/i.test(page.robots),
+    eligible: eligible.has(route),
+    homepageDepth: depths.get(route) ?? null,
+    incoming: [...(incoming.get(route) ?? [])].sort(),
+  }));
+  console.log(JSON.stringify(pageMap.sort((a, b) => a.route.localeCompare(b.route)), null, 2));
+} else {
+  console.log(JSON.stringify(results, null, 2));
+}
 
 if (process.argv.includes('--verify')) {
   const relationData = fs.readFileSync(path.join(root, 'src/data/serviceRelationsData.json'), 'utf8');

@@ -5,3 +5,9 @@
 Ana sayfanın ana niyeti klinik ve hastanelerin ajans seçimi. Türkçe title, H1 ve açıklama bu kullanıcıyı ve sunulan hizmeti adlandıracak biçimde güncellendi. Yerel Chromium testinde JavaScript kapalı/açık HTTP 200, tek H1, aynı beklenen title ve açıklama başlangıcı doğrulandı.
 
 İçerik prodüksiyonu, performans pazarlama, sosyal medya ve CRM hizmetlerinin /hizmetler/ ile /saglik-turizmi- önekli eşleri aynı meta açıklamayı taşıyor. İki URL de aynı React hizmet bileşenini kullanıyor. Bu çiftlerin niyet ve içerik ayrımı netleşmeden yalnız meta açıklamayı farklılaştırmak yanıltıcı olur. Ticari kapsam dışındaki /ekip ve /ekibimiz ikilisinde de title, H1 ve açıklama aynı. Üretim kabulü ve hizmet çiftleri açık.
+
+## Dört hizmet çiftinin kararı
+
+NAV-01’de performans reklam yönetimi, video/prodüksiyon, sosyal medya yönetimi ve CRM/lead takibi için her çiftte rol, niyet ve kelime kümesi aynı. NAV-02 alternatif adresi aynı hizmete eşliyor. Sekiz URL × iki Chromium modu test edildi. Statik belgelerde alternatif adresler kendilerini canonical gösteriyor; React yüklenince her çift aynı hizmet H1’ini, açıklamayı ve /hizmetler/ canonical adresini veriyor. Dört çift için ayrı ticari niyet kanıtı yok. İçerik kararı mevcut metni korumak. Canonical tutarsızlığı TECH-03 bulgusudur.
+
+Tam beklenen title, H1, description ve canonical değerleri tech-07-hizmet-ciftleri.json içinde. Tekrar: npm run build, yerelde Vite preview başlat, CHROMIUM_EXECUTABLE=/usr/bin/chromium node scripts/auditCommercialPairs.mjs http://127.0.0.1:PORT çıktısını bu JSON ile karşılaştır. Test statik dosya için dizin adresini açar. Üretim HTTP yönlendirmesi ayrıca ölçülmelidir.

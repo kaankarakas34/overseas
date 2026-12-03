@@ -1,0 +1,7 @@
+# LINK-03 · Yeni merkezlerden mevcut sayfalara ve geri bağlantılar
+
+Denetlenen yayın: 5c9afef ile eklenen İçerik & Marka ve CRM & Otomasyon merkezleri. Yayından önce içerik prodüksiyonu, sosyal medya, doktor marka yönetimi, CRM yazılımı ve yapay zekâ otomasyonu hizmetleri mevcuttu. Hizmet dizini iki merkezin üst sayfasıdır. 3 Aralık 2026 tarihinde yayındaki d695d27 kaynak ağacının üretim derlemesi kullanıldı.
+
+İçerik ve marka merkezinin üç alt hizmeti ile CRM merkezinin iki alt hizmeti, merkezden ilgili ticari hizmete ve hizmetten merkeze bağlanıyor. İki merkezin hizmet dizini ile iki yönlü bağlantısı da görünür. Örnek: “İçerik ve Prodüksiyon” ile hizmete gidilir; “İçerik & Marka Yönetimi Merkezi” ile geri dönülür. CRM sayfasında karşılıkları “Sağlık Turizmi CRM Yazılımı” ve “CRM & Otomasyon Merkezi”. İlişkisiz üçüncü bir hizmeti eklemek için gerekçe bulunmadı.
+
+CSV kaynak, hedef ve her iki moddaki gerçek gövde metinlerini verir. Sekiz kaynak/hedef sayfa; 14 yönlü kenar × iki mod = 28 kontrol. Tüm kaynak ve hedefler her modda yerel HTTP 200. Test header, footer ve nav içindeki linkleri dışlar. Her yeni yayında kaynak ve hedefleri aynı yöntemle yeniden denetleyin. Tekrar: npm run build, Vite preview'ı loopback üzerinde çalıştır, CHROMIUM_EXECUTABLE=/usr/bin/chromium node scripts/auditPublicationLinks.mjs http://127.0.0.1:PORT. Bu bir yayın denetimidir; bu iki aileye yeni içerik eklenmedi.
