@@ -8,6 +8,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const navEscape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const geoCase = JSON.parse(fs.readFileSync(new URL('../src/data/geoEvidence.json', import.meta.url), 'utf8')).tr;
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
@@ -372,6 +373,15 @@ const ROUTES = [
     description: 'ChatGPT, Perplexity ve Google AI Overviews aramalarında kliniğinizin tavsiye edilmesini sağlayan yeni nesil GEO optimizasyonu.',
     h1: 'Generative Engine Optimization (GEO)',
     content: `
+      <section id="geo-kanit">
+        <h2>${navEscape(geoCase.heading)}</h2>
+        <p>${navEscape(geoCase.sample)}</p><p>${navEscape(geoCase.result)}</p><p>${navEscape(geoCase.limit)}</p>
+        <ul><li><a href="/blog/saglik-turizmi-reklam-mevzuati-2026">${navEscape(geoCase.examples[0])}</a></li>
+        <li><a href="/saglik-turizmi/nedir">${navEscape(geoCase.examples[1])}</a></li></ul>
+        <h3>${navEscape(geoCase.method)}</h3><p>${navEscape(geoCase.steps)}</p>
+        <ul>${geoCase.questions.map(question => `<li>${navEscape(question)}</li>`).join('')}</ul>
+        <a href="/teklif-al">${navEscape(geoCase.cta)}</a>
+      </section>
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / GEO (Yapay Zekâ Arama)</p>
       <section>
         <h2>Yapay Zekâ Arama Motorlarında Kliniğinizi Kaynak Göstertin</h2>
