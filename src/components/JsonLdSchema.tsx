@@ -101,7 +101,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
 
   if (type === 'service' && service) {
     activeTitle = service.title;
-    activeUrl = `${DOMAIN}/hizmetler/${service.id}`;
+    activeUrl = customUrl || `${DOMAIN}/hizmetler/${service.id}`;
     serviceSchema = {
       '@context': 'https://schema.org',
       '@type': 'Service',
@@ -221,14 +221,14 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
           '@type': 'ListItem',
           position: 4,
           name: service.title,
-          item: `${DOMAIN}/hizmetler/${service.id}`,
+          item: activeUrl,
         });
       } else {
         breadcrumbItems.push({
           '@type': 'ListItem',
           position: 3,
           name: service.title,
-          item: `${DOMAIN}/hizmetler/${service.id}`,
+          item: activeUrl,
         });
       }
     } else if (type === 'doctor-branding') {

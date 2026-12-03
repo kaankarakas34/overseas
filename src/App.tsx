@@ -66,6 +66,17 @@ const PageLoadingFallback = () => (
   </div>
 );
 
+// These services already publish at root-level URLs in the static build.
+// The matching /hizmetler/ URLs are not production pages.
+const ROOT_CANONICAL_SERVICE_IDS = new Set([
+  'saglik-turizmi-reklam-ajansi',
+  'saglik-turizmi-dijital-pazarlama',
+  'uluslararasi-hasta-kazanimi',
+  'saglik-turizmi-google-ads',
+  'saglik-turizmi-meta-reklamlari',
+  'saglik-turizmi-landing-page',
+]);
+
 // Service Wrapper
 const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation: () => void }> = ({ serviceIdProp, onOpenConsultation }) => {
   const { isEn } = useLanguage();
@@ -74,6 +85,12 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
   const activeServiceId = serviceIdProp || serviceId || 'performans-pazarlama';
   const servicesList = isEn ? MASTER_SERVICES_EN : MASTER_SERVICES;
   const service = servicesList.find((s) => s.id === activeServiceId) || MASTER_SERVICES.find((s) => s.id === activeServiceId);
+
+  const canonicalUrl = service && (
+    'https://www.overseas.marketing'
+    + (ROOT_CANONICAL_SERVICE_IDS.has(service.id) ? '/' : '/hizmetler/')
+    + service.id
+  );
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -86,9 +103,9 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
           <SEOHead
             title={service.seoTitle || `${service.title} | Overseas Marketing`}
             description={service.metaDesc || service.shortDesc}
-            canonicalUrl={`https://www.overseas.marketing/hizmetler/${service.id}`}
+            canonicalUrl={canonicalUrl}
           />
-          <JsonLdSchema type="service" service={service} />
+          <JsonLdSchema type="service" service={service} customUrl={canonicalUrl} />
         </>
       )}
       <ServiceDetailPage
