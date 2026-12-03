@@ -1,3 +1,4 @@
+import { buildArticleSchema } from '../data/articleSchema.mjs';
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { 
@@ -12,7 +13,6 @@ import {
   AlertCircle, 
   Sparkles, 
   ArrowRight,
-  ShieldCheck,
   Building2,
   FileCheck,
   Share2
@@ -46,35 +46,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
   // Structured JSON-LD Data for Article, Breadcrumb and FAQPage
   const canonicalUrl = `https://www.overseas.marketing${article.url}`;
 
-  const articleSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    '@id': `${canonicalUrl}#article`,
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': canonicalUrl
-    },
-    headline: article.h1,
-    description: article.metaDesc,
-    inLanguage: 'tr-TR',
-    author: {
-      '@type': 'Organization',
-      name: article.author || 'Overseas Marketing Editör Ekibi',
-      url: 'https://www.overseas.marketing'
-    },
-    publisher: {
-      '@type': 'Organization',
-      name: 'Overseas Marketing',
-      url: 'https://www.overseas.marketing',
-      logo: {
-        '@type': 'ImageObject',
-        url: 'https://www.overseas.marketing/logo2/siyah.png'
-      }
-    },
-    datePublished: article.publishedDate ? '2026-10-09' : '2026-01-15',
-    dateModified: '2026-10-09',
-    keywords: [article.primaryKeyword, ...(article.secondaryKeywords || [])].join(', ')
-  };
+  const articleSchema = buildArticleSchema(article);
 
   const faqSchema = {
     '@context': 'https://schema.org',
@@ -160,10 +132,6 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
             <span className="px-3 py-1 rounded-full bg-[#EEF3FB] border border-[#446CB5]/20 text-xs font-bold text-[#446CB5]">
               {article.category}
             </span>
-            <span className="px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-semibold flex items-center gap-1">
-              <ShieldCheck className="w-3 h-3 text-emerald-600" />
-              2026 Mevzuat Uyumu
-            </span>
             <span className="px-2.5 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-medium">
               Odak: {article.primaryKeyword}
             </span>
@@ -178,17 +146,18 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
             <div className="flex flex-wrap items-center gap-4">
               <div className="flex items-center gap-1.5">
                 <UserCheck className="w-4 h-4 text-[#446CB5]" />
-                <span>Hazırlayan: <strong>{article.author === 'Overseas Uzman Kurulu' ? 'Overseas Medikal SEO Ekibi' : article.author}</strong></span>
+                <span>Hazırlayan: <strong>{article.author}</strong></span>
               </div>
               <span>•</span>
               <div className="flex items-center gap-1.5">
                 <FileCheck className="w-4 h-4 text-emerald-600" />
-                <span>Mevzuat Denetimi: <strong>{article.reviewer === 'Medikal Pazarlama Masası' ? 'Sağlık Turizmi Mevzuat Masası' : article.reviewer}</strong></span>
+                <span>İnceleyen: <strong>{article.reviewer}</strong></span>
               </div>
               <span>•</span>
               <div className="flex items-center gap-1.5">
                 <Clock className="w-4 h-4 text-[#446CB5]" />
                 <span>{article.readTime}</span>
+                <span>· Yayın: {article.publishedDate}</span>
               </div>
             </div>
 
@@ -291,7 +260,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
           <div className="bg-white rounded-3xl border border-[#DDE2E8] p-6 sm:p-8 shadow-xs space-y-4">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-700">
               <Building2 className="w-4 h-4 text-emerald-600" />
-              <span>Resmî ve Yasal Kaynaklar (E-E-A-T)</span>
+              <span>Kaynaklar</span>
             </div>
             <p className="text-xs sm:text-sm text-[#595F69]">
               Bu rehberdeki bilgiler Sağlık Bakanlığı ve yetkili kamu kurumlarının resmî mevzuat ve duyurularından doğrulanmıştır:

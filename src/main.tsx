@@ -8,7 +8,7 @@ import './index.css';
 
 // React 19 hoists SEO tags; remove static template copies before Helmet owns the head.
 // The delivered HTML still contains these tags for clients without JavaScript.
-document.head.querySelectorAll('meta[data-rh], link[data-rh]').forEach(tag => tag.remove());
+document.head.querySelectorAll('meta[data-rh], link[data-rh], script[data-prerender-article]').forEach(tag => tag.remove());
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
