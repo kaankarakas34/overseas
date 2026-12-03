@@ -12391,6 +12391,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "internalLinks": [
       {
+        "title": "Google Ads kampanyalarında dönüşüm takibi",
+        "url": "/saglik-turizmi-google-ads"
+      },
+      {
         "title": "Yurt Dışından Hasta Nasıl Bulunur?",
         "url": "/blog/yurt-disindan-hasta-nasil-bulunur"
       },
@@ -13253,6 +13257,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       }
     ],
     "internalLinks": [
+      {
+        "title": "Sağlık turizmi Google Ads kampanya yönetimi",
+        "url": "/saglik-turizmi-google-ads"
+      },
       {
         "title": "Sağlık Turizminde Hasta Kazanma Maliyeti",
         "url": "/blog/saglik-turizminde-hasta-kazanma-maliyeti"

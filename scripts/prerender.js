@@ -338,7 +338,7 @@ const ROUTES = [
         <p><strong>Kardeş Hizmet Merkezleri:</strong> <a href="/hizmetler/web-sitesi-landing-page">Web & Landing Page</a> | <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> | <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a> | <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a></p>
         <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Tüm Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/obezite-cerrahisi-reklam-ajansi">Obezite</a>, <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Tüm Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>, <a href="/fransa-saglik-turizmi-reklamlari">Fransa</a>)</p>
-        <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-performans-pazarlama">Sağlık Turizmi Performans Pazarlama Kılavuzu</a></p>
+        <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-performans-pazarlama">Sağlık Turizmi Performans Pazarlama Kılavuzu</a> · <a href="/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir">Sağlık turizminde reklam bütçesi nasıl belirlenir?</a></p>
       </section>
     `
   },
