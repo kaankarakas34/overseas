@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Search, BookOpen, ChevronRight, ArrowRight, Sparkles, Filter, CheckCircle2 } from 'lucide-react';
 import { DICTIONARY_TERMS, DictionaryTerm } from '../data/dictionaryData';
+import { flushSync } from 'react-dom';
+import { dictionaryGuides } from '../data/dictionaryTerms.mjs';
 import { SEOHead } from './SEOHead';
 
 interface DictionaryPageProps {
@@ -213,6 +215,11 @@ export const DictionaryPage: React.FC<DictionaryPageProps> = ({ onOpenConsultati
                         <a
                           key={rt.slug}
                           href={`#${rt.slug}`}
+                          onClick={() => {
+                            if (!document.getElementById(rt.slug)) {
+                              flushSync(() => { setSearchQuery(''); setSelectedCategory('Tümü'); });
+                            }
+                          }}
                           className="px-2.5 py-1 rounded bg-slate-800 text-slate-300 hover:text-white hover:bg-slate-700 transition-colors"
                         >
                           {rt.term}
@@ -234,6 +241,13 @@ export const DictionaryPage: React.FC<DictionaryPageProps> = ({ onOpenConsultati
               </div>
             ))}
           </dl>
+
+          <section className="mt-8 space-y-2">
+            <h2 className="text-lg font-bold text-white">İlgili rehberler</h2>
+            <ul>{dictionaryGuides.map(guide => (
+              <li key={guide.url}><Link className="text-[#60A5FA] underline" to={guide.url}>{guide.title}</Link></li>
+            ))}</ul>
+          </section>
 
           {filteredTerms.length === 0 && (
             <div className="text-center py-16 bg-slate-900/40 rounded-2xl border border-slate-800">
