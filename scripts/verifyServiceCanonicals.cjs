@@ -43,6 +43,7 @@ const host='https://www.overseas.marketing';
           assert.equal(await p.locator('meta[property="og:url"]').getAttribute('content'),canonical);
           assert.match(await p.locator('h1').first().innerText(),/\S{5,}/);
           if(active){
+            assert.equal(await p.locator('meta[property="og:locale"]').getAttribute('content'), lang === 'en' ? 'en_US' : 'tr_TR');
             const schemas=await p.locator('script[type="application/ld+json"]').evaluateAll(els=>els.map(el=>JSON.parse(el.textContent)));
             assert.ok(schemas.some(s=>s['@type']==='BreadcrumbList'&&s.itemListElement.at(-1).item===host+urlPath),'Schema final breadcrumb');
             assert.equal(await p.locator('link[hreflang="tr"]').getAttribute('href'),host+urlPath);
@@ -50,12 +51,17 @@ const host='https://www.overseas.marketing';
           }
         }
       }
-      for (const suffix of ['', '?lang=en']) {
+      for (const [suffix, savedEn] of [['', false], ['?lang=en', false], ['', true]]) {
+        if (active && savedEn) await p.evaluate(() => localStorage.setItem('overseas_language', 'en'));
         const response = await p.goto(base + '/sozluk' + suffix);
         assert.equal(response.status(), 200);
         if (active) await p.locator('[lang="tr"] h1').filter({hasText: 'Sözlüğü'}).first().waitFor();
         assert.deepEqual(await p.locator('link[rel="canonical"]').evaluateAll(nodes => nodes.map(node => node.href)), [host + '/sozluk']);
         assert.equal(await p.locator('link[hreflang="en"]').count(), 0);
+        if (active) {
+          assert.equal(await p.locator('html').getAttribute('lang'), 'tr', 'glossary document');
+          assert.equal(await p.locator('meta[property="og:locale"]').getAttribute('content'), 'tr_TR');
+        }
         if (active) assert.equal(await p.locator('h1').first().evaluate(node => node.closest('[lang]').lang), 'tr');
       }
       if(!active){
