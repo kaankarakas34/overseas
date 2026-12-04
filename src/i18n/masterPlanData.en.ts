@@ -92,19 +92,19 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'geo-generative-engine-optimization',
     title: 'GEO (Generative Engine Optimization)',
-    shortDesc: 'Get your clinic recommended as a primary source inside ChatGPT, Perplexity, Gemini, and Google AI Overviews.',
+    shortDesc: 'Track how AI answers describe your clinic and which sources they cite.',
     iconName: 'Bot',
     category: 'Görünürlük',
     h1: 'GEO: AI Search Engine Optimization for Medical Clinics',
     seoTitle: 'GEO Agency | AI Search Optimization & LLM Visibility',
-    metaDesc: 'Position your clinic inside ChatGPT, Perplexity, Gemini, and Google AI Overviews. Modern Generative Engine Optimization for healthcare providers.',
-    fullDesc: 'Patients no longer just browse blue links on Google. They ask ChatGPT: "Which is the best hair transplant clinic in Turkey?" or ask Perplexity to compare dental packages in Istanbul. With GEO, we engineer your digital presence so AI language models index, cite, and recommend your clinic.',
+    metaDesc: 'Review clinic information, source links and mentions across a documented sample of AI search answers.',
+    fullDesc: 'Patients no longer just browse blue links on Google. They ask ChatGPT: "Which is the best hair transplant clinic in Turkey?" or ask Perplexity to compare dental packages in Istanbul. We compare the answers with the clinic’s published information and record the date, market and any source links.',
     highlights: [
-      'Inclusion in AI Answer Engines (ChatGPT Search, Perplexity, Google AI Overviews)',
+      'Sampled checks across ChatGPT Search, Perplexity and Google AI Overviews',
       'Entity-based medical knowledge graph optimization & structured citations',
-      'High-authority medical PR to feed LLM training and real-time retrieval databases',
-      'Direct comparison positioning against regional competitors in AI prompts',
-      'Conversion-ready prompt engineering and citation tracking'
+      'Editorial review of publicly accessible clinic information and references',
+      'Comparison of observed brand mentions across the same questions',
+      'Documented test questions and citation tracking'
     ],
     deliverables: [
       'AI Search Visibility & Citation Benchmark Report',
@@ -116,7 +116,7 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
     faq: [
       {
         q: 'What is Generative Engine Optimization (GEO)?',
-        a: 'GEO is the discipline of optimizing your medical clinic’s digital footprint so generative AI models and AI search engines cite and recommend you in their answers.'
+        a: 'GEO involves checking whether clinic information is accessible, consistent and supported by sources, then measuring mentions and citations in sampled AI answers.'
       },
       {
         q: 'How does GEO differ from traditional SEO?',
@@ -851,7 +851,7 @@ export const MASTER_FAQS_EN = [
   {
     category: 'SEO & GEO',
     question: 'Why is GEO (Generative Engine Optimization) necessary for healthcare?',
-    answer: 'International patients increasingly ask ChatGPT, Copilot, and Gemini: "Which is the most reliable clinic in Turkey for dental implants?" GEO ensures your clinic is indexed and cited as an authoritative medical reference inside these AI answers.'
+    answer: 'International patients increasingly ask ChatGPT, Copilot, and Gemini: "Which is the most reliable clinic in Turkey for dental implants?" We check sampled answers for accurate clinic details and record any citations. Each platform selects its own sources.'
   },
   {
     category: 'SEO & GEO',
