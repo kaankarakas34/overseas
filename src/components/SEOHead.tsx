@@ -10,6 +10,7 @@ interface SEOHeadProps {
   ogType?: string;
   robots?: string;
   hasEnAlternate?: boolean;
+  contentLanguage?: 'tr' | 'en';
 }
 
 const DEFAULT_DOMAIN = 'https://www.overseas.marketing';
@@ -29,9 +30,10 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   ogType = 'website',
   robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   hasEnAlternate = true,
+  contentLanguage,
 }) => {
   const { language } = useLanguage();
-  const isEn = language === 'en';
+  const isEn = (contentLanguage ?? language) === 'en';
 
   const resolvedTitle = title || (isEn ? DEFAULT_TITLE_EN : DEFAULT_TITLE_TR);
   const resolvedDesc = description || (isEn ? DEFAULT_DESC_EN : DEFAULT_DESC_TR);

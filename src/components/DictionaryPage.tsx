@@ -76,6 +76,7 @@ export const DictionaryPage: React.FC<DictionaryPageProps> = ({ onOpenConsultati
       <SEOHead
         title="Sağlık Turizmi ve Dijital Pazarlama Terimleri Sözlüğü | Overseas Marketing"
         description="Sağlık turizmi pazarlaması, uluslararası hasta kazanımı, medikal SEO, GEO, CPPA, CPL ve sağlık CRM kavramlarının net ve doğrudan tanımları."
+        contentLanguage="tr"
         hasEnAlternate={false}
         canonicalUrl="https://www.overseas.marketing/sozluk"
       />

@@ -1,4 +1,6 @@
-import React, { createContext, useContext, useState, useEffect } from 'react';
+import React, { createContext, useContext, useState } from 'react';
+
+import { Helmet } from 'react-helmet-async';
 
 export type Language = 'tr' | 'en';
 
@@ -43,25 +45,15 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     try {
       if (typeof window !== 'undefined') {
         localStorage.setItem(STORAGE_KEY, lang);
-        document.documentElement.lang = lang;
       }
     } catch {
       // Storage write may be restricted
     }
   };
 
-  useEffect(() => {
-    try {
-      if (typeof window !== 'undefined') {
-        document.documentElement.lang = language;
-      }
-    } catch {
-      // Fallback
-    }
-  }, [language]);
-
   return (
     <LanguageContext.Provider value={{ language, setLanguage, isEn: language === 'en' }}>
+      <Helmet htmlAttributes={{ lang: language }} />
       {children}
     </LanguageContext.Provider>
   );
