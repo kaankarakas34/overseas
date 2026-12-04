@@ -3404,6 +3404,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "internalLinks": [
       {
+        "title": "Seyahat acentaları için sağlık turizmi iş modeli",
+        "url": "/saglik-turizmi/seyahat-acentalari"
+      },
+      {
         "title": "Aracı Kuruluş Yetki Belgesi Şartları",
         "url": "/blog/saglik-turizmi-araci-kurulus-yetki-belgesi"
       },
@@ -3759,6 +3763,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       }
     ],
     "internalLinks": [
+      {
+        "title": "Kurumsal iş ortaklarına ulaşmak için B2B LinkedIn hizmeti",
+        "url": "/b2b-linkedin-outreach"
+      },
       {
         "title": "Sağlık Turizmi İşletmeciliği Nedir?",
         "url": "/saglik-turizmi-isletmeciligi/nedir"
