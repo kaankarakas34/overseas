@@ -364,13 +364,13 @@ export const MASTER_SERVICES: ServiceItem[] = [
   {
     id: 'geo-generative-engine-optimization',
     title: 'GEO (Generative Engine Optimization)',
-    shortDesc: 'GEO ve uluslararası SEO ile markanızı ChatGPT, Gemini, Google AI Overviews ve hedef ülke Google aramalarında görünür hale getirin.',
+    shortDesc: 'Hedef pazarlarda örnek aramaları izliyor, marka anılmalarını ve kaynak bağlantılarını raporluyoruz.',
     iconName: 'Bot',
     category: 'Görünürlük',
-    h1: 'GEO: Yapay Zeka Aramalarında ve Hedef Ülkelerde Görünür Olun',
+    h1: 'GEO hizmeti: Hedef pazarlarda yapay zekâ arama görünürlüğünün ölçümü',
     seoTitle: 'GEO Ajansı | Yapay Zeka Aramalarında ve Hedef Ülkelerde Görünürlük',
-    metaDesc: 'GEO ve uluslararası SEO ile markanızı ChatGPT, Gemini, Google AI Overviews ve hedef ülke Google aramalarında görünür hale getirin. İngiltere, Avrupa ve global pazarlara özel GEO stratejileri.',
-    fullDesc: 'Arama dünyası değişiyor. İnsanlar artık yalnızca Google arama çubuğuna kelime yazmıyor; ChatGPT ve Gemini gibi yapay zekâ asistanlarına doğrudan klinik ve tedavi soruları yöneltiyor. Generative Engine Optimization (GEO) ile klinik bilgilerinin erişilebilirliğini ve kaynak gösterilmeye uygunluğunu geliştirir; görünürlüğü düzenli örnek sorgularla ölçeriz. Organik ChatGPT yanıtları reklamla satın alınamaz veya kesin olarak garanti edilemez; amacımız yapay zekanın kliniğinizi güvenilir ve doğrulanabilir bir kaynak olarak anlamasını sağlamaktır.',
+    metaDesc: 'Hedef pazarlarda örnek aramaları izliyor, marka anılmalarını ve kaynak bağlantılarını raporluyoruz. İngiltere, Avrupa ve global pazarlara özel GEO stratejileri.',
+    fullDesc: 'Arama dünyası değişiyor. İnsanlar artık yalnızca Google arama çubuğuna kelime yazmıyor; ChatGPT ve Gemini gibi yapay zekâ asistanlarına doğrudan klinik ve tedavi soruları yöneltiyor. Generative Engine Optimization (GEO) ile klinik bilgilerinin erişilebilirliğini ve kaynak gösterilmeye uygunluğunu geliştirir; görünürlüğü düzenli örnek sorgularla ölçeriz. Organik ChatGPT yanıtları reklamla satın alınamaz veya kesin olarak garanti edilemez; hangi kaynakların kullanıldığını yanıt bazında kaydederiz.',
     highlights: [
       'ChatGPT, Gemini, Copilot, Perplexity ve Google AI Overviews görünürlüğü',
       'İngiltere, Avrupa ve Global hedef pazarlara özel International GEO',

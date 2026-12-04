@@ -1199,7 +1199,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                 Overseas Marketing GEO Danışmanlığı
               </h3>
               <p className="text-xs sm:text-sm text-[#595F69] leading-relaxed">
-                Hedef ülkede yalnızca sıralama almayın; ChatGPT, Gemini, Google AI Overviews ve diğer yapay zeka aramalarında araştırılan, alıntılanan ve tercih edilen marka olun. GEO analizi ve strateji planlaması için bizimle iletişime geçin.
+                Hedef pazarınızı ve izlemek istediğiniz soruları paylaşın. Klinik bilgilerinin doğruluğunu, marka anılmalarını ve kaynak bağlantılarını ölçmek için birlikte bir plan hazırlayalım.
               </p>
             </div>
 

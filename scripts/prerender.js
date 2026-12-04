@@ -289,7 +289,7 @@ const ROUTES = [
       <section style="margin-top: 30px;">
         <h2>Doktorlar İçin 6 Temel Hizmet Sütunumuz</h2>
         <ul style="line-height: 1.8;">
-          <li><a href="/doktorlar-icin-seo-ve-geo"><strong>Doktor SEO ve GEO Hizmeti:</strong></a> Google ve yapay zekâ cevaplarında (ChatGPT, Gemini, Perplexity, AI Overviews) birincil kaynak olarak alıntılanma.</li>
+          <li><a href="/doktorlar-icin-seo-ve-geo"><strong>Doktor SEO ve GEO Hizmeti:</strong></a> Google ve yapay zekâ yanıtlarında hekim bilgilerinin doğruluğunu ve kaynak bağlantılarını izleme.</li>
           <li><a href="/doktorlar-icin-youtube-instagram-icerik-pazarlamasi"><strong>YouTube ve Instagram İçerik Yönetimi:</strong></a> Deontolojiye uygun hasta bilgilendirme serileri ve mit kırma formatları.</li>
           <li><a href="/doktorlar-icin-linkedin-pazarlamasi"><strong>LinkedIn Düşünce Liderliği:</strong></a> Akademi, meslektaşlar ve sağlık yöneticileri nezdinde hekim kişisel marka yönetimi.</li>
           <li><a href="/doktor-pr-medya-tanitimi"><strong>Doktor Medya PR ve Basın Danışmanlığı:</strong></a> AA, TRT, NTV gibi ulusal kanallarda editoryal uzman görüşü sunma.</li>
@@ -370,7 +370,7 @@ const ROUTES = [
   {
     path: '/hizmetler/geo-generative-engine-optimization',
     title: 'GEO - Generative Engine Optimization | Yapay Zekâ Arama Optimizasyonu',
-    description: 'ChatGPT, Perplexity ve Google AI Overviews aramalarında kliniğinizin tavsiye edilmesini sağlayan yeni nesil GEO optimizasyonu.',
+    description: 'Klinik bilgilerinin erişilebilirliğini ve kaynaklarını inceler; örnek yapay zekâ yanıtlarındaki anılmaları ve bağlantıları raporlarız.',
     h1: 'Generative Engine Optimization (GEO)',
     content: `
       <section id="geo-kanit">
@@ -384,8 +384,8 @@ const ROUTES = [
       </section>
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / GEO (Yapay Zekâ Arama)</p>
       <section>
-        <h2>Yapay Zekâ Arama Motorlarında Kliniğinizi Kaynak Göstertin</h2>
-        <p>Hastalar artık doğrudan ChatGPT ve Perplexity'ye 'Türkiye'de en iyi saç ekimi kliniği hangisi?' diye soruyor. GEO stratejimizle kliniğinizi yapay zekânın kaynak veri tabanına entegre ediyoruz.</p>
+        <h2>Klinik bilgileri hangi kaynaklardan doğrulanabiliyor?</h2>
+        <p>Örnek sorularda verilen yanıtları kaydeder, klinik adı ve uzmanlık bilgilerinin doğruluğunu kontrol ederiz. Bir kaynak bağlantısı varsa hangi sayfaya gittiğini raporlarız.</p>
       </section>
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Entegre Ekosistem Bağlantıları</h3>
@@ -1211,8 +1211,8 @@ const ROUTES = [
         <p>Sağlık turizmi GEO, bir sağlık kuruluşunun veya uzman markanın ChatGPT, Gemini, Perplexity ve Google'ın yapay zekâ destekli arama deneyimlerinde doğru bağlamla anlaşılmasını ve uygun sorularda kaynak ya da seçenek olarak değerlendirilebilmesini hedefleyen çalışmalardır. Bunun temeli taranabilir teknik yapı, açık entity bilgileri, özgün uzmanlık içeriği, güvenilir kaynaklandırma ve güçlü klasik SEO'dur.</p>
       </section>
       <section style="margin-top: 24px;">
-        <h2>Yapay Zekâ Arama Motorlarında Kliniğinizi Kaynak Göstertin</h2>
-        <p>Doğrudan cevap blokları, yapılandırılmış sağlık verisi ve entity ilişkileriyle yapay zekâ modellerinin kliniğinizi güvenilir bir kaynak olarak anlamasını sağlayın. Organik ChatGPT yanıtları reklamla satın alınamaz veya kesin olarak garanti edilemez.</p>
+        <h2>Klinik bilgileri hangi kaynaklardan doğrulanabiliyor?</h2>
+        <p>Kurum adı, uzmanlık alanı ve kaynak adreslerini sayfadaki bilgilerle karşılaştırırız. Her testte kullanılan soruyu, tarihi ve varsa alıntı bağlantısını kaydederiz.</p>
       </section>
     `
   },
