@@ -1,0 +1,19 @@
+{
+  "tr": {
+    "heading": "İngiltere kampanyası için klinik yöneticisinin çalışma planı",
+    "plan": "Pilot için bir branş, bir İngilizce açılış sayfası ve bir hedef bölge seçin. Diş ve saç ekimi sorgularını ayrı reklam gruplarında tutun. Teklifi sterlin cinsinden, dahil olan ve olmayan kalemlerle açıklayın. İngiltere yerel saatine göre başvuruların hangi ekip tarafından karşılanacağını belirleyin.",
+    "measure": "Haftalık kontrolde reklam harcamasını GBP olarak, teyit edilen başvuru ve nitelikli görüşmeleri ayrı sayın. Önceki dönemle karşılaştırırken bölgeyi, branşı ve dönüşüm tanımını sabit tutun. Bu sayfa için doğrulanmış bir kampanya CPL veya hasta artışı yayımlanmamıştır.",
+    "evidence": "4 Aralık 2026 içerik kontrolünde İngiltere için dört mevcut Overseas rehberi doğrulandı. Aşağıdaki rehberler kampanya kurulumunu ve branşları ayrıntılandırır.",
+    "labels": ["İngiltere için Google Ads rehberi", "İngiltere’den hasta kazanma rehberi", "İngiltere’de dental talep araştırması", "İngiltere için saç ekimi reklam stratejisi"],
+    "cta": "Sağlık turizmi Google Ads hizmetini inceleyin"
+  },
+  "en": {
+    "heading": "A UK campaign plan for clinic managers",
+    "plan": "Start with one specialty, one English landing page and one target region. Separate dental and hair transplant searches into different ad groups. Quote in pounds and list what is included and excluded. Assign enquiries to a team covering UK local hours.",
+    "measure": "Review weekly spend in GBP, confirmed enquiries and qualified consultations separately. Keep the region, specialty and conversion definition consistent when comparing periods. We have not published a verified CPL or patient growth figure for this page.",
+    "evidence": "On 4 December 2026 we verified four existing Overseas guides for the UK. The Turkish-language guides below cover campaign setup and specialty-specific planning.",
+    "labels": ["UK Google Ads guide", "UK patient acquisition guide", "Dental search intent in the UK", "Hair transplant advertising in the UK"],
+    "cta": "Explore Google Ads management for medical tourism"
+  },
+  "paths": ["/blog/ingiltere-saglik-turizmi-google-ads-rehberi", "/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir", "/blog/ingilterede-dis-hastasina-nasil-ulasilir", "/blog/ingiltere-sac-ekimi-reklam-stratejisi"]
+}

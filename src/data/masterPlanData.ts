@@ -1388,40 +1388,31 @@ export const MASTER_MARKETS: MarketItem[] = [
     h1: 'İngiltere Pazarı İçin Sağlık Turizmi Reklam ve Hasta Kazanım Stratejileri',
     seoTitle: 'İngiltere Sağlık Turizmi Reklamları | UK Patient Acquisition | Overseas',
     metaDesc: 'İngiltere (UK) pazarından diş, saç ekimi ve estetik hastası çekmek için Google Ads, Meta reklamları, GBP Sterlin fiyatlandırması ve CRM stratejileri.',
-    badge: '1 Numaralı Pazar: Birleşik Krallık',
-    overview: 'İngiltere, Türkiye sağlık turizminin en yüksek hacimli ve en olgun pazarıdır. NHS (Ulusal Sağlık Sistemi) bekleme listelerinin 7.6 milyonu aşması, İngiltere içi özel tedavi maliyetlerinin yüksekliği ve Londra-İstanbul arası 3.5 saatlik doğrudan uçuş kolaylığı İngiliz hastaları Türkiye\'ye yönlendirir. Ancak İngiliz hastalar regülasyonlara (ASA - Advertising Standards Authority kuralları), cerrah referanslarına ve şeffaf paket içeriklerine üst düzey hassasiyet gösterir.',
-    lead: 'İngiltere pazarında başarılı olmak için jenerik reklamlar yerine Sterlin (£) bazlı şeffaf paketler, aksansız İngilizce WhatsApp karşılama ve cerrahi güvenlik odaklı açılış sayfaları gereklidir.',
-    insights: [
-      'İngiliz hastalar için Sterlin (£) bazlı şeffaf paket içeriği (tedavi + otel + VIP transfer) kritik güven unsurudur.',
-      'Google Ads Arama Ağı (Search) en yüksek ticari satın alma niyetine sahip ana kanaldır.',
-      'WhatsApp üzerinden ilk 5 dakikada aksansız İngilizce ve profesyonel tıbbi danışman karşılığı dönüşüm oranını %40 artırır.',
-      'Trustpilot ve Google Reviews profillerindeki gerçek hasta deneyimleri karar sürecinde belirleyicidir.',
-      'Karar verme döngüsü diş ve saç ekiminde 2-3 hafta, obezite ve plastik cerrahide 4-6 hafta aralığındadır.'
-    ],
-    recommendedChannels: ['Google Ads Search (Yüksek Niyet)', 'Meta Video Reels & Stories (Güven İnşası)', 'GEO / AI Engine Optimization (ChatGPT & Perplexity)', 'WhatsApp Business Automation & Call Tracking'],
+    badge: "Birleşik Krallık pazar planı",
+    lead: "Pilot için bir branş, bir İngilizce açılış sayfası ve bir hedef bölge seçin. Diş ve saç ekimi sorgularını ayrı reklam gruplarında tutun. Teklifi sterlin cinsinden, dahil olan ve olmayan kalemlerle açıklayın. İngiltere yerel saatine göre başvuruların hangi ekip tarafından karşılanacağını belirleyin.",
     heroStats: [
-      { value: '3.5 Saat', label: 'Londra - İstanbul Uçuş Süresi' },
-      { value: '7.6M+', label: 'NHS Bekleme Listesindeki Hasta Sayısı' },
-      { value: '%60-70', label: 'İngiltere Özel Kliniklerine Göre Maliyet Avantajı' },
-      { value: '2-4 Hafta', label: 'Ortalama Karar Verme Döngüsü' }
+      {
+        "value": "GBP",
+        "label": "Teklif para birimi"
+      },
+      {
+        "value": "4",
+        "label": "İngiltere rehberi"
+      }
     ],
     painPoints: [
-      'NHS\'teki aylar ve yılları bulan ameliyat ve diş randevusu bekleme süreleri',
-      'İngiltere özel kliniklerinde fahiş tedavi ve protez fiyatları',
-      'Yurtdışı kliniklerinde komplikasyon korkusu ve cerrah tecrübesi belirsizliği',
-      'Gizli masraflar veya net olmayan seyahat/konaklama paketleri'
+      "Teklif kapsamı ve iletişim saatlerinin belirsizliği"
     ],
     solutionSteps: [
-      'ASA (Advertising Standards Authority) uyumlu şeffaf, kanıtsız abartı içermeyen reklam metinleri',
-      'Cerrahi akreditasyonları, hastane donanımını ve cerrah biyografisini öne çıkaran E-E-A-T landing page\'ler',
-      'Her detayı yazılı Sterlin (£) teklif şablonları ve ücretsiz online hekim ön konsültasyonu',
-      'İngiltere saat dilimine (GMT) uyumlu 7/24 kesintisiz çok dilli WhatsApp ve çağrı desteği'
+      "Pilot için bir branş, bir İngilizce açılış sayfası ve bir hedef bölge seçin. Diş ve saç ekimi sorgularını ayrı reklam gruplarında tutun. Teklifi sterlin cinsinden, dahil olan ve olmayan kalemlerle açıklayın. İngiltere yerel saatine göre başvuruların hangi ekip tarafından karşılanacağını belirleyin.",
+      "Haftalık kontrolde reklam harcamasını GBP olarak, teyit edilen başvuru ve nitelikli görüşmeleri ayrı sayın. Önceki dönemle karşılaştırırken bölgeyi, branşı ve dönüşüm tanımını sabit tutun. Bu sayfa için doğrulanmış bir kampanya CPL veya hasta artışı yayımlanmamıştır."
     ],
     faq: [
-      { q: 'İngiltere hastaları en çok hangi tedavileri tercih ediyor?', a: 'Diş (Dental Implants, All-on-4, Full Mouth Restorations), Saç Ekimi (FUE, Sapphire, DHI) ve Obezite Cerrahisi (Sleeve Gastrectomy) İngiltere pazarının en popüler tedavileridir.' },
-      { q: 'İngiltere reklamlarında ASA (Advertising Standards Authority) kurallarına nasıl uyulur?', a: 'Tedavi garantisi veren yanıltıcı ifadeler, sahte indirim sayaçları veya tıbbi olmayan cerrahi vaatler kullanılmaz. Tüm iddialar bilimsel ve etik verilere dayandırılır.' },
-      { q: 'İngiltere\'den hasta kazanırken lead maliyetleri (CPL) ne düzeydedir?', a: 'Branşa göre değişmekle birlikte diş ve saç ekiminde 15-35 GBP, obezite ve estetik cerrahide 25-50 GBP aralığındadır. Asıl hedefimiz düşük CPL değil, randevuya dönüşen nitelikli SQL üretmektir.' }
-    ]
+      {
+        "q": "Kampanya performansı nasıl ölçülür?",
+        "a": "Haftalık kontrolde reklam harcamasını GBP olarak, teyit edilen başvuru ve nitelikli görüşmeleri ayrı sayın. Önceki dönemle karşılaştırırken bölgeyi, branşı ve dönüşüm tanımını sabit tutun. Bu sayfa için doğrulanmış bir kampanya CPL veya hasta artışı yayımlanmamıştır."
+      }
+    ],
   },
   {
     id: 'almanya-saglik-turizmi-reklamlari',

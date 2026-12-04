@@ -1,3 +1,4 @@
+import ukEvidence from '../data/ukMarketEvidence.json';
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Sparkles, Phone, Send, CheckCircle2, Globe2, ArrowRight, ShieldCheck } from 'lucide-react';
@@ -39,6 +40,8 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
     window.scrollTo({ top: 0, behavior: 'smooth' });
     setFormSubmitted(false);
   }, [slug]);
+
+  const ukPlan = slug === 'ingiltere-saglik-turizmi-reklamlari' ? ukEvidence[isEn ? 'en' : 'tr'] : null;
 
   const handleFormSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -104,7 +107,7 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
                 {market.h1}
               </h1>
               <p className="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8">
-                {market.overview || market.lead}
+                {ukPlan ? ukPlan.plan : market.overview || market.lead}
               </p>
 
               <div className="flex flex-wrap gap-4 mb-8">
@@ -210,6 +213,16 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
       {/* PASSAGE-FIRST DIRECT ANSWER & BENCHMARK TABLE */}
       <section className="py-12 bg-white border-b border-slate-150 text-left">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          {ukPlan ? (
+            <section id="uk-klinik-plani" className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+              <h2 className="text-2xl font-bold">{ukPlan.heading}</h2>
+              <p>{ukPlan.measure}</p><p>{ukPlan.evidence}</p>
+              <ul className="list-disc pl-6">{ukEvidence.paths.map((path, i) => (
+                <li key={path}><Link className="underline" to={path}>{ukPlan.labels[i]}</Link></li>
+              ))}</ul>
+              <Link className="underline" to={isEn ? '/saglik-turizmi-google-ads?lang=en' : '/saglik-turizmi-google-ads'}>{ukPlan.cta}</Link>
+            </section>
+          ) : <>
           <div className="bg-[#F8FAFC] p-6 sm:p-8 rounded-2xl border border-slate-200 mb-8">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-[#446CB5]/10 text-[#446CB5] mb-3">
               <ShieldCheck className="w-3.5 h-3.5" /> {isEn ? 'Market Strategic Blueprint' : 'Pazar Odaklı Stratejik Çerçeve'}
@@ -231,11 +244,12 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
 
           {/* Benchmark Table */}
           <BenchmarkTable type="market" slug={slug} />
+          </>}
         </div>
       </section>
 
       {/* 2. INSIGHTS */}
-      {market.insights && market.insights.length > 0 && (
+      {!ukPlan && market.insights && market.insights.length > 0 && (
         <section className="py-16 bg-white text-left">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-2xl font-bold text-[#0B1528] mb-8 text-center">

@@ -9,6 +9,7 @@ import { fileURLToPath } from 'url';
 
 const navEscape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const geoCase = JSON.parse(fs.readFileSync(new URL('../src/data/geoEvidence.json', import.meta.url), 'utf8')).tr;
+const ukEvidence = JSON.parse(fs.readFileSync(new URL('../src/data/ukMarketEvidence.json', import.meta.url), 'utf8'));
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
@@ -611,9 +612,11 @@ const ROUTES = [
     description: 'Londra, Manchester, Birmingham ve tüm Birleşik Krallık pazarında saç ekimi, diş ve estetik hastalarına ulaşma stratejisi.',
     h1: 'İngiltere Sağlık Turizmi Reklamları',
     content: `
-      <section>
-        <h2>Birleşik Krallık (UK) Pazarında Hasta Edinme Rehberi</h2>
-        <p>NHS bekleme süreleri ve yüksek özel klinik maliyetleri nedeniyle Türkiye'yi tercih eden İngiliz hastalar için yerel kampanya yönetimi.</p>
+      <section id="uk-klinik-plani">
+        <h2>${navEscape(ukEvidence.tr.heading)}</h2><p>${navEscape(ukEvidence.tr.plan)}</p>
+        <p>${navEscape(ukEvidence.tr.measure)}</p><p>${navEscape(ukEvidence.tr.evidence)}</p>
+        <ul>${ukEvidence.paths.map((path, i) => `<li><a href="${navEscape(path)}">${navEscape(ukEvidence.tr.labels[i])}</a></li>`).join('')}</ul>
+        <a href="/saglik-turizmi-google-ads">${navEscape(ukEvidence.tr.cta)}</a>
       </section>
     `
   },
