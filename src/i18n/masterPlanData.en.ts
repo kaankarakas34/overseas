@@ -572,31 +572,34 @@ export const MASTER_MARKETS_EN: MarketItem[] = [
     countryName: 'United Kingdom (UK)',
     flagEmoji: '🇬🇧',
     title: 'United Kingdom (UK) Medical Tourism Advertising',
-    badge: 'UK Market Leadership',
     seoTitle: 'UK Medical Tourism Advertising | UK Patient Acquisition',
-    metaDesc: 'Strategic patient acquisition in London, Manchester, Birmingham, and across the UK for dental, hair restoration, and plastic surgery.',
-    h1: 'UK Medical Tourism Advertising: British Patient Acquisition',
-    lead: 'Capturing British patients facing prolonged NHS waiting times and soaring private treatment costs.',
+    metaDesc: 'Plan UK advertising with separate specialty campaigns, GBP quotes and qualified enquiry tracking.',
+    h1: 'UK Medical Tourism Advertising for Clinic Managers',
+    badge: "UK market planning",
+    lead: "Start with one specialty, one English landing page and one target region. Separate dental and hair transplant searches into different ad groups. Quote in pounds and list what is included and excluded. Assign enquiries to a team covering UK local hours.",
     heroStats: [
-      { value: '£4,200', label: 'Avg. Patient Value' },
-      { value: '7.8M', label: 'NHS Waiting List' },
-      { value: '4h', label: 'Direct Flight Time' },
-      { value: '1st', label: 'Top Market for Turkey' }
+      {
+        "value": "GBP",
+        "label": "Quote currency"
+      },
+      {
+        "value": "4",
+        "label": "UK guides"
+      }
     ],
     painPoints: [
-      'NHS dentistry waiting lists forcing British citizens to seek urgent international care.',
-      'British patients requiring seamless communication, GBP pricing, and transparent guarantees.'
+      "Unclear quote scope and contact hours"
     ],
     solutionSteps: [
-      'Targeting UK search intent around NHS waiting delays and private UK clinic cost comparisons.',
-      'GBP quote templates, UK direct phone numbers, and British cultural communication training.'
+      "Start with one specialty, one English landing page and one target region. Separate dental and hair transplant searches into different ad groups. Quote in pounds and list what is included and excluded. Assign enquiries to a team covering UK local hours.",
+      "Review weekly spend in GBP, confirmed enquiries and qualified consultations separately. Keep the region, specialty and conversion definition consistent when comparing periods. We have not published a verified CPL or patient growth figure for this page."
     ],
     faqs: [
       {
-        q: 'Why is the UK the highest priority market for medical tourism in Turkey?',
-        a: 'Direct 4-hour flights, currency advantage, and multi-year NHS waiting times create an exceptionally motivated, high-volume patient demographic.'
+        "q": "How is campaign performance measured?",
+        "a": "Review weekly spend in GBP, confirmed enquiries and qualified consultations separately. Keep the region, specialty and conversion definition consistent when comparing periods. We have not published a verified CPL or patient growth figure for this page."
       }
-    ]
+    ],
   },
   {
     id: 'almanya-saglik-turizmi-reklamlari',
