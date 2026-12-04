@@ -50,6 +50,14 @@ const host='https://www.overseas.marketing';
           }
         }
       }
+      for (const suffix of ['', '?lang=en']) {
+        const response = await p.goto(base + '/sozluk' + suffix);
+        assert.equal(response.status(), 200);
+        if (active) await p.locator('[lang="tr"] h1').filter({hasText: 'Sözlüğü'}).first().waitFor();
+        assert.deepEqual(await p.locator('link[rel="canonical"]').evaluateAll(nodes => nodes.map(node => node.href)), [host + '/sozluk']);
+        assert.equal(await p.locator('link[hreflang="en"]').count(), 0);
+        if (active) assert.equal(await p.locator('h1').first().evaluate(node => node.closest('[lang]').lang), 'tr');
+      }
       if(!active){
         for(const id of ids)assert.equal((await p.goto(base+'/hizmetler/'+id)).status(),404);
       }
