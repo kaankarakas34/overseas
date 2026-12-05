@@ -77,6 +77,8 @@ const ROOT_CANONICAL_SERVICE_IDS = new Set([
   'saglik-turizmi-landing-page',
 ]);
 
+const getServicePath = (id: string) =>
+  ROOT_CANONICAL_SERVICE_IDS.has(id) ? `/${id}` : `/hizmetler/${id}`;
 // Service Wrapper
 const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation: () => void }> = ({ serviceIdProp, onOpenConsultation }) => {
   const { isEn } = useLanguage();
@@ -111,7 +113,7 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
       <ServiceDetailPage
         serviceId={activeServiceId}
         onBackToHome={() => navigate('/')}
-        onSelectService={(id) => navigate(`/hizmetler/${id}`)}
+        onSelectService={(id) => navigate(getServicePath(id))}
         onOpenConsultation={onOpenConsultation}
       />
     </>
@@ -336,7 +338,7 @@ export const App: React.FC = () => {
   };
 
   const handleNavigateService = (serviceId: string) => {
-    navigate(`/hizmetler/${serviceId}`);
+    navigate(getServicePath(serviceId));
   };
 
   const handleNavigateDoctorBranding = () => {

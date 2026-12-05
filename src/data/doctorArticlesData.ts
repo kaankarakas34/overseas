@@ -514,8 +514,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     ],
     internalLinks: [
       { title: "Sağlık Turizmi Reklam Ajansı", url: "/saglik-turizmi-reklam-ajansi" },
-      { title: "Sağlık Turizmi Google Ads Yönetimi", url: "/hizmetler/saglik-turizmi-google-ads" },
-      { title: "Sağlık Turizmi Meta Reklamları", url: "/hizmetler/saglik-turizmi-meta-reklamlari" },
+      { title: "Sağlık Turizmi Google Ads Yönetimi", url: "/saglik-turizmi-google-ads" },
+      { title: "Sağlık Turizmi Meta Reklamları", url: "/saglik-turizmi-meta-reklamlari" },
       { title: "Sağlık Turizmi CRM Yazılımı", url: "/hizmetler/saglik-turizmi-crm-yazilimi" },
       { title: "Doktor Reklam Ajansı Ana Sayfası", url: "/doktor-reklam-ajansi" }
     ]

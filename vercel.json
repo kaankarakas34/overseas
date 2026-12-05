@@ -24,7 +24,27 @@
     { "source": "/kuba-saglik-turizmi/nasil-yapiliyor", "destination": "/saglik-turizmi/dunyada", "permanent": true },
     { "source": "/hindistan-saglik-turizmi", "destination": "/saglik-turizmi/dunyada", "permanent": true },
     { "source": "/brezilya-saglik-turizmi", "destination": "/saglik-turizmi/dunyada", "permanent": true },
-    { "source": "/longevita-saglik-turizmi", "destination": "/saglik-turizmi/araci-kurumlar", "permanent": true }
+    { "source": "/longevita-saglik-turizmi", "destination": "/saglik-turizmi/araci-kurumlar", "permanent": true },
+    { "source": "/hizmetler/saglik-turizmi-google-ads", "destination": "/saglik-turizmi-google-ads", "permanent": true },
+    { "source": "/hizmetler/saglik-turizmi-meta-reklamlari", "destination": "/saglik-turizmi-meta-reklamlari", "permanent": true },
+    { "source": "/hizmetler/saglik-turizmi-landing-page", "destination": "/saglik-turizmi-landing-page", "permanent": true },
+    { "source": "/hizmetler/saglik-turizmi-reklam-ajansi", "destination": "/saglik-turizmi-reklam-ajansi", "permanent": true },
+    { "source": "/hizmetler/saglik-turizmi-dijital-pazarlama", "destination": "/saglik-turizmi-dijital-pazarlama", "permanent": true },
+    { "source": "/hizmetler/uluslararasi-hasta-kazanimi", "destination": "/uluslararasi-hasta-kazanimi", "permanent": true },
+    { "source": "/hizmetler/klinik-web-tasarim", "destination": "/hizmetler/web-sitesi-landing-page", "permanent": true },
+    { "source": "/saglik-turizmi-meta-ads", "destination": "/saglik-turizmi-meta-reklamlari", "permanent": true },
+    { "source": "/bilgi-merkezi/sozluk", "destination": "/sozluk", "permanent": true },
+    { "source": "/yazarlar/kaan-karakas", "destination": "/ekip/kaan-karakas", "permanent": true },
+    { "source": "/rinoplasti-reklam-ajansi", "destination": "/plastik-cerrahi-reklam-ajansi", "permanent": true },
+    { "source": "/tup-mide-reklam-ajansi", "destination": "/obezite-cerrahisi-reklam-ajansi", "permanent": true },
+    { "source": "/blog/saglik-turizmi-crm-secimi", "destination": "/hizmetler/saglik-turizmi-crm-yazilimi", "permanent": true },
+    { "source": "/blog/saglik-turizmi-geo-nedir", "destination": "/blog/geo-ile-seo-arasindaki-fark", "permanent": true },
+    { "source": "/blog/saglik-turizmi-landing-page-rehberi", "destination": "/blog/saglik-turizmi-landing-page-nasil-olmali", "permanent": true },
+    { "source": "/blog/saglik-turizmi-seo-ve-geo-entegrasyonu", "destination": "/saglik-turizmi/seo-geo-stratejisi", "permanent": true },
+    { "source": "/blog/saglik-turizmi-sosyal-medya-yonetimi", "destination": "/hizmetler/sosyal-medya-yonetimi", "permanent": true },
+    { "source": "/blog/saglik-turizmi-video-produksiyon", "destination": "/hizmetler/icerik-produksiyon", "permanent": true },
+    { "source": "/blog/saglik-turizminde-yapay-zeka-kullanimi", "destination": "/blog/saglik-turizminde-chatbot", "permanent": true },
+    { "source": "/blog/saglik-turizminde-lead-kalitesi-nasil-artirilir", "destination": "/blog/saglik-turizminde-lead-kalitesi", "permanent": true }
   ],
   "rewrites": [
     {

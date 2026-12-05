@@ -16,14 +16,14 @@
     },
     "links": [
       {
-        "url": "/hizmetler/saglik-turizmi-google-ads",
+        "url": "/saglik-turizmi-google-ads",
         "label": {
           "tr": "Google Ads",
           "en": "Google Ads"
         }
       },
       {
-        "url": "/hizmetler/saglik-turizmi-meta-reklamlari",
+        "url": "/saglik-turizmi-meta-reklamlari",
         "label": {
           "tr": "Meta Reklam Yönetimi",
           "en": "Meta Advertising"
@@ -82,7 +82,7 @@
     },
     "links": [
       {
-        "url": "/hizmetler/saglik-turizmi-landing-page",
+        "url": "/saglik-turizmi-landing-page",
         "label": {
           "tr": "Sağlık Turizmi Landing Page",
           "en": "Medical Tourism Landing Page"

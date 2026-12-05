@@ -592,18 +592,6 @@ const ROUTES = [
       </section>
     `
   },
-  {
-    path: '/doktor-reklam-ajansi',
-    title: 'Doktor Reklam Ajansı | Hekimlere Özel Sağlık Pazarlaması',
-    description: 'Kendi muayenehanesi olan hekimler için kişisel marka, Google Ads ve hasta iletişim yönetimi.',
-    h1: 'Doktor Reklam Ajansı',
-    content: `
-      <section>
-        <h2>Hekimler İçin Bağımsız Hasta Kazanım Sistemi</h2>
-        <p>Muayenehane ve klinik sahibi hekimlerin aracı kurumlara bağımlı olmadan kendi yabancı hastasını edinmesini sağlayan model.</p>
-      </section>
-    `
-  },
 
   // 5. Hedef Pazarlar (4 Ülke)
   {

@@ -357,7 +357,7 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
               </Link>
 
               <Link 
-                to="/rinoplasti-reklam-ajansi" 
+                to="/plastik-cerrahi-reklam-ajansi" 
                 className="p-3.5 rounded-2xl bg-[#F8FAFC] hover:bg-[#EEF3FB]/50 border border-[#E2E8F0] hover:border-[#446CB5]/40 transition-all group"
               >
                 <strong className="text-xs font-bold text-[#16202E] group-hover:text-[#446CB5] block">
@@ -369,7 +369,7 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
               </Link>
 
               <Link 
-                to="/tup-mide-reklam-ajansi" 
+                to="/obezite-cerrahisi-reklam-ajansi" 
                 className="p-3.5 rounded-2xl bg-[#F8FAFC] hover:bg-[#EEF3FB]/50 border border-[#E2E8F0] hover:border-[#446CB5]/40 transition-all group"
               >
                 <strong className="text-xs font-bold text-[#16202E] group-hover:text-[#446CB5] block">
