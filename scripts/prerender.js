@@ -1578,6 +1578,11 @@ for (const route of ROUTES) {
     );
   }
 
+  if (route.path === '/') {
+    const identity = fs.readFileSync(new URL('../src/data/organizationIdentity.json', import.meta.url), 'utf8');
+    pageHtml = pageHtml.replace('</head>', () => `<script data-prerender-organization type="application/ld+json">${identity}</script>\n</head>`);
+  }
+
   if (route.article) {
     const json = JSON.stringify(buildArticleSchema(route.article)).replaceAll('<', '\\u003c');
     pageHtml = pageHtml.replace('</head>', () => `<script data-prerender-article type="application/ld+json">${json}</script>\n</head>`);

@@ -1,4 +1,5 @@
 import React from 'react';
+import organizationIdentity from '../data/organizationIdentity.json';
 import { Helmet } from 'react-helmet-async';
 import { ServiceItem, BranchItem, MarketItem, CityItem } from '../data/masterPlanData';
 import { SERVICE_RELATIONS } from '../data/serviceRelations';
@@ -35,13 +36,8 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
 }) => {
   // 1. Organization & ProfessionalService Schema
   const organizationSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    '@id': `${DOMAIN}/#organization`,
-    name: 'Overseas Marketing',
+    ...organizationIdentity,
     alternateName: 'Overseas Marketing Sağlık Turizmi Reklam Ajansı',
-    url: DOMAIN,
-    logo: `${DOMAIN}/logo2/beyaz.webp`,
     image: `${DOMAIN}/images/hero_health_tech.jpg`,
     description: 'Sağlık turizminde performans pazarlama, uluslararası SEO, GEO, dönüşüm odaklı web siteleri, özel CRM ve yapay zekâ otomasyonları sunan dijital büyüme ajansı.',
     telephone: '+90 536 319 76 97',

@@ -1,0 +1,8 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://www.overseas.marketing/#organization",
+  "name": "Overseas Marketing",
+  "url": "https://www.overseas.marketing",
+  "logo": "https://www.overseas.marketing/logo2/beyaz.webp"
+}
