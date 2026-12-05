@@ -30,6 +30,22 @@ try {
   const page = await browser.newPage();
   await page.route('**/*', route => new URL(route.request().url()).origin === base.origin
     ? route.continue() : route.abort());
+  const identity = JSON.parse(fs.readFileSync('src/data/organizationIdentity.json', 'utf8'));
+  for (const javaScriptEnabled of [false, true]) {
+    const home = await browser.newPage({ javaScriptEnabled });
+    await home.route('**/*', route => new URL(route.request().url()).origin === base.origin
+      ? route.continue() : route.abort());
+    assert.equal((await home.goto(base.origin)).status(), 200);
+    if (javaScriptEnabled) await home.locator('script[data-prerender-organization]').waitFor({ state: 'detached' });
+    await home.waitForFunction(id => [...document.querySelectorAll('script[type="application/ld+json"]')]
+      .some(tag => JSON.parse(tag.textContent)['@id'] === id), identity['@id']);
+    const identities = await home.locator('script[type="application/ld+json"]').evaluateAll(
+      (tags, id) => tags.map(tag => JSON.parse(tag.textContent)).filter(node => node['@id'] === id), identity['@id']);
+    assert.equal(identities.length, 1);
+    for (const [key, value] of Object.entries(identity)) assert.equal(identities[0][key], value, key);
+    assert.equal((await home.request.get(base.origin + new URL(identity.logo).pathname)).status(), 200);
+    await home.close();
+  }
   for (const [url, date] of [
     ['/blog/saglik-turizmi-reklam-mevzuati-2026', '2026-10-19'],
     ['/blog/doktor-google-ads-verebilir-mi', '2026-09-29'],
