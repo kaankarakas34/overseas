@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState } from 'react';
 
 import { Helmet } from 'react-helmet-async';
+import { PROFILE_PAGES } from '../data/kaanProfile.mjs';
 
 export type Language = 'tr' | 'en';
 
@@ -24,6 +25,10 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const [language, setLanguageState] = useState<Language>(() => {
     try {
       if (typeof window !== 'undefined') {
+        const path = window.location.pathname.replace(/\/$/, '');
+        if (path === PROFILE_PAGES.en.path) return 'en';
+        if (path === PROFILE_PAGES.tr.path) return 'tr';
+
         const params = new URLSearchParams(window.location.search);
         const urlLang = params.get('lang')?.toLowerCase();
         if (urlLang === 'en' || urlLang === 'tr') {

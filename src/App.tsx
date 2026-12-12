@@ -55,7 +55,7 @@ const MarketsPage = lazy(() => import('./components/MarketsPage').then(m => ({ d
 const BlogIndexPage = lazy(() => import('./components/BlogIndexPage').then(m => ({ default: m.BlogIndexPage })));
 const AuthorsPage = lazy(() => import('./components/AuthorsPage').then(m => ({ default: m.AuthorsPage })));
 const EditorialPolicyPage = lazy(() => import('./components/EditorialPolicyPage').then(m => ({ default: m.EditorialPolicyPage })));
-const AuthorProfilePage = lazy(() => import('./components/AuthorProfilePage').then(m => ({ default: m.AuthorProfilePage })));
+const LazyAuthorProfilePage = lazy(() => import('./components/AuthorProfilePage').then(m => ({ default: m.AuthorProfilePage })));
 const DictionaryPage = lazy(() => import('./components/DictionaryPage').then(m => ({ default: m.DictionaryPage })));
 const LegalPage = lazy(() => import('./components/LegalPage').then(m => ({ default: m.LegalPage })));
 
@@ -327,10 +327,15 @@ const HomePage: React.FC<{
   );
 };
 
-export const App: React.FC = () => {
+interface AppProps {
+  InitialAuthorProfile?: typeof import('./components/AuthorProfilePage').AuthorProfilePage;
+}
+
+export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
   const [isConsultationModalOpen, setIsConsultationModalOpen] = useState(false);
   const navigate = useNavigate();
   const location = useLocation();
+  const AuthorProfilePage = InitialAuthorProfile ?? LazyAuthorProfilePage;
 
   const handleNavigateHome = () => {
     navigate('/');
@@ -422,8 +427,9 @@ export const App: React.FC = () => {
             <Route path="/yayin-ilkeleri" element={<EditorialPolicyPage />} />
             <Route path="/ekip" element={<TeamPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/ekibimiz" element={<TeamPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            <Route path="/ekip/kaan-karakas" element={<AuthorProfilePage />} />
-            <Route path="/yazarlar/kaan-karakas" element={<AuthorProfilePage />} />
+            <Route path="/ekip/kaan-karakas" element={<AuthorProfilePage language="tr" />} />
+            <Route path="/en/kaan-karakas" element={<AuthorProfilePage language="en" />} />
+            <Route path="/yazarlar/kaan-karakas" element={<AuthorProfilePage language="tr" />} />
             <Route path="/referanslar" element={<ReferencesPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/basari-hikayeleri" element={<CaseStudiesPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/iletisim" element={<ContactPage />} />

@@ -2,6 +2,7 @@ import { serviceDirectoryRoutes } from './serviceDirectoryRoutes.mjs';
 import fs from 'fs';
 import { DICTIONARY_TERMS, dictionaryGuides } from '../src/data/dictionaryTerms.mjs';
 import { buildArticleSchema } from '../src/data/articleSchema.mjs';
+import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
 import path from 'path';
@@ -764,14 +765,14 @@ const ROUTES = [
         <h2>Sorun → Strateji → Ölçülebilir Sonuç Modeli</h2>
         <p>Hospitadent, Metropolmed, Fertijin, Çevredent, Global Medical Care, Klinik Artı, Nova Diş ve Pro Klinik ile elde edilen rekor lead, CPL düşüşü ve uluslararası hasta büyümesi.</p>
         <ul>
-          <li><strong>Hospitadent:</strong> Tümleşik satış yapısı, PR ve referans hasta kurgusuyla aylık 2.000+ lead ve %48 satış artışı.</li>
-          <li><strong>Metropolmed:</strong> Saç ekimi ve estetikte 360° sosyal medya yönetimi ve aylık 2.000+ lead.</li>
-          <li><strong>Fertijin:</strong> Tüp bebekte hekim marka otoritesi ve Avrupa'dan %210 hasta artışı.</li>
-          <li><strong>Çevredent:</strong> Kurumsal kimlik, CRO odaklı web sitesi ve dental SEO dominasyonu.</li>
-          <li><strong>Global Medical Care:</strong> İspanya, UK, Fransa ve İsviçre'de SEO dominasyonu ve aylık 1.400+ lead.</li>
-          <li><strong>Klinik Artı:</strong> İngiltere'de 1.000+ lead, 2 yeni marka lansmanı ve aylık 5.000+ lead.</li>
-          <li><strong>Nova Diş:</strong> Birleşik Krallık dental SEO liderliği ve İngiltere'den aylık 2.000+ lead.</li>
-          <li><strong>Pro Klinik:</strong> Avrupa SEO dominasyonu, MENA Arapça açılımı ve aylık 500+ cerrahi lead.</li>
+          <li id="hospitadent"><strong>Hospitadent:</strong> Tümleşik satış yapısı, PR ve referans hasta kurgusuyla aylık 2.000+ lead ve %48 satış artışı.</li>
+          <li id="metropolmed"><strong>Metropolmed:</strong> Saç ekimi ve estetikte 360° sosyal medya yönetimi ve aylık 2.000+ lead.</li>
+          <li id="fertijin"><strong>Fertijin:</strong> Tüp bebekte hekim marka otoritesi ve Avrupa'dan %210 hasta artışı.</li>
+          <li id="cevredent"><strong>Çevredent:</strong> Kurumsal kimlik, CRO odaklı web sitesi ve dental SEO dominasyonu.</li>
+          <li id="global-medical-care"><strong>Global Medical Care:</strong> İspanya, UK, Fransa ve İsviçre'de SEO dominasyonu ve aylık 1.400+ lead.</li>
+          <li id="klinik-arti"><strong>Klinik Artı:</strong> İngiltere'de 1.000+ lead, 2 yeni marka lansmanı ve aylık 5.000+ lead.</li>
+          <li id="nova-dis"><strong>Nova Diş:</strong> Birleşik Krallık dental SEO liderliği ve İngiltere'den aylık 2.000+ lead.</li>
+          <li id="pro-klinik"><strong>Pro Klinik:</strong> Avrupa SEO dominasyonu, MENA Arapça açılımı ve aylık 500+ cerrahi lead.</li>
         </ul>
       </section>
     `
@@ -1113,22 +1114,12 @@ const ROUTES = [
       </section>
     `
   },
-  {
-    path: '/ekip/kaan-karakas',
-    title: 'Kaan Karakaş | Kurucu & Sağlık Büyüme Stratejisti | Overseas Marketing',
-    description: 'Kaan Karakaş biyografisi ve uzmanlık alanları: Overseas Marketing kurucusu; sağlık turizmi pazarlaması, uluslararası SEO, GEO, CRM ve yapay zekâ otomasyonları uzmanı.',
-    h1: 'Kaan Karakaş: Kurucu ve Sağlık Turizmi Büyüme Stratejisti',
-    content: `
-      <section>
-        <h2>Kaan Karakaş Hakkında</h2>
-        <p>Kaan Karakaş, Overseas Marketing'in kurucusu ve büyüme stratejistidir. Sağlık turizmi pazarlaması, hedef ülke odaklı performans reklamları (Google Ads, Meta), uluslararası SEO/GEO, çok dilli CRM yapıları ve yapay zekâ destekli hasta iletişim otomasyonları üzerine çalışır. Overseas Marketing'de araştırma, strateji ve dijital büyüme süreçlerine liderlik eder.</p>
-      </section>
-      <section style="margin-top: 24px;">
-        <h2>Uzmanlık Alanları ve Metodoloji</h2>
-        <p>Türkiye'deki klinik, hastane ve hekimlerin İngiltere, Almanya, Fransa, Hollanda ve Körfez ülkelerindeki hastalarla buluşmasını sağlayan entegre büyüme altyapısını tasarlar. Yaklaşımı; tıklamadan randevuya uzanan tüm funnel'ı ölçülebilir kılan teknik SEO, çok dilli arama ağı reklamları, WhatsApp CRM yönetimi ve yasal tanıtım mevzuatına tam uyumu temel alır.</p>
-      </section>
-    `
-  },
+  ...Object.entries(PROFILE_PAGES).map(([language, profile]) => ({
+    ...profile,
+    language,
+    isAuthorProfile: true,
+    content: fs.readFileSync(new URL(`../src/data/kaanProfile.${language}.html`, import.meta.url), 'utf8')
+  })),
   {
     path: '/ekip',
     title: 'Ekibimiz ve Uzman Kadromuz | Overseas Marketing',
@@ -1445,6 +1436,23 @@ const navHeaderHtml = `
   </header>
 `;
 
+function profileHeaderHtml(language) {
+  const label = language === 'en' ? 'Main navigation' : 'Ana navigasyon';
+  return `
+    <header class="author-profile-static-header">
+      <a href="/"><img src="/logo2/siyah.png" alt="Overseas Marketing" width="1400" height="110"></a>
+      <details>
+        <summary>${language === 'en' ? 'Menu' : 'Menü'}</summary>
+        <nav aria-label="${label}">
+          ${headerNavigation.map(group => `
+            <a href="${group.url}">${navEscape(group.label[language])}</a>
+          `).join('')}
+        </nav>
+      </details>
+    </header>
+  `;
+}
+
 // Footer Link Matrix for full internal link mesh
 const navFooterHtml = `
   <footer style="margin-top: 60px; padding: 40px 24px; background: #16202E; color: #ffffff; font-family: sans-serif;">
@@ -1498,11 +1506,12 @@ let generatedCount = 0;
 for (const route of ROUTES) {
   const isNoindex = NOINDEX_URLS.has(route.path);
   const canonicalUrl = `${BASE_DOMAIN}${route.path === '/' ? '' : route.path}`;
+  const title = route.isAuthorProfile ? navEscape(route.title) : route.title;
 
   // Replace Title with data-rh="true"
   let pageHtml = templateHtml.replace(
     /<title.*?>.*?<\/title>/i,
-    `<title data-rh="true">${route.title}</title>`
+    `<title data-rh="true">${title}</title>`
   );
 
   // Replace Description with data-rh="true"
@@ -1528,7 +1537,7 @@ for (const route of ROUTES) {
   // Replace Open Graph Title & Description
   pageHtml = pageHtml.replace(
     /<meta[^>]*?property=["']og:title["'][^>]*?>/i,
-    `<meta data-rh="true" property="og:title" content="${route.title}" />`
+    `<meta data-rh="true" property="og:title" content="${title}" />`
   );
   pageHtml = pageHtml.replace(
     /<meta[^>]*?property=["']og:description["'][^>]*?>/i,
@@ -1542,7 +1551,7 @@ for (const route of ROUTES) {
   // Replace Twitter Title & Description
   pageHtml = pageHtml.replace(
     /<meta[^>]*?name=["']twitter:title["'][^>]*?>/i,
-    `<meta data-rh="true" name="twitter:title" content="${route.title}" />`
+    `<meta data-rh="true" name="twitter:title" content="${title}" />`
   );
   pageHtml = pageHtml.replace(
     /<meta[^>]*?name=["']twitter:description["'][^>]*?>/i,
@@ -1558,7 +1567,7 @@ for (const route of ROUTES) {
   }
 
   // Inject Standardized BreadcrumbList Schema into <head>
-  const breadcrumbSchema = generateBreadcrumbSchema(route);
+  const breadcrumbSchema = route.isAuthorProfile ? null : generateBreadcrumbSchema(route);
   if (breadcrumbSchema) {
     pageHtml = pageHtml.replace(
       /<\/head>/i,
@@ -1576,10 +1585,38 @@ for (const route of ROUTES) {
     pageHtml = pageHtml.replace('</head>', () => `<script data-prerender-article type="application/ld+json">${json}</script>\n</head>`);
   }
 
+  if (route.isAuthorProfile) {
+    const { language } = route;
+    const identity = JSON.parse(fs.readFileSync(new URL('../src/data/organizationIdentity.json', import.meta.url), 'utf8'));
+    const schema = JSON.stringify(buildProfileSchema(language, identity)).replaceAll('<', '\\u003c');
+    const alternates = { ...PROFILE_URLS, 'x-default': PROFILE_URLS.tr };
+    pageHtml = pageHtml
+      .replace('<html lang="tr"', `<html lang="${language}"`)
+      .replace('property="og:locale" content="tr_TR"', `property="og:locale" content="${language === 'en' ? 'en_US' : 'tr_TR'}"`)
+      .replace('property="og:type" content="website"', 'property="og:type" content="profile"')
+      .replace('</head>', () => [
+        ...Object.entries(alternates).map(([lang, url]) =>
+          `<link data-rh="true" rel="alternate" hreflang="${lang}" href="${url}" />`),
+        `<script data-prerender-profile type="application/ld+json">${schema}</script>`,
+        '</head>'
+      ].join('\n'));
+  }
+
   // Inject Static Machine-Scannable Crawl Body inside <div id="root">
   const staticCrawlBody = `
     <div id="root">
-      ${navHeaderHtml}
+      ${route.isAuthorProfile ? profileHeaderHtml(route.language) : navHeaderHtml}
+      ${route.isAuthorProfile ? `
+      <main>
+        <article class="author-profile" lang="${route.language}">
+          <header class="author-profile__intro">
+            <h1>${navEscape(route.h1)}</h1>
+            <p>${navEscape(route.subtitle)}</p>
+          </header>
+          <div class="author-profile__content">${route.content}</div>
+        </article>
+      </main>
+      ` : `
       <main style="max-width: 1200px; margin: 0 auto; padding: 40px 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
         <h1 style="font-size: 32px; color: #16202E; margin-bottom: 16px; line-height: 1.2;">${route.h1}</h1>
         <p style="font-size: 16px; color: #595F69; line-height: 1.6; margin-bottom: 24px;">${route.description}</p>
@@ -1591,6 +1628,7 @@ for (const route of ROUTES) {
             .map(source => `<li><a href="${navEscape(source.url)}">${navEscape(source.title)}</a></li>`).join('')}</ul></section>` : ''}
         </div>
       </main>
+      `}
       ${navFooterHtml}
     </div>
   `.trim();
@@ -1662,7 +1700,7 @@ ${indexableRoutes.map(r => {
   const changefreq = r.path === '/' ? 'weekly' : 'monthly';
   return `  <url>
     <loc>${loc}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${r.isAuthorProfile ? '2026-12-12' : today}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
   </url>`;

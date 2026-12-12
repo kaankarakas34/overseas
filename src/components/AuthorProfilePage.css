@@ -1,0 +1,113 @@
+.author-profile-static-header {
+  position: fixed;
+  z-index: 40;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 73px;
+  padding-inline: clamp(1rem, 2.5vw, 2rem);
+  border-block-end: 1px solid #dde2e8;
+  background: #fff;
+}
+
+.author-profile-static-header img {
+  width: 180px;
+  height: auto;
+}
+
+@media (min-width: 640px) {
+  .author-profile-static-header img {
+    width: 220px;
+  }
+}
+
+.author-profile-static-header summary {
+  padding: .4rem .65rem;
+  cursor: pointer;
+}
+
+.author-profile-static-header nav {
+  position: absolute;
+  inset: 100% 0 auto auto;
+  display: grid;
+  gap: .75rem;
+  padding: 1rem;
+  border: 1px solid #dde2e8;
+  background: #fff;
+}
+
+.author-profile {
+  width: min(100% - 2rem, 76ch);
+  margin-inline: auto;
+  padding-block: clamp(6.5rem, 12vw, 9rem) 5rem;
+  color: #273447;
+}
+
+.author-profile__intro {
+  padding-block-end: 1.6rem;
+  border-block-end: 2px solid #446cb5;
+}
+
+.author-profile h1,
+.author-profile h2,
+.author-profile h3 {
+  color: #16202e;
+  font-family: 'Inter Tight', sans-serif;
+}
+
+.author-profile h1 {
+  font-size: clamp(1.9rem, 5vw, 3.5rem);
+  font-weight: 800;
+  letter-spacing: -.025em;
+  line-height: 1.1;
+}
+
+.author-profile__intro p {
+  margin-block-start: 1rem;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  font-weight: 650;
+}
+
+.author-profile__content {
+  margin-block-start: 1.8rem;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+.author-profile__content section {
+  margin-block-start: 2.4rem;
+}
+
+.author-profile__content h2 {
+  font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.author-profile__content h3 {
+  margin-block-start: 1.5rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.author-profile__content p,
+.author-profile__content ul {
+  margin-block: .75rem 0;
+}
+
+.author-profile__content ul {
+  padding-inline-start: 1.4rem;
+  list-style: disc;
+}
+
+.author-profile__content li + li {
+  margin-block-start: .25rem;
+}
+
+.author-profile__content a {
+  color: #244e93;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}

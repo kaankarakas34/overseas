@@ -11,6 +11,7 @@ interface SEOHeadProps {
   robots?: string;
   hasEnAlternate?: boolean;
   contentLanguage?: 'tr' | 'en';
+  localizedUrls?: { tr: string; en: string };
 }
 
 const DEFAULT_DOMAIN = 'https://www.overseas.marketing';
@@ -31,6 +32,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   hasEnAlternate = true,
   contentLanguage,
+  localizedUrls,
 }) => {
   const { language } = useLanguage();
   const isEn = (contentLanguage ?? language) === 'en';
@@ -54,6 +56,9 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       ? `${cleanBaseUrl}&lang=en` 
       : `${cleanBaseUrl}${cleanBaseUrl.endsWith('/') ? '' : ''}?lang=en`;
   }
+  const turkishUrl = localizedUrls?.tr ?? cleanBaseUrl;
+  const englishUrl = localizedUrls?.en ?? `${cleanBaseUrl}${cleanBaseUrl === DEFAULT_DOMAIN ? '/' : ''}?lang=en`;
+  if (localizedUrls) effectiveCanonical = isEn ? englishUrl : turkishUrl;
 
   return (
     <Helmet>
@@ -67,11 +72,11 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       <meta data-rh="true" name="robots" content={robots} />
 
       {/* Alternate Language Links */}
-      <link data-rh="true" rel="alternate" hrefLang="tr" href={cleanBaseUrl} />
+      <link data-rh="true" rel="alternate" hrefLang="tr" href={turkishUrl} />
       {hasEnAlternate && (
-        <link data-rh="true" rel="alternate" hrefLang="en" href={`${cleanBaseUrl}${cleanBaseUrl === DEFAULT_DOMAIN ? '/' : ''}?lang=en`} />
+        <link data-rh="true" rel="alternate" hrefLang="en" href={englishUrl} />
       )}
-      <link data-rh="true" rel="alternate" hrefLang="x-default" href={cleanBaseUrl} />
+      <link data-rh="true" rel="alternate" hrefLang="x-default" href={turkishUrl} />
 
       {/* Open Graph / Facebook / WhatsApp */}
       <meta data-rh="true" property="og:type" content={ogType} />

@@ -368,7 +368,13 @@
   </url>
   <url>
     <loc>https://www.overseas.marketing/ekip/kaan-karakas</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.overseas.marketing/en/kaan-karakas</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -33,7 +33,7 @@ export const TeamPage: React.FC<TeamPageProps> = ({ onOpenConsultation }) => {
       bio: isEn
         ? "Specialized in medical tourism paid media, international patient funnels, and proprietary CRM architecture. Advised 40+ healthcare institutions on European patient acquisition."
         : "Sağlık turizminde uluslararası reklam yönetimi, hasta dönüşüm hunileri ve özel medikal CRM mimarisinde uzmanlaşmıştır. 40'tan fazla klinik ve hekimin Avrupa hasta kazanımını yönetmiştir.",
-      linkedin: "https://www.linkedin.com/in/kaankarakas",
+      linkedin: "https://www.linkedin.com/in/kaan-karakas",
       specialties: isEn 
         ? ["Google Ads Healthcare", "Funnel Architecture", "Patient Journey Modeling"] 
         : ["Google Ads Sağlık Reklamları", "Funnel Mimarisi", "Hasta Yolculuğu Modellemesi"]

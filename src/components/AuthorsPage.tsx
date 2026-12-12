@@ -30,7 +30,7 @@ export const AuthorsPage: React.FC = () => {
         ? "Specializing in international patient funnel engineering, paid search acquisition across the UK & Europe, and proprietary medical CRM automations."
         : "Sağlık turizminde uluslararası hasta edinim hunileri, İngiltere ve Avrupa pazarında Google Ads yönetimi ve özel medikal CRM otomasyonlarında uzmanlaşmıştır.",
       articlesCount: "45+ Yayın",
-      linkedin: "https://www.linkedin.com/in/kaankarakas",
+      linkedin: "https://www.linkedin.com/in/kaan-karakas",
       topics: ["Sağlık Turizmi Google Ads", "Hasta Yolculuğu", "CRM & Otomasyon", "Pazar Seçimi"]
     },
     {

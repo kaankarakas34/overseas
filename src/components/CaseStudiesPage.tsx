@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useEffect, useState } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { 
   TrendingUp, 
   CheckCircle2, 
@@ -26,6 +26,14 @@ interface CaseStudiesPageProps {
 export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({ onOpenConsultation }) => {
   const { isEn } = useLanguage();
   const [selectedType, setSelectedType] = useState<string>('all');
+  const { hash } = useLocation();
+
+  useEffect(() => {
+    const caseId = hash.slice(1);
+    if (CASE_STUDIES.some(study => study.id === caseId)) {
+      document.getElementById(caseId)?.scrollIntoView({ behavior: 'instant' });
+    }
+  }, [hash]);
 
   const filteredCases = selectedType === 'all' 
     ? CASE_STUDIES 
@@ -134,7 +142,7 @@ export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({ onOpenConsulta
           <article 
             key={cs.id}
             id={cs.id}
-            className="p-8 sm:p-12 rounded-3xl bg-white border border-[#DDE2E8] shadow-sm hover:shadow-md transition-shadow"
+            className="scroll-mt-24 p-8 sm:p-12 rounded-3xl bg-white border border-[#DDE2E8] shadow-sm hover:shadow-md transition-shadow"
           >
             {/* Header / Meta */}
             <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-[#DDE2E8] mb-8">
