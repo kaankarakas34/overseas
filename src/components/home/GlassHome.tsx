@@ -2,7 +2,7 @@ import React, { Suspense, lazy } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ArrowUpRight, Check, Plus } from 'lucide-react';
 import {
-  hero, references, services, cases, doctor, visibility, crm, method, dataCenter, faq, finalCta, brandImages,
+  hero, partners, references, services, cases, doctor, visibility, crm, method, dataCenter, faq, finalCta, brandImages,
 } from './homeContent';
 
 // Overseas brand kit v1.0: Arctic Blue Medical Growth Editorial, light glass.
@@ -88,6 +88,21 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
                 {hero.secondaryCta.label}
               </Link>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 01b — Trust strip: ad platform partners on a navy glass band */}
+      <section aria-label={partners.label} className="relative z-10 -mt-6 pb-4 sm:-mt-10">
+        <div className={wrap}>
+          <div className="om-trust relative overflow-hidden rounded-[28px] px-6 py-7 sm:px-10 sm:py-8">
+            <ul className="relative grid grid-cols-2 items-center justify-items-center gap-x-6 gap-y-7 sm:grid-cols-3 lg:flex lg:flex-wrap lg:justify-center lg:gap-x-16">
+              {partners.logos.map((logo, i) => (
+                <li key={logo.src} className={`flex items-center justify-center ${i === partners.logos.length - 1 ? 'col-span-2 sm:col-span-1' : ''}`}>
+                  <img src={logo.src} alt={logo.alt} width={logo.width} height={logo.height} loading="lazy" decoding="async" className="h-9 w-auto max-w-[150px] object-contain transition-transform duration-300 hover:scale-105 sm:h-10 sm:max-w-[170px]" />
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </section>
