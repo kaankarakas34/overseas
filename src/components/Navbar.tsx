@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from
 import { Link, useLocation } from 'react-router-dom';
 import { ArrowRight, BadgeCheck, BookOpen, ChevronDown, LayoutGrid, Menu, Phone, Users, X } from 'lucide-react';
 import navigation from '../data/headerNavigation.json';
+import { megaMenuCopy, serviceDetails } from '../data/megaMenu';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -37,14 +38,75 @@ function activeGroupId(pathname: string): string | null {
   return best?.id ?? null;
 }
 
-function NavigationGroup({ group, language, mobile, current, onSelect }: {
+// Services mega menu (design A): icon cards with one-line descriptions and a
+// growth-analysis card. Only links already in headerNavigation.json appear.
+function ServicesPanel({ group, language, id, onSelect, onAnalysis }: {
+  group: Group; language: 'tr' | 'en'; id: string;
+  onSelect: (group: string, url: string) => void; onAnalysis: () => void;
+}) {
+  const focus = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-om-blue';
+  const services = group.links.filter(item => item.url !== group.url);
+  const width = 'min(1120px, calc(100vw - 48px))';
+  return <div id={`${id}-panel`} style={{ width, marginLeft: `calc(${width} / -2)`, transformOrigin: '50% 0' }} className="om-dropdown absolute left-1/2 top-[calc(100%+14px)] grid max-h-[calc(100vh-110px)] grid-cols-[minmax(0,1fr)_320px] gap-3.5 overflow-y-auto !rounded-[28px] p-3.5">
+    <div className="flex flex-col gap-3 px-2 pb-1 pt-3">
+      <div className="flex items-baseline justify-between px-2">
+        <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-om-muted">{megaMenuCopy.label[language]}</p>
+        <Link to={group.url} onClick={() => onSelect(group.id, group.url)} className={`rounded-md text-[14px] font-semibold text-om-blue hover:text-om-navy ${focus}`}>{megaMenuCopy.all[language]} →</Link>
+      </div>
+      <ul className="grid grid-cols-2 gap-1.5">
+        {services.map(item => {
+          const detail = serviceDetails[item.url]; const Icon = detail?.icon;
+          return <li key={item.url}>
+            <Link to={item.url} onClick={() => onSelect(group.id, item.url)} className={`om-drop-item om-mega-card flex h-full gap-3.5 rounded-[18px] p-4 text-om-navy ${focus}`}>
+              {Icon && <span className="grid h-11 w-11 shrink-0 place-items-center rounded-[14px] bg-om-arctic text-om-blue shadow-[inset_0_0_0_1px_#fff]"><Icon aria-hidden className="h-5 w-5" /></span>}
+              <span className="grid content-start gap-1">
+                <span className="text-[16px] font-semibold">{item.label[language]}</span>
+                {detail && <span className="text-[14px] font-normal leading-[1.45] text-om-muted">{detail.text[language]}</span>}
+              </span>
+            </Link>
+          </li>;
+        })}
+      </ul>
+    </div>
+    <div className="flex flex-col gap-[18px] rounded-[20px] bg-om-navy p-6 text-white shadow-[inset_1px_1px_1px_rgba(255,255,255,0.18)] [background-image:radial-gradient(90%_70%_at_80%_10%,rgba(37,99,235,0.55),transparent_70%)]">
+      <span className="self-start rounded-full bg-white/12 px-3 py-1.5 text-[13px] font-semibold">{megaMenuCopy.card.badge[language]}</span>
+      <p className="text-[25px] font-bold leading-[1.15] tracking-[-0.03em]">{megaMenuCopy.card.title[language]}</p>
+      <ol className="grid gap-2.5 text-[14px] text-white/80">
+        {megaMenuCopy.card.steps.map((step, i) => <li key={step.tr} className="flex gap-2.5"><span className="font-bold text-om-glacier">0{i + 1}</span>{step[language]}</li>)}
+      </ol>
+      <button type="button" onClick={onAnalysis} className={`om-icon-btn mt-auto inline-flex h-12 cursor-pointer items-center justify-center gap-2 rounded-full bg-white text-[15px] font-semibold text-om-navy hover:bg-om-arctic focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white`}>
+        {language === 'en' ? 'Get a Growth Analysis' : 'Büyüme Analizi Al'}<ArrowRight aria-hidden="true" className="h-4 w-4" />
+      </button>
+    </div>
+  </div>;
+}
+
+function NavigationGroup({ group, language, mobile, current, onSelect, onAnalysis }: {
   group: Group; language: 'tr' | 'en'; mobile: boolean; current: boolean;
-  onSelect: (group: string, url: string) => void;
+  onSelect: (group: string, url: string) => void; onAnalysis: () => void;
 }) {
   const [expanded, setExpanded] = useState(false);
   const id = `${mobile ? 'mobile' : 'desktop'}-${group.id}`;
   const Icon = GROUP_ICONS[group.id];
   const focus = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-om-blue';
+
+  if (mobile && group.id === 'services') {
+    return <div className="border-b border-om-border/70 pb-3 pt-1.5">
+      <div className="flex min-h-11 items-center justify-between px-2">
+        <Link to={group.url} onClick={() => onSelect(group.id, group.url)} className={`rounded-xl text-[18px] font-bold tracking-[-0.02em] text-om-navy ${focus}`}>{group.label[language]}</Link>
+        <Link to={group.url} onClick={() => onSelect(group.id, group.url)} className={`rounded-md text-[14px] font-semibold text-om-blue ${focus}`}>{megaMenuCopy.all[language]} →</Link>
+      </div>
+      <ul className="mt-2 grid grid-cols-2 gap-2">
+        {group.links.filter(item => item.url !== group.url).map(item => {
+          const ItemIcon = serviceDetails[item.url]?.icon;
+          return <li key={item.url}><Link to={item.url} onClick={() => onSelect(group.id, item.url)} className={`om-drop-item grid h-full gap-2.5 rounded-2xl bg-white/65 p-3.5 text-[14px] font-semibold leading-[1.3] text-om-navy shadow-[inset_0_1px_1px_#fff,0_6px_14px_-10px_rgba(16,44,84,0.4)] ${focus}`}>
+            {ItemIcon && <span className="grid h-[34px] w-[34px] place-items-center rounded-[11px] bg-om-arctic text-om-blue"><ItemIcon aria-hidden className="h-[18px] w-[18px]" /></span>}
+            {item.label[language]}
+          </Link></li>;
+        })}
+      </ul>
+    </div>;
+  }
 
   if (mobile) {
     return <div className="relative border-b border-om-border/70 py-1.5 last:border-b-0">
@@ -62,7 +124,8 @@ function NavigationGroup({ group, language, mobile, current, onSelect }: {
     </div>;
   }
 
-  return <div data-tab={group.id} className="relative flex items-center">
+  const mega = group.id === 'services';
+  return <div data-tab={group.id} className={`${mega ? '' : 'relative '}flex items-center`}>
     <Link to={group.url} onClick={() => onSelect(group.id, group.url)} data-on={current} aria-current={current ? 'page' : undefined} className={`om-tab inline-flex items-center gap-2 rounded-full py-2.5 pl-4 pr-1 text-[14px] font-semibold ${focus}`}>
       {Icon && <Icon aria-hidden className="hidden h-4 w-4 min-[1400px]:inline-block" />}{group.label[language]}
     </Link>
@@ -73,9 +136,9 @@ function NavigationGroup({ group, language, mobile, current, onSelect }: {
       <summary aria-label={`${group.label[language]} ${language === 'en' ? 'submenu' : 'alt menüsü'}`} aria-expanded={expanded} aria-controls={`${id}-panel`} className={`om-tab grid h-10 w-8 cursor-pointer list-none place-items-center rounded-full ${focus} [&::-webkit-details-marker]:hidden`} data-on={current}>
         <ChevronDown aria-hidden="true" className="h-4 w-4 transition-transform duration-300 group-open:rotate-180" />
       </summary>
-      <div id={`${id}-panel`} className={`om-dropdown absolute top-[calc(100%+14px)] ${group.id === 'about' ? 'right-0 origin-top-right' : 'left-0 origin-top-left'} ${group.id === 'services' ? 'w-[560px] grid-cols-2' : 'w-72'} grid max-h-[70vh] gap-1 overflow-y-auto p-2.5`}>
+      {mega ? <ServicesPanel group={group} language={language} id={id} onSelect={onSelect} onAnalysis={onAnalysis} /> : <div id={`${id}-panel`} className={`om-dropdown absolute top-[calc(100%+14px)] ${group.id === 'about' ? 'right-0 origin-top-right' : 'left-0 origin-top-left'} grid w-72 max-h-[70vh] gap-1 overflow-y-auto p-2.5`}>
         {group.links.map(item => <Link key={item.url} to={item.url} onClick={() => onSelect(group.id, item.url)} className={`om-drop-item rounded-2xl px-3.5 py-3 text-[14px] text-om-navy ${item.url === group.url ? 'font-semibold' : 'font-medium'}`}>{item.label[language]}</Link>)}
-      </div>
+      </div>}
     </details>
   </div>;
 }
@@ -158,7 +221,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigateHome, onOpenConsultati
       <nav ref={tabs} aria-label={isEn ? 'Main navigation' : 'Ana navigasyon'} onPointerLeave={() => setHovered(null)} onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget as Node)) setHovered(null); }} className="om-island om-tabs hidden xl:flex">
         <span ref={pill} aria-hidden="true" className="om-tab-pill" />
         {navigation.map(group => <div key={group.id} onPointerEnter={() => setHovered(group.id)} onFocus={() => setHovered(group.id)}>
-          <NavigationGroup group={group} language={language} mobile={false} current={current === group.id} onSelect={select} />
+          <NavigationGroup group={group} language={language} mobile={false} current={current === group.id} onSelect={select} onAnalysis={openAnalysis} />
         </div>)}
       </nav>
 
@@ -174,7 +237,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigateHome, onOpenConsultati
     </div>
 
     {mobileOpen && <nav id="mobile-navigation" aria-label={isEn ? 'Mobile navigation' : 'Mobil navigasyon'} className="om-dropdown mx-auto mt-3 max-h-[calc(100dvh-96px)] max-w-[1440px] overflow-y-auto p-3 xl:hidden">
-      {navigation.map(group => <NavigationGroup key={group.id} group={group} language={language} mobile current={current === group.id} onSelect={select} />)}
+      {navigation.map(group => <NavigationGroup key={group.id} group={group} language={language} mobile current={current === group.id} onSelect={select} onAnalysis={openAnalysis} />)}
       <a href="tel:05363197697" className={`mt-1 flex min-h-11 items-center gap-2 rounded-xl px-2 text-[15px] font-medium text-om-blue ${focus}`}><Phone className="h-4 w-4" aria-hidden="true" />0536 319 76 97</a>
       <button type="button" onClick={openAnalysis} className={`om-icon-btn mt-2 inline-flex h-12 w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-om-blue text-[15px] font-semibold text-white shadow-[0_10px_24px_-12px_rgba(37,99,235,0.9),inset_0_1px_1px_rgba(255,255,255,0.45)] ${focus}`}>{analysis}<ArrowRight className="h-4 w-4" aria-hidden="true" /></button>
     </nav>}

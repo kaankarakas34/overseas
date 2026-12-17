@@ -356,6 +356,9 @@
   color: var(--om-blue);
   outline: none;
 }
+/* Mega menu service cards lift 2px on hover. */
+.om-mega-card { transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease; }
+.om-mega-card:hover { transform: translateY(-2px); }
 .om-icon-btn { transition: transform 0.2s ease; }
 .om-icon-btn:hover { transform: translateY(-1px); }
 .om-icon-btn:active { transform: scale(0.94); }
@@ -396,6 +399,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .om-enter, .om-backdrop-pool, .om-dropdown { animation: none; }
-  .om-btn, .om-lift, .om-zoom, .om-link, .om-tab-pill, .om-icon-btn { transition: none; }
+  .om-btn, .om-lift, .om-zoom, .om-link, .om-tab-pill, .om-icon-btn, .om-mega-card { transition: none; }
+  .om-mega-card:hover { transform: none; }
   .om-btn:hover, .om-btn:active, .om-lift:hover, .group:hover .om-zoom { transform: none; }
 }
