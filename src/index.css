@@ -109,3 +109,119 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #94A3B8;
 }
+
+/* ------------------------------------------------------------------
+   Overseas brand kit v1.0 — Arctic Blue Medical Growth Editorial,
+   Premium Light Glassmorphism. Tokens follow the shadcn names so ui/
+   components (FlagGlobe) can read them; the --om-* names follow the kit.
+------------------------------------------------------------------- */
+:root {
+  --om-white: #ffffff;
+  --om-arctic: #eaf4ff;
+  --om-glacier: #afd8ff;
+  --om-blue: #2563eb;
+  --om-blue-deep: #1d4ed8;
+  --om-navy: #10213d;
+  --om-muted: #52647d;
+  --om-border: #d7e5f6;
+  --om-radius: 20px;
+  --om-section-space: clamp(56px, 8vw, 128px);
+  --om-font: "Inter Tight", Arial, sans-serif;
+
+  --background: var(--om-white);
+  --foreground: var(--om-navy);
+  --primary: var(--om-blue);
+  --muted: var(--om-arctic);
+  --muted-foreground: var(--om-muted);
+  --border: var(--om-border);
+  --ring: var(--om-blue);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-om-arctic: var(--om-arctic);
+  --color-om-glacier: var(--om-glacier);
+  --color-om-blue: var(--om-blue);
+  --color-om-navy: var(--om-navy);
+  --color-om-muted: var(--om-muted);
+  --color-om-border: var(--om-border);
+}
+
+/* Pages on the brand kit: one family, navy text, white ground. */
+.om-page {
+  font-family: var(--om-font);
+  color: var(--om-navy);
+  background: var(--om-white);
+}
+.om-page h1, .om-page h2, .om-page h3 { font-family: var(--om-font); letter-spacing: -0.04em; }
+.om-page h1 { letter-spacing: -0.045em; }
+
+.om-section { padding-block: calc(var(--om-section-space) / 2); }
+
+/* Glass is a presentation layer, used on a few surfaces only. */
+.om-glass {
+  background: rgba(255, 255, 255, 0.91);
+  border: 1px solid rgba(16, 33, 61, 0.09);
+  border-radius: var(--om-radius);
+  box-shadow: 0 8px 30px rgba(16, 33, 61, 0.06);
+}
+@supports (backdrop-filter: blur(12px)) {
+  .om-glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(12px) saturate(140%);
+    -webkit-backdrop-filter: blur(12px) saturate(140%);
+  }
+}
+@media (max-width: 767px) {
+  .om-glass { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(255, 255, 255, 0.94); }
+}
+
+/* Soft arctic light behind the hero glass. */
+.om-hero-ground {
+  background:
+    radial-gradient(40rem 32rem at 22% 40%, rgba(175, 216, 255, 0.55), transparent 65%),
+    radial-gradient(36rem 26rem at 90% 0%, rgba(234, 244, 255, 1), transparent 70%),
+    linear-gradient(180deg, #f4f9ff 0%, #ffffff 100%);
+}
+
+.om-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  min-height: 52px; padding: 0 1.5rem; border-radius: 14px;
+  font-size: 16px; font-weight: 600; line-height: 1.2;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.om-btn-primary { background: var(--om-blue); color: #fff; box-shadow: 0 8px 20px -10px rgba(37, 99, 235, 0.7); }
+.om-btn-primary:hover { background: var(--om-blue-deep); transform: translateY(-1px); }
+.om-btn-secondary { background: rgba(255, 255, 255, 0.8); color: var(--om-navy); border: 1px solid var(--om-border); }
+.om-btn-secondary:hover { border-color: rgba(37, 99, 235, 0.45); transform: translateY(-1px); }
+.om-btn:active { transform: translateY(1px) scale(0.985); }
+.om-btn:focus-visible, .om-focus:focus-visible { outline: 2px solid var(--om-blue); outline-offset: 3px; }
+
+/* Linked cards lift 2px; photos zoom slightly inside their frame. */
+.om-lift { transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease; }
+.om-lift:hover { transform: translateY(-2px); border-color: rgba(37, 99, 235, 0.3); box-shadow: 0 14px 36px rgba(16, 33, 61, 0.09); }
+.om-zoom { transition: transform 0.6s ease; }
+.group:hover .om-zoom { transform: scale(1.03); }
+
+/* Link underline draws on hover. */
+.om-link { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 0.25s ease; }
+.om-link:hover { background-size: 100% 1px; }
+
+/* The hero enters once on load. */
+@keyframes omEnter {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.om-enter { animation: omEnter 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .om-enter { animation: none; }
+  .om-btn, .om-lift, .om-zoom, .om-link { transition: none; }
+  .om-btn:hover, .om-btn:active, .om-lift:hover, .group:hover .om-zoom { transform: none; }
+}

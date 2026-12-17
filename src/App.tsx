@@ -18,6 +18,8 @@ import { FaqSection } from './components/FaqSection';
 import { ContactSection } from './components/ContactSection';
 import { AgencyDecisionFramework } from './components/AgencyDecisionFramework';
 import { Footer } from './components/Footer';
+import { GlassHome } from './components/home/GlassHome';
+import { faq as homeFaq } from './components/home/homeContent';
 import { ConsultationModal } from './components/ConsultationModal';
 import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton';
 import { SEOHead } from './components/SEOHead';
@@ -276,14 +278,16 @@ const HomePage: React.FC<{
       <SEOHead
         title={isEn
           ? "Health Tourism Advertising Agency | International Patient Growth – Overseas Marketing"
-          : "Sağlık Turizmi Reklam Ajansı | Klinik ve Hastaneler İçin Overseas"}
+          : "Sağlık Turizmi Reklam Ajansı | Overseas Marketing"}
         description={isEn
           ? "We build target country research, multilingual advertising and content, landing pages, CRM, and conversion tracking into a single unified plan for authorized clinics and hospitals."
-          : "Overseas, klinik ve hastaneler için hedef pazar araştırmasını, çok dilli reklamları ve CRM takibini birlikte planlar. Sağlık turizmi ajansı hizmetlerini inceleyin."}
+          : "Sağlık turizmi kuruluşları için dijital reklam, SEO, GEO, marka yönetimi, CRM ve satış sistemleri. Overseas Marketing ile büyüme ihtiyaçlarınızı değerlendirin."}
         canonicalUrl="https://www.overseas.marketing/"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" faqs={isEn ? undefined : homeFaq.items.map(({ q, a }) => ({ q, a }))} />
 
+      {/* Redesign V2 (glass). English keeps the previous homepage until its copy is ready. */}
+      {!isEn ? <GlassHome onOpenConsultation={onOpenConsultation} /> : <>
       <Hero
         onOpenConsultation={onOpenConsultation}
         onExploreServices={() => scrollToSection('kimler-icin')}
@@ -323,6 +327,7 @@ const HomePage: React.FC<{
       <BlogSection onOpenConsultation={onOpenConsultation} />
 
       <ContactSection />
+      </>}
     </>
   );
 };

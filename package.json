@@ -27,6 +27,9 @@
   "dependencies": {
     "@remotion/cli": "4.0.526",
     "canvas-confetti": "^1.9.4",
+    "clsx": "^2.1.1",
+    "cobe": "^2.2.1",
+    "country-flag-icons": "^1.6.20",
     "framer-motion": "^13.1.1",
     "lucide-react": "^1.35.0",
     "nodemailer": "^9.1.0",
@@ -34,6 +37,7 @@
     "react-dom": "^19.2.8",
     "react-helmet-async": "^3.0.0",
     "react-router-dom": "^7.18.3",
-    "remotion": "4.0.526"
+    "remotion": "4.0.526",
+    "tailwind-merge": "^3.7.3"
   }
 }

@@ -64,7 +64,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigateHome, onOpenConsultati
   const select = (group: string, url: string) => { track('header_navigation_select', { navigation_group: group, target_path: url, language }); closeMenus(); setMobileOpen(false); };
   const openAnalysis = () => { closeMenus(); setMobileOpen(false); track('growth_analysis_open', { source: 'header', page_path: location.pathname, language }); onOpenConsultation(); };
   const analysis = isEn ? 'Get a Growth Analysis' : 'Büyüme Analizi Al';
-  return <header ref={header} className={`fixed top-0 left-0 right-0 z-40 border-b border-[#DDE2E8] py-4 transition-shadow bg-white/95 backdrop-blur-md ${isScrolled ? 'shadow-sm' : ''}`}>
+  return <header ref={header} className={`fixed top-0 left-0 right-0 z-40 border-b py-4 backdrop-blur-xl backdrop-saturate-150 transition-[background-color,box-shadow,border-color] duration-300 ${isScrolled || mobileOpen ? 'border-[rgba(16,33,61,0.09)] bg-white/90 shadow-[0_8px_30px_rgba(16,33,61,0.06)]' : 'border-transparent bg-white/60'}`}>
     <div className="max-w-[1440px] mx-auto px-4 sm:px-6 xl:px-8">
       <div className="flex items-center justify-between gap-4">
         <Link to="/" onClick={onNavigateHome} aria-label="Overseas Marketing" className="min-w-0 focus-visible:outline-2 focus-visible:outline-[#446CB5]"><img src="/logo2/siyah.png" alt="Overseas Marketing" width={1400} height={110} className="block h-auto w-[180px] max-w-full sm:w-[220px]" /></Link>
