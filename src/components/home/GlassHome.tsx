@@ -48,6 +48,15 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
 
   return (
     <div className="om-page overflow-x-clip">
+      {/* Fixed arctic ground the glass refracts */}
+      <div aria-hidden="true" className="om-backdrop">
+        <div className="om-backdrop-photo" />
+        <div className="om-backdrop-pool a" />
+        <div className="om-backdrop-pool b" />
+        <div className="om-backdrop-pool c" />
+        <div className="om-backdrop-flutes" />
+        <div className="om-backdrop-veil" />
+      </div>
       {/* 01 — Hero: globe left, message right */}
       <section aria-labelledby="hero-title" className="om-hero-ground relative flex min-h-[100svh] items-center pt-28 pb-16 lg:pt-32">
         <div className={`${wrap} grid items-center gap-10 lg:grid-cols-12 lg:gap-12`}>
@@ -86,7 +95,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
       {/* 02 — References */}
       <section id="referanslar" aria-label="Referanslar" className="om-section">
         <div className={wrap}>
-          <div className="flex flex-col gap-6 border-y border-om-border py-8 lg:flex-row lg:items-center lg:justify-between">
+          <div className="om-glass flex flex-col gap-6 !rounded-[28px] px-6 py-7 sm:px-9 lg:flex-row lg:items-center lg:justify-between">
             <p className="max-w-[230px] text-[15px] font-medium leading-snug text-om-muted">{references.label}</p>
             <ul className="grid grid-cols-4 gap-4 sm:grid-cols-8 lg:flex-1 lg:gap-6">
               {references.logos.map((src) => (
@@ -112,7 +121,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
             <div className="overflow-hidden rounded-3xl bg-om-arctic lg:col-span-6">
               <BrandPicture image={brandImages.ads} className="aspect-[4/5] h-full w-full object-cover object-right md:aspect-[16/11]" />
             </div>
-            <ul className="divide-y divide-om-border border-y border-om-border lg:col-span-6">
+            <ul className="om-glass divide-y divide-om-border/80 !rounded-[28px] px-6 sm:px-8 lg:col-span-6">
               {services.families.map((family) => (
                 <li key={family.href}>
                   <Link to={family.href} className="om-focus group flex items-start justify-between gap-6 py-7">
@@ -135,8 +144,9 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
       </section>
 
       {/* 04 — Case studies */}
-      <section aria-labelledby="cases-title" className="om-section bg-om-arctic/60">
-        <div className={`${wrap} space-y-12 py-4`}>
+      <section aria-labelledby="cases-title" className="om-section">
+        <div className={wrap}>
+        <div className="om-glass om-stage space-y-12">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl space-y-4">
               <Kicker>{cases.kicker}</Kicker>
@@ -164,6 +174,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
               </article>
             ))}
           </div>
+        </div>
         </div>
       </section>
 
@@ -237,8 +248,9 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
       </section>
 
       {/* 07 — CRM and sales systems */}
-      <section aria-labelledby="crm-title" className="om-section bg-om-arctic/60">
-        <div className={`${wrap} grid items-center gap-12 py-4 lg:grid-cols-12`}>
+      <section aria-labelledby="crm-title" className="om-section">
+        <div className={wrap}>
+        <div className="om-glass om-stage grid items-center gap-12 lg:grid-cols-12">
           <div className="order-2 lg:order-1 lg:col-span-5">
             <img src={brandImages.communication} alt="" loading="lazy" decoding="async" width={1254} height={1254} className="mx-auto w-full max-w-[480px]" />
           </div>
@@ -251,7 +263,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
             <ol className="flex flex-wrap items-center gap-x-2 gap-y-3">
               {crm.steps.map((step, i) => (
                 <li key={step} className="flex items-center gap-2">
-                  <span className={`rounded-full border px-4 py-2.5 text-[15px] font-semibold ${i === crm.steps.length - 1 ? 'border-om-blue bg-om-blue text-white' : 'border-om-border bg-white text-om-navy'}`}>
+                  <span className={`rounded-full border px-4 py-2.5 text-[15px] font-semibold ${i === crm.steps.length - 1 ? 'border-om-blue bg-om-blue text-white' : 'border-white/90 bg-white/70 text-om-navy shadow-[inset_0_1px_1px_#fff]'}`}>
                     {step}
                   </span>
                   {i < crm.steps.length - 1 && <ArrowRight aria-hidden="true" className="h-4 w-4 text-om-glacier" />}
@@ -260,6 +272,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
             </ol>
             <TextLink to={crm.cta.href}>{crm.cta.label}</TextLink>
           </div>
+        </div>
         </div>
       </section>
 
@@ -322,7 +335,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
           <div className="lg:col-span-4">
             <h2 id="faq-title" className={h2Class}>{faq.h2}</h2>
           </div>
-          <div className="divide-y divide-om-border border-y border-om-border lg:col-span-8">
+          <div className="om-glass divide-y divide-om-border/80 !rounded-[28px] px-6 sm:px-9 lg:col-span-8">
             {faq.items.map((item) => (
               <details key={item.q} className="group">
                 <summary className="om-focus flex min-h-11 cursor-pointer list-none items-center justify-between gap-6 py-6 text-[19px] font-semibold text-om-navy [&::-webkit-details-marker]:hidden">

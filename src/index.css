@@ -153,42 +153,196 @@
   --color-om-border: var(--om-border);
 }
 
-/* Pages on the brand kit: one family, navy text, white ground. */
+/* Pages on the brand kit: one family, navy text, the arctic ground behind. */
 .om-page {
+  position: relative;
+  isolation: isolate;
   font-family: var(--om-font);
   color: var(--om-navy);
-  background: var(--om-white);
+  background: transparent;
 }
 .om-page h1, .om-page h2, .om-page h3 { font-family: var(--om-font); letter-spacing: -0.04em; }
 .om-page h1 { letter-spacing: -0.045em; }
 
 .om-section { padding-block: calc(var(--om-section-space) / 2); }
 
-/* Glass is a presentation layer, used on a few surfaces only. */
+/* ------------------------------------------------------------------
+   Liquid glass, light. The recipe: a tinted white body, a diagonal sheen,
+   a bright top-left rim and a faint navy lower-right rim, then a soft
+   drop shadow. --om-frost (0 clear .. 1 heavy) sets blur and body.
+------------------------------------------------------------------- */
+:root {
+  --om-frost: 0.35;
+  --om-gt: 250 253 255;                    /* glass tint */
+  --om-gl: rgb(255 255 255 / 0.45);        /* sheen */
+  --om-rim: rgb(255 255 255 / 0.62);       /* border */
+  --om-edge-light: rgb(255 255 255 / 0.9); /* top-left inner light */
+  --om-edge-shade: rgb(18 48 88 / 0.16);   /* lower-right inner shade */
+  --om-ds: 16 44 84;                       /* drop shadow */
+}
 .om-glass {
-  background: rgba(255, 255, 255, 0.91);
-  border: 1px solid rgba(16, 33, 61, 0.09);
+  position: relative;
+  border: 1px solid var(--om-rim);
   border-radius: var(--om-radius);
-  box-shadow: 0 8px 30px rgba(16, 33, 61, 0.06);
+  background:
+    linear-gradient(150deg, var(--om-gl), transparent 22% 76%, rgb(255 255 255 / 0.22)),
+    rgb(var(--om-gt) / 0.9);
+  box-shadow:
+    inset 1px 1px 1px var(--om-edge-light),
+    inset -1px -1px 1px var(--om-edge-shade),
+    inset 0 -2px 6px var(--om-gl),
+    0 8px 22px rgb(var(--om-ds) / 0.12);
 }
 @supports (backdrop-filter: blur(12px)) {
   .om-glass {
-    background: rgba(255, 255, 255, 0.72);
-    backdrop-filter: blur(12px) saturate(140%);
-    -webkit-backdrop-filter: blur(12px) saturate(140%);
+    background:
+      linear-gradient(150deg, var(--om-gl), transparent 22% 76%, rgb(255 255 255 / 0.22)),
+      rgb(var(--om-gt) / calc(0.3 + var(--om-frost) * 0.3));
+    backdrop-filter: blur(calc(2px + var(--om-frost) * 32px)) saturate(calc(125% + var(--om-frost) * 30%));
+    -webkit-backdrop-filter: blur(calc(2px + var(--om-frost) * 32px)) saturate(calc(125% + var(--om-frost) * 30%));
   }
 }
+/* Phones: many blurred layers cost frames; cards keep the look without blur. */
 @media (max-width: 767px) {
-  .om-glass { backdrop-filter: none; -webkit-backdrop-filter: none; background: rgba(255, 255, 255, 0.94); }
+  .om-glass:not(.om-glass-keep) { backdrop-filter: none; -webkit-backdrop-filter: none; background: linear-gradient(150deg, var(--om-gl), transparent 30%), rgb(var(--om-gt) / 0.86); }
 }
 
-/* Soft arctic light behind the hero glass. */
-.om-hero-ground {
-  background:
-    radial-gradient(40rem 32rem at 22% 40%, rgba(175, 216, 255, 0.55), transparent 65%),
-    radial-gradient(36rem 26rem at 90% 0%, rgba(234, 244, 255, 1), transparent 70%),
-    linear-gradient(180deg, #f4f9ff 0%, #ffffff 100%);
+/* A large glass panel that holds a whole section, like a dashboard stage. */
+.om-stage {
+  border-radius: 34px;
+  padding: clamp(22px, 3.4vw, 48px);
+  box-shadow:
+    inset 1px 1px 1px var(--om-edge-light),
+    inset -1px -1px 1px var(--om-edge-shade),
+    inset 0 0 0 5px rgb(var(--om-gt) / 0.12),
+    0 1px 3px rgb(var(--om-ds) / 0.1),
+    0 24px 74px rgb(var(--om-ds) / 0.14);
 }
+/* Glass inside a stage stays crisp: no second blur, a little more body. */
+.om-stage .om-glass {
+  backdrop-filter: none; -webkit-backdrop-filter: none;
+  background: linear-gradient(144deg, rgb(var(--om-gt) / 0.5), transparent 66%), rgb(var(--om-gt) / 0.55);
+  box-shadow: inset 0 1px 1px var(--om-edge-light), inset 0 -1px 1px var(--om-edge-shade), 0 6px 18px rgb(var(--om-ds) / 0.08);
+}
+
+/* The fixed arctic ground the glass refracts: the kit's background photo,
+   slow light pools and fluted light streaks. Behind .om-page only. */
+.om-backdrop {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
+  background: linear-gradient(180deg, #f3f8ff 0%, #e6f1fe 100%);
+}
+.om-backdrop-photo {
+  position: absolute; inset: 0;
+  background: url('/brand/desktop/05-arctic-background-desktop.webp') right bottom / cover no-repeat;
+  transform: scaleX(-1); /* glass rods sit behind the globe, the text side stays clear */
+}
+@media (max-width: 767px) {
+  .om-backdrop-photo { background-image: url('/brand/mobile/05-arctic-background-mobile.webp'); }
+}
+.om-backdrop-flutes {
+  position: absolute; inset: -10% -5%;
+  background: repeating-linear-gradient(96deg,
+    rgb(255 255 255 / 0) 0 46px,
+    rgb(175 216 255 / 0.42) 58px,
+    rgb(255 255 255 / 0.7) 64px,
+    rgb(255 255 255 / 0) 84px);
+  filter: blur(7px);
+  mask-image: radial-gradient(60% 55% at 82% 28%, #000 0%, transparent 72%);
+  -webkit-mask-image: radial-gradient(60% 55% at 82% 28%, #000 0%, transparent 72%);
+  opacity: 0.75;
+}
+.om-backdrop-pool {
+  position: absolute; border-radius: 50%; filter: blur(70px);
+  animation: omDrift 26s ease-in-out infinite alternate;
+}
+.om-backdrop-pool.a { width: 46vw; height: 46vw; left: -8vw; top: -6vw; background: rgb(175 216 255 / 0.75); }
+.om-backdrop-pool.b { width: 34vw; height: 34vw; left: 38vw; top: 30vh; background: rgb(37 99 235 / 0.16); animation-duration: 32s; animation-delay: -8s; }
+.om-backdrop-pool.c { width: 40vw; height: 40vw; right: -10vw; top: -12vw; background: rgb(234 244 255 / 0.95); animation-duration: 38s; }
+@keyframes omDrift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(4vw, 5vh, 0) scale(1.12); }
+}
+/* A white veil keeps body text above WCAG contrast on every part of the ground. */
+.om-backdrop-veil {
+  position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgb(255 255 255 / 0.1) 0%, rgb(255 255 255 / 0.3) 45%, rgb(255 255 255 / 0.55) 100%);
+}
+
+/* The hero adds only a soft light pool; the ground does the rest. */
+.om-hero-ground {
+  background: radial-gradient(40rem 32rem at 22% 40%, rgba(175, 216, 255, 0.4), transparent 65%);
+}
+
+/* ------------------------------------------------------------------
+   Floating liquid-glass header: separate glass islands, a white pill
+   that slides to the hovered or current tab, dropdowns that drop in.
+------------------------------------------------------------------- */
+.om-island {
+  border-radius: 999px;
+  border: 1px solid var(--om-rim);
+  background:
+    linear-gradient(150deg, var(--om-gl), transparent 24% 76%, rgb(255 255 255 / 0.3)),
+    rgb(var(--om-gt) / 0.42);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  box-shadow:
+    inset 1px 1px 1px var(--om-edge-light),
+    inset -1px -1px 1px var(--om-edge-shade),
+    inset 0 -2px 6px var(--om-gl),
+    0 8px 22px rgb(var(--om-ds) / 0.12);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+.om-liquid .om-island {
+  backdrop-filter: url(#om-liquid) blur(14px) saturate(170%);
+  -webkit-backdrop-filter: blur(16px) saturate(165%);
+}
+.om-header-scrolled .om-island {
+  background:
+    linear-gradient(150deg, var(--om-gl), transparent 24% 76%, rgb(255 255 255 / 0.3)),
+    rgb(var(--om-gt) / 0.72);
+}
+.om-tabs { position: relative; align-items: center; padding: 5px; }
+.om-tab-pill {
+  position: absolute; top: 5px; bottom: 5px; left: 0; width: 0;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fff, rgb(255 255 255 / 0.72));
+  border: 1px solid rgb(255 255 255 / 0.95);
+  box-shadow: 0 6px 18px -8px rgb(var(--om-ds) / 0.45), inset 0 1px 1px #fff, inset 0 -2px 6px rgb(255 255 255 / 0.4);
+  opacity: 0;
+  transition:
+    transform 0.55s cubic-bezier(0.34, 1.45, 0.5, 1),
+    width 0.55s cubic-bezier(0.34, 1.45, 0.5, 1),
+    opacity 0.25s ease;
+  pointer-events: none;
+}
+.om-tab { position: relative; z-index: 1; color: var(--om-muted); transition: color 0.25s ease; }
+.om-tab[data-on='true'], .om-tab:hover { color: var(--om-navy); }
+.om-dropdown {
+  border-radius: 22px;
+  border: 1px solid var(--om-rim);
+  background:
+    linear-gradient(150deg, rgb(255 255 255 / 0.7), transparent 40%),
+    rgb(var(--om-gt) / 0.86);
+  backdrop-filter: blur(24px) saturate(170%);
+  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  box-shadow: inset 1px 1px 1px var(--om-edge-light), inset -1px -1px 1px var(--om-edge-shade), 0 24px 60px -20px rgb(var(--om-ds) / 0.35);
+  transform-origin: 50% 0;
+  animation: omDrop 0.38s cubic-bezier(0.34, 1.4, 0.5, 1) both;
+}
+@keyframes omDrop {
+  from { opacity: 0; transform: translateY(-8px) scale(0.95); filter: blur(8px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+.om-drop-item { transition: background-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease; }
+.om-drop-item:hover, .om-drop-item:focus-visible {
+  background: rgb(255 255 255 / 0.7);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.95), 0 4px 12px -6px rgb(var(--om-ds) / 0.3);
+  color: var(--om-blue);
+  outline: none;
+}
+.om-icon-btn { transition: transform 0.2s ease; }
+.om-icon-btn:hover { transform: translateY(-1px); }
+.om-icon-btn:active { transform: scale(0.94); }
 
 .om-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
@@ -198,7 +352,11 @@
 }
 .om-btn-primary { background: var(--om-blue); color: #fff; box-shadow: 0 8px 20px -10px rgba(37, 99, 235, 0.7); }
 .om-btn-primary:hover { background: var(--om-blue-deep); transform: translateY(-1px); }
-.om-btn-secondary { background: rgba(255, 255, 255, 0.8); color: var(--om-navy); border: 1px solid var(--om-border); }
+.om-btn-secondary {
+  background: linear-gradient(150deg, rgb(255 255 255 / 0.8), transparent 60%), rgb(var(--om-gt) / 0.55);
+  color: var(--om-navy); border: 1px solid var(--om-rim);
+  box-shadow: inset 1px 1px 1px var(--om-edge-light), inset -1px -1px 1px var(--om-edge-shade), 0 6px 16px -10px rgb(var(--om-ds) / 0.4);
+}
 .om-btn-secondary:hover { border-color: rgba(37, 99, 235, 0.45); transform: translateY(-1px); }
 .om-btn:active { transform: translateY(1px) scale(0.985); }
 .om-btn:focus-visible, .om-focus:focus-visible { outline: 2px solid var(--om-blue); outline-offset: 3px; }
@@ -221,7 +379,7 @@
 .om-enter { animation: omEnter 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
 @media (prefers-reduced-motion: reduce) {
-  .om-enter { animation: none; }
-  .om-btn, .om-lift, .om-zoom, .om-link { transition: none; }
+  .om-enter, .om-backdrop-pool, .om-dropdown { animation: none; }
+  .om-btn, .om-lift, .om-zoom, .om-link, .om-tab-pill, .om-icon-btn { transition: none; }
   .om-btn:hover, .om-btn:active, .om-lift:hover, .group:hover .om-zoom { transform: none; }
 }
