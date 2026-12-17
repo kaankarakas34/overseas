@@ -384,7 +384,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                 required
                 checked={formData.kvkk}
                 onChange={(e) => setFormData({ ...formData, kvkk: e.target.checked })}
-                className="mt-0.5 rounded border-slate-300 text-[#446CB5] focus:ring-[#446CB5] cursor-pointer"
+                className="mt-0.5 rounded-xl border-slate-300 text-[#446CB5] focus:ring-[#446CB5] cursor-pointer"
               />
               <label htmlFor="modalKvkk" className="text-[10px] text-[#595F69] cursor-pointer">
                 {t.modal.kvkk}

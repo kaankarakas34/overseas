@@ -92,7 +92,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
                 className="h-6 w-auto max-w-[160px] brightness-0 invert object-contain transition-opacity group-hover:opacity-90"
               />
             </a>
-            <span className="hidden sm:inline-block text-xs font-semibold px-2.5 py-1 rounded bg-[#0A66C2]/20 text-[#38BDF8] border border-[#0A66C2]/40">
+            <span className="hidden sm:inline-block text-xs font-semibold px-2.5 py-1 rounded-xl bg-[#0A66C2]/20 text-[#38BDF8] border border-[#0A66C2]/40">
               B2B Growth
             </span>
           </div>

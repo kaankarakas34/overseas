@@ -48,7 +48,7 @@ function ServicesPanel({ group, language, id, onSelect, onAnalysis }: {
   const focus = 'focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-om-blue';
   const services = group.links.filter(item => item.url !== group.url);
   const width = 'min(1120px, calc(100vw - 48px))';
-  return <div id={`${id}-panel`} style={{ width, marginLeft: `calc(${width} / -2)`, transformOrigin: '50% 0' }} className="om-dropdown absolute left-1/2 top-[calc(100%+14px)] grid max-h-[calc(100vh-110px)] grid-cols-[minmax(0,1fr)_320px] gap-3.5 overflow-y-auto !rounded-[28px] p-3.5">
+  return <div id={`${id}-panel`} style={{ width, marginLeft: `calc(${width} / -2)`, transformOrigin: '50% 0' }} className="om-dropdown absolute left-1/2 top-[calc(100%+14px)] grid max-h-[calc(100vh-110px)] grid-cols-[minmax(0,1fr)_320px] gap-3.5 overflow-y-auto !rounded-3xl p-3.5">
     <div className="flex flex-col gap-3 px-2 pb-1 pt-3">
       <div className="flex items-baseline justify-between px-2">
         <p className="text-[13px] font-semibold uppercase tracking-[0.06em] text-om-muted">{megaMenuCopy.label[language]}</p>
@@ -58,8 +58,8 @@ function ServicesPanel({ group, language, id, onSelect, onAnalysis }: {
         {services.map(item => {
           const detail = serviceDetails[item.url]; const Icon = detail?.icon;
           return <li key={item.url}>
-            <Link to={item.url} onClick={() => onSelect(group.id, item.url)} className={`om-drop-item om-mega-card flex h-full gap-3.5 rounded-[18px] p-4 text-om-navy ${focus}`}>
-              {Icon && <span className="grid h-11 w-11 shrink-0 place-items-center rounded-[14px] bg-om-arctic text-om-blue shadow-[inset_0_0_0_1px_#fff]"><Icon aria-hidden className="h-5 w-5" /></span>}
+            <Link to={item.url} onClick={() => onSelect(group.id, item.url)} className={`om-drop-item om-mega-card flex h-full gap-3.5 rounded-3xl p-4 text-om-navy ${focus}`}>
+              {Icon && <span className="grid h-11 w-11 shrink-0 place-items-center rounded-3xl bg-om-arctic text-om-blue shadow-[inset_0_0_0_1px_#fff]"><Icon aria-hidden className="h-5 w-5" /></span>}
               <span className="grid content-start gap-1">
                 <span className="text-[16px] font-semibold">{item.label[language]}</span>
                 {detail && <span className="text-[14px] font-normal leading-[1.45] text-om-muted">{detail.text[language]}</span>}
@@ -69,7 +69,7 @@ function ServicesPanel({ group, language, id, onSelect, onAnalysis }: {
         })}
       </ul>
     </div>
-    <div className="flex flex-col gap-[18px] rounded-[20px] bg-om-navy p-6 text-white shadow-[inset_1px_1px_1px_rgba(255,255,255,0.18)] [background-image:radial-gradient(90%_70%_at_80%_10%,rgba(37,99,235,0.55),transparent_70%)]">
+    <div className="flex flex-col gap-[18px] rounded-3xl bg-om-navy p-6 text-white shadow-[inset_1px_1px_1px_rgba(255,255,255,0.18)] [background-image:radial-gradient(90%_70%_at_80%_10%,rgba(37,99,235,0.55),transparent_70%)]">
       <span className="self-start rounded-full bg-white/12 px-3 py-1.5 text-[13px] font-semibold">{megaMenuCopy.card.badge[language]}</span>
       <p className="text-[25px] font-bold leading-[1.15] tracking-[-0.03em]">{megaMenuCopy.card.title[language]}</p>
       <ol className="grid gap-2.5 text-[14px] text-white/80">
@@ -101,7 +101,7 @@ function NavigationGroup({ group, language, mobile, current, onSelect, onAnalysi
         {group.links.filter(item => item.url !== group.url).map(item => {
           const ItemIcon = serviceDetails[item.url]?.icon;
           return <li key={item.url}><Link to={item.url} onClick={() => onSelect(group.id, item.url)} className={`om-drop-item grid h-full gap-2.5 rounded-2xl bg-white/65 p-3.5 text-[14px] font-semibold leading-[1.3] text-om-navy shadow-[inset_0_1px_1px_#fff,0_6px_14px_-10px_rgba(16,44,84,0.4)] ${focus}`}>
-            {ItemIcon && <span className="grid h-[34px] w-[34px] place-items-center rounded-[11px] bg-om-arctic text-om-blue"><ItemIcon aria-hidden className="h-[18px] w-[18px]" /></span>}
+            {ItemIcon && <span className="grid h-[34px] w-[34px] place-items-center rounded-3xl bg-om-arctic text-om-blue"><ItemIcon aria-hidden className="h-[18px] w-[18px]" /></span>}
             {item.label[language]}
           </Link></li>;
         })}

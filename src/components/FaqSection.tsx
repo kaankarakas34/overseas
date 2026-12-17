@@ -127,7 +127,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onOpenConsultation }) =>
                   className="w-full p-5 flex items-center justify-between gap-4 text-left hover:bg-[#F8FAFC] transition-colors cursor-pointer"
                 >
                   <div className="flex items-center gap-3">
-                    <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#EEF3FB] text-[#446CB5] shrink-0">
+                    <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-xl bg-[#EEF3FB] text-[#446CB5] shrink-0">
                       {faq.category}
                     </span>
                     <span className="font-['Inter_Tight'] text-sm sm:text-base font-bold text-[#222222]">

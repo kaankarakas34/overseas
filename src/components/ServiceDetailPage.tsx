@@ -335,7 +335,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* H2 #1: Reklama başlamadan yetki ve hedef ülke kontrolü */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-emerald-50 text-emerald-700 text-xs font-bold uppercase border border-emerald-200">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-emerald-50 text-emerald-700 text-xs font-bold uppercase border border-emerald-200">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
                   <span>Ön Denetim & Yasal Altyapı</span>
                 </div>
@@ -361,7 +361,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* H2 #2: Google Ads arama niyeti */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Arama Ağı & Ticari Niyet
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -386,7 +386,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* H2 #3: Meta'da kreatif ve hedefleme */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Instagram & Facebook Kampanyaları
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -411,7 +411,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* H2 #4: Branşa göre landing page & Kampanya Tasarım Matrisi */}
             <div className="space-y-8">
               <div className="max-w-3xl space-y-3">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Dönüşüm Mimarisi
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -509,7 +509,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* H2 #5: WhatsApp/CRM yanıt hızı */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Satış Operasyonu & Triyaj
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -534,7 +534,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* H2 #6: Başvuru kalitesi ve hasta başı maliyet */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Bütünleşik Maliyet & CAC Ölçümü
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -562,7 +562,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* H2 #7: İlk 30 gün test planı */}
             <div className="bg-white rounded-3xl border border-[#DDE2E8] p-8 sm:p-10 shadow-xs space-y-6">
               <div className="max-w-3xl space-y-2">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Kontrollü Bütçe Başlangıcı
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -621,7 +621,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* H2 #8: Sık sorulan sorular */}
             <div className="space-y-6">
               <div className="max-w-3xl space-y-2">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Performans Pazarlama FAQ
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -702,7 +702,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* SEO Section 1: Uluslararası SEO & Hedef Ülkelerde Görünürlük */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Uluslararası Arama Stratejisi
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -724,7 +724,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* SEO Section 2: On-Page SEO & Topic Cluster Mimarisi */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   On-Page SEO & Content Strategy
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -746,7 +746,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* SEO Section 3: Teknik SEO Altyapısı */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Teknik SEO & Core Web Vitals
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -768,7 +768,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* SEO Section 4: Off-Page SEO & Etik Dijital PR */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Off-Page SEO & Digital PR
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -790,7 +790,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* SEO Section 5: Sağlık Turizmi & B2B Ticari Görünürlük */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Ticari Niyet Odaklı Sıralamalar
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -826,7 +826,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* Web Section 1: Dönüşüm Odaklı Web Tasarımı */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Dönüşüm Odaklı Tasarım Mimarisi
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -848,7 +848,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* Web Section 2: Yüksek Dönüşüm Sağlayan Landing Page Yapıları */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   High-Converting Landing Pages
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -870,7 +870,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* Web Section 3: Sağlık Turizmi & Hedef Ülkeye Özel Tasarımlar */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Sağlık Turizmi & Hedef Ülke Tasarımları
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -892,7 +892,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* Web Section 4: CRM ve Otomasyon Entegrasyonları */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Anlık CRM & Otomasyon Bağlantısı
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -914,7 +914,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* Web Section 5: Hızlı, Mobil Uyumlu, SEO & GEO Altyapısı */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Core Web Vitals & SEO/GEO Mimarisi
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -950,7 +950,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* AI Section 1: Yapay Zeka Destekli Otomasyon Nedir? */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Geleceğin Dijital Satış Operasyonu
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -972,7 +972,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* AI Section 2: AI Call Agent & Sesli Arama Yönetimi */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Voice AI & Telefon Aramaları
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -994,7 +994,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* AI Section 3: Omnichannel Chatbot (WhatsApp, Instagram, Facebook & Web) */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Omnichannel AI Chatbot
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1016,7 +1016,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* AI Section 4: E-posta Botu & Otomatik Takip Akışları */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Smart Mail Bot & Drip Flows
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1038,7 +1038,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* AI Section 5: Lead Scoring & Konuşma Analizi */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Lead Scoring & Conversation Intelligence
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1074,7 +1074,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* GEO Section 1: GEO Nedir? & Yapay Zeka Arama Dönüşümü */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Generative Engine Optimization
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1108,7 +1108,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* GEO Section 2: Hedef Ülkede Görünmek */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   International GEO & Target Markets
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1130,7 +1130,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* GEO Section 3: İngiltere Dental Implant Vaka Örneği & Prompt Araştırması */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Conversational Search & Prompt Research
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1152,7 +1152,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* GEO Section 4: Entity SEO & "Best Dental Clinic in Istanbul" */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Entity SEO & Digital Footprint
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1174,7 +1174,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* GEO Section 5: Topical Authority & Teknik SEO */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Topical Authority & Multilingual Hreflang
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1210,7 +1210,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* CRM Section 1: Klasik CRM Neden Yeterli Değil? */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Başvuru Takibi ve Ekip Koordinasyonunu Düzenleyen CRM
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1240,7 +1240,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* CRM Section 2: Siz Hastayı Unutabilirsiniz, Sistem Unutmaz */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Otomatik Takip & Yeniden Kazanım
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1262,7 +1262,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* CRM Section 3: Yapay Zeka Destekli CRM & Konuşma Analizi */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Yapay Zeka Destekli Analiz
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1284,7 +1284,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* CRM Section 4: WhatsApp, Instagram, Facebook ve Telefon Kaydı */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Omnichannel İletişim & Veri Güvenliği
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1306,7 +1306,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             {/* CRM Section 5: CRM + AI Call Agent + Otomasyon Ekosistemi */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-6 space-y-4">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-xl bg-[#EEF3FB] text-[#446CB5] text-xs font-bold uppercase">
                   Bütünleşik Sağlık Turizmi Ekosistemi
                 </div>
                 <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-extrabold text-[#222222]">
@@ -1517,7 +1517,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                     className="w-full p-5 flex items-center justify-between gap-4 text-left hover:bg-[#F8FAFC] transition-colors cursor-pointer"
                   >
                     <div className="flex items-center gap-2">
-                      <span className="text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#EEF3FB] text-[#446CB5] shrink-0">
+                      <span className="text-[9px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-xl bg-[#EEF3FB] text-[#446CB5] shrink-0">
                         {getFaqGroup(item.q)}
                       </span>
                       <span className="font-['Inter_Tight'] text-sm sm:text-base font-bold text-[#222222]">
@@ -1799,7 +1799,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                   required
                   checked={formData.kvkk}
                   onChange={(e) => setFormData({ ...formData, kvkk: e.target.checked })}
-                  className="mt-0.5 rounded border-slate-600 text-[#446CB5] focus:ring-[#60A5FA] cursor-pointer"
+                  className="mt-0.5 rounded-xl border-slate-600 text-[#446CB5] focus:ring-[#60A5FA] cursor-pointer"
                 />
                 <label htmlFor="serviceKvkk" className="text-[11px] text-slate-300 cursor-pointer">
                   {isEn 

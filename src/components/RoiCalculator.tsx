@@ -185,7 +185,7 @@ export const RoiCalculator: React.FC<RoiCalculatorProps> = ({ onOpenConsultation
                   <span className="text-xs font-bold uppercase tracking-wider text-[#60A5FA]">
                     Tahmini Çıktı Projeksiyonu
                   </span>
-                  <span className="text-[10px] bg-white/10 px-2 py-0.5 rounded font-mono">
+                  <span className="text-[10px] bg-white/10 px-2 py-0.5 rounded-xl font-mono">
                     Aylık
                   </span>
                 </div>

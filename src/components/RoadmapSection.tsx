@@ -211,7 +211,7 @@ export const RoadmapSection: React.FC = () => {
             {/* Dynamic Hover Card */}
             <div className="p-6 rounded-2xl bg-[#EEF3FB]/60 border border-[#446CB5]/30 space-y-3 shadow-xs animate-in fade-in duration-200">
               <div className="flex items-center gap-2">
-                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-[#446CB5] text-white">
+                <span className="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-xl bg-[#446CB5] text-white">
                   {current.badge}
                 </span>
                 <span className="text-xs text-[#595F69]">

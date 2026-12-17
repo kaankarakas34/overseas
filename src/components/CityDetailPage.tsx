@@ -182,7 +182,7 @@ export const CityDetailPage: React.FC<CityDetailPageProps> = ({
                       required
                       checked={formData.kvkk}
                       onChange={(e) => setFormData({ ...formData, kvkk: e.target.checked })}
-                      className="mt-1 rounded border-slate-300 text-[#446CB5] focus:ring-[#446CB5]"
+                      className="mt-1 rounded-xl border-slate-300 text-[#446CB5] focus:ring-[#446CB5]"
                     />
                     <label htmlFor="city-kvkk" className="text-[11px] text-slate-500 leading-snug">
                       {isEn ? 'I consent to data processing for consulting.' : 'KVKK Aydınlatma Metnini okudum, kabul ediyorum.'}

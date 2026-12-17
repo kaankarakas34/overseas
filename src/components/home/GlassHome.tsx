@@ -92,7 +92,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
       {/* 01b — Trust strip: ad platform partners on a navy glass band */}
       <section aria-label={partners.label} className="relative z-10 -mt-6 pb-4 sm:-mt-10">
         <div className={wrap}>
-          <div className="om-trust relative overflow-hidden rounded-[28px] px-6 py-7 sm:px-10 sm:py-8">
+          <div className="om-trust relative overflow-hidden rounded-3xl px-6 py-7 sm:px-10 sm:py-8">
             <ul className="relative grid grid-cols-2 items-center justify-items-center gap-x-6 gap-y-7 sm:grid-cols-3 lg:flex lg:flex-wrap lg:justify-center lg:gap-x-16">
               {partners.logos.map((logo, i) => (
                 <li key={logo.src} className={`flex items-center justify-center ${i === partners.logos.length - 1 ? 'col-span-2 sm:col-span-1' : ''}`}>
@@ -107,7 +107,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
       {/* 02 — References */}
       <section id="referanslar" aria-label="Referanslar" className="om-section">
         <div className={wrap}>
-          <div className="om-glass flex flex-col gap-6 !rounded-[28px] px-6 py-7 sm:px-9 lg:flex-row lg:items-center lg:justify-between">
+          <div className="om-glass flex flex-col gap-6 !rounded-3xl px-6 py-7 sm:px-9 lg:flex-row lg:items-center lg:justify-between">
             <p className="max-w-[230px] text-[15px] font-medium leading-snug text-om-muted">{references.label}</p>
             <ul className="grid grid-cols-4 gap-4 sm:grid-cols-8 lg:flex-1 lg:gap-6">
               {references.logos.map((src) => (
@@ -133,7 +133,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
             <div className="overflow-hidden rounded-3xl bg-om-arctic lg:col-span-6">
               <BrandPicture image={brandImages.ads} className="aspect-[4/5] h-full w-full object-cover object-right md:aspect-[16/11]" />
             </div>
-            <ul className="om-glass divide-y divide-om-border/80 !rounded-[28px] px-6 sm:px-8 lg:col-span-6">
+            <ul className="om-glass divide-y divide-om-border/80 !rounded-3xl px-6 sm:px-8 lg:col-span-6">
               {services.families.map((family) => (
                 <li key={family.href}>
                   <Link to={family.href} className="om-focus group flex items-start justify-between gap-6 py-7">
@@ -193,7 +193,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
       {/* 05 — Doctor brand management (second main service) */}
       <section aria-labelledby="doctor-title" className="om-section">
         <div className={wrap}>
-          <div className="relative flex flex-col overflow-hidden rounded-[28px] bg-om-arctic md:block md:min-h-[640px]">
+          <div className="relative flex flex-col overflow-hidden rounded-3xl bg-om-arctic md:block md:min-h-[640px]">
             <div className="md:absolute md:inset-0">
               <BrandPicture image={brandImages.doctor} className="aspect-[4/5] w-full object-cover md:aspect-auto md:h-full md:object-[70%_center]" />
             </div>
@@ -291,7 +291,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
       {/* 08 — Methodology */}
       <section aria-labelledby="method-title" className="om-section">
         <div className={`${wrap} space-y-12`}>
-          <div className="relative flex flex-col overflow-hidden rounded-[28px] bg-om-arctic md:block md:min-h-[520px]">
+          <div className="relative flex flex-col overflow-hidden rounded-3xl bg-om-arctic md:block md:min-h-[520px]">
             <div className="md:absolute md:inset-0">
               <BrandPicture image={brandImages.journey} className="aspect-[4/5] w-full object-cover md:aspect-auto md:h-full md:object-[75%_center]" />
             </div>
@@ -347,7 +347,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
           <div className="lg:col-span-4">
             <h2 id="faq-title" className={h2Class}>{faq.h2}</h2>
           </div>
-          <div className="om-glass divide-y divide-om-border/80 !rounded-[28px] px-6 sm:px-9 lg:col-span-8">
+          <div className="om-glass divide-y divide-om-border/80 !rounded-3xl px-6 sm:px-9 lg:col-span-8">
             {faq.items.map((item) => (
               <details key={item.q} className="group">
                 <summary className="om-focus flex min-h-11 cursor-pointer list-none items-center justify-between gap-6 py-6 text-[19px] font-semibold text-om-navy [&::-webkit-details-marker]:hidden">
@@ -364,7 +364,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
       {/* 11 — Final CTA on the arctic glass ground */}
       <section aria-labelledby="final-title" className="om-section pb-[var(--om-section-space)]">
         <div className={wrap}>
-          <div className="relative overflow-hidden rounded-[28px] bg-om-arctic">
+          <div className="relative overflow-hidden rounded-3xl bg-om-arctic">
             <div aria-hidden="true" className="absolute inset-0">
               <BrandPicture image={brandImages.arctic} className="h-full w-full object-cover object-right-bottom" />
             </div>

@@ -12,6 +12,11 @@
 - Düz beyaz dolgulu buton (`bg-white` buton, eski `.om-btn-secondary`) yeniden eklenmez.
 - Ana sayfa hero'sundaki "Büyüme Analizi Al" yalnızca orada `GlowButton` (`src/components/ui/glow-button.tsx`) kullanır; diğer mavi butonlar `.om-btn-primary` olarak kalır.
 
+## Köşe yuvarlaklığı
+- Sitenin tek köşe yarıçapı `--om-radius` (24px, `src/index.css`). Tailwind'in `rounded-sm` … `rounded-4xl` sınıflarının hepsi bu değere bağlıdır; hangisi yazılırsa yazılsın sonuç aynıdır.
+- Yeni CSS'te `border-radius: var(--om-radius)` kullanılır; sabit px/rem değeri veya `rounded-[..px]` yazılmaz. Çıplak `rounded` sınıfı (Tailwind'de sabit 4px) kullanılmaz.
+- İstisnalar: daire ve hap biçimleri `rounded-full` (avatar, nokta, hap buton), küre üzerindeki bayraklar.
+
 ## S11 çalışma sırası
 - Görevleri tek tek ele al. NAV-01 ile başla.
 - Kullanıcı “devam” demeden sonraki göreve başlama.

@@ -222,7 +222,7 @@ export const DictionaryPage: React.FC<DictionaryPageProps> = ({ onOpenConsultati
                               flushSync(() => { setSearchQuery(''); setSelectedCategory('Tümü'); });
                             }
                           }}
-                          className="px-2.5 py-1 rounded bg-slate-800 text-slate-300 hover:text-white hover:bg-slate-700 transition-colors"
+                          className="px-2.5 py-1 rounded-xl bg-slate-800 text-slate-300 hover:text-white hover:bg-slate-700 transition-colors"
                         >
                           {rt.term}
                         </a>

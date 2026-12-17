@@ -360,7 +360,7 @@ export const ContactSection: React.FC = () => {
                       required
                       checked={formData.kvkkConsent}
                       onChange={(e) => setFormData({ ...formData, kvkkConsent: e.target.checked })}
-                      className="mt-0.5 rounded border-slate-300 text-[#446CB5] focus:ring-[#446CB5] cursor-pointer"
+                      className="mt-0.5 rounded-xl border-slate-300 text-[#446CB5] focus:ring-[#446CB5] cursor-pointer"
                     />
                     <label htmlFor="kvkkConsent" className="text-[11px] text-[#595F69] cursor-pointer">
                       {t.contact.kvkkText}

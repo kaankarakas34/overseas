@@ -124,7 +124,7 @@
   --om-navy: #10213d;
   --om-muted: #52647d;
   --om-border: #d7e5f6;
-  --om-radius: 20px;
+  --om-radius: 24px; /* The one corner radius of the whole site (AGENTS.md). */
   --om-section-space: clamp(56px, 8vw, 128px);
   --om-font: "Inter Tight", Arial, sans-serif;
 
@@ -138,6 +138,14 @@
 }
 
 @theme inline {
+  --radius-xs: var(--om-radius);
+  --radius-sm: var(--om-radius);
+  --radius-md: var(--om-radius);
+  --radius-lg: var(--om-radius);
+  --radius-xl: var(--om-radius);
+  --radius-2xl: var(--om-radius);
+  --radius-3xl: var(--om-radius);
+  --radius-4xl: var(--om-radius);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-primary: var(--primary);
@@ -209,7 +217,7 @@
 
 /* A large glass panel that holds a whole section, like a dashboard stage. */
 .om-stage {
-  border-radius: 34px;
+  border-radius: var(--om-radius);
   padding: clamp(22px, 3.4vw, 48px);
   box-shadow:
     inset 1px 1px 1px var(--om-edge-light),
@@ -334,7 +342,7 @@
 .om-tab { position: relative; z-index: 1; color: var(--om-muted); transition: color 0.25s ease; }
 .om-tab[data-on='true'], .om-tab:hover { color: var(--om-navy); }
 .om-dropdown {
-  border-radius: 22px;
+  border-radius: var(--om-radius);
   border: 1px solid var(--om-rim);
   background:
     linear-gradient(150deg, rgb(255 255 255 / 0.7), transparent 40%),
@@ -365,7 +373,7 @@
 
 .om-btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
-  min-height: 52px; padding: 0 1.5rem; border-radius: 14px;
+  min-height: 52px; padding: 0 1.5rem; border-radius: var(--om-radius);
   font-size: 16px; font-weight: 600; line-height: 1.2;
   transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }

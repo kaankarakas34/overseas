@@ -241,7 +241,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
       <div className="bg-[#16202E] text-slate-200 text-xs py-2.5 px-4 border-b border-slate-700">
         <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold bg-[#446CB5] text-white">
+            <span className="inline-flex items-center px-2 py-0.5 rounded-xl text-[10px] font-semibold bg-[#446CB5] text-white">
               GÜNCEL MEVZUAT
             </span>
             <span className="text-slate-300">
@@ -341,7 +341,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                       GEO & AI Overview Özeti
                     </span>
                   </div>
-                  <span className="text-[10px] px-2 py-0.5 rounded bg-blue-900/50 text-blue-200 border border-blue-700/50 font-mono">
+                  <span className="text-[10px] px-2 py-0.5 rounded-xl bg-blue-900/50 text-blue-200 border border-blue-700/50 font-mono">
                     Doğrudan Cevap
                   </span>
                 </div>
@@ -983,7 +983,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                 className="p-5 rounded-2xl bg-white border border-slate-200 hover:border-blue-400 hover:shadow-md transition-all group flex flex-col justify-between"
               >
                 <div>
-                  <span className="inline-block px-2.5 py-0.5 rounded text-[10px] font-semibold bg-blue-50 text-[#446CB5] mb-2">
+                  <span className="inline-block px-2.5 py-0.5 rounded-xl text-[10px] font-semibold bg-blue-50 text-[#446CB5] mb-2">
                     {art.category}
                   </span>
                   <h3 className="text-sm font-bold text-[#16202E] group-hover:text-[#446CB5] transition-colors line-clamp-2 mb-2">
@@ -1253,7 +1253,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                       required
                       checked={formData.kvkkConsent}
                       onChange={(e) => setFormData({ ...formData, kvkkConsent: e.target.checked })}
-                      className="mt-0.5 rounded border-slate-300 text-[#446CB5] focus:ring-[#446CB5] cursor-pointer"
+                      className="mt-0.5 rounded-xl border-slate-300 text-[#446CB5] focus:ring-[#446CB5] cursor-pointer"
                     />
                     <label htmlFor="kvkk" className="cursor-pointer select-none leading-relaxed">
                       İlettiğim iletişim bilgilerimin Overseas Marketing tarafından strateji görüşmesi sağlanması amacıyla işlenmesini ve tarafıma dönüş yapılmasını kabul ediyorum. (Bu formda hiçbir kişisel sağlık verisi talep edilmemektedir.)
