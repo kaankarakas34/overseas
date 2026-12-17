@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { ArrowRight, BadgeCheck, BookOpen, ChevronDown, LayoutGrid, Menu, Phone, Users, X } from 'lucide-react';
 import navigation from '../data/headerNavigation.json';
 import { megaMenuCopy, serviceDetails } from '../data/megaMenu';
+import { SheenPillButton } from './ui/sheen-pill-button';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -74,9 +75,9 @@ function ServicesPanel({ group, language, id, onSelect, onAnalysis }: {
       <ol className="grid gap-2.5 text-[14px] text-white/80">
         {megaMenuCopy.card.steps.map((step, i) => <li key={step.tr} className="flex gap-2.5"><span className="font-bold text-om-glacier">0{i + 1}</span>{step[language]}</li>)}
       </ol>
-      <button type="button" onClick={onAnalysis} className={`om-icon-btn mt-auto inline-flex h-12 cursor-pointer items-center justify-center gap-2 rounded-full bg-white text-[15px] font-semibold text-om-navy hover:bg-om-arctic focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white`}>
+      <SheenPillButton tone="dark" onClick={onAnalysis} className="mt-auto w-full">
         {language === 'en' ? 'Get a Growth Analysis' : 'Büyüme Analizi Al'}<ArrowRight aria-hidden="true" className="h-4 w-4" />
-      </button>
+      </SheenPillButton>
     </div>
   </div>;
 }

@@ -1,5 +1,7 @@
 import React, { Suspense, lazy } from 'react';
 import { Link } from 'react-router-dom';
+import { GlowButton } from '@/components/ui/glow-button';
+import { SheenPillLink } from '@/components/ui/sheen-pill-button';
 import { ArrowRight, ArrowUpRight, Check, Plus } from 'lucide-react';
 import {
   hero, partners, references, services, cases, doctor, visibility, crm, method, dataCenter, faq, finalCta, brandImages,
@@ -80,13 +82,8 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
             <p className="text-[clamp(20px,2vw,26px)] font-semibold leading-snug text-om-navy">{hero.subtitle}</p>
             <p className={`max-w-xl ${bodyClass}`}>{hero.text}</p>
             <div className="flex flex-col gap-3 pt-1 sm:flex-row">
-              <button type="button" onClick={() => openAnalysis('home_hero')} className="om-btn om-btn-primary cursor-pointer">
-                {hero.primaryCta}
-                <ArrowRight aria-hidden="true" className="h-5 w-5" />
-              </button>
-              <Link to={hero.secondaryCta.href} className="om-btn om-btn-secondary">
-                {hero.secondaryCta.label}
-              </Link>
+              <GlowButton label={hero.primaryCta} onClick={() => openAnalysis('home_hero')} />
+              <SheenPillLink to={hero.secondaryCta.href}>{hero.secondaryCta.label}</SheenPillLink>
             </div>
           </div>
         </div>
@@ -379,9 +376,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
                   {finalCta.primary}
                   <ArrowRight aria-hidden="true" className="h-5 w-5" />
                 </button>
-                <Link to={finalCta.secondary.href} className="om-btn om-btn-secondary">
-                  {finalCta.secondary.label}
-                </Link>
+                <SheenPillLink to={finalCta.secondary.href}>{finalCta.secondary.label}</SheenPillLink>
               </div>
             </div>
           </div>

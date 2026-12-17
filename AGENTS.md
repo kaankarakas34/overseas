@@ -7,6 +7,11 @@
 - Mevcut kullanıcı talimatı: Header'a şu anda hiçbir şey ekleme.
 - Onay öncesinde öneriyi somutlaştır; sayfa oluşturma iznini header izni olarak yorumlama.
 
+## Butonlar
+- İçi beyaz olan tüm butonlar sheen pill olmalıdır: işlem için `SheenPillButton`, sayfa bağlantısı için `SheenPillLink` (`src/components/ui/sheen-pill-button.tsx`). Lacivert zeminde `tone="dark"` kullanılır.
+- Düz beyaz dolgulu buton (`bg-white` buton, eski `.om-btn-secondary`) yeniden eklenmez.
+- Ana sayfa hero'sundaki "Büyüme Analizi Al" yalnızca orada `GlowButton` (`src/components/ui/glow-button.tsx`) kullanır; diğer mavi butonlar `.om-btn-primary` olarak kalır.
+
 ## S11 çalışma sırası
 - Görevleri tek tek ele al. NAV-01 ile başla.
 - Kullanıcı “devam” demeden sonraki göreve başlama.
