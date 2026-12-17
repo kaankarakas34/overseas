@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState } from 'react';
+import React, { createContext, useContext, useEffect, useState } from 'react';
 
 import { Helmet } from 'react-helmet-async';
 import { PROFILE_PAGES } from '../data/kaanProfile.mjs';
@@ -14,6 +14,27 @@ interface LanguageContextType {
 const LanguageContext = createContext<LanguageContextType | undefined>(undefined);
 
 const STORAGE_KEY = 'overseas_language';
+// The language picked from the visitor's country, kept apart from a manual choice.
+const GEO_KEY = 'overseas_geo_language';
+
+// Crawlers and AI agents always get Turkish: Google crawls from the US, and an
+// English swap would put English text on the Turkish URLs it indexes.
+const BOT = /bot\b|bot\/|crawl|spider|slurp|mediapartners|google-|bingpreview|yandex|baiduspider|duckduck|facebookexternalhit|lighthouse|headlesschrome|gptbot|chatgpt-user|oai-searchbot|claudebot|claude-user|claude-searchbot|anthropic-ai|perplexity|bytespider/i;
+const isBot = () => typeof navigator !== 'undefined' && BOT.test(navigator.userAgent);
+
+// Only visitors from Turkey get Turkish; every other known country gets English.
+const languageFor = (country: string | null): Language | null => (country ? (country === 'TR' ? 'tr' : 'en') : null);
+
+function explicitLanguage(): Language | null {
+  const path = window.location.pathname.replace(/\/$/, '');
+  if (path === PROFILE_PAGES.en.path) return 'en';
+  if (path === PROFILE_PAGES.tr.path) return 'tr';
+  const urlLang = new URLSearchParams(window.location.search).get('lang')?.toLowerCase();
+  if (urlLang === 'en' || urlLang === 'tr') return urlLang;
+  const saved = localStorage.getItem(STORAGE_KEY);
+  if (saved === 'en' || saved === 'tr') return saved;
+  return null;
+}
 
 const defaultContext: LanguageContextType = {
   language: 'tr',
@@ -22,21 +43,15 @@ const defaultContext: LanguageContextType = {
 };
 
 export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  // Order: the page's own language, ?lang, a manual choice, then the country.
   const [language, setLanguageState] = useState<Language>(() => {
     try {
       if (typeof window !== 'undefined') {
-        const path = window.location.pathname.replace(/\/$/, '');
-        if (path === PROFILE_PAGES.en.path) return 'en';
-        if (path === PROFILE_PAGES.tr.path) return 'tr';
-
-        const params = new URLSearchParams(window.location.search);
-        const urlLang = params.get('lang')?.toLowerCase();
-        if (urlLang === 'en' || urlLang === 'tr') {
-          return urlLang as Language;
-        }
-        const saved = localStorage.getItem(STORAGE_KEY);
-        if (saved === 'en' || saved === 'tr') {
-          return saved as Language;
+        const explicit = explicitLanguage();
+        if (explicit) return explicit;
+        if (!isBot()) {
+          const geo = localStorage.getItem(GEO_KEY);
+          if (geo === 'en' || geo === 'tr') return geo;
         }
       }
     } catch {
@@ -44,6 +59,27 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     }
     return 'tr';
   });
+
+  useEffect(() => {
+    try {
+      if (explicitLanguage() || isBot() || localStorage.getItem(GEO_KEY)) return;
+    } catch {
+      return;
+    }
+    let cancelled = false;
+    fetch('/api/geo', { headers: { Accept: 'application/json' } })
+      .then(res => (res.ok ? res.json() : null))
+      .then((data: { country?: string | null } | null) => {
+        const lang = languageFor(data?.country ?? null);
+        if (!lang || cancelled) return;
+        try { localStorage.setItem(GEO_KEY, lang); } catch { /* Storage write may be restricted */ }
+        // A choice made while the request ran wins.
+        try { if (localStorage.getItem(STORAGE_KEY)) return; } catch { /* ignore */ }
+        setLanguageState(lang);
+      })
+      .catch(() => { /* No country (local dev, network): keep Turkish. */ });
+    return () => { cancelled = true; };
+  }, []);
 
   const setLanguage = (lang: Language) => {
     setLanguageState(lang);

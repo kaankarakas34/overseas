@@ -54,6 +54,10 @@
     {
       "source": "/api/contact",
       "destination": "/api/contact.ts"
+    },
+    {
+      "source": "/api/geo",
+      "destination": "/api/geo.ts"
     }
   ]
 }
