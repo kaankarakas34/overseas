@@ -535,6 +535,9 @@ export function FlagGlobe({
   const [measured, setMeasured] = React.useState(size ?? 0);
   const [glState, setGlState] = React.useState<GlState>("pending");
   const [glVersion, setGlVersion] = React.useState(0);
+  // Bumped for every new cobe instance so colors are re-applied after a
+  // rebuild (e.g. a devicePixelRatio change), not only on the first one.
+  const [globeInstance, setGlobeInstance] = React.useState(0);
   const [mounted, setMounted] = React.useState(false);
   const [autoDark, setAutoDark] = React.useState(true);
   const themeTick = useThemeTick();
@@ -737,6 +740,7 @@ export function FlagGlobe({
     canvas.addEventListener("webglcontextlost", onLost);
     canvas.addEventListener("webglcontextrestored", onRestored);
     setGlState(gl ? "ready" : "unavailable");
+    setGlobeInstance((n) => n + 1);
 
     return () => {
       cancelAnimationFrame(raf);
@@ -783,7 +787,7 @@ export function FlagGlobe({
       markers: markerDots ? flags.map((f) => ({ location: f.location, size: 0.025 })) : [],
     });
     kickRef.current();
-  }, [ready, glVersion, themeTick, dark, baseColor, glowColor, markerDots, flags]);
+  }, [ready, glVersion, globeInstance, themeTick, dark, baseColor, glowColor, markerDots, flags]);
 
   const rotateBy = (delta: number) => {
     const s = live.current;
