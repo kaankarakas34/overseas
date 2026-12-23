@@ -25,7 +25,8 @@ import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton';
 import { SEOHead } from './components/SEOHead';
 import { JsonLdSchema } from './components/JsonLdSchema';
 import { MASTER_SERVICES, MASTER_BRANCHES, MASTER_MARKETS, MASTER_CITIES } from './data/masterPlanData';
-import { MASTER_SERVICES_EN, MASTER_BRANCHES_EN, MASTER_MARKETS_EN, MASTER_CITIES_EN } from './i18n/masterPlanData.en';
+import { findServiceEn } from './i18n/rootServices.en';
+import { MASTER_BRANCHES_EN, MASTER_MARKETS_EN, MASTER_CITIES_EN } from './i18n/masterPlanData.en';
 import { useLanguage } from './context/LanguageContext';
 import { SEO_ARTICLES, SeoArticleItem } from './data/seoArticlesData';
 import { DOCTOR_ARTICLES } from './data/doctorArticlesData';
@@ -87,8 +88,7 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
   const { serviceId } = useParams<{ serviceId: string }>();
   const navigate = useNavigate();
   const activeServiceId = serviceIdProp || serviceId || 'performans-pazarlama';
-  const servicesList = isEn ? MASTER_SERVICES_EN : MASTER_SERVICES;
-  const service = servicesList.find((s) => s.id === activeServiceId) || MASTER_SERVICES.find((s) => s.id === activeServiceId);
+  const service = (isEn && findServiceEn(activeServiceId)) || MASTER_SERVICES.find((s) => s.id === activeServiceId);
 
   const canonicalUrl = service && (
     'https://www.overseas.marketing'
@@ -123,7 +123,7 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
 };
 
 // Türkçe sayfaların kendi içeriği vardır; İngilizce sürüm yazılana kadar İngilizce ziyaretçi ilgili genel hizmeti görür.
-const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', ad: 'performans-pazarlama', geoAgency: 'geo-generative-engine-optimization' };
+const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', ad: 'performans-pazarlama', geoAgency: 'geo-generative-engine-optimization', digital: 'saglik-turizmi-dijital-pazarlama' };
 const HealthTourismSeoRoute: React.FC<{ topic?: keyof typeof EN_SERVICE; onOpenConsultation: () => void }> = ({ topic = 'seo', onOpenConsultation }) => {
   const { isEn } = useLanguage();
   return isEn
@@ -464,7 +464,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
 
             {/* Direct Service Pillar Routes */}
             <Route path="/saglik-turizmi-reklam-ajansi" element={<Navigate to="/" replace />} />
-            <Route path="/saglik-turizmi-dijital-pazarlama" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-dijital-pazarlama" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/saglik-turizmi-dijital-pazarlama" element={<HealthTourismSeoRoute topic="digital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/uluslararasi-hasta-kazanimi" element={<ServicePageWrapper serviceIdProp="uluslararasi-hasta-kazanimi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-reklam-ajansi" element={<HealthTourismSeoRoute topic="ad" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-seo" element={<HealthTourismSeoRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />

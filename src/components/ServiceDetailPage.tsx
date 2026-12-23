@@ -25,6 +25,7 @@ import confetti from 'canvas-confetti';
 import { sendLead } from '../lib/sendLead';
 import { FormError } from './ui/form-error';
 import { MASTER_SERVICES, ServiceItem } from '../data/masterPlanData';
+import { findServiceEn } from '../i18n/rootServices.en';
 import { MASTER_SERVICES_EN } from '../i18n/masterPlanData.en';
 import { SERVICE_RELATIONS } from '../data/serviceRelations';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
@@ -38,6 +39,8 @@ interface ServiceDetailPageProps {
   onSelectService: (serviceId: string) => void;
   onOpenConsultation: () => void;
 }
+
+const CATEGORY_EN: Record<ServiceItem['category'], string> = { 'Görünürlük': 'Visibility', 'Dönüşüm': 'Conversion', 'Teknoloji': 'Technology', 'İçerik': 'Content' };
 
 export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
   serviceId,
@@ -63,7 +66,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
 
   const geoCase = isEn ? geoEvidence.en : geoEvidence.tr;
   const servicesList = isEn ? MASTER_SERVICES_EN : MASTER_SERVICES;
-  const service: ServiceItem | undefined = servicesList.find(s => s.id === serviceId) || servicesList[0];
+  const service: ServiceItem | undefined = (isEn ? findServiceEn(serviceId) : servicesList.find(s => s.id === serviceId)) || servicesList[0];
   const relations = SERVICE_RELATIONS[service.id];
 
   useEffect(() => {
@@ -244,7 +247,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           <div className="lg:col-span-7 space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-om-arctic border border-om-blue/20 text-[15px] font-semibold text-om-blue">
               <span className="w-2 h-2 rounded-full bg-om-blue"></span>
-              <span>{service.category} {isEn ? 'Solution' : 'Hizmeti'}</span>
+              <span>{isEn ? `${CATEGORY_EN[service.category]} Solution` : `${service.category} Hizmeti`}</span>
               <span className="text-om-border">|</span>
               <span className="text-om-muted font-medium">{isEn ? 'Enterprise Growth Model' : 'Kurumsal Büyüme Mimarisi'}</span>
             </div>

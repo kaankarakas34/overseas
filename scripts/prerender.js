@@ -6,6 +6,7 @@ import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaa
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
 import { AGENCY_GUIDE_PAGE, guideArticleSchema, guideBreadcrumbSchema } from '../src/data/agencySelectionGuide.mjs';
+import { DIGITAL_MARKETING_PAGE } from '../src/data/digitalMarketingPage.mjs';
 import { GEO_AGENCY_PAGE } from '../src/data/geoAgencyPage.mjs';
 import { HOSPITAL_AD_PAGE } from '../src/data/hospitalAdAgencyPage.mjs';
 import { CLINIC_AD_PAGE } from '../src/data/clinicAdAgencyPage.mjs';
@@ -1024,20 +1025,12 @@ const ROUTES = [
     `
   },
   {
-    path: '/saglik-turizmi-dijital-pazarlama',
-    title: 'Sağlık Turizmi Dijital Pazarlama | Overseas Marketing',
-    description: 'Klinik ve hekimler için bütünsel sağlık turizmi dijital pazarlaması: SEO, GEO, performans reklamları, web altyapısı, CRM ve satış takibi.',
-    h1: 'Sağlık Turizmi Dijital Pazarlama',
-    content: `
-      <section>
-        <h2>Doğrudan Cevap: Sağlık Turizmi Dijital Pazarlaması Nedir?</h2>
-        <p>Sağlık turizmi dijital pazarlaması; klinik, doktor ve hastanelerin uluslararası pazarlarda doğru hasta adaylarına ulaşması için hedef pazar analizi, arama motoru optimizasyonu (SEO), yapay zekâ görünürlüğü (GEO), performans reklamları, çok dilli açılış sayfaları ve CRM tabanlı satış takibini tek entegre büyüme sistemi içinde birleştiren stratejik süreçtir.</p>
-      </section>
-      <section style="margin-top: 24px;">
-        <h2>Bütünsel Büyüme Ekosistemi</h2>
-        <p>Tek bir reklam kanalına bağımlı kalmadan; arama niyetini karşılayan Google Ads, estetik güveni inşa eden Meta video kreatifleri, organik otorite sağlayan uluslararası SEO ve yapay zekâ aramalarında referans gösterilmeyi sağlayan GEO optimizasyonunu birleştiriyoruz.</p>
-      </section>
-    `
+    path: DIGITAL_MARKETING_PAGE.path,
+    title: DIGITAL_MARKETING_PAGE.title,
+    description: DIGITAL_MARKETING_PAGE.description,
+    h1: DIGITAL_MARKETING_PAGE.h1,
+    lastmod: DIGITAL_MARKETING_PAGE.updated,
+    content: healthSeoPageHtml(DIGITAL_MARKETING_PAGE)
   },
   {
     path: '/uluslararasi-hasta-kazanimi',
