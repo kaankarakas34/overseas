@@ -52,7 +52,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Performans Pazarlama & Lead Üretimi',
-      url: '/saglik-turizmi-performans-pazarlama',
+      url: '/hizmetler/performans-pazarlama',
       anchorText: 'Performans odaklı reklam modellerimize göz atın'
     }
   },
@@ -71,7 +71,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Sağlık Turizmi CRM ve Filtreleme Sistemleri',
-      url: '/saglik-turizmi-crm',
+      url: '/hizmetler/saglik-turizmi-crm-yazilimi',
       anchorText: 'Özel sağlık CRM ve aday kalifikasyon çözümlerimizi inceleyin'
     }
   },
@@ -109,7 +109,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Sağlık Turizmi CRM Yazılımı',
-      url: '/saglik-turizmi-crm',
+      url: '/hizmetler/saglik-turizmi-crm-yazilimi',
       anchorText: 'Akıllı lead scoring altyapımızı keşfedin'
     }
   },
@@ -128,7 +128,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Performans Pazarlama & Reklam Yönetimi',
-      url: '/saglik-turizmi-performans-pazarlama',
+      url: '/hizmetler/performans-pazarlama',
       anchorText: 'CPL optimizasyon süreçlerimizi inceleyin'
     }
   },
@@ -166,7 +166,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Sağlık Turizmi CRM Yazılımı',
-      url: '/saglik-turizmi-crm',
+      url: '/hizmetler/saglik-turizmi-crm-yazilimi',
       anchorText: 'Sağlık turizmine özel CRM çözümlerimizi inceleyin'
     }
   },
@@ -223,7 +223,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Uluslararası Web Tasarım & Teknik SEO',
-      url: '/saglik-turizmi-web-tasarim',
+      url: '/hizmetler/web-sitesi-landing-page',
       anchorText: 'Teknik ve çok dilli web mimarimizi inceleyin'
     }
   },
@@ -280,7 +280,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Sağlık Turizmi CRM ve Takip Sistemleri',
-      url: '/saglik-turizmi-crm',
+      url: '/hizmetler/saglik-turizmi-crm-yazilimi',
       anchorText: 'Call tracking entegreli CRM mimarimiz'
     }
   },
@@ -299,7 +299,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Performans Pazarlama & Uçtan Uca Analitik',
-      url: '/saglik-turizmi-performans-pazarlama',
+      url: '/hizmetler/performans-pazarlama',
       anchorText: 'İlişkilendirme ve analitik modelimizi keşfedin'
     }
   }

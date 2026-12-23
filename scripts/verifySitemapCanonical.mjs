@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const site = 'https://www.overseas.marketing';
@@ -30,7 +31,8 @@ function walk(directory, prefix = '') {
     if (sources.has(route) || /\bnoindex\b/i.test(robots)) continue;
     const canonicals = [...html.matchAll(/<link\b[^>]*rel=["']canonical["'][^>]*href=["']([^"']+)/gi)];
     assert.equal(canonicals.length, 1, route + ' must have one canonical');
-    assert.equal(new URL(canonicals[0][1]).href, site + route, route + ' must keep the correct canonical');
+    assert.equal(new URL(canonicals[0][1]).href, site + (SERVICE_ALIASES[route] ?? route), route + ' must keep the correct canonical');
+    if (SERVICE_ALIASES[route]) continue; // open to visitors, listed under its main address
     expected.add(route);
   }
 }

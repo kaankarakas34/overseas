@@ -6,6 +6,7 @@ import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaa
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
+import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -412,7 +413,7 @@ const ROUTES = [
       </section>
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Alt Hizmetler ve Çapraz Çözümler</h3>
-        <p><strong>Alt Hizmetler:</strong> <a href="/saglik-turizmi-web-tasarim">Klinik Web Tasarım</a> | <a href="/saglik-turizmi-landing-page">Sağlık Turizmi Landing Page</a></p>
+        <p><strong>Alt Hizmetler:</strong> <a href="/hizmetler/web-sitesi-landing-page">Klinik Web Tasarım</a> | <a href="/saglik-turizmi-landing-page">Sağlık Turizmi Landing Page</a></p>
         <p><strong>Kardeş Hizmet Merkezleri:</strong> <a href="/hizmetler/performans-pazarlama">Performans Pazarlama</a> | <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> | <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a></p>
         <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/obezite-cerrahisi-reklam-ajansi">Obezite</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Hedef Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>)</p>
@@ -1498,7 +1499,8 @@ let generatedCount = 0;
 
 for (const route of ROUTES) {
   const isNoindex = NOINDEX_URLS.has(route.path);
-  const canonicalUrl = `${BASE_DOMAIN}${route.path === '/' ? '' : route.path}`;
+  const canonicalPath = SERVICE_ALIASES[route.path] ?? route.path;
+  const canonicalUrl = `${BASE_DOMAIN}${canonicalPath === '/' ? '' : canonicalPath}`;
   const title = route.isAuthorProfile ? navEscape(route.title) : route.title;
 
   // Replace Title with data-rh="true"
@@ -1683,7 +1685,7 @@ const permanentRedirectSources = new Set(redirects
   .filter(rule => rule.permanent === true || rule.statusCode === 301 || rule.statusCode === 308)
   .map(rule => rule.source));
 const indexableRoutes = uniqueRoutes.filter(r =>
-  !NOINDEX_URLS.has(r.path) && !permanentRedirectSources.has(r.path));
+  !NOINDEX_URLS.has(r.path) && !permanentRedirectSources.has(r.path) && !SERVICE_ALIASES[r.path]);
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

@@ -568,7 +568,7 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
               </p>
             </div>
             <Link 
-              to="/saglik-turizmi-crm" 
+              to="/hizmetler/saglik-turizmi-crm-yazilimi" 
               className="inline-flex items-center gap-1.5 text-xs font-bold text-[#446CB5] hover:underline pt-2"
             >
               <span>{isEn ? "Inspect CRM Software" : "CRM Yazılımını İncele"}</span>
