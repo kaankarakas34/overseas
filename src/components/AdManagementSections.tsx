@@ -1,0 +1,94 @@
+import { Link } from 'react-router-dom';
+import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs';
+import { splitLinks } from '../data/healthTourismSeoPage.mjs';
+import { useLanguage } from '../context/LanguageContext';
+import { SiteImage } from './ui/site-image';
+
+interface AdSection {
+  id: string;
+  kicker: string;
+  title: string;
+  text: string[];
+  image?: string;
+  table?: { caption?: string; head: string[]; rows: string[][] };
+  steps?: string[][];
+}
+
+const Rich = ({ text }: { text: string }) => (
+  <>
+    {(splitLinks(text) as { text: string; href?: string }[]).map((part, i) => part.href
+      ? <Link key={i} to={part.href} className="font-semibold text-om-blue underline underline-offset-4">{part.text}</Link>
+      : part.text)}
+  </>
+);
+
+/** Reklam yönetimi hizmetinin gövdesi; metin iki dilde adManagementPage.mjs dosyasından gelir. */
+export function AdManagementSections({ onOpenConsultation }: { onOpenConsultation: () => void }) {
+  const { isEn } = useLanguage();
+  const sections = (isEn ? AD_MANAGEMENT_EN : AD_MANAGEMENT_TR).sections as AdSection[];
+  const withImage = sections.filter(section => section.image);
+
+  return (
+    <div className="space-y-20 pt-10 text-left">
+      {sections.map(section => {
+        const flipped = withImage.indexOf(section) % 2 === 1;
+        const copy = (
+          <div className="max-w-3xl space-y-4">
+            <p className="text-[15px] font-semibold text-om-blue">{section.kicker}</p>
+            <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">{section.title}</h2>
+            {section.text.map(text => (
+              <p key={text} className="text-[17px] text-om-muted leading-relaxed"><Rich text={text} /></p>
+            ))}
+          </div>
+        );
+        return (
+          <section key={section.id} id={section.id} className="scroll-mt-28 space-y-8">
+            {section.image ? (
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
+                <div className={`lg:col-span-7 ${flipped ? 'lg:order-2' : ''}`}>{copy}</div>
+                <div className="lg:col-span-5 rounded-3xl overflow-hidden border border-om-border">
+                  <SiteImage name={section.image as Parameters<typeof SiteImage>[0]['name']} className="block h-auto w-full" />
+                </div>
+              </div>
+            ) : copy}
+
+            {section.table && (
+              <div className="overflow-x-auto rounded-2xl border border-om-border bg-white" tabIndex={0} role="region" aria-label={section.title}>
+                <table className="w-full min-w-[680px] text-left border-collapse text-[16px]">
+                  {section.table.caption && <caption className="caption-bottom px-4 py-3 text-left text-[14px] text-om-muted">{section.table.caption}</caption>}
+                  <thead>
+                    <tr className="bg-om-arctic text-om-navy">
+                      {section.table.head.map(cell => <th key={cell} scope="col" className="py-3.5 px-4 font-semibold">{cell}</th>)}
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-om-border">
+                    {section.table.rows.map(row => (
+                      <tr key={row[0]}>
+                        {row.map((cell, i) => <td key={cell} className={`py-3.5 px-4 align-top ${i ? 'text-om-muted' : 'font-semibold text-om-navy'}`}>{cell}</td>)}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+
+            {section.steps && (
+              <ol className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {section.steps.map(([title, text]) => (
+                  <li key={title} className="om-glass p-6 space-y-2">
+                    <h3 className="text-[17px] font-semibold text-om-navy">{title}</h3>
+                    <p className="text-[16px] text-om-muted leading-relaxed">{text}</p>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </section>
+        );
+      })}
+
+      <button type="button" onClick={onOpenConsultation} className="om-btn om-btn-primary">
+        {isEn ? 'Request a media plan for your country and treatment' : 'Ülke ve branşınıza göre medya planı isteyin'}
+      </button>
+    </div>
+  );
+}

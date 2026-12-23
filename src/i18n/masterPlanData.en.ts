@@ -4,26 +4,26 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'performans-pazarlama',
     title: 'Medical Tourism Ad Management',
-    shortDesc: 'We strategize, manage, and scale paid advertising campaigns on Google, Meta, and TikTok to acquire high-intent international patients.',
+    shortDesc: 'Paid advertising on Google, Meta and other platforms for authorised clinics and hospitals, with country checks and inquiry tracking.',
     iconName: 'TrendingUp',
     category: 'Görünürlük',
-    h1: 'Medical Tourism Advertising Management & Patient Acquisition',
-    seoTitle: 'Medical Tourism Advertising Agency | Google & Meta Ads Management',
-    metaDesc: 'Overseas Marketing designs high-conversion digital ad strategies tailored to your target countries, specialties, and growth targets.',
-    fullDesc: 'We plan, manage, and optimize digital ad campaigns to connect your clinic with international patients. As an experienced medical tourism advertising agency, we build data-driven acquisition architectures across the UK, Europe, and GCC markets.',
+    h1: 'Medical Tourism Advertising Management',
+    seoTitle: 'Medical Tourism Advertising Management | Google & Meta Ads',
+    metaDesc: 'Google Ads and Meta advertising management for authorised clinics and hospitals: country checks, landing pages, budget and inquiry measurement.',
+    fullDesc: 'We plan and manage Google Ads and Meta campaigns for authorised clinics and hospitals. Each campaign is prepared for one country and one treatment, linked to a matching landing page and measured from the inquiry to the outcome.',
     highlights: [
-      'Google Ads Search & Display (Top ranking for high commercial treatment queries)',
-      'Meta Ads (Facebook & Instagram clinical trust, patient journey & video ads)',
-      'Yandex Ads (Targeted campaigns for Russia and CIS medical travelers)',
+      'Google Ads (search ads for people looking for a treatment)',
+      'Meta Ads (introducing the clinic on Facebook and Instagram)',
+      'Yandex Ads (campaigns in Russian for Russian-speaking markets)',
       'LinkedIn Ads (B2B medical tourism partnerships & facilitator outreach)',
-      'TikTok Ads (Engaging vertical video creatives for next-gen medical seekers)'
+      'TikTok Ads (short video ads)'
     ],
     deliverables: [
       'Target Country & Patient Acquisition Budget Strategy',
       'Multilingual Search & Visual Ad Copywriting',
       'Conversion Tracking & Webhook / CRM Integrations',
       'Weekly Qualified Lead Optimization & Attribution',
-      'Cost-per-Acquisition (CPA) Scaling Strategy'
+      'Cost per qualified inquiry report'
     ],
     subChannels: ['Google Ads', 'Meta Ads', 'Yandex Ads', 'LinkedIn Ads', 'TikTok Ads'],
     faq: [
@@ -33,11 +33,11 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
       },
       {
         q: 'Which healthcare institutions do you partner with?',
-        a: 'We specialize exclusively in dental clinics, hair transplant centers, aesthetic & plastic surgery clinics, bariatric centers, eye hospitals, and JCI-accredited general hospitals.'
+        a: 'Mainly dental clinics, hair transplant centres, aesthetic clinics and hospitals that are authorised to accept international patients.'
       },
       {
         q: 'Do you only run ads or help with the full patient journey?',
-        a: 'We integrate high-converting landing pages, WhatsApp CRM automations, and sales coaching so that ad clicks turn into confirmed medical appointments.'
+        a: 'We also prepare the landing page, the inquiry record and the reply process. Your team has the conversation with the patient, and medical assessment stays with you.'
       },
       {
         q: 'How do you ensure the quality of international patient leads?',
@@ -45,7 +45,7 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
       },
       {
         q: 'Are campaigns launched in the patient’s native language?',
-        a: 'Yes. Ad copies, search terms, and landing pages are crafted natively in English, German, French, Arabic, and Russian matching cultural nuances.'
+        a: 'Yes. Ad text, search terms and landing pages are prepared in the language of the target country. Your team also needs someone who can answer in that language.'
       }
     ]
   },

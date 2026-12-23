@@ -12,6 +12,7 @@ import { HOSPITAL_AD_PAGE } from '../src/data/hospitalAdAgencyPage.mjs';
 import { CLINIC_AD_PAGE } from '../src/data/clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
+import { adManagementHtml } from '../src/data/adManagementPage.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
 import path from 'path';
@@ -336,16 +337,12 @@ const ROUTES = [
   // 3. Hizmetler (8 Hizmet)
   {
     path: '/hizmetler/performans-pazarlama',
-    title: 'Sağlık Turizmi Performans Pazarlama | Google Ads & Meta Reklamları',
-    description: 'İngiltere, Almanya ve Avrupa hedefli çok dilli Google Ads ve Meta reklam yönetimi. Yüksek niyetli yabancı hasta kazanımı.',
-    h1: 'Sağlık Turizmi Performans Pazarlama',
+    title: 'Sağlık Turizmi Reklam Yönetimi | Google Ads ve Meta',
+    description: 'Yetkili klinik ve hastaneler için Google Ads ve Meta reklam yönetimi. Ülke ve mevzuat kontrolü, açılış sayfası, bütçe ve başvuru ölçümü.',
+    h1: 'Sağlık turizmi reklam yönetimi: ülke, branş ve dönüşüm odaklı plan',
     content: `
-      <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / Performans Pazarlama</p>
-      <section>
-        <h2>Hedef Odaklı Uluslararası Reklam Yönetimi</h2>
-        <p>Google Ads arama ağında yüksek tedavi niyetli sorgular (Search Intent) yakalanırken, Meta ve Instagram kanallarında estetik ve sağlık güvenini pekiştiren video kreatifler ile yabancı hasta talebi oluşturulur.</p>
-        <p>İngiltere, Almanya, Hollanda, Fransa ve Körfez ülkelerinde ana dilinde hazırlanan kreatifler ile tıklama başı maliyetler (CPC) optimize edilir, nitelikli hasta başvurusu (CPL) maksimize edilir.</p>
-      </section>
+      <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / Reklam Yönetimi</p>
+      ${adManagementHtml()}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Alt Hizmetler ve Çapraz Çözümler</h3>
         <p><strong>Alt Hizmetler:</strong> <a href="/saglik-turizmi-google-ads">Google Ads Yönetimi</a> | <a href="/saglik-turizmi-meta-reklamlari">Meta Reklam Yönetimi</a></p>

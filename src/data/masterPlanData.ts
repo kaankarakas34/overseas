@@ -125,15 +125,15 @@ export const MASTER_SERVICES: ServiceItem[] = [
     iconName: 'TrendingUp',
     category: 'Görünürlük',
     h1: 'Sağlık turizmi reklam yönetimi: ülke, branş ve dönüşüm odaklı plan',
-    seoTitle: 'Sağlık Turizmi Reklam Yönetimi | Google Ads ve Meta – Overseas Marketing',
-    metaDesc: 'Yetkili klinik ve hastaneler için Google Ads ve Meta reklam yönetimi. Hedef ülke ve mevzuat kontrolü, branşa özel açılış sayfası, CRM entegrasyonu ve dönüşüm odaklı medya planı.',
+    seoTitle: 'Sağlık Turizmi Reklam Yönetimi | Google Ads ve Meta',
+    metaDesc: 'Yetkili klinik ve hastaneler için Google Ads ve Meta reklam yönetimi. Ülke ve mevzuat kontrolü, açılış sayfası, bütçe ve başvuru ölçümü.',
     fullDesc: 'Yetkili klinik ve hastaneler için Google Ads ve Meta reklam yönetimi sunuyoruz. Hedef ülkenin arama niyetine, branşın tıbbi özelliklerine ve yerel reklam kurallarına uygun kampanyalar kurguluyor; açılış sayfası ve CRM entegrasyonuyla nitelikli başvuru sürecini uçtan uca ölçüyoruz.',
     highlights: [
-      'Google Ads Yönetimi (Sağlık aramalarında üst sırada listelenme)',
+      'Google Ads Yönetimi (Tedavi arayan kişilere arama reklamı)',
       'Meta Ads Yönetimi (Facebook ve Instagram görsel/video reklamları)',
       'Yandex Ads Yönetimi (BDT ve Rusya pazarına özel Rusça reklamlar)',
       'LinkedIn Ads Yönetimi (B2B sağlık turizmi ve aracı kurum hedefleme)',
-      'TikTok Ads Yönetimi (Kısa video kreatifleri ve genç hedef kitle)'
+      'TikTok Ads Yönetimi (Kısa video reklamları)'
     ],
     deliverables: [
       'Hedef Ülke & Reklam Bütçe Stratejisi',
@@ -182,7 +182,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
       },
       {
         q: 'Google Ads\'de bütçe yönetimi hizmetinize dahil mi?',
-        a: 'Evet, tıklama başı maliyetleri optimize ederek bütçenizin en yüksek getiriyi (hasta başvurusu) sağlayacak şekilde kullanılmasını yönetiyoruz.'
+        a: 'Evet. Bütçeyi arama terimlerine ve nitelikli başvuruya göre düzenli olarak yeniden dağıtırız. Belirli bir başvuru sayısı garanti etmeyiz.'
       },
       {
         q: 'Dönüşüm takibi nedir ve Google Ads\'de nasıl uyguluyorsunuz?',
@@ -190,7 +190,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
       },
       {
         q: 'Instagram ve Facebook reklamları kliniğimize ne katar?',
-        a: 'Görsel ve video ağırlıklı yapısıyla kliniğinizin marka bilinirliğini artırır, öncesi-sonrası (izin verilen ölçüde) veya klinik tanıtım görselleriyle potansiyel hastaların ilgisini çeker.'
+        a: 'Henüz arama yapmayan kişilere kliniği, hekimi ve süreci tanıtır. Hasta görüntüsü yalnız yazılı izinle ve ilgili kurallar uygunsa kullanılır.'
       },
       {
         q: 'Meta Ads görsel ve video içeriklerini nasıl planlıyorsunuz?',
@@ -202,7 +202,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
       },
       {
         q: 'Meta Ads hedeflemelerini nasıl yapıyorsunuz?',
-        a: 'İlgi alanları, yaş, demografik özellikler ve kullanıcı davranışları baz alınarak doğrudan sağlık hizmetinizle ilgilenebilecek uluslararası hedef kitleleri belirliyoruz.'
+        a: 'Ülke, dil ve yaş aralığıyla başlarız. Kişinin sağlık durumunu varsayan hedefleme veya reklam metni kullanmayız.'
       },
       {
         q: 'Yandex Ads yönetimi hangi ülkeler için gereklidir?',
@@ -214,7 +214,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
       },
       {
         q: 'Yandex kampanyalarında performansı nasıl ölçüyorsunuz?',
-        a: 'Tıpkı diğer platformlarda olduğu gibi Yandex\'te de bütçe kullanımını ve gelen başvuru (lead) performansını anlık olarak takip edip raporluyoruz.'
+        a: 'Tıpkı diğer platformlarda olduğu gibi Yandex\'te de bütçe kullanımını ve gelen başvuruları düzenli olarak takip edip raporluyoruz.'
       },
       {
         q: 'Sağlık turizminde LinkedIn Ads ne işe yarar?',
@@ -230,15 +230,15 @@ export const MASTER_SERVICES: ServiceItem[] = [
       },
       {
         q: 'TikTok sağlık sektörü için uygun bir reklam platformu mu?',
-        a: 'Kesinlikle. Özellikle estetik ve diş klinikleri, kısa ve dinamik video içerikleriyle yeni nesil hedef kitlelerin dikkatini çekerek yüksek etkileşim elde edebilir.'
+        a: 'Bazı durumlarda. Hedef ülkede sağlık reklamına izin veriliyorsa ve düzenli video üretebiliyorsanız denenebilir. İlk platform olarak genellikle önermeyiz.'
       },
       {
         q: 'TikTok reklam videoları nasıl olmalıdır?',
-        a: 'Platformun doğal yapısına (trendler, müzikler, dinamik kurgular) uygun, dikey formatlı, bilgilendirici ama aynı zamanda eğlenceli/akıcı kısa videolar olmalıdır.'
+        a: 'Dikey, kısa ve bilgilendirici olmalıdır. Tek bir soruyu cevaplayan video, tedaviyi eğlence konusu yapan içerikten daha uygundur.'
       },
       {
         q: 'TikTok\'ta sağlık reklamları için kısıtlamalar var mı?',
-        a: 'Evet, sağlık kategorisinin TikTok\'taki reklam politikaları sıkıdır. Biz, hedef ülkenin ve platformun sağlık reklam koşullarına tamamen uygun bir yayın planı oluşturuyoruz.'
+        a: 'Evet, sağlık kategorisinin TikTok\'taki reklam politikaları sıkıdır. Yayından önce hedef ülkenin ve platformun güncel koşullarını kontrol ederiz; onay kararı platformundur.'
       },
       {
         q: 'TikTok kampanyalarında hangi mesajlar veriliyor?',
@@ -271,6 +271,14 @@ export const MASTER_SERVICES: ServiceItem[] = [
       {
         q: 'Ulusal/uluslararası reklamlar için kendi içimizde bir çevirmene ihtiyacımız var mı?',
         a: 'Kampanya metinleri ve temel hedeflemeler ajansımız tarafından hedef dile uygun hazırlanır, ancak gelen formları arayıp hastayla konuşacak ana dil seviyesinde satış/iletişim personellerini kliniğinizin bünyesinde bulundurmanız gerekir.'
+      },
+      {
+        q: 'Reklam hesapları kime ait olur?',
+        a: 'Hesaplar kurumunuzun adına açılır; biz yönetici erişimiyle çalışırız. Çalışma bittiğinde hesap ve geçmiş veriler sizde kalır.'
+      },
+      {
+        q: 'Kaç hasta geleceğini garanti ediyor musunuz?',
+        a: 'Hayır. Hasta sayısı tedaviye, fiyata, ekibin cevap düzenine ve kişinin kararına da bağlıdır. Hedefleri ve varsayımları yazılı paylaşır, sonucu birlikte değerlendiririz.'
       }
     ]
   },
