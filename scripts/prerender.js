@@ -5,6 +5,7 @@ import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
+import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
@@ -1158,16 +1159,12 @@ const ROUTES = [
     `
   },
   {
-    path: '/saglik-reklam-ajansi',
-    title: 'Sağlık Reklam Ajansı | Medikal Pazarlama ve Klinik Reklamları | Overseas',
-    description: 'Klinikler, hastaneler ve doktorlar için mevzuata uygun medikal reklam yönetimi, dijital pazarlama ve hasta edinim altyapısı.',
-    h1: 'Sağlık Reklam Ajansı: Klinikler ve Doktorlar İçin Medikal Pazarlama',
-    content: `
-      <section>
-        <h2>Medikal Etik ve Mevzuat Uyumlu Sağlık Pazarlaması</h2>
-        <p>Sağlık sektörüne özel pazarlama dinamikleri, hekim itibar yönetimi ve kanıta dayalı hasta kazanım stratejileri.</p>
-      </section>
-    `
+    path: HEALTH_AD_PAGE.path,
+    title: HEALTH_AD_PAGE.title,
+    description: HEALTH_AD_PAGE.description,
+    h1: HEALTH_AD_PAGE.h1,
+    lastmod: HEALTH_AD_PAGE.updated,
+    content: healthSeoPageHtml(HEALTH_AD_PAGE)
   },
   {
     path: HEALTH_SEO_PAGE.path,
