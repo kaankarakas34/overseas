@@ -25,7 +25,6 @@ const add = (url, fields, source) => {
   rows.set(pathname, existing);
 };
 const serviceRoles = {
-  'saglik-turizmi-reklam-ajansi': ['Ana ticari giriş (örtüşme adayı)', 'Ajans seçimi', ['sağlık turizmi reklam ajansı'], '/', 'Merkez + bağlamsal; header için yeni ekleme yok'],
   'saglik-turizmi-dijital-pazarlama': ['Entegre çözüm / alt hizmet (geçici)', 'Entegre dijital büyüme hizmeti', ['sağlık turizmi dijital pazarlama'], '/hizmetler [öneri; mevcut değil]', 'Merkez + bağlamsal'],
   'uluslararasi-hasta-kazanimi': ['Entegre çözüm / alt hizmet (geçici)', 'Hasta edinimi ve satış hunisi hizmeti', ['uluslararası hasta kazanımı', 'yabancı hasta kazanımı'], '/hizmetler [öneri; mevcut değil]', 'Merkez + branş/ülke + bağlamsal'],
   'performans-pazarlama': ['Ana hizmet merkezi', 'Performans reklam yönetimi', ['sağlık turizmi reklam yönetimi', 'sağlık turizmi performans pazarlama'], '/hizmetler [öneri; mevcut değil]', 'Hizmet merkezi; header kararı ayrı/onay gerekli'],

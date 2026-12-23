@@ -38,7 +38,7 @@ export const HOSPITAL_AD_PAGE = {
         ['Hastane GEO', 'Hastane adı, branş ve hekim bilgisinin her yerde aynı olmasını sağlarız. Yapay zekâ yanıtlarında kurumun nasıl anlatıldığını ölçeriz. Yöntemi [sağlık turizmi GEO](/saglik-turizmi-geo) sayfasında açıkladık.'],
         ['Kurumsal web sitesi', 'Branşlar, birimler ve diller büyüdükçe dağılmayan bir yapı kurarız. Ayrıntısı [web sitesi tasarımı](/hizmetler/web-sitesi-landing-page) sayfasındadır.'],
         ['Sosyal medya', 'Branşların paylaşım isteklerini tek takvimde toplar, hasta görseli kurallarını yayından önce kontrol ederiz. Bkz. [sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi).'],
-        ['Yurt dışı reklamı', 'Yetki belgeli hastane için ülke, dil ve branş seçerek kampanya kurarız. Hizmetin tamamı [sağlık turizmi reklam ajansı](/saglik-turizmi-reklam-ajansi) sayfasındadır.'],
+        ['Yurt dışı reklamı', 'Yetki belgeli hastane için ülke, dil ve branş seçerek kampanya kurarız. Hizmetin tamamı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasındadır.'],
         ['Başvuru yönlendirme', 'Yurt dışından gelen talebi uluslararası hasta birimine, dosyasıyla birlikte ulaştırırız. Altyapı için [sağlık turizmi CRM](/hizmetler/saglik-turizmi-crm-yazilimi) sayfasına bakabilirsiniz.'],
       ],
     },
@@ -94,7 +94,7 @@ export const HOSPITAL_AD_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Yurt dışı hastanın hastaneyi değerlendirirken baktığı belgeleri [sağlık turizmi akreditasyonu](/saglik-turizmi/akreditasyon) rehberinde okuyabilirsiniz.',
+    text: 'Yurt dışından hasta kabul etmek için gereken belgeyi [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) rehberinde okuyabilirsiniz.',
   },
   cta: {
     title: 'Pilot branşı birlikte seçelim',

@@ -91,7 +91,7 @@ export const HEALTH_GEO_PAGE = {
         'Sahte yorum, sahte forum mesajı veya para karşılığı anılma üretmeyiz.',
         'Tedavi sonucu vaat eden ya da hekimin onaylamadığı bir metni yayınlamayız.',
       ],
-      outro: 'Yakın dönemde başvuru gerekiyorsa GEO doğru ilk adım değildir. O durumda [sağlık turizmi reklam ajansı](/saglik-turizmi-reklam-ajansi) hizmetimizdeki ücretli kampanyalarla başlamak daha uygundur.',
+      outro: 'Yakın dönemde başvuru gerekiyorsa GEO doğru ilk adım değildir. O durumda [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) hizmetimizdeki ücretli kampanyalarla başlamak daha uygundur.',
     },
   ],
   faqTitle: 'Sık sorulan sorular',

@@ -76,7 +76,7 @@ export const HEALTH_SEO_PAGE = {
         'Kliniğin veremeyeceği tıbbi sonucu yazmaz, tedavi vaadi içeren içerik üretmeyiz.',
         'Yalnız ülke veya şehir adını değiştirerek kopya sayfa çoğaltmayız.',
       ],
-      outro: 'Hızlı başvuru gerekiyorsa SEO tek başına doğru seçim değildir. O durumda [sağlık turizmi reklam ajansı](/saglik-turizmi-reklam-ajansi) hizmetimizdeki ücretli kampanyalarla başlanır, SEO aynı anda kurulur.',
+      outro: 'Hızlı başvuru gerekiyorsa SEO tek başına doğru seçim değildir. O durumda [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) hizmetimizdeki ücretli kampanyalarla başlanır, SEO aynı anda kurulur.',
     },
   ],
   faqTitle: 'Sık sorulan sorular',

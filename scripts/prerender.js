@@ -78,7 +78,6 @@ function generateBreadcrumbSchema(route) {
     '/saglik-turizmi-google-ads',
     '/saglik-turizmi-meta-reklamlari',
     '/saglik-turizmi-landing-page',
-    '/saglik-turizmi-reklam-ajansi',
     '/saglik-turizmi-dijital-pazarlama',
     '/uluslararasi-hasta-kazanimi'
   ].includes(p)) {
@@ -1020,22 +1019,6 @@ const ROUTES = [
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/web-sitesi-landing-page">Web & Landing Page Hub</a></p>
         <p><strong>Kardeş Çözüm:</strong> <a href="/hizmetler/web-sitesi-landing-page">Klinik Web Tasarım</a></p>
         <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar</a> | <a href="/ulkeler">Hedef Pazarlar</a> | <a href="/blog/saglik-turizmi-landing-page-nasil-olmali">Landing Page Kılavuzu</a></p>
-      </section>
-    `
-  },
-  {
-    path: '/saglik-turizmi-reklam-ajansi',
-    title: 'Sağlık Turizmi Reklam Ajansı | Overseas Marketing',
-    description: 'Sağlık turizmi reklam ajansı Overseas Marketing; klinik, doktor ve hastaneler için çok kanallı reklam yönetimi, çok dilli açılış sayfaları, CRM ve yapay zekâ otomasyonları kurar.',
-    h1: 'Sağlık Turizmi Reklam Ajansı',
-    content: `
-      <section>
-        <h2>Doğrudan Cevap: Sağlık Turizmi Reklam Ajansı Ne Yapar?</h2>
-        <p>Sağlık turizmi reklam ajansı; klinik, doktor, hastane ve sağlık turizmi kuruluşlarının yurtdışındaki potansiyel hastalara ulaşması için pazar araştırması, reklam yönetimi, çok dilli landing page, ölçümleme, CRM ve satış takibi süreçlerini birlikte kuran uzmanlaşmış ajanstır. Başarı yalnızca lead sayısıyla değil; nitelikli görüşme, randevu, tedavi ve sürdürülebilir edinme maliyetiyle değerlendirilmelidir.</p>
-      </section>
-      <section style="margin-top: 24px;">
-        <h2>Entegre Sağlık Turizmi Büyüme Modeli</h2>
-        <p>Google Ads, Meta reklamları, uluslararası SEO, GEO, WhatsApp CRM ve yapay zekâ hasta karşılama botları tek büyüme çatısı altında sunulur. Sağlık Bakanlığı tanıtım mevzuatına tam uyumlu, şeffaf metrikler ve veri odaklı hasta kazanım mimarisi inşa ediyoruz.</p>
       </section>
     `
   },

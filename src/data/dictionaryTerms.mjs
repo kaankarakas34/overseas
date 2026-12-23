@@ -14,7 +14,7 @@ export const DICTIONARY_TERMS = [
     ],
     relatedService: {
       title: 'Sağlık Turizmi Reklam Ajansı Hizmeti',
-      url: '/saglik-turizmi-reklam-ajansi',
+      url: '/',
       anchorText: 'Sağlık turizmi reklam ajansı çözümlerimizi inceleyin'
     }
   },

@@ -39,7 +39,7 @@ export const CLINIC_AD_PAGE = {
         ['Organik arama', 'Hastanın semptom, tedavi ve konum aramalarına cevap veren sayfalar hazırlarız. Google İşletme Profili bilgisini siteyle aynı tutarız.'],
         ['Sosyal medya içeriği', 'Sağlık bilgisini sade anlatan içerik planı çıkarırız. Hasta görselinde rıza, tarih ve yoruma kapatma koşullarını yayından önce kontrol ederiz.'],
         ['Başvuru takibi', 'Form, telefon ve WhatsApp başvurularını tek yerde toplarız. Böylece hangi başvurunun cevapsız kaldığı görünür. Altyapıyı [sağlık turizmi CRM](/hizmetler/saglik-turizmi-crm-yazilimi) sayfasında anlattık.'],
-        ['Yurt dışı kampanyası', 'Yetki belgenizi gördükten sonra hedef ülke ve dilde kampanya kurarız. Ayrıntısı [sağlık turizmi reklam ajansı](/saglik-turizmi-reklam-ajansi) hizmetindedir.'],
+        ['Yurt dışı kampanyası', 'Yetki belgenizi gördükten sonra hedef ülke ve dilde kampanya kurarız. Ayrıntısı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) hizmetindedir.'],
       ],
     },
     {

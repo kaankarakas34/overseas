@@ -16,7 +16,7 @@ const server = http.createServer((req,res)=>{
   res.writeHead(200,{'Content-Type':(mime[path.extname(served)]||'application/octet-stream')+'; charset=utf-8'});res.end(fs.readFileSync(served));
 });
 
-const ids=['saglik-turizmi-reklam-ajansi','saglik-turizmi-dijital-pazarlama','uluslararasi-hasta-kazanimi','saglik-turizmi-google-ads','saglik-turizmi-meta-reklamlari','saglik-turizmi-landing-page'];
+const ids=['saglik-turizmi-dijital-pazarlama','uluslararasi-hasta-kazanimi','saglik-turizmi-google-ads','saglik-turizmi-meta-reklamlari','saglik-turizmi-landing-page'];
 const paths=[...ids.map(id=>'/'+id),'/hizmetler/performans-pazarlama'];
 const host='https://www.overseas.marketing';
 (async()=>{

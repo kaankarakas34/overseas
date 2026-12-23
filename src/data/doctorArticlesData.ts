@@ -372,7 +372,7 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
         subheading: "Uluslararası Hasta Kazanımında Temel Kurallar",
         paragraphs: [
           "Sağlık turizminde reklam vermek; Türkiye'deki klasik yurt içi reklamcılıktan tamamen farklı yasal ve teknik kurallara tabidir. 12 Kasım 2025 tarihli güncel yönetmeliğe göre yurt dışı reklamı verebilmek için kurumun Sağlık Bakanlığı'ndan alınmış Uluslararası Sağlık Turizmi Yetki Belgesi'ne sahip olması, HealthTürkiye logosunu bulundurması ve münhasıran yurt dışına yönelik ayrı dijital varlıklar kullanması şarttır.",
-          "Ancak yalnızca yasal izinlere sahip olmak tek başına hasta getirmez. Reklam bütçenizi boşa harcamamak ve yüksek niyetli yabancı hasta başvurusu toplayabilmek için <a href=\"/saglik-turizmi-reklam-ajansi\">sağlık turizmi reklam yönetimi</a> ve <a href=\"/hizmetler/performans-pazarlama\">sağlık turizmi performans pazarlama</a> stratejilerinin iki ana sütunu olan <strong>Meta Ads</strong> ve <strong>Google Ads</strong> kanallarını birbirini tamamlayacak şekilde kurgulamak gerekir."
+          "Ancak yalnızca yasal izinlere sahip olmak tek başına hasta getirmez. Reklam bütçenizi boşa harcamamak ve yüksek niyetli yabancı hasta başvurusu toplayabilmek için <a href=\"/\">sağlık turizmi reklam</a> ve <a href=\"/hizmetler/performans-pazarlama\">sağlık turizmi performans pazarlama</a> stratejilerinin iki ana sütunu olan <strong>Meta Ads</strong> ve <strong>Google Ads</strong> kanallarını birbirini tamamlayacak şekilde kurgulamak gerekir."
         ],
         bulletPoints: [
           "Yetki Belgesi Zorunluluğu: Bakanlık onaylı yetki belgesi olmayan kuruluşların yurt dışına dahi olsa reklam vermesi yasal yaptırım doğurur.",
@@ -513,7 +513,7 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
       { title: "Google Ads Sağlık ve İlaç Reklam Politikaları Kılavuzu", url: "https://support.google.com/adspolicy/answer/176031" }
     ],
     internalLinks: [
-      { title: "Sağlık Turizmi Reklam Ajansı", url: "/saglik-turizmi-reklam-ajansi" },
+      { title: "Sağlık Turizmi Reklam Ajansı", url: "/" },
       { title: "Sağlık Turizmi Google Ads Yönetimi", url: "/saglik-turizmi-google-ads" },
       { title: "Sağlık Turizmi Meta Reklamları", url: "/saglik-turizmi-meta-reklamlari" },
       { title: "Sağlık Turizmi CRM Yazılımı", url: "/hizmetler/saglik-turizmi-crm-yazilimi" },

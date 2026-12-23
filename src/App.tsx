@@ -1,5 +1,5 @@
 import React, { useState, useEffect, Suspense, lazy } from 'react';
-import { Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
+import { Navigate, Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { PartnerLogos } from './components/PartnerLogos';
@@ -72,7 +72,6 @@ const PageLoadingFallback = () => (
 // These services already publish at root-level URLs in the static build.
 // The matching /hizmetler/ URLs are not production pages.
 const ROOT_CANONICAL_SERVICE_IDS = new Set([
-  'saglik-turizmi-reklam-ajansi',
   'saglik-turizmi-dijital-pazarlama',
   'uluslararasi-hasta-kazanimi',
   'saglik-turizmi-google-ads',
@@ -124,7 +123,7 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
 };
 
 // Türkçe sayfaların kendi içeriği vardır; İngilizce sürüm yazılana kadar İngilizce ziyaretçi ilgili genel hizmeti görür.
-const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', ad: 'saglik-turizmi-reklam-ajansi', geoAgency: 'geo-generative-engine-optimization' };
+const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', ad: 'performans-pazarlama', geoAgency: 'geo-generative-engine-optimization' };
 const HealthTourismSeoRoute: React.FC<{ topic?: keyof typeof EN_SERVICE; onOpenConsultation: () => void }> = ({ topic = 'seo', onOpenConsultation }) => {
   const { isEn } = useLanguage();
   return isEn
@@ -464,7 +463,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/aydinlatma-metni" element={<LegalPage />} />
 
             {/* Direct Service Pillar Routes */}
-            <Route path="/saglik-turizmi-reklam-ajansi" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-reklam-ajansi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/saglik-turizmi-reklam-ajansi" element={<Navigate to="/" replace />} />
             <Route path="/saglik-turizmi-dijital-pazarlama" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-dijital-pazarlama" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/uluslararasi-hasta-kazanimi" element={<ServicePageWrapper serviceIdProp="uluslararasi-hasta-kazanimi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-reklam-ajansi" element={<HealthTourismSeoRoute topic="ad" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />

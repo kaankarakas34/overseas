@@ -1,6 +1,6 @@
 # NAV-10 · Benzeyen hizmet sayfaları için karar önerisi
 
-Tarih: 24.12.2026. **Öneridir; hiçbir adres, yönlendirme veya canonical değiştirilmedi.** Karar kullanıcınındır.
+Tarih: 24.12.2026. **1. satır kullanıcı tarafından 24.12.2026'da onaylandı ve dalda uygulandı; canlı yayın ayrıca onaylanacak.** Diğer satırlar öneridir.
 
 ## Kanıtın sınırı
 
@@ -23,9 +23,9 @@ Tarih: 24.12.2026. **Öneridir; hiçbir adres, yönlendirme veya canonical deği
 
 Aynı sayfayı açan yedi kısa adres 23.12.2026'da asıl adrese bağlandı (`src/data/serviceAliases.mjs`).
 
-## 1. satır onaylanırsa uygulanacak iş
+## 1. satırın uygulanışı
 
-1. Sayfanın ana sayfada bulunmayan, doğrulanabilir bilgisi ana sayfaya taşınır. Kaynaksız "90 saniye" ve "2 saniye" sözleri taşınmaz.
+1. Ana sayfa "Sağlık turizmi reklam ajansı ne yapar?" sorusunu zaten yanıtlıyor; metin taşınmadı. Kaynaksız "90 saniye" ve "2 saniye" sözleri sayfayla birlikte kalktı.
 2. `/saglik-turizmi-reklam-ajansi` 301 ile `/` adresine gider. Bu adrese giden `/saglik-turizmi-icin-reklam-ajansi` ve `/hizmetler/saglik-turizmi-reklam-ajansi` de doğrudan `/` adresine bağlanır; zincir oluşmaz.
 3. Yurt dışı reklam hizmetini anlatan iç bağlantılar `/hizmetler/performans-pazarlama` adresine, ajansı anlatanlar `/` adresine çevrilir.
 4. Sayfa site haritasından çıkar. Üst menüde bu adres yok (`headerNavigation.json`), menü değişmez. Footer hizmet listesindeki bağlantı çıkar.

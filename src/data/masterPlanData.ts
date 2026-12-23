@@ -39,50 +39,6 @@ export interface FaqItem {
 
 export const MASTER_SERVICES: ServiceItem[] = [
   {
-    id: 'saglik-turizmi-reklam-ajansi',
-    title: 'Sağlık Turizmi Reklam Ajansı',
-    shortDesc: 'Klinik, doktor ve hastanelerin yurtdışından nitelikli hasta kazanması için pazar araştırması, reklam yönetimi, landing page, CRM ve satış takibi.',
-    iconName: 'TrendingUp',
-    category: 'Görünürlük',
-    h1: 'Sağlık Turizmi Reklam Ajansı',
-    seoTitle: 'Sağlık Turizmi Reklam Ajansı | Overseas Marketing',
-    metaDesc: 'Sağlık turizmi reklam ajansı Overseas Marketing; klinik, doktor ve hastaneler için çok kanallı reklam yönetimi, çok dilli açılış sayfaları, CRM ve yapay zekâ otomasyonları kurar.',
-    fullDesc: 'Sağlık turizmi reklam ajansı; klinik, doktor, hastane ve sağlık turizmi kuruluşlarının yurtdışındaki potansiyel hastalara ulaşması için pazar araştırması, reklam yönetimi, çok dilli landing page, ölçümleme, CRM ve satış takibi süreçlerini birlikte kuran uzmanlaşmış ajanstır. Başarı yalnızca lead sayısıyla değil; nitelikli görüşme, randevu, tedavi ve sürdürülebilir edinme maliyetiyle değerlendirilmelidir.',
-    highlights: [
-      'İngiltere, DACH, Fransa, Hollanda ve Körfez pazarlarına özel çok dilli kampanya mimarisi',
-      'Google Ads yüksek tedavi niyetli aramalar ve Meta video kreatiflerinin entegrasyonu',
-      '2 saniyenin altında açılan çok dilli ve yüksek dönüşümlü Landing Page tasarımları',
-      'WhatsApp entegrasyonlu ve ilk yanıt süresini 90 saniyenin altına indiren özel CRM altyapısı',
-      'Yayın öncesinde tanıtım yönetmeliği ve reklam platformu kuralları kontrolü'
-    ],
-    deliverables: [
-      'Pazar Araştırması ve Hedef Ülke Rekabet Analizi',
-      'Google Ads & Meta Ads Çok Dilli Kampanya Kurulumu',
-      'Yüksek Dönüşümlü Açılış Sayfaları (Landing Page)',
-      'Çok Dilli WhatsApp Satış Hunisi ve CRM Entegrasyonu',
-      'Haftalık Nitelikli Hasta Maliyeti (CPL) ve Ciro Katkısı Raporu'
-    ],
-    subChannels: ['Google Ads', 'Meta Ads', 'Landing Page CRO', 'WhatsApp CRM', 'AI Call Agent'],
-    faq: [
-      {
-        q: 'Sağlık turizmi reklam ajansı ne yapar?',
-        a: 'Sağlık turizmi reklam ajansı; klinik, doktor ve hastanelerin hedef ülkelerden yabancı hasta kazanması için pazar analizi, reklam kampanyaları, çok dilli açılış sayfaları, CRM takip sistemleri ve raporlama altyapısını uçtan uca kurar.'
-      },
-      {
-        q: 'Başarı yalnızca gelen form veya lead sayısıyla mı ölçülür?',
-        a: 'Hayır. Niteliksiz lead bütçe israfıdır. Başarı; nitelikli görüşme oranı, planlanan görüntülü muayene, kliniğe gelen hasta ve sürdürülebilir hasta edinme maliyeti (CPA) ile ölçülür.'
-      },
-      {
-        q: 'Hangi ülkelerde reklam yönetimi yapıyorsunuz?',
-        a: 'Başta İngiltere, Almanya, Avusturya, İsviçre (DACH), Fransa, Hollanda, Belçika, İtalya, İspanya ve Körfez ülkeleri olmak üzere sağlık turizmi talebi yüksek pazarlarda ana dilinde kampanyalar yönetiyoruz.'
-      },
-      {
-        q: 'Sağlık tanıtım mevzuatına uyum nasıl sağlanır?',
-        a: '1219 sayılı Kanun, 3359 sayılı Kanun ve Sağlık Bakanlığı tanıtım yönetmeliklerine uygun olarak; kanıtsız üstünlük ifadelerinden ve yanıltıcı garanti vaatlerinden uzak, bilgilendirici ve güven odaklı kreatifler hazırlanır.'
-      }
-    ]
-  },
-  {
     id: 'saglik-turizmi-dijital-pazarlama',
     title: 'Sağlık Turizmi Dijital Pazarlama',
     shortDesc: 'Klinik ve hekimler için bütünsel dijital büyüme: SEO, GEO, performans reklamları, web altyapısı, CRM ve satış takibi.',

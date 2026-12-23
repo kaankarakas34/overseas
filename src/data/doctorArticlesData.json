@@ -477,7 +477,7 @@
         "subheading": "Uluslararası Hasta Kazanımında Temel Kurallar",
         "paragraphs": [
           "Sağlık turizminde reklam vermek; Türkiye'deki klasik yurt içi reklamcılıktan tamamen farklı yasal ve teknik kurallara tabidir. 12 Kasım 2025 tarihli güncel yönetmeliğe göre yurt dışı reklamı verebilmek için kurumun Sağlık Bakanlığı'ndan alınmış Uluslararası Sağlık Turizmi Yetki Belgesi'ne sahip olması, HealthTürkiye logosunu bulundurması ve münhasıran yurt dışına yönelik ayrı dijital varlıklar kullanması şarttır.",
-          "Ancak yalnızca yasal izinlere sahip olmak tek başına hasta getirmez. Reklam bütçenizi boşa harcamamak ve yüksek niyetli yabancı hasta başvurusu toplayabilmek için <a href=\"/saglik-turizmi-reklam-ajansi\">sağlık turizmi reklam yönetimi</a> ve <a href=\"/hizmetler/performans-pazarlama\">sağlık turizmi performans pazarlama</a> stratejilerinin iki ana sütunu olan <strong>Meta Ads</strong> ve <strong>Google Ads</strong> kanallarını birbirini tamamlayacak şekilde kurgulamak gerekir."
+          "Ancak yalnızca yasal izinlere sahip olmak tek başına hasta getirmez. Reklam bütçenizi boşa harcamamak ve yüksek niyetli yabancı hasta başvurusu toplayabilmek için <a href=\"/\">sağlık turizmi reklam</a> ve <a href=\"/hizmetler/performans-pazarlama\">sağlık turizmi performans pazarlama</a> stratejilerinin iki ana sütunu olan <strong>Meta Ads</strong> ve <strong>Google Ads</strong> kanallarını birbirini tamamlayacak şekilde kurgulamak gerekir."
         ],
         "bulletPoints": [
           "Yetki Belgesi Zorunluluğu: Bakanlık onaylı yetki belgesi olmayan kuruluşların yurt dışına dahi olsa reklam vermesi yasal yaptırım doğurur.",
@@ -634,7 +634,7 @@
     "internalLinks": [
       {
         "title": "Sağlık Turizmi Reklam Ajansı",
-        "url": "/saglik-turizmi-reklam-ajansi"
+        "url": "/"
       },
       {
         "title": "Sağlık Turizmi Google Ads Yönetimi",

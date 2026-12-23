@@ -1,6 +1,6 @@
 // /saglik-reklam-ajansi içeriğinin tek kaynağı: React sayfası ve scripts/prerender.js aynı metni buradan okur.
 // Sayfa sınırı: kurumun ne yapabileceğini ve hangi hizmete gideceğini anlatır.
-// Yurt dışına ücretli reklam /saglik-turizmi-reklam-ajansi sayfasınındır.
+// Yurt dışına ücretli reklam /hizmetler/performans-pazarlama sayfasınındır.
 // Mevzuat cümlelerinin dayanağı: 12.11.2025 tarihli ve 33075 sayılı Resmî Gazete, madde 5, 7 ve 8.
 
 export const HEALTH_AD_PAGE = {
@@ -39,7 +39,7 @@ export const HEALTH_AD_PAGE = {
       items: [
         ['Hekimseniz', 'Uzmanlığınızın Google’da ve yapay zekâ yanıtlarında doğru görünmesi için çalışırız. Kapsamı [doktor reklam ajansı](/doktor-reklam-ajansi) sayfasında bulabilirsiniz.'],
         ['Hastaneyseniz', 'Birden çok branşın sayfasını, hekim profilini ve dil sürümünü tek düzende toplarız. Ayrıntısı [hastane reklam ajansı](/hastane-reklam-ajansi) sayfasındadır.'],
-        ['Yurt dışından hasta kabul ediyorsanız', 'Yetki belgeniz varsa hedef ülkelerde ücretli kampanya kurarız. Bu işi [sağlık turizmi reklam ajansı](/saglik-turizmi-reklam-ajansi) hizmetimizde yürütürüz.'],
+        ['Yurt dışından hasta kabul ediyorsanız', 'Yetki belgeniz varsa hedef ülkelerde ücretli kampanya kurarız. Bu işi [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) hizmetimizde yürütürüz.'],
         ['Yalnız yurt içinde çalışıyorsanız', 'Reklam yerine web sitesi, tedavi bilgisi ve organik arama üzerinde çalışırız. Site tarafını [web sitesi tasarımı](/hizmetler/web-sitesi-landing-page) hizmetimiz karşılar.'],
       ],
     },
@@ -82,7 +82,7 @@ export const HEALTH_AD_PAGE = {
     ['Sağlık turizmi yetki belgemiz yok, sizinle çalışabilir miyiz?', 'Evet, ama ücretli yurt dışı kampanyası olmadan. Web sitesi, tedavi bilgisi, hekim profili ve organik arama üzerinde çalışabiliriz.'],
     ['Sosyal medyada öncesi ve sonrası fotoğraf paylaşılabilir mi?', 'Koşulları vardır: hastanın açık rızası, aynı çekim koşulları ve tarih bilgisi gerekir, görsel üzerinde düzeltme yapılamaz ve paylaşım yoruma kapatılır. Yurt içinde bu görseller ücretli olarak öne çıkarılamaz. Ayrıntı için [öncesi-sonrası fotoğraf rehberine](/blog/doktor-oncesi-sonrasi-fotograf) bakın.'],
     ['Kurallara uyulmazsa ajans mı, kurum mu sorumlu olur?', 'Yönetmelik, aykırı tanıtımı yapanı ve paylaşanı aynı derecede sorumlu tutar. Görselin başkası tarafından paylaşılması da sağlık tesisinin sorumluluğunu kaldırmaz. Bu yüzden son onay adımını atlamayız.'],
-    ['Bu sayfanın sağlık turizmi reklam ajansı hizmetinden farkı nedir?', 'Bu sayfa, sağlık alanındaki bir kurumun hangi iletişimi yapabileceğini ve hangi hizmete ihtiyacı olduğunu anlatır. Yurt dışındaki hastaya yönelik ücretli kampanyaların kapsamı [sağlık turizmi reklam ajansı](/saglik-turizmi-reklam-ajansi) sayfasındadır.'],
+    ['Bu sayfanın sağlık turizmi reklam ajansı hizmetinden farkı nedir?', 'Bu sayfa, sağlık alanındaki bir kurumun hangi iletişimi yapabileceğini ve hangi hizmete ihtiyacı olduğunu anlatır. Yurt dışındaki hastaya yönelik ücretli kampanyaların kapsamı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasındadır.'],
   ],
   sourcesTitle: 'Kaynak',
   sources: [
