@@ -10,6 +10,7 @@
     { "source": "/saglik-turizmi-dis-hekimligi", "destination": "/saglik-turizmi/dis-hekimligi", "permanent": true },
     { "source": "/turkiye-de-saglik-turizmi", "destination": "/blog/turkiyede-saglik-turizmi", "permanent": true },
     { "source": "/saglik-turizmi-reklam-ajansi", "destination": "/", "permanent": true },
+    { "source": "/saglik-turizmi-reklam", "destination": "/saglik-turizmi-reklami-nasil-verilir", "permanent": true },
     { "source": "/saglik-turizmi-icin-reklam-ajansi", "destination": "/", "permanent": true },
     { "source": "/saglik-turizmi-isine-nasil-girilir", "destination": "/saglik-turizmi/baslangic-rehberi", "permanent": true },
     { "source": "/saglik-turizmi-dijital-marketing-ajansi", "destination": "/saglik-turizmi-dijital-pazarlama", "permanent": true },

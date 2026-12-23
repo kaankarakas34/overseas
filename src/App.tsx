@@ -464,6 +464,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
 
             {/* Direct Service Pillar Routes */}
             <Route path="/saglik-turizmi-reklam-ajansi" element={<Navigate to="/" replace />} />
+            <Route path="/saglik-turizmi-reklam" element={<Navigate to="/saglik-turizmi-reklami-nasil-verilir" replace />} />
             <Route path="/saglik-turizmi-dijital-pazarlama" element={<HealthTourismSeoRoute topic="digital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/uluslararasi-hasta-kazanimi" element={<ServicePageWrapper serviceIdProp="uluslararasi-hasta-kazanimi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-reklam-ajansi" element={<HealthTourismSeoRoute topic="ad" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
