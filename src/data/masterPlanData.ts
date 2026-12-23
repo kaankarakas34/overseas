@@ -285,44 +285,36 @@ export const MASTER_SERVICES: ServiceItem[] = [
   {
     id: 'uluslararasi-seo-hizmeti',
     title: 'SEO Hizmeti (Hedef Ülkelerde Görünürlük)',
-    shortDesc: 'Hedef ülkelerde ve hedef dillerde markanızı Google ve yapay zeka aramalarında üst sıralara taşıyan uluslararası SEO stratejileri.',
+    shortDesc: 'Birden çok ülke ve dilde yayın yapan siteler için ülke seçimi, adres yapısı, hreflang ve ülke bazında ölçüm.',
     iconName: 'Search',
     category: 'Görünürlük',
-    h1: 'SEO Hizmeti: Hedef Ülkelerde ve Hedef Dillerde Daha Fazla Görünürlük',
-    seoTitle: 'Uluslararası SEO Hizmeti | Overseas Marketing',
-    metaDesc: 'Uluslararası SEO ve GEO stratejileri ile markanızı İngiltere, Avrupa, ABD ve hedef ülkelerde görünür yapın. On-Page, Teknik SEO, Off-Page ve Dijital PR.',
-    fullDesc: 'Arama dünyası değişiyor. SEO artık sadece anahtar kelime sıralaması değildir. Kullanıcılar Google’da ve yapay zeka platformlarında (ChatGPT, Gemini, Perplexity) markanızı ararken, doğru ülkede, doğru dilde ve doğru arama niyetine sahip kullanıcıyı web sitenizle buluşturan bütüncül bir dijital görünürlük mimarisi inşa ediyoruz.',
+    h1: 'Uluslararası SEO ve yurtdışı SEO hizmeti',
+    seoTitle: 'Yurtdışı SEO ve Uluslararası SEO Hizmeti | Overseas',
+    metaDesc: 'Birden çok ülke ve dil için uluslararası SEO: yerel arama araştırması, adres yapısı, hreflang, yerelleştirme ve ülke bazında ölçüm.',
+    fullDesc: 'Sitenizin hedef ülkelerde, doğru dildeki sayfayla bulunmasını sağlarız. Hangi ülkeyle başlanacağına birlikte karar verir, dil sürümlerini birbirine bağlar ve sonucu her ülke için ayrı izleriz.',
     highlights: [
-      'İngiltere, Almanya, Avrupa ve Global pazarlar için yerelleştirilmiş Uluslararası SEO',
-      'On-Page SEO: Topic Cluster, Schema.org ve E-E-A-T uyumlu bilgi mimarisi',
-      'Teknik SEO: Core Web Vitals, site hızı, taranabilirlik, canonical ve hreflang',
-      'Off-Page SEO & Dijital PR: Kaliteli, sektörel ve otoriter bağlantı profili',
-      'Sağlık Turizmi & B2B/Global markalara özel yüksek dönüşümlü anahtar kelime hedeflemesi'
+      'Ülke ve dil önceliğinin birlikte belirlenmesi',
+      'O ülkede gerçekten kullanılan arama ifadelerinin araştırılması',
+      'Klasör, alt alan adı veya ülke alan adı kararı',
+      'Hreflang, canonical ve yönlendirme denetimi',
+      'Search Console verisinin ülke ülke okunması'
     ],
     deliverables: [
-      'Hedef Ülke & Rakip SEO Analiz Raporu',
-      'Uluslararası Anahtar Kelime & Arama Niyeti Eşleme Haritası',
-      'Kapsamlı Teknik SEO & Hreflang İnceleme Dosyası',
-      'On-Page İçerik & Topic Cluster Mimarisi',
-      'Dijital PR & Off-Page Otorite Takip Raporu'
+      'Hedef Ülke ve Rakip Analizi',
+      'Ülke ve Dil Bazında Sayfa Planı',
+      'Teknik SEO ve Hreflang Denetimi',
+      'Yerelleştirme ve Yazım Listesi',
+      'Ülke Bazında Sonuç Raporu'
     ],
-    subChannels: ['Google Search', 'Technical SEO', 'International SEO', 'Digital PR', 'Local SEO & Maps'],
+    subChannels: ['Google Search', 'Technical SEO', 'International SEO', 'Hreflang', 'Search Console'],
     faq: [
-      { q: 'SEO nedir?', a: 'SEO yani Search Engine Optimization, web sitelerinin Google ve diğer arama motorlarında hedef anahtar kelimelerde daha görünür olması için yapılan teknik, içerik ve otorite çalışmalarının bütünüdür.' },
-      { q: 'SEO hala önemli mi?', a: 'Evet. Yapay zeka tabanlı aramalar büyüyor olsa da Google ve klasik arama motorları halen çok büyük bir kullanıcı trafiğine sahiptir. Ayrıca güçlü SEO altyapısı GEO çalışmalarını da destekler.' },
-      { q: 'SEO ve GEO arasındaki fark nedir?', a: 'SEO klasik arama motorlarında sıralama ve organik görünürlüğe odaklanırken GEO yapay zeka platformlarının markanızı anlamasını ve cevaplarında referans göstermesini hedefler.' },
-      { q: 'SEO ve GEO birlikte yapılabilir mi?', a: 'Evet. Hatta güçlü bir dijital görünürlük stratejisinde SEO ve GEO birlikte ele alınmalıdır.' },
-      { q: 'Uluslararası SEO nedir?', a: 'Uluslararası SEO bir web sitesinin farklı ülkelerde ve farklı dillerde arama sonuçlarında görünür olması için yapılan SEO çalışmalarına verilen isimdir.' },
-      { q: 'Hedef ülkeye özel SEO yapılabilir mi?', a: 'Evet. İngiltere, Almanya, Fransa, Amerika veya farklı bir ülke için ayrı anahtar kelime, içerik ve rakip stratejisi oluşturulabilir.' },
-      { q: 'SEO için içerikleri çevirmek yeterli mi?', a: 'Hayır. İçerikler hedef ülkenin diline, arama alışkanlıklarına ve anahtar kelimelerine göre lokalize edilmelidir.' },
-      { q: 'On-Page SEO nedir?', a: 'On-Page SEO web sitesinin kendi içerisinde yapılan başlık, içerik, URL, internal link, schema ve benzeri optimizasyonları kapsar.' },
-      { q: 'Off-Page SEO nedir?', a: 'Off-Page SEO web sitesi dışında yapılan backlink, dijital PR, marka mention ve otorite çalışmalarını kapsar.' },
-      { q: 'Teknik SEO nedir?', a: 'Teknik SEO web sitesinin taranabilirlik, indexlenebilirlik, hız, mobil uyumluluk ve site mimarisi gibi teknik özelliklerinin optimize edilmesidir.' },
-      { q: 'SEO sonuçları ne kadar sürede alınır?', a: 'SEO sonuçları sektörün rekabetine, web sitesinin mevcut otoritesine, hedef kelimelere ve yapılan çalışmaların kapsamına göre değişir. SEO orta ve uzun vadeli bir büyüme kanalıdır.' },
-      { q: 'Sağlık turizmi için SEO yapılabilir mi?', a: 'Evet. Sağlık turizmi SEO çalışmalarında özellikle hedef ülkelerdeki yüksek ticari niyetli tedavi ve klinik aramalarına odaklanılabilir.' },
-      { q: 'SEO ile hasta bulunabilir mi?', a: 'SEO doğrudan hasta garantisi vermez ancak tedavi veya klinik arayan yüksek niyetli kullanıcıların web sitenizi bulmasını sağlayarak yeni hasta adayları oluşturur.' },
-      { q: 'Google Ads mi SEO mu?', a: 'İkisi birbirinin alternatifi değildir. Google Ads kısa vadeli görünürlük sağlarken SEO uzun vadeli organik görünürlük ve marka otoritesi oluşturur.' },
-      { q: 'SEO çalışmasında backlink gerekli mi?', a: 'Birçok rekabetçi sektörde kaliteli ve ilgili backlinkler SEO otoritesinin oluşmasına katkı sağlar; kalite ve sektörel alaka üzerine kurulmalıdır.' }
+      { q: 'Kaç dille başlamalıyız?', a: 'Güncel tutabileceğiniz kadar. Çoğu kurum için bir veya iki dil iyi bir başlangıçtır. O dilde gelen soruya cevap verecek biri yoksa sayfayı açmak için erken olabilir.' },
+      { q: 'İçerikleri çevirmek yeterli mi?', a: 'Çoğu zaman hayır. Çeviri, Türkçedeki aramayı başka dile taşır; o ülkede insanlar farklı kelimeler yazıyor olabilir. Metin yerel aramaya göre düzenlenmelidir.' },
+      { q: 'Her ülke için ayrı alan adı almak gerekir mi?', a: 'Hayır. Tek alan adı altında dil klasörleri birçok kurum için yeterlidir. Ülke alan adı, o pazara ayrı ekip ve bütçe ayrılabiliyorsa düşünülür.' },
+      { q: 'Aynı dili konuşan ülkelere aynı sayfa gösterilebilir mi?', a: 'Evet, içerik aynıysa tek sayfa yeterli olabilir. Fiyat, para birimi, kural veya hizmet değişiyorsa ülkeye özel sürüm gerekir.' },
+      { q: 'Uluslararası SEO ne kadar sürede sonuç verir?', a: 'Kesin süre veremeyiz. Sitenin geçmişi, rekabet, dil sayısı ve yayın hızı süreyi değiştirir. İlk bakılacak sonuç sıralama değil, yeni dil sayfalarının dizine girip girmediğidir.' },
+      { q: 'Birincilik garantisi veriyor musunuz?', a: 'Hayır. Sıralamaya Google karar verir. Yapılacak işi, teslim edilecekleri ve ölçümü yazılı olarak paylaşırız.' },
+      { q: 'Bağlantı satın alıyor musunuz?', a: 'Hayır. Hedef ülkede sizinle gerçekten ilgili yayın ve kurumların kaynak gösterebileceği içerik hazırlamayı tercih ederiz.' }
     ]
   },
   {

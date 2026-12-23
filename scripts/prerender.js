@@ -13,7 +13,9 @@ import { HOSPITAL_AD_PAGE } from '../src/data/hospitalAdAgencyPage.mjs';
 import { CLINIC_AD_PAGE } from '../src/data/clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
-import { adManagementHtml } from '../src/data/adManagementPage.mjs';
+import { AD_MANAGEMENT_TR } from '../src/data/adManagementPage.mjs';
+import { INTERNATIONAL_SEO_TR } from '../src/data/internationalSeoPage.mjs';
+import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
 import path from 'path';
@@ -330,7 +332,7 @@ const ROUTES = [
     h1: 'Sağlık turizmi reklam yönetimi: ülke, branş ve dönüşüm odaklı plan',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / Reklam Yönetimi</p>
-      ${adManagementHtml()}
+      ${serviceSectionsHtml(AD_MANAGEMENT_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Alt Hizmetler ve Çapraz Çözümler</h3>
         <p><strong>Alt Hizmetler:</strong> <a href="/saglik-turizmi-google-ads">Google Ads Yönetimi</a> | <a href="/saglik-turizmi-meta-reklamlari">Meta Reklam Yönetimi</a></p>
@@ -343,16 +345,12 @@ const ROUTES = [
   },
   {
     path: '/hizmetler/uluslararasi-seo-hizmeti',
-    title: 'Sağlık Turizmi Uluslararası SEO Hizmeti | Çok Dilli Organik Büyüme',
-    description: 'İngilizce, Almanca ve hedef dillerde klinik ve doktorlar için uluslararası SEO mimarisi, teknik altyapı ve E-E-A-T içerik stratejisi.',
-    h1: 'Uluslararası Sağlık Turizmi SEO Hizmeti',
+    title: 'Yurtdışı SEO ve Uluslararası SEO Hizmeti | Overseas',
+    description: 'Birden çok ülke ve dil için uluslararası SEO: yerel arama araştırması, adres yapısı, hreflang, yerelleştirme ve ülke bazında ölçüm.',
+    h1: 'Uluslararası SEO ve yurtdışı SEO hizmeti',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / Uluslararası SEO</p>
-      <section>
-        <h2>Çok Dilli Global Organik Büyüme</h2>
-        <p>Klinik web sitenizi İngiltere, DACH ve Avrupa arama motorlarında üst sıralara taşıyan semantik içerik ve teknik SEO altyapısı kuruyoruz.</p>
-        <p>Uluslararası SEO hizmetimiz; teknik denetim, hreflang mimarisi, hedef dillerde medikal makale üretimi, dijital PR ve yerel otorite inşasını kapsar.</p>
-      </section>
+      ${serviceSectionsHtml(INTERNATIONAL_SEO_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Entegre Ekosistem Bağlantıları</h3>
         <p><strong>Tamamlayıcı Çözümler:</strong> <a href="/hizmetler/geo-generative-engine-optimization">GEO (Yapay Zekâ Görünürlüğü)</a> | <a href="/hizmetler/web-sitesi-landing-page">Web Sitesi & Landing Page</a> | <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a></p>

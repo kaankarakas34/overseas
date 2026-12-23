@@ -1,10 +1,8 @@
 import { Link } from 'react-router-dom';
-import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs';
 import { splitLinks } from '../data/healthTourismSeoPage.mjs';
-import { useLanguage } from '../context/LanguageContext';
 import { SiteImage } from './ui/site-image';
 
-interface AdSection {
+interface ServiceSection {
   id: string;
   kicker: string;
   title: string;
@@ -12,6 +10,7 @@ interface AdSection {
   image?: string;
   table?: { caption?: string; head: string[]; rows: string[][] };
   steps?: string[][];
+  sources?: string[][];
 }
 
 const Rich = ({ text }: { text: string }) => (
@@ -22,10 +21,9 @@ const Rich = ({ text }: { text: string }) => (
   </>
 );
 
-/** Reklam yönetimi hizmetinin gövdesi; metin iki dilde adManagementPage.mjs dosyasından gelir. */
-export function AdManagementSections({ onOpenConsultation }: { onOpenConsultation: () => void }) {
-  const { isEn } = useLanguage();
-  const sections = (isEn ? AD_MANAGEMENT_EN : AD_MANAGEMENT_TR).sections as AdSection[];
+/** Hizmet sayfasının gövdesi; metin src/data altındaki sayfa dosyasından, seçili dilde gelir. */
+export function ServiceSections({ content, onOpenConsultation }: { content: { cta: string; sections: unknown[] }; onOpenConsultation: () => void }) {
+  const sections = content.sections as ServiceSection[];
   const withImage = sections.filter(section => section.image);
 
   return (
@@ -82,12 +80,20 @@ export function AdManagementSections({ onOpenConsultation }: { onOpenConsultatio
                 ))}
               </ol>
             )}
+
+            {section.sources && (
+              <ul className="space-y-1 text-[15px]">
+                {section.sources.map(([label, url]) => (
+                  <li key={url}><a href={url} target="_blank" rel="noopener noreferrer" className="text-om-blue underline underline-offset-4">{label}</a></li>
+                ))}
+              </ul>
+            )}
           </section>
         );
       })}
 
       <button type="button" onClick={onOpenConsultation} className="om-btn om-btn-primary">
-        {isEn ? 'Request a media plan for your country and treatment' : 'Ülke ve branşınıza göre medya planı isteyin'}
+        {content.cta}
       </button>
     </div>
   );

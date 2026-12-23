@@ -30,7 +30,9 @@ import { MASTER_SERVICES_EN } from '../i18n/masterPlanData.en';
 import { SERVICE_RELATIONS } from '../data/serviceRelations';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton, SheenPillLink } from './ui/sheen-pill-button';
-import { AdManagementSections } from './AdManagementSections';
+import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs';
+import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
+import { ServiceSections } from './ServiceSections';
 import { SiteImage } from './ui/site-image';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -144,6 +146,10 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
     }
     return isEn ? 'General' : 'Genel';
   };
+
+  // Yalnız sorusu olan başlıklar gösterilir; tek başlık varsa filtre gerekmez.
+  const visibleFaqCategories = faqCategories.filter((cat, i) => i === 0 || service.faq.some(item => getFaqGroup(item.q) === cat));
+  const hasFaqFilter = visibleFaqCategories.length > 2;
 
   const filteredFaqs = service.faq.filter(item => {
     const group = getFaqGroup(item.q);
@@ -338,111 +344,9 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
 
         {/* 2. Structured Sub-Headings (Specific layout for Sağlık Turizmi Reklam Yönetimi) */}
         {serviceId === 'performans-pazarlama' ? (
-          <AdManagementSections onOpenConsultation={onOpenConsultation} />
+          <ServiceSections content={isEn ? AD_MANAGEMENT_EN : AD_MANAGEMENT_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'uluslararasi-seo-hizmeti' || serviceId === 'seo' ? (
-          <div className="space-y-20 pt-10">
-            
-            {/* SEO Section 1: Uluslararası SEO & Hedef Ülkelerde Görünürlük */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Uluslararası Arama Stratejisi
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Hedef Ülkelerde ve Dillerde Daha Fazla Görünürlük
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Bir şirketin Türkiye'de Google'da iyi sıralamalar alması, İngiltere'de veya Almanya'da da aynı performansı göstereceği anlamına gelmez. İçerikleri sadece tercüme etmek yeterli değildir; İngiltere, ABD, Almanya, Fransa veya Körfez ülkelerinin gerçek arama niyetlerine ve dil kullanımına göre yerelleştirilmiş Uluslararası SEO stratejisi oluşturuyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="international_seo_analytics" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* SEO Section 2: On-Page SEO & Topic Cluster Mimarisi */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  On-Page SEO & Content Strategy
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  On-Page SEO ve Topic Cluster İçerik Mimarisi
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  SEO yalnızca belirli anahtar kelimeleri sayfada tekrar etmek değildir. Sayfa başlıkları, H1-H3 başlık hiyerarşisi, meta title/description optimizasyonu, iç linkleme (internal linking), Schema.org işaretlemeleri ve E-E-A-T uyumlu konu kümeleri (topic cluster) kurarak Google'ın ve kullanıcıların içeriği eksiksiz anlamasını sağlıyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="hero_health_tech" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* SEO Section 3: Teknik SEO Altyapısı */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Teknik SEO & Core Web Vitals
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Kusursuz Teknik SEO Altyapısı
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Güçlü bir içerik zayıf bir teknik altyapı üzerine kurulduğunda sonuç sınırlı kalır. Core Web Vitals, site hızı, mobil uyumluluk, indeksleme denetimleri, canonical yapılandırması, sitemap, hreflang etiketleri ve robots.txt tarama bütçesi optimizasyonları ile sitenizin teknik sağlığını en üst seviyeye çıkartıyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="crm_ai_dashboard" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* SEO Section 4: Off-Page SEO & Etik Dijital PR */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Off-Page SEO & Digital PR
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Etik Dijital PR ve Dijital Otorite İnşası
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Google yalnızca sitenizin kendi içinde söylediğine bakmaz; dijital dünyadaki otoritenizi de değerlendirir. Yüzlerce kalitesiz paravan blog (PBN) yerine sektörünüz ve hedef ülkenizle doğrudan alakalı otoriter yayın organlarında Dijital PR ve doğal bağlantı profili oluşturuyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="aesthetic_case_visual" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* SEO Section 5: Sağlık Turizmi & B2B Ticari Görünürlük */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Ticari Niyet Odaklı Sıralamalar
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Yüksek Ticari Niyet Taşıyan Arama Hedeflemesi
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  "Dental implant Turkey price" veya "Hair transplant Istanbul cost" gibi doğrudan karar verme ve satın alma aşamasındaki aramaları hedefliyoruz. Sıralamada birinci olmak tek başına yeterli değildir; amacımız doğru kullanıcıyı doğru sayfaya getirerek ticari talep üretmektir.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="dental_case_visual" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* SEO Advisory Conclusion Block */}
-            <div className="p-8 sm:p-10 rounded-3xl bg-white/55 border border-om-blue/20 space-y-4">
-              <h3 className="text-xl font-semibold text-om-navy">
-                SEO + GEO Bütünleşik Büyüme Stratejisi
-              </h3>
-              <p className="text-[16px] text-om-muted leading-relaxed">
-                SEO ve GEO'yu birbirinin rakibi değil, aynı görünürlük piramidinin katmanları olarak yönetiyoruz. Google organik sonuçlarında birinci sayfada görünürken ChatGPT ve Gemini cevaplarında referans gösterilen marka olmak için bizimle iletişime geçin.
-              </p>
-            </div>
-
-          </div>
+          <ServiceSections content={isEn ? INTERNATIONAL_SEO_EN : INTERNATIONAL_SEO_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'web-sitesi-landing-page' || serviceId === 'web-sitesi' ? (
           <div className="space-y-20 pt-10">
             
@@ -1007,8 +911,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             </h2>
             <p className="text-[16px] text-om-muted">
               {isEn 
-                ? 'Comprehensive guidance on ad platforms, strategic budgeting, lead flows, and regulatory compliance.'
-                : 'Platformlar, stratejik planlama, bütçelendirme ve yasal koşullar hakkında detaylı bilgilendirme.'}
+                ? 'Short answers to the questions we hear most often about this service.'
+                : 'Bu hizmet hakkında en çok sorulan soruların kısa yanıtları.'}
             </p>
           </div>
 
@@ -1029,7 +933,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
 
             {/* Sub-Category Filters */}
             <div className="flex flex-wrap items-center justify-center gap-1.5">
-              {faqCategories.map(cat => (
+              {hasFaqFilter && visibleFaqCategories.map(cat => (
                 <button
                   key={cat}
                   onClick={() => setFaqCategory(cat)}
@@ -1060,9 +964,11 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                     className="w-full p-5 flex items-center justify-between gap-4 text-left hover:bg-om-arctic transition-colors cursor-pointer"
                   >
                     <div className="flex items-center gap-2">
+                      {hasFaqFilter && (
                       <span className="text-[13px] font-semibold px-2 py-0.5 rounded-xl bg-om-arctic text-om-blue shrink-0">
                         {getFaqGroup(item.q)}
                       </span>
+                      )}
                       <span className="text-[17px] font-semibold text-om-navy">
                         {item.q}
                       </span>

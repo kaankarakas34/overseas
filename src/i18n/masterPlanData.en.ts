@@ -52,41 +52,34 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'uluslararasi-seo-hizmeti',
     title: 'International SEO for Healthcare',
-    shortDesc: 'Rank your clinic on page 1 of Google across the UK, Germany, and Europe with semantic E-E-A-T architecture and technical SEO.',
+    shortDesc: 'Country selection, URL structure, hreflang and country-level measurement for websites that serve several countries and languages.',
     iconName: 'Search',
     category: 'Görünürlük',
-    h1: 'International SEO: Organic Patient Acquisition in Target Countries',
-    seoTitle: 'International Medical SEO Agency | Overseas Marketing',
-    metaDesc: 'Scale organic patient inquiries across the UK, DACH, and Europe with multilingual technical SEO, E-E-A-T medical content, and digital PR.',
-    fullDesc: 'Search is evolving beyond simple keywords. When prospective patients search for treatments in the UK, Germany, or the US, our multilingual SEO architecture ensures your clinic dominates search results with verified medical authority and high conversion intent.',
+    h1: 'International and Multilingual SEO Service',
+    seoTitle: 'International SEO Service | Multilingual & Multi-Country SEO | Overseas',
+    metaDesc: 'International SEO for several countries and languages: local search research, URL structure, hreflang, localisation and country-level measurement.',
+    fullDesc: 'We help your website be found in your target countries with a page in the right language. We decide together which country comes first, connect the language versions and follow the results of each country separately.',
     highlights: [
-      'Multilingual International SEO tailored for the UK, DACH, and European markets',
-      'On-Page Medical SEO: Topic clusters, Schema.org medical markup, and E-E-A-T architecture',
-      'Technical SEO: Core Web Vitals optimization, site speed, hreflang, and crawlability',
-      'Off-Page SEO & Digital PR: Authoritative healthcare citations and backlink profiles',
-      'High-commercial intent keyword mapping for treatments and surgical procedures'
+      'Country and language priorities agreed together',
+      'Research into the terms people really use in each country',
+      'Folder, subdomain or country domain decision',
+      'Hreflang, canonical and redirect audit',
+      'Search Console data read country by country'
     ],
     deliverables: [
-      'Target Country Competitive SEO Audit',
-      'Multilingual Medical Keyword & Intent Mapping',
-      'Technical SEO & Hreflang Configuration File',
-      'E-E-A-T Content Cluster Blueprint',
-      'Monthly Organic Visibility & Attribution Report'
+      'Target Country and Competitor Analysis',
+      'Page Plan by Country and Language',
+      'Technical SEO and Hreflang Audit',
+      'Localisation and Writing Checklist',
+      'Results Report by Country'
     ],
-    subChannels: ['Google Search', 'Technical SEO', 'International SEO', 'Digital PR', 'Local SEO & Maps'],
+    subChannels: ['Google Search', 'Technical SEO', 'International SEO', 'Hreflang', 'Search Console'],
     faq: [
-      {
-        q: 'What is International Medical SEO?',
-        a: 'It is the strategic optimization of your clinical website to rank organically for treatment searches in foreign countries and multiple target languages.'
-      },
-      {
-        q: 'Is simple machine translation enough for foreign SEO?',
-        a: 'No. Medical terms, search slang, and user queries differ vastly across countries. Content must be culturally localized and mapped to native search volumes.'
-      },
-      {
-        q: 'How long before we see organic international patient inquiries?',
-        a: 'Technical improvements and initial ranking gains typically manifest within 3 to 6 months, building a compounding, cost-effective source of patient inquiries.'
-      }
+      { q: 'How many languages should we start with?', a: 'As many as you can keep up to date. For most organisations, one or two is a good start. If nobody can answer questions in that language, it may be too early.' },
+      { q: 'Is translating our content enough?', a: 'Usually not. Translation carries a Turkish search into another language, while people in that country may use different words. The text should follow local searches.' },
+      { q: 'Do we need a separate domain for each country?', a: 'No. Language folders under one domain are enough for many organisations. A country domain makes sense when that market has its own team and budget.' },
+      { q: 'How long does international SEO take?', a: 'We cannot give a fixed time. Site history, competition, the number of languages and publishing speed all matter. The first thing to check is whether the new language pages are indexed.' },
+      { q: 'Do you guarantee first place?', a: 'No. Google decides the rankings. We share the work, the deliverables and the measurement in writing.' }
     ]
   },
   {

@@ -1,10 +1,10 @@
 // /hizmetler/performans-pazarlama sayfasının Türkçe ve İngilizce gövde metni.
-// Kullanan yerler: AdManagementSections.tsx (iki dil) ve scripts/prerender.js (Türkçe statik HTML).
+// Kullanan yerler: ServiceSections.tsx (iki dil) ve scripts/prerender.js (Türkçe statik HTML).
 // Sınır: burada ücretli reklamın bütünü anlatılır. Yalnız Google /saglik-turizmi-google-ads,
 // yalnız Meta /saglik-turizmi-meta-reklamlari, bütün kanallar /saglik-turizmi-dijital-pazarlama sayfasınındır.
-import { splitLinks } from './healthTourismSeoPage.mjs';
 
 export const AD_MANAGEMENT_TR = {
+  cta: 'Ülke ve branşınıza göre medya planı isteyin',
   sections: [
     {
       id: 'reklam-planlama',
@@ -113,6 +113,7 @@ export const AD_MANAGEMENT_TR = {
 };
 
 export const AD_MANAGEMENT_EN = {
+  cta: 'Request a media plan for your country and treatment',
   sections: [
     {
       id: 'reklam-planlama',
@@ -213,16 +214,3 @@ export const AD_MANAGEMENT_EN = {
     },
   ],
 };
-
-const esc = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-const rich = text => splitLinks(text).map(part => part.href ? `<a href="${part.href}">${esc(part.text)}</a>` : esc(part.text)).join('');
-
-/** JavaScript çalıştırmayan botlar için Türkçe gövdenin statik HTML'i. */
-export function adManagementHtml() {
-  return AD_MANAGEMENT_TR.sections.map(s => `<section id="${s.id}"><h2>${esc(s.title)}</h2>${[
-    ...s.text.map(text => `<p>${rich(text)}</p>`),
-    s.image && `<img src="/images/${s.image}-1200.webp" alt="${esc(s.alt)}" loading="lazy">`,
-    s.table && `<table>${s.table.caption ? `<caption>${esc(s.table.caption)}</caption>` : ''}<thead><tr>${s.table.head.map(cell => `<th scope="col">${esc(cell)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map(row => `<tr>${row.map(cell => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`,
-    s.steps && `<ol>${s.steps.map(([title, text]) => `<li><h3>${esc(title)}</h3><p>${esc(text)}</p></li>`).join('')}</ol>`,
-  ].filter(Boolean).join('')}</section>`).join('\n');
-}
