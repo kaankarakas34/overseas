@@ -1,0 +1,16 @@
+﻿hedef sorgu,hedef URL,mevcut gösterim,mevcut ortalama konum,tıklama,Google sonuç niyeti (23.12.2026),karar (geçici),gerekçe,kanıt linki,owner
+sağlık turizmi reklam ajansı,/,71,90.2,0,ajans,KORU + çakışmayı çöz,V2 M01 ve MP-01 sahibi ana sayfa; /saglik-turizmi-reklam-ajansi aynı niyeti taşıyor,docs/seo/nav-01-gsc-esleme.md,NAV-10 / MONEY-01
+sağlık turizmi ajansı,/,362,76.2,0,ölçülmedi,KORU + çakışmayı çöz,V2 sahibi ana sayfa; geçmiş gösterimlerin çoğu /saglik-turizmi-ajansi sayfasında,docs/seo/nav-01-gsc-esleme.md,NAV-10 / MONEY-01
+sağlık turizmi ajansları,/saglik-turizmi-ajansi,129,88.2,0,ölçülmedi,GÜNCELLE (öneri),Karşılaştırma ve seçim niyeti; V2 P12. Bu yazım evrende ayrı kayıt olarak doğrulanmalı,docs/seo/nav-01-gsc-esleme.md,NAV-10
+sağlık turizmi dijital pazarlama ajansı,/saglik-turizmi-dijital-pazarlama,20,79.6,0,ajans,GÜNCELLE,V2 M03 sahibi; sayfa kısa ve ajans niyetini başlıkta taşımıyor,docs/seo/nav-01-gsc-esleme.md,MONEY-07
+sağlık turizmi pazarlama ajansı,/saglik-turizmi-dijital-pazarlama,121,84.5,0,ölçülmedi,GÜNCELLE,V2 M03 zorunlu ifadesi,docs/seo/nav-01-gsc-esleme.md,MONEY-07
+istanbul sağlık turizmi reklam ajansı,/istanbul-saglik-turizmi-reklam-ajansi,VERİ YOK,VERİ YOK,VERİ YOK,ajans,GÜNCELLE + ÖNCELİK YÜKSELT,V2 T11 sahibi; Overseas İstanbul’da,docs/seo/nav-01-gsc-esleme.md,YEREL-01
+sağlık turizmi seo,/saglik-turizmi-seo,816,76.0,1,ajans,FARKLILAŞTIR,V2 M05; /hizmetler/uluslararasi-seo-hizmeti ile sınır çizilmeli,docs/seo/nav-01-gsc-esleme.md,NAV-10 / CNT-02
+sağlık turizmi seo ajansı,/saglik-turizmi-seo,335,60.0,0,ajans (seo sorgusuna göre),KORU,V2 M05 birincil sahip,docs/seo/nav-01-gsc-esleme.md,CNT-02
+yurtdışı seo,/hizmetler/uluslararasi-seo-hizmeti,124,90.7,0,karma,KORU,MP-02 ve V2 M11 sahibi,docs/seo/nav-01-gsc-esleme.md,MONEY-02
+sağlık turizmi reklam,/hizmetler/performans-pazarlama,66,78.0,0,ajans + harita sonucu,SAHİP DEĞİŞİKLİĞİ ÖNERİSİ,V2 P11 rehberi sahip gösteriyor; Google sonucu hizmet ağırlıklı. Kullanıcı onayı gerekir,docs/seo/nav-01-gsc-esleme.md,NAV-10 / MONEY-06
+sağlık turizmi reklamları,/hizmetler/performans-pazarlama,143,85.5,0,karma,KORU,MP-04 ve V2 M04; ayrı URL açılmaz,docs/seo/nav-01-gsc-esleme.md,MONEY-06
+sağlık turizmi reklam yönetimi,/hizmetler/performans-pazarlama,86,74.5,0,ajans,KORU,MP-04 ve V2 M04 birincil sahip,docs/seo/nav-01-gsc-esleme.md,MONEY-06
+sağlık turizminde dijital pazarlama,/blog/saglik-turizminde-dijital-pazarlama-rehberi,270,77.6,0,rehber,KORU,V2 P11 birincil sahip; hizmet sayfasından ayrı niyet,docs/seo/nav-01-gsc-esleme.md,CNT-01
+sağlık turizmi pazarlaması,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,174,70.0,0,karma,KORU,V2 P13 birincil sahip,docs/seo/nav-01-gsc-esleme.md,CNT-01
+sağlık turizmi nasıl yapılır,/saglik-turizmi/nasil-yapilir,337,52.9,0,rehber,KORU,V2 L12; eski adres buraya yönleniyor,docs/seo/nav-01-gsc-esleme.md,CNT-11
