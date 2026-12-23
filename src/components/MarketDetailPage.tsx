@@ -7,6 +7,7 @@ import { MarketItem, MASTER_MARKETS } from '../data/masterPlanData';
 import { MASTER_MARKETS_EN } from '../i18n/masterPlanData.en';
 import { useLanguage } from '../context/LanguageContext';
 import { BenchmarkTable } from './BenchmarkTable';
+import { ArcticBackdrop } from './ui/arctic-backdrop';
 
 interface MarketDetailPageProps {
   slug: string;
@@ -78,42 +79,42 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
   };
 
   return (
-    <div className="w-full bg-[#F8FAFC]">
+    <div className="om-page w-full overflow-x-clip pb-12">
+      <ArcticBackdrop />
       {/* 1. HERO */}
-      <section className="relative pt-28 pb-16 md:pt-36 md:pb-24 bg-gradient-to-b from-[#0B1528] via-[#0F1E38] to-[#152747] text-white overflow-hidden">
-        <div className="absolute inset-0 bg-[radial-gradient(#446CB5_1px,transparent_1px)] [background-size:24px_24px] opacity-15 pointer-events-none" />
+      <section className="pt-32 pb-16 sm:pt-36 md:pb-20">
 
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
           <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
-            <nav aria-label="Breadcrumb" className="inline-flex items-center gap-2 text-xs font-medium text-slate-300 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full border border-white/15">
-              <Link to="/" className="hover:text-white transition-colors flex items-center gap-1">
+            <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-[15px] font-medium text-om-muted">
+              <Link to="/" className="inline-flex items-center gap-1 transition-colors hover:text-om-blue">
                 <ArrowLeft className="w-3.5 h-3.5" /> {isEn ? 'Home' : 'Ana Sayfa'}
               </Link>
-              <span className="text-slate-500">/</span>
-              <Link to="/ulkeler" className="hover:text-white transition-colors">
+              <span className="text-om-muted">/</span>
+              <Link to="/ulkeler" className="inline-flex items-center gap-1 transition-colors hover:text-om-blue">
                 {isEn ? 'Target Markets' : 'Hedef Ülkeler'}
               </Link>
-              <span className="text-slate-500">/</span>
-              <span className="text-white font-semibold">{market.countryName || market.title}</span>
+              <span className="text-om-muted">/</span>
+              <span className="font-semibold text-om-navy">{market.countryName || market.title}</span>
             </nav>
-            <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-[#446CB5]/30 text-[#8BB2F9] border border-[#446CB5]/50">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-om-glacier bg-om-arctic px-4 py-1.5 text-[15px] font-semibold text-om-blue">
               <span className="text-base">{market.flagEmoji || '🌐'}</span> {market.countryName || market.title} {isEn ? 'Tailored Strategy' : 'Özel Stratejisi'}
             </span>
           </div>
 
           <div className="grid lg:grid-cols-12 gap-12 items-center text-left">
             <div className="lg:col-span-7">
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-tight mb-6">
+              <h1 className="mb-6 text-[clamp(36px,4.8vw,62px)] font-bold leading-[1.07] text-om-navy text-balance">
                 {market.h1}
               </h1>
-              <p className="text-lg sm:text-xl text-slate-300 leading-relaxed mb-8">
+              <p className="mb-8 max-w-[62ch] text-[18px] leading-[1.6] text-om-muted sm:text-[20px]">
                 {ukPlan ? ukPlan.plan : market.overview || market.lead}
               </p>
 
               <div className="flex flex-wrap gap-4 mb-8">
                 <button
                   onClick={onOpenConsultation}
-                  className="px-7 py-3.5 rounded-xl bg-gradient-to-r from-[#446CB5] to-[#2E4E8C] text-white font-semibold shadow-lg hover:shadow-blue-500/25 hover:scale-[1.02] transition-all flex items-center gap-2 cursor-pointer"
+                  className="om-btn om-btn-primary cursor-pointer"
                 >
                   <Phone className="w-4 h-4" /> {isEn ? `Get ${market.countryName || 'Market'} Strategy` : `${market.countryName} Pazar Stratejisi Alın`}
                 </button>
@@ -121,65 +122,65 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
             </div>
 
             {/* FORM */}
-            <div className="lg:col-span-5 bg-white text-slate-800 p-6 sm:p-8 rounded-2xl shadow-2xl border border-slate-100">
-              <h3 className="text-xl font-bold text-[#0B1528] mb-2 flex items-center gap-2">
-                <Globe2 className="w-5 h-5 text-[#446CB5]" /> {market.countryName || market.title} {isEn ? 'Patient Analysis' : 'Hasta Analizi'}
+            <div className="om-glass p-6 sm:p-8 lg:col-span-5">
+              <h3 className="mb-2 flex items-center gap-2 text-[22px] font-semibold leading-snug text-om-navy">
+                <Globe2 className="w-5 h-5 text-om-blue" /> {market.countryName || market.title} {isEn ? 'Patient Analysis' : 'Hasta Analizi'}
               </h3>
-              <p className="text-xs text-slate-500 mb-6">
+              <p className="text-[15px] text-om-muted mb-6">
                 {isEn ? `Let’s build your advertising plan for the ${market.countryName || 'target'} market.` : `${market.countryName} pazarı bütçenizi ve reklam planınızı oluşturalım.`}
               </p>
 
               {formSubmitted ? (
-                <div className="bg-emerald-50 border border-emerald-200 text-emerald-800 p-6 rounded-xl text-center">
-                  <CheckCircle2 className="w-12 h-12 text-emerald-600 mx-auto mb-3" />
-                  <h4 className="font-bold text-lg mb-1">{isEn ? 'Request Received!' : 'Talebiniz Alındı!'}</h4>
-                  <p className="text-xs">{isEn ? 'Our target market strategist will get in touch with you.' : 'Ülke pazar uzmanımız sizinle iletişime geçecektir.'}</p>
+                <div className="rounded-xl border border-om-glacier bg-om-arctic p-6 text-center text-om-navy">
+                  <CheckCircle2 className="w-12 h-12 text-om-blue mx-auto mb-3" />
+                  <h4 className="font-semibold text-lg mb-1">{isEn ? 'Request Received!' : 'Talebiniz Alındı!'}</h4>
+                  <p className="text-[15px]">{isEn ? 'Our target market strategist will get in touch with you.' : 'Ülke pazar uzmanımız sizinle iletişime geçecektir.'}</p>
                 </div>
               ) : (
                 <form onSubmit={handleFormSubmit} className="space-y-4">
                   <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1">{isEn ? 'Full Name' : 'Ad Soyad'}</label>
+                    <label className="block text-[15px] font-semibold text-om-muted mb-1">{isEn ? 'Full Name' : 'Ad Soyad'}</label>
                     <input
                       type="text"
                       required
                       placeholder={isEn ? "Full Name" : "Ad Soyad"}
                       value={formData.fullName}
                       onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:ring-2 focus:ring-[#446CB5] focus:outline-none"
+                      className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-semibold text-slate-700 mb-1">{isEn ? 'Clinic Name' : 'Klinik Adı'}</label>
+                    <label className="block text-[15px] font-semibold text-om-muted mb-1">{isEn ? 'Clinic Name' : 'Klinik Adı'}</label>
                     <input
                       type="text"
                       required
                       placeholder={isEn ? "Clinic Name" : "Klinik Adı"}
                       value={formData.clinicName}
                       onChange={(e) => setFormData({ ...formData, clinicName: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:ring-2 focus:ring-[#446CB5] focus:outline-none"
+                      className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                     />
                   </div>
                   <div className="grid grid-cols-2 gap-3">
                     <div>
-                      <label className="block text-xs font-semibold text-slate-700 mb-1">{isEn ? 'Email' : 'E-Posta'}</label>
+                      <label className="block text-[15px] font-semibold text-om-muted mb-1">{isEn ? 'Email' : 'E-Posta'}</label>
                       <input
                         type="email"
                         required
                         placeholder="doctor@clinic.com"
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:ring-2 focus:ring-[#446CB5] focus:outline-none"
+                        className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-slate-700 mb-1">{isEn ? 'Phone' : 'Telefon'}</label>
+                      <label className="block text-[15px] font-semibold text-om-muted mb-1">{isEn ? 'Phone' : 'Telefon'}</label>
                       <input
                         type="tel"
                         required
                         placeholder="+44 7000 ..."
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 text-sm focus:ring-2 focus:ring-[#446CB5] focus:outline-none"
+                        className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                       />
                     </div>
                   </div>
@@ -190,16 +191,16 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
                       required
                       checked={formData.kvkk}
                       onChange={(e) => setFormData({ ...formData, kvkk: e.target.checked })}
-                      className="mt-1 rounded-xl border-slate-300 text-[#446CB5] focus:ring-[#446CB5]"
+                      className="mt-1 h-4 w-4 shrink-0 accent-om-blue"
                     />
-                    <label htmlFor="market-kvkk" className="text-[11px] text-slate-500 leading-snug">
+                    <label htmlFor="market-kvkk" className="text-[14px] text-om-muted leading-snug">
                       {isEn ? 'I consent to data processing for consultation.' : 'KVKK Aydınlatma Metnini okudum, kabul ediyorum.'}
                     </label>
                   </div>
                   <button
                     type="submit"
                     disabled={formLoading}
-                    className="w-full py-3 bg-[#446CB5] hover:bg-[#345693] text-white font-semibold rounded-lg text-sm transition-colors shadow-md flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                    className="om-btn om-btn-primary w-full cursor-pointer disabled:opacity-50"
                   >
                     {formLoading ? (isEn ? 'Sending...' : 'Gönderiliyor...') : <>{isEn ? 'Get Market Analysis' : 'Pazar Analizi Al'} <Send className="w-4 h-4" /></>}
                   </button>
@@ -211,31 +212,31 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
       </section>
 
       {/* PASSAGE-FIRST DIRECT ANSWER & BENCHMARK TABLE */}
-      <section className="py-12 bg-white border-b border-slate-150 text-left">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-12 text-left">
+        <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
           {ukPlan ? (
-            <section id="uk-klinik-plani" className="space-y-4 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
-              <h2 className="text-2xl font-bold">{ukPlan.heading}</h2>
+            <section id="uk-klinik-plani" className="om-glass space-y-5 p-6 text-[18px] leading-[1.6] text-om-muted sm:p-10">
+              <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">{ukPlan.heading}</h2>
               <p>{ukPlan.measure}</p><p>{ukPlan.evidence}</p>
               <ul className="list-disc pl-6">{ukEvidence.paths.map((path, i) => (
-                <li key={path}><Link className="underline" to={path}>{ukPlan.labels[i]}</Link></li>
+                <li key={path}><Link className="font-semibold text-om-blue underline underline-offset-4" to={path}>{ukPlan.labels[i]}</Link></li>
               ))}</ul>
-              <Link className="underline" to={isEn ? '/saglik-turizmi-google-ads?lang=en' : '/saglik-turizmi-google-ads'}>{ukPlan.cta}</Link>
+              <Link className="font-semibold text-om-blue underline underline-offset-4" to={isEn ? '/saglik-turizmi-google-ads?lang=en' : '/saglik-turizmi-google-ads'}>{ukPlan.cta}</Link>
             </section>
           ) : <>
-          <div className="bg-[#F8FAFC] p-6 sm:p-8 rounded-2xl border border-slate-200 mb-8">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-[#446CB5]/10 text-[#446CB5] mb-3">
+          <div className="om-glass mb-8 p-6 sm:p-10">
+            <div className="mb-3 flex items-center gap-2 text-[15px] font-semibold text-om-blue">
               <ShieldCheck className="w-3.5 h-3.5" /> {isEn ? 'Market Strategic Blueprint' : 'Pazar Odaklı Stratejik Çerçeve'}
             </div>
-            <h2 className="text-xl sm:text-2xl font-bold text-[#0B1528] mb-3">
+            <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance mb-4">
               {isEn ? `How to Acquire Patients from ${market.countryName || market.title}` : `${market.countryName} Pazarından Nasıl Hasta Kazanılır?`}
             </h2>
-            <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-medium mb-4">
+            <p className="mb-4 max-w-[80ch] text-[18px] leading-[1.6] text-om-navy">
               <strong>{market.countryName || market.title} {isEn ? 'medical tourism marketing' : 'sağlık turizmi pazarlaması'}</strong>; {isEn
                 ? 'The strategic process of driving foreign patient flow to Turkey by addressing local healthcare bottlenecks (long NHS/public waiting lists, high private treatment fees) with localized ad copy, surgeon credentials, and transparent package pricing.'
                 : 'ilgili ülkedeki hastaların arama niyetlerine ve yerel sağlık sistemlerindeki darboğazlara (yüksek tedavi maliyetleri, bekleme süreleri) yanıt veren, yerelleştirilmiş reklam metinleri ve şeffaf paket fiyatlandırmalarıyla Türkiye\'ye hasta akışı sağlama sürecidir.'}
             </p>
-            <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+            <p className="max-w-[80ch] text-[17px] leading-[1.6] text-om-muted">
               {isEn
                 ? 'High-intent treatment searches are captured on Google Ads Search while Meta and Instagram video creatives build clinical trust and surgeon authority.'
                 : 'Google Ads arama ağında yüksek niyetli tedavi sorguları hedeflenirken, Meta ve video kanallarında öncesi/sonrası ve hekim güveni işlenir.'}
@@ -250,18 +251,18 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
 
       {/* 2. INSIGHTS */}
       {!ukPlan && market.insights && market.insights.length > 0 && (
-        <section className="py-16 bg-white text-left">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-2xl font-bold text-[#0B1528] mb-8 text-center">
+        <section className="py-16 text-left">
+          <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+            <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance mb-10 text-center">
               {isEn ? `Critical Patient Behavior in ${market.countryName || market.title}` : `${market.countryName} Pazarı Kritik Hasta Davranışları`}
             </h2>
             <div className="grid md:grid-cols-3 gap-6">
               {market.insights.map((ins, i) => (
-                <div key={i} className="p-6 rounded-2xl bg-[#F8FAFC] border border-slate-100">
-                  <div className="w-8 h-8 rounded-lg bg-[#446CB5] text-white flex items-center justify-center font-bold text-xs mb-4">
+                <div key={i} className="om-glass p-6">
+                  <div className="w-8 h-8 rounded-lg bg-om-blue text-white flex items-center justify-center font-semibold text-[15px] mb-4">
                     {i + 1}
                   </div>
-                  <p className="text-sm text-slate-700 leading-relaxed">{ins}</p>
+                  <p className="text-[16px] text-om-muted leading-relaxed">{ins}</p>
                 </div>
               ))}
             </div>
@@ -270,9 +271,9 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
       )}
 
       {/* 3. OTHER MARKETS */}
-      <section className="py-16 bg-[#F8FAFC] text-left">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h3 className="text-xl font-bold text-[#0B1528] mb-6">
+      <section className="py-16 text-left">
+        <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+          <h3 className="mb-6 flex items-center gap-2 text-[24px] font-semibold text-om-navy">
             {isEn ? 'Other Target Markets' : 'Diğer Hedef Pazarlarımız'}
           </h3>
           <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
@@ -280,11 +281,11 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
               <button
                 key={m.slug}
                 onClick={() => onSelectMarket(m.slug)}
-                className="p-4 rounded-xl border border-slate-200 text-left bg-white hover:border-[#446CB5] transition-all group cursor-pointer"
+                className="om-glass group cursor-pointer p-5 text-left transition-colors hover:border-om-blue"
               >
                 <div className="text-2xl mb-2">{m.flagEmoji || '🌐'}</div>
-                <div className="text-sm font-bold text-slate-800 group-hover:text-[#446CB5] transition-colors flex items-center justify-between">
-                  {m.countryName || m.title} <ArrowRight className="w-4 h-4 text-slate-400 group-hover:translate-x-1 transition-transform" />
+                <div className="text-[16px] font-semibold text-om-navy group-hover:text-om-blue transition-colors flex items-center justify-between">
+                  {m.countryName || m.title} <ArrowRight className="w-4 h-4 text-om-blue group-hover:translate-x-1 transition-transform" />
                 </div>
               </button>
             ))}

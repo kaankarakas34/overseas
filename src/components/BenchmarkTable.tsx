@@ -143,17 +143,17 @@ export const BenchmarkTable: React.FC<BenchmarkTableProps> = ({
     : getCityData();
 
   return (
-    <div className="w-full my-10 bg-white rounded-2xl border border-[#DDE2E8] shadow-sm overflow-hidden text-left">
+    <div className="om-glass my-10 w-full overflow-hidden text-left">
       {/* Table Header Banner */}
-      <div className="bg-gradient-to-r from-[#16202E] to-[#1E293B] text-white p-6 sm:p-7">
-        <div className="flex items-center gap-2 text-[#60A5FA] text-xs font-bold uppercase tracking-wider mb-2">
+      <div className="bg-om-navy p-6 text-white sm:p-8">
+        <div className="mb-3 flex items-center gap-2 text-[15px] font-semibold text-om-glacier">
           <BarChart3 className="w-4 h-4" />
           <span>2026 Sektörel Benchmark &amp; Doğrulanmış Veri</span>
         </div>
-        <h3 className="font-['Inter_Tight'] text-xl sm:text-2xl font-bold text-white tracking-tight leading-snug">
+        <h3 className="text-[clamp(22px,2.4vw,30px)] font-bold leading-[1.2] text-white text-balance">
           {data.title}
         </h3>
-        <p className="text-xs sm:text-sm text-slate-300 mt-2 max-w-3xl leading-relaxed">
+        <p className="mt-3 max-w-3xl text-[17px] leading-[1.6] text-white/80">
           {data.subtitle}
         </p>
       </div>
@@ -162,13 +162,13 @@ export const BenchmarkTable: React.FC<BenchmarkTableProps> = ({
       <div className="overflow-x-auto">
         <table className="w-full text-left border-collapse">
           <thead>
-            <tr className="bg-[#F8FAFC] border-b border-[#DDE2E8]">
+            <tr className="bg-om-arctic border-b border-om-border">
               {data.headers.map((h, i) => (
                 <th
                   key={i}
                   scope="col"
-                  className={`py-3.5 px-4 sm:px-6 text-xs font-bold uppercase tracking-wider ${
-                    i === 0 ? 'text-[#16202E]' : 'text-[#446CB5]'
+                  className={`py-3.5 px-4 sm:px-6 text-[15px] font-semibold ${
+                    i === 0 ? 'text-om-navy' : 'text-om-blue'
                   }`}
                 >
                   {h}
@@ -176,19 +176,19 @@ export const BenchmarkTable: React.FC<BenchmarkTableProps> = ({
               ))}
             </tr>
           </thead>
-          <tbody className="divide-y divide-[#EEF3FB] text-xs sm:text-sm text-[#222222]">
+          <tbody className="divide-y divide-om-arctic text-[16px] text-om-navy">
             {data.rows.map((row, rIdx) => (
               <tr 
                 key={rIdx} 
-                className="hover:bg-[#F8FAFC] transition-colors"
+                className="hover:bg-om-arctic transition-colors"
               >
                 {row.map((cell, cIdx) => (
                   <td
                     key={cIdx}
                     className={`py-3.5 px-4 sm:px-6 ${
                       cIdx === 0 
-                        ? 'font-bold text-[#16202E] bg-slate-50/40' 
-                        : 'text-slate-700 font-medium'
+                        ? 'font-semibold text-om-navy' 
+                        : 'text-om-muted font-medium'
                     }`}
                   >
                     {cell}
@@ -201,12 +201,12 @@ export const BenchmarkTable: React.FC<BenchmarkTableProps> = ({
       </div>
 
       {/* Table Footer with Information Gain & E-E-A-T Source */}
-      <div className="bg-[#F8FAFC] p-4 sm:px-6 border-t border-[#DDE2E8] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[11px] text-slate-500">
+      <div className="bg-om-arctic p-4 sm:px-6 border-t border-om-border flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-[14px] text-om-muted">
         <div className="flex items-center gap-1.5">
-          <ShieldCheck className="w-3.5 h-3.5 text-emerald-600" />
+          <ShieldCheck className="w-3.5 h-3.5 text-om-blue" />
           <span>{data.source}</span>
         </div>
-        <div className="text-[#446CB5] font-semibold">
+        <div className="text-om-blue font-semibold">
           Information Gain &amp; Makinece Taranabilir Semantik Tablo
         </div>
       </div>
