@@ -14,7 +14,7 @@ export const AD_MANAGEMENT_TR = {
       alt: 'Hekim ve sağlık turizmi ekibi, dijital dünya haritası üzerinde hedef ülkeleri inceliyor',
       text: [
         'Sağlık turizmi reklam yönetimi, yurt dışında tedavi arayan kişiye doğru ülkede, doğru dilde ulaşmak ve gelen başvuruyu sonuca kadar izlemektir. Plan dört kararla başlar: hangi ülke, hangi tedavi, hangi platform ve başvuruya kim cevap verecek.',
-        'İlk dönemde tek ülke ve tek tedaviyle başlamayı öneririz. Böylece bütçe bölünmez, hangi reklamın işe yaradığı da daha kolay görülür.',
+        'İlk dönemde tek ülke ve tek tedaviyle başlamayı öneririz. Böylece bütçe bölünmez, hangi reklamın işe yaradığı da daha kolay görülür. Adımları kendiniz görmek isterseniz [sağlık turizmi reklamı nasıl verilir](/saglik-turizmi-reklami-nasil-verilir) rehberini okuyabilirsiniz.',
       ],
     },
     {

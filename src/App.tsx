@@ -486,6 +486,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             {/* Kendi metni olan sayfalar; İngilizce sürümleri yok, her iki dilde Türkçe metin gösterilir. */}
             <Route path="/hastane-reklam-ajansi" element={<HealthTourismSeoPage topic="hospital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-ajansi" element={<HealthTourismSeoPage topic="guide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/saglik-turizmi-reklami-nasil-verilir" element={<HealthTourismSeoPage topic="adGuide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/klinik-reklam-ajansi" element={<HealthTourismSeoPage topic="clinic" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             {MASTER_BRANCHES.filter((b) => b.slug !== 'klinik-reklam-ajansi' && b.slug !== 'hastane-reklam-ajansi').map((b) => (
               <Route
@@ -523,7 +524,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             ))}
 
             {/* Doctor Advertising Hub & Spoke Guides */}
-            {DOCTOR_ARTICLES.map((art) => (
+            {DOCTOR_ARTICLES.filter((art) => art.url !== '/saglik-turizmi-reklami-nasil-verilir').map((art) => (
               <Route
                 key={art.id}
                 path={art.url}

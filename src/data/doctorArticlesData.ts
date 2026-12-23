@@ -346,10 +346,10 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     slug: "saglik-turizmi-reklami-nasil-verilir",
     url: "/saglik-turizmi-reklami-nasil-verilir",
     category: "Uluslararası Sağlık Turizmi",
-    title: "Sağlık Turizmi Reklamı Nasıl Verilir? Meta, Google Ads ve CRM Rehberi 2026",
-    h1: "Sağlık Turizmi Reklamı Nasıl Verilir? Meta Ads, Google Ads ve CRM İle Hasta Kazanımı",
-    seoTitle: "Sağlık Turizmi Reklamı Nasıl Verilir? Meta, Google Ads ve CRM Rehberi | Overseas Marketing",
-    metaDesc: "Sağlık turizmi nasıl reklam verilir? Meta reklamları tek ülke stratejisi, Google Ads anahtar kelime eşleme türleri, form soruları ve sağlık turizmi CRM entegrasyonu rehberi.",
+    title: "Sağlık Turizmi Reklamı Nasıl Verilir?",
+    h1: "Sağlık turizmi reklamı nasıl verilir?",
+    seoTitle: "Sağlık Turizmi Reklamı Nasıl Verilir? Adım Adım Rehber",
+    metaDesc: "Sağlık turizmi reklamı nasıl yapılır? Yetki kontrolü, ülke seçimi, Google Ads ve Meta kurulumu, eşleme türleri, form soruları ve ölçüm adımları.",
     primaryKeyword: "sağlık turizmi reklamı nasıl verilir",
     secondaryKeywords: [
       "sağlık turizmi meta reklamları",
@@ -365,7 +365,7 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     publishedDate: "18 Eylül 2026",
     author: "Overseas Uluslararası Sağlık Turizmi Departmanı",
     reviewer: "Sağlık Turizmi Performans ve Mevzuat Kurulu",
-    quickAnswer: "Sağlık turizmi reklamı; T.C. Sağlık Bakanlığı onaylı Uluslararası Sağlık Turizmi Yetki Belgesi’ne sahip sağlık tesisleri ve aracı kuruluşlar tarafından, yurt dışına yönelik ayrı yabancı dildeki varlıklar üzerinden verilir. Başarılı bir uluslararası hasta kazanımı; Meta Ads (Instagram/Facebook) üzerinde tek ülke ve niş kitle hedeflemesi, Google Ads üzerinde 'hair transplant in Istanbul' gibi long-tail hasta niyetli sorgular ve negatif eşleme listeleri, saat dilimi filtreli hızlı lead formları ve hastayı asla unutturmayan özel bir sağlık turizmi CRM yazılımının entegre çalışmasıyla mümkündür.",
+    quickAnswer: "Sağlık turizmi reklamı, uluslararası sağlık turizmi yetkisi olan sağlık tesisi veya aracı kuruluş tarafından, Türkçe dışındaki bir dilde ve Türkiye hedeflenmeden verilir.",
     sections: [
       {
         heading: "Sağlık Turizmi Nasıl Reklam Verilir? (Yasal ve Stratejik Zemin)",

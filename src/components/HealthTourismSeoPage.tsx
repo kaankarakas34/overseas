@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, Plus } from 'lucide-react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
+import { AD_HOWTO_PAGE } from '../data/adHowToGuide.mjs';
 import { AGENCY_GUIDE_PAGE, guideArticleSchema, guideBreadcrumbSchema } from '../data/agencySelectionGuide.mjs';
 import { DIGITAL_MARKETING_PAGE } from '../data/digitalMarketingPage.mjs';
 import { GEO_AGENCY_PAGE } from '../data/geoAgencyPage.mjs';
@@ -50,7 +51,7 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
   );
 }
 
-const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE, geoAgency: GEO_AGENCY_PAGE, guide: AGENCY_GUIDE_PAGE, digital: DIGITAL_MARKETING_PAGE };
+const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE, geoAgency: GEO_AGENCY_PAGE, guide: AGENCY_GUIDE_PAGE, adGuide: AD_HOWTO_PAGE, digital: DIGITAL_MARKETING_PAGE };
 
 /** Kendi metni olan hizmet sayfaları ve ajans seçimi rehberi aynı düzeni kullanır; rehber Service yerine Article olarak işaretlenir. */
 export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { topic?: keyof typeof PAGES; onOpenConsultation: () => void }) {
