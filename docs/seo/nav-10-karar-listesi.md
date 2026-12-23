@@ -1,6 +1,6 @@
 # NAV-10 · Benzeyen hizmet sayfaları için karar önerisi
 
-Tarih: 24.12.2026. **1. satır kullanıcı tarafından 24.12.2026'da onaylandı ve dalda uygulandı; canlı yayın ayrıca onaylanacak.** Diğer satırlar öneridir.
+Tarih: 24.12.2026. **1. satır kullanıcı tarafından 24.12.2026'da onaylandı ve aynı gün canlıya alındı (`2e16853`).** Diğer satırlar öneridir.
 
 ## Kanıtın sınırı
 
