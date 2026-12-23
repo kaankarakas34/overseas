@@ -1,6 +1,6 @@
 # NAV-10 · Benzeyen hizmet sayfaları için karar önerisi
 
-Tarih: 24.12.2026. **1. satır kullanıcı tarafından 24.12.2026'da onaylandı ve aynı gün canlıya alındı (`2e16853`).** 3. satır da aynı gün uygulandı ve canlıda (`c9be826`). Diğer satırlar öneridir.
+Tarih: 24.12.2026. **1. satır kullanıcı tarafından 24.12.2026'da onaylandı ve aynı gün canlıya alındı (`2e16853`).** 3. satır da aynı gün uygulandı ve canlıda (`c9be826`). 4. satırın hizmet metni de canlıda (`c35c5b3`). Diğer satırlar öneridir.
 
 ## Kanıtın sınırı
 
