@@ -124,7 +124,7 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
 };
 
 // Türkçe sayfaların kendi içeriği vardır; İngilizce sürüm yazılana kadar İngilizce ziyaretçi ilgili genel hizmeti görür.
-const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', ad: 'saglik-turizmi-reklam-ajansi' };
+const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', ad: 'saglik-turizmi-reklam-ajansi', geoAgency: 'geo-generative-engine-optimization' };
 const HealthTourismSeoRoute: React.FC<{ topic?: keyof typeof EN_SERVICE; onOpenConsultation: () => void }> = ({ topic = 'seo', onOpenConsultation }) => {
   const { isEn } = useLanguage();
   return isEn
@@ -411,6 +411,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/hizmetler" element={<ServicesDirectoryPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/hizmetler/crm-otomasyon" element={<ServicesDirectoryPage familyId="technology" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/hizmetler/icerik-marka-yonetimi" element={<ServicesDirectoryPage familyId="content" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/hizmetler/geo-generative-engine-optimization" element={<HealthTourismSeoRoute topic="geoAgency" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route
               path="/hizmetler/:serviceId"
               element={

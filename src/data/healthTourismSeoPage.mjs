@@ -128,6 +128,7 @@ export function healthSeoPageHtml(page = HEALTH_SEO_PAGE) {
     `<nav aria-label="İçindekiler"><ul>${page.sections.map(s => `<li><a href="#${s.id}">${escapeHtml(s.title)}</a></li>`).join('')}<li><a href="#sorular">${escapeHtml(page.faqTitle)}</a></li></ul></nav>`,
     ...page.sections.map(s => `<section id="${s.id}"><h2>${escapeHtml(s.title)}</h2>${[
       s.intro && `<p>${rich(s.intro)}</p>`,
+      s.image && `<figure><img src="/images/${s.image.name}-1200.webp" alt="${escapeHtml(s.image.alt)}" width="${s.image.width}" height="${s.image.height}" loading="lazy"><figcaption>${escapeHtml(s.image.caption)}</figcaption></figure>`,
       s.table && table(s.table),
       s.items && pairs(s.items),
       s.steps && `<ol>${s.steps.map(([title, text]) => `<li><h3>${escapeHtml(title)}</h3><p>${rich(text)}</p></li>`).join('')}</ol>`,

@@ -1,0 +1,133 @@
+// /hizmetler/geo-generative-engine-optimization Türkçe içeriğinin tek kaynağı: React sayfası ve scripts/prerender.js.
+// Sağlık turizmine özel hasta soruları /saglik-turizmi-geo sayfasındadır; burada yöntem, teslim ve ölçüm anlatılır.
+// `geo-kanit` bölümündeki sayılar src/data/geoEvidence.json kaydından alınır.
+
+export const GEO_AGENCY_PAGE = {
+  path: '/hizmetler/geo-generative-engine-optimization',
+  serviceName: 'GEO (Generative Engine Optimization)',
+  serviceCategory: 'GEO ve yapay zekâ görünürlüğü',
+  updated: '2026-12-23',
+  hasEnglish: true,
+  title: 'GEO Ajansı | Yapay Zekâ Arama Optimizasyonu | Overseas',
+  description: 'GEO danışmanlığı: ChatGPT, Gemini, Perplexity ve Google yapay zekâ yanıtlarında markanızı ölçer, erişim ve içerik eksiklerini giderir, sonucu raporlarız.',
+  h1: 'GEO ajansı ve yapay zekâ arama optimizasyonu danışmanlığı',
+  lede: 'Yapay zekâ araçlarının markanız hakkında ne söylediğini kayıt altına alırız. Yanlış veya eksik olanın nedenini bulur, düzeltilebilecek olanı düzeltir ve aynı soruları yeniden sorarız.',
+  answer: {
+    title: 'Generative Engine Optimization nedir?',
+    text: 'Generative Engine Optimization (GEO), bir markanın yapay zekâ ile oluşturulan yanıtlarda doğru anlatılması ve kaynak gösterilebilmesi için yürütülen çalışmadır. Teknik erişim, açık yazılmış içerik ve tutarlı marka bilgisi üzerine kurulur. Cevap motoru optimizasyonu (AEO), LLM optimizasyonu ve ChatGPT optimizasyonu aynı işin farklı adlarıdır.',
+  },
+  sections: [
+    {
+      id: 'teslim',
+      title: 'GEO danışmanlığında ne teslim edilir?',
+      intro: 'Her aşamanın sonunda elinizde inceleyebileceğiniz bir belge olur.',
+      image: { name: 'geo_ai_search', width: 1200, height: 670, alt: 'Yapay zekâ aramalarında ülkelere göre görünürlüğü gösteren örnek GEO paneli', caption: 'Temsilî panel görselidir, müşteri verisi içermez.' },
+      items: [
+        ['Soru listesi', 'Müşterinizin sorabileceği sorular; pazar, dil ve karar aşamasına göre gruplanır. Marka adı geçen ve geçmeyen sorular ayrı tutulur.'],
+        ['Başlangıç raporu', 'Her soru için araç, tarih, yanıt, markanın geçip geçmediği ve gösterilen kaynak adresi.'],
+        ['Erişim denetimi', 'Hangi tarayıcının siteye girebildiği, hangi sayfanın dizinde olduğu ve metnin JavaScript olmadan okunup okunmadığı.'],
+        ['Düzeltme listesi', 'Yanlış bilgi, eksik cevap ve çelişen sayfalar; etkisine ve zorluğuna göre sıralanmış.'],
+        ['Karşılaştırma raporu', 'Aynı soruların yeniden ölçümü. Değişmeyen ve kötüleşen sonuçlar da raporda yer alır.'],
+      ],
+    },
+    {
+      id: 'tarayicilar',
+      title: 'Hangi yapay zekâ tarayıcısı ne işe yarar?',
+      intro: 'Sık yapılan hata, bütün yapay zekâ tarayıcılarını birlikte engellemektir. Eğitim için kullanılan tarayıcı ile arama için kullanılan tarayıcı farklıdır ve robots.txt dosyasında ayrı yönetilir.',
+      table: {
+        head: ['Tarayıcı', 'Ne için kullanılır', 'Engellenirse'],
+        rows: [
+          ['OAI-SearchBot', 'ChatGPT arama sonuçları', 'Site ChatGPT arama yanıtlarında gösterilmez, yalnız gezinme bağlantısı olarak çıkabilir'],
+          ['GPTBot', 'OpenAI modellerinin eğitimi', 'İçerik eğitimde kullanılmaz; arama ayarı bundan ayrıdır'],
+          ['PerplexityBot', 'Perplexity arama sonuçları', 'Sitenin sonuçlarda çıkma olanağı zayıflar'],
+          ['Googlebot', 'Google Arama ve aramadaki yapay zekâ özellikleri', 'Sayfa Google’da taranamaz'],
+          ['Google-Extended', 'Google’ın yapay zekâ ürünleri için içerik izni', 'Google Arama’yı etkilemez'],
+        ],
+      },
+      outro: 'Bilgiler OpenAI, Perplexity ve Google’ın kendi belgelerinden 23 Aralık 2026’da kontrol edildi. Google ayrıca sitenin Search Console’da üretken yapay zekâ özelliklerine dahil edilmiş olmasını ister.',
+    },
+    {
+      id: 'surec',
+      title: 'Yapay zekâ arama optimizasyonu nasıl yapılır?',
+      steps: [
+        ['Önce ölçeriz', 'Çalışmaya başlamadan önceki durumu kaydetmezsek sonradan neyin değiştiğini kimse gösteremez.'],
+        ['Erişimi açarız', 'Robots, dizin ve sunucu engellerini kaldırırız. Tarayıcının giremediği sayfada içerik çalışması yapmak boşa gider.'],
+        ['Cevapları yazarız', 'Her önemli soru için tek bir sayfa belirler, cevabı sayfanın başında kısa ve kaynaklı veririz.'],
+        ['Marka bilgisini eşitleriz', 'Ad, adres, hizmet ve uzman bilgisini sitede ve sizin yönettiğiniz profillerde aynı hale getiririz.'],
+        ['Yeniden ölçeriz', 'Aynı soruları aynı yöntemle sorar, sonraki ayın işini bu sonuca göre seçeriz.'],
+      ],
+    },
+    {
+      id: 'olcum',
+      title: 'GEO danışmanlığı ve görünürlük ölçümü',
+      intro: 'Yapay zekâ yanıtı kişiye, güne ve soruluş biçimine göre değişebilir. Bu nedenle ölçümün kuralı baştan yazılır.',
+      table: {
+        head: ['Gösterge', 'Hesabı', 'Tek başına göstermediği'],
+        rows: [
+          ['Anılma oranı', 'Markanın geçtiği yanıt / sorulan soru', 'Bilginin doğru olup olmadığını'],
+          ['Doğruluk oranı', 'Doğru bilgi içeren yanıt / markanın geçtiği yanıt', 'Kullanıcının siteye gelip gelmediğini'],
+          ['Kaynak oranı', 'Sitenize bağlantı veren yanıt / sorulan soru', 'Bağlantıya tıklanıp tıklanmadığını'],
+          ['Yönlendirme', 'Analytics’te yapay zekâ araçlarından gelen oturum', 'Adınızı görüp sonradan arayanları'],
+        ],
+      },
+      outro: 'Örnek hesap: 40 sorunun 10’unda marka geçiyorsa anılma oranı %25’tir. Bu 10 yanıtın 8’i doğruysa doğruluk oranı %80 olur. Sayılar yalnızca hesabı göstermek içindir.',
+    },
+    {
+      id: 'geo-kanit',
+      title: 'Kendi sitemizde yaptığımız denetim',
+      intro: '4 Aralık 2026’da sitemizdeki 151 sağlık turizmi rehberini inceledik. 323 kaynak bağlantısının 99’u belirli bir belgeye değil, kurumun ana sayfasına gidiyordu.',
+      bullets: [
+        'Eski sayfa şablonu her rehber için aynı yayın gününü bildiriyordu. Bunu düzelttik.',
+        'Düzeltmeden sonra 150 rehberin başlık, yazar ve adres bilgisini kaynak kaydıyla karşılaştırdık.',
+        '70 rehberde [tam yayın günü](/blog/saglik-turizmi-reklam-mevzuati-2026) vardı; 80 rehberde [yalnızca bilinen yılı](/saglik-turizmi/nedir) gösterdik.',
+      ],
+      outro: 'Bu teknik bir denetim örneğidir. Yapay zekâ yanıtlarında alıntılanmayı, ziyareti veya müşteri kazanımını ölçmez.',
+    },
+    {
+      id: 'ajans-secimi',
+      title: 'GEO ajansı seçerken ne sorulmalı?',
+      bullets: [
+        'Hangi soruları, hangi araçta, hangi tarihte sordunuz? Ham kaydı görebilir miyim?',
+        'Başarısız sonuçları da raporluyor musunuz?',
+        'Önerdiğiniz teknik işin dayandığı resmî belge hangisi?',
+        'ChatGPT’de çıkma garantisi veriyor musunuz? Verilen cevap “evet” ise dikkatli olun, çünkü yanıtı ajans değil araç oluşturur.',
+      ],
+      outro: 'Yapılandırılmış veri tek başına yeterli değildir; etkisini ve sınırını [schema markup yapay zekâ görünürlüğü](/blog/schema-markup-ai-gorunurlugunu-etkiler-mi) yazısında inceledik.',
+    },
+    {
+      id: 'kimler-icin',
+      title: 'Hangi GEO hizmeti size uygun?',
+      items: [
+        ['Klinik ve hastane', 'Yurt dışından hasta kabul ediyorsanız [sağlık turizmi GEO ajansı](/saglik-turizmi-geo) sayfası sizin sorularınıza göre hazırlandı.'],
+        ['Hekim', 'Kişisel uzmanlık ve yayınlar için [doktorlar için SEO ve GEO](/doktorlar-icin-seo-ve-geo) sayfasına bakın.'],
+        ['Sağlıkla ilgili diğer markalar', 'Aracı kuruluş, sağlık teknolojisi veya sağlık hizmeti sunan şirketlerde bu sayfadaki yöntemi uygularız.'],
+        ['Sitesi yeni olanlar', 'Sayfaları henüz dizine girmemiş bir sitede önce [uluslararası SEO](/hizmetler/uluslararasi-seo-hizmeti) temelini kurarız.'],
+      ],
+    },
+  ],
+  faqTitle: 'Sık sorulan sorular',
+  faq: [
+    ['GEO hizmeti fiyatları nasıl belirlenir?', 'Fiyatı soru sayısı, ölçülecek araç ve dil sayısı, düzeltilecek sayfa miktarı ve ölçüm sıklığı belirler. Bu dördünü görmeden rakam vermeyiz. İlk görüşmede kapsamı daraltacak bilgileri alır, teklifi kalem kalem yazarız.'],
+    ['GEO, AEO ve LLM optimizasyonu farklı işler mi?', 'Uygulamada büyük ölçüde aynı iştir. AEO daha çok doğrudan cevap veren arama sonuçları, LLM optimizasyonu ise dil modelleri için kullanılır. SEO ile ayrımı [GEO ile SEO arasındaki fark](/blog/geo-ile-seo-arasindaki-fark) yazısında bulabilirsiniz.'],
+    ['ChatGPT’ye reklam vererek organik yanıtta çıkabilir miyiz?', 'Hayır. Reklam ile organik yanıt ayrı şeylerdir. Biz bu hizmette organik yanıtta doğru yer almanız için çalışırız. Konunun temelini [ChatGPT SEO nedir](/blog/chatgpt-seo-nedir) yazısında anlattık.'],
+    ['llms.txt dosyası gerekli mi?', 'Tek başına görünürlük sağladığını gösteren bir kanıt bilmiyoruz ve bunu ayrı bir hizmet olarak satmayız. Öncelik, sayfaların taranabilmesi ve sorunun cevabını açıkça içermesidir.'],
+    ['Başka sitelerdeki bilgi yanlışsa ne yapıyorsunuz?', 'Kaynağı ve yanlış cümleyi belgeler, düzeltme talebi için metin hazırlarız. Karar o sitenindir. Marka adının başka kaynaklarda geçmesini [sağlık markaları için brand mention](/blog/saglik-markalari-icin-brand-mention-stratejisi) yazısında ele aldık.'],
+    ['Ne sıklıkla ölçüm yapılmalı?', 'Çoğu marka için ayda bir ölçüm yeterlidir. Günlük değişimlere bakmak, yanıtlar kendiliğinden değişebildiği için yanıltıcı olur.'],
+  ],
+  sourcesTitle: 'Kaynaklar',
+  sources: [
+    ['OpenAI: OAI-SearchBot ve GPTBot', 'https://developers.openai.com/api/docs/bots'],
+    ['Perplexity: PerplexityBot', 'https://docs.perplexity.ai/guides/bots'],
+    ['Google: aramadaki yapay zekâ özellikleri ve web siteniz', 'https://developers.google.com/search/docs/appearance/ai-features'],
+    ['Google: tarayıcı listesi ve Google-Extended', 'https://developers.google.com/crawling/docs/crawlers-fetchers/google-common-crawlers'],
+  ],
+  related: {
+    title: 'Konuyu derinleştirin',
+    text: 'Yapay zekâ görünürlüğünün reklam, site ve başvuru takibiyle nasıl birleştiğini [uluslararası hasta kazanım rehberinde](/blog/yurt-disindan-hasta-nasil-bulunur) okuyabilirsiniz.',
+  },
+  cta: {
+    title: 'Markanız için ilk soru listesini birlikte yazalım',
+    text: 'Görüşmeye site adresinizi, hedef pazarınızı ve müşterinizden en sık duyduğunuz üç soruyu getirin.',
+    button: 'GEO ölçüm planı iste',
+  },
+};

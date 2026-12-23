@@ -5,6 +5,7 @@ import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
+import { GEO_AGENCY_PAGE } from '../src/data/geoAgencyPage.mjs';
 import { HOSPITAL_AD_PAGE } from '../src/data/hospitalAdAgencyPage.mjs';
 import { CLINIC_AD_PAGE } from '../src/data/clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
@@ -15,7 +16,6 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 
 const navEscape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-const geoCase = JSON.parse(fs.readFileSync(new URL('../src/data/geoEvidence.json', import.meta.url), 'utf8')).tr;
 const ukEvidence = JSON.parse(fs.readFileSync(new URL('../src/data/ukMarketEvidence.json', import.meta.url), 'utf8'));
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -377,33 +377,12 @@ const ROUTES = [
     `
   },
   {
-    path: '/hizmetler/geo-generative-engine-optimization',
-    title: 'GEO - Generative Engine Optimization | Yapay Zekâ Arama Optimizasyonu',
-    description: 'Klinik bilgilerinin erişilebilirliğini ve kaynaklarını inceler; örnek yapay zekâ yanıtlarındaki anılmaları ve bağlantıları raporlarız.',
-    h1: 'Generative Engine Optimization (GEO)',
-    content: `
-      <section id="geo-kanit">
-        <h2>${navEscape(geoCase.heading)}</h2>
-        <p>${navEscape(geoCase.sample)}</p><p>${navEscape(geoCase.result)}</p><p>${navEscape(geoCase.limit)}</p>
-        <ul><li><a href="/blog/saglik-turizmi-reklam-mevzuati-2026">${navEscape(geoCase.examples[0])}</a></li>
-        <li><a href="/saglik-turizmi/nedir">${navEscape(geoCase.examples[1])}</a></li></ul>
-        <h3>${navEscape(geoCase.method)}</h3><p>${navEscape(geoCase.steps)}</p>
-        <ul>${geoCase.questions.map(question => `<li>${navEscape(question)}</li>`).join('')}</ul>
-        <a href="/teklif-al">${navEscape(geoCase.cta)}</a>
-      </section>
-      <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / GEO (Yapay Zekâ Arama)</p>
-      <section>
-        <h2>Klinik bilgileri hangi kaynaklardan doğrulanabiliyor?</h2>
-        <p>Örnek sorularda verilen yanıtları kaydeder, klinik adı ve uzmanlık bilgilerinin doğruluğunu kontrol ederiz. Bir kaynak bağlantısı varsa hangi sayfaya gittiğini raporlarız.</p>
-      </section>
-      <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
-        <h3>Entegre Ekosistem Bağlantıları</h3>
-        <p><strong>Tamamlayıcı Çözümler:</strong> <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a> | <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a> | <a href="/hizmetler/performans-pazarlama">Performans Pazarlama</a></p>
-        <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a>)</p>
-        <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Hedef Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>)</p>
-        <p><strong>İlgili Rehber:</strong> <a href="/blog/geo-ile-seo-arasindaki-fark">GEO ile SEO Arasındaki Fark</a></p>
-      </section>
-    `
+    path: GEO_AGENCY_PAGE.path,
+    title: GEO_AGENCY_PAGE.title,
+    description: GEO_AGENCY_PAGE.description,
+    h1: GEO_AGENCY_PAGE.h1,
+    lastmod: GEO_AGENCY_PAGE.updated,
+    content: healthSeoPageHtml(GEO_AGENCY_PAGE)
   },
   {
     path: '/hizmetler/web-sitesi-landing-page',

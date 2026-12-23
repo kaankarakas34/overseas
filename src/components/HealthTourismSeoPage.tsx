@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight, Plus } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { GEO_AGENCY_PAGE } from '../data/geoAgencyPage.mjs';
 import { HOSPITAL_AD_PAGE } from '../data/hospitalAdAgencyPage.mjs';
 import { CLINIC_AD_PAGE } from '../data/clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from '../data/healthAdAgencyPage.mjs';
@@ -10,6 +11,7 @@ import type { ServiceItem } from '../data/masterPlanData';
 import { JsonLdSchema } from './JsonLdSchema';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
+import { SiteImage } from './ui/site-image';
 
 const H2 = 'text-[28px] font-semibold leading-[1.15] text-[var(--om-navy)] sm:text-[38px] text-balance';
 const BODY = 'text-[17px] leading-[1.7] text-[var(--om-muted)]';
@@ -45,7 +47,7 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
   );
 }
 
-const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE };
+const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE, geoAgency: GEO_AGENCY_PAGE };
 
 /** Kendi metni olan hizmet sayfaları (SEO, GEO, sağlık, klinik ve hastane reklam ajansı) aynı düzeni kullanır. */
 export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { topic?: keyof typeof PAGES; onOpenConsultation: () => void }) {
@@ -63,7 +65,7 @@ export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { to
   return (
     <div className="om-page  pb-20 pt-32 sm:pt-40" lang="tr">
       <ArcticBackdrop />
-      <SEOHead title={page.title} description={page.description} canonicalUrl={url} contentLanguage="tr" hasEnAlternate={false} />
+      <SEOHead title={page.title} description={page.description} canonicalUrl={url} contentLanguage="tr" hasEnAlternate={'hasEnglish' in page} />
       <JsonLdSchema type="service" service={service} customUrl={url} faqs={page.faq.map(([q, a]) => ({ q, a: plainText(a) }))} />
 
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
@@ -95,6 +97,12 @@ export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { to
               <section key={section.id} id={section.id} className="scroll-mt-32">
                 <h2 className={H2}>{section.title}</h2>
                 {section.intro && <p className={`mt-5 ${BODY}`}><Rich text={section.intro} /></p>}
+                {section.image && (
+                  <figure className="mt-8">
+                    <SiteImage name={section.image.name} className="block h-auto w-full rounded-3xl border border-[var(--om-border)]" />
+                    <figcaption className="mt-3 text-[15px] text-[var(--om-muted)]">{section.image.caption}</figcaption>
+                  </figure>
+                )}
                 {section.table && <DataTable {...section.table} label={section.title} />}
                 {section.items && (
                   <div className="mt-6 divide-y divide-[var(--om-border)]">
