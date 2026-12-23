@@ -1225,23 +1225,23 @@ export const MASTER_BRANCHES: BranchItem[] = [
     id: 'klinik-reklam-ajansi',
     slug: 'klinik-reklam-ajansi',
     title: 'Klinik Reklam Ajansı',
-    h1: 'Özel Klinikler ve Tıp Merkezleri İçin Büyüme ve Hasta Kazanım Ajansı',
-    seoTitle: 'Klinik Reklam Ajansı | Özel Klinik Dijital Pazarlama | Overseas',
-    metaDesc: 'Özel poliklinikler, tıp merkezleri ve butik klinikler için Google Ads, Meta reklamları, yerel SEO ve hasta randevu otomasyonu sunan dijital büyüme ajansı.',
-    shortDesc: 'Poliklinik ve butik kliniklerin yerli ve uluslararası hastalarla buluşmasını sağlayan entegre performans pazarlama modeli.',
+    h1: 'Klinik reklam ajansı: yetkili kliniklerde dijital pazarlama',
+    seoTitle: 'Klinik Reklam Ajansı | Klinik Dijital Pazarlama | Overseas',
+    metaDesc: 'Klinik, poliklinik ve tıp merkezleri için web sitesi, organik arama ve başvuru takibi; sağlık turizmi yetki belgesi olan kliniklere yurt dışı reklam yönetimi.',
+    shortDesc: 'Poliklinik ve butik klinikler için web sitesi, organik arama ve başvuru takibi; yetki belgesi olanlara yurt dışı kampanyası.',
     heroBadge: 'Özel Klinik Çözümleri',
-    overview: 'Kliniklerde hasta kazanımı, jenerik reklam kampanyaları yerine branş hekimlerinin uzmanlığını ve kliniğin konforunu ön plana çıkaran güven odaklı bir yaklaşımla sağlanır.',
+    overview: 'Türkiye’deki hastaya yönelik çalışma bilgilendirmeyle sınırlıdır. Ücretli kampanya, sağlık turizmi yetki belgesi olan kliniklerde yurt dışına yönelik kurulur.',
     highlights: [
-      'Poliklinik ve tıp merkezleri için çok branşlı Google Ads arama kampanyaları',
-      'Meta (Instagram/Facebook) hedefli yerel ve uluslararası hasta dönüşüm reklamları',
-      'Klinik web sitesi ve hızlı mobil randevu landing page altyapısı',
-      'WhatsApp ve çağrı merkezi için kayıp lead önleme otomasyonları'
+      'Tedavi, hekim ve konum bilgisini doğru veren klinik web sitesi',
+      'Organik arama ve Google İşletme Profili düzeni',
+      'Form, telefon ve WhatsApp başvurularının takibi',
+      'Yetki belgeli klinikler için yurt dışı reklam kampanyası'
     ],
-    deliverables: ['Klinik Büyüme & Reklam Stratejisi', 'Arama Ağı & Sosyal Medya Kampanyaları', 'Dönüşüm Odaklı Açılış Sayfası', 'Haftalık Nitelikli Hasta Raporu'],
+    deliverables: ['Klinik iletişim planı', 'Web sitesi ve içerik', 'Başvuru takibi', 'Aylık değerlendirme'],
     keywordsCovered: ['klinik reklam ajansı', 'klinik dijital pazarlama', 'özel klinik reklamları', 'tıp merkezi pazarlama', 'klinik SEO'],
     faq: [
-      { q: 'Klinik reklamlarında en çok yapılan hata nedir?', a: 'Hekim uzmanlığını öne çıkarmadan sadece fiyat odaklı jenerik reklam çıkmaktır. Hastalar kliniğin teknolojik gücünü ve hekim kadrosunu görmek ister.' },
-      { q: 'Klinik randevu dönüşüm oranı nasıl artırılır?', a: 'Lead formlarının 3-4 alana indirilmesi, WhatsApp doğrudan randevu butonu ve 5 dakika içinde yapılan ilk geri dönüş ile dönüşüm oranı 2 katına çıkarılabilir.' }
+      { q: 'Klinik reklamlarında en çok yapılan hata nedir?', a: 'Yurt içi ve yurt dışı iletişimi aynı hesapta karıştırmaktır. Türkiye’deki hastaya ücretli sağlık reklamı yapılamaz.' },
+      { q: 'Klinik randevu dönüşüm oranı nasıl artırılır?', a: 'Önce hangi başvurunun cevapsız kaldığı ölçülür. Kısa form, açık iletişim bilgisi ve zamanında geri dönüş kaybı azaltmaya yardımcı olur.' }
     ]
   },
   {

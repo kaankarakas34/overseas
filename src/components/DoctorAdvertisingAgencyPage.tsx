@@ -133,11 +133,11 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
   const faqs = [
     {
       q: "Doktor reklam ajansı doğrudan reklam verir mi?",
-      a: "Yurt içi sağlık iletişiminde doğrudan ve sponsorlu performans reklamları yasal olarak yasaklanmış ve çok sıkı sınırlandırılmıştır. Overseas Marketing olarak bizim temel hizmetimiz 'reklam yasağını delmek' değil; organik SEO, GEO (yapay zekâ optimizasyonu), kaynaklı içerik kütüphaneleri, hekim düşünce liderliği, YouTube ve editoryal PR sistemiyle hekime ceza riski olmadan sürdürülebilir organik hasta başvurusu kazandırmaktır. Uluslararası sağlık turizmi kampanyaları ise yetki belgesi şartıyla ayrı bir hukuki yapıda yürütülür."
+      a: "Yurt içi sağlık iletişiminde doğrudan ve sponsorlu performans reklamları yasal olarak yasaklanmış ve çok sıkı sınırlandırılmıştır. Overseas Marketing olarak bizim temel hizmetimiz 'reklam yasağını delmek' değil; organik SEO, GEO (yapay zekâ optimizasyonu), kaynaklı içerik kütüphaneleri, hekim düşünce liderliği, YouTube ve editoryal PR sistemiyle hekimin uzmanlığının doğru bilgiyle bulunmasını sağlamaktır. Uluslararası sağlık turizmi kampanyaları ise yetki belgesi şartıyla ayrı bir hukuki yapıda yürütülür."
     },
     {
       q: "Doktorlar Google Ads (Arama Ağı Reklamı) kullanabilir mi?",
-      a: "Genel ve koşulsuz bir 'evet' cevabı güvenli değildir. 12 Kasım 2025 tarihli güncel yönetmelik, yurt içinde ücretli ve sponsorlu öne çıkmaya yönelik faaliyetleri kesin olarak sınırlar. Google Arama Ağı'nda reklam açabilmek yalnızca yetkili kurum türü, yurt dışı hedefleme ve sağlık turizmi yetki belgesi şartlarıyla mümkündür. Yurt içi aramalarda en güvenli ve kalıcı yol organik hekim SEO'sudur."
+      a: "Genel ve koşulsuz bir 'evet' cevabı güvenli değildir. 12 Kasım 2025 tarihli güncel yönetmelik, yurt içinde ücretli ve sponsorlu öne çıkmaya yönelik faaliyetleri kesin olarak sınırlar. Google Arama Ağı'nda reklam açabilmek yalnızca yetkili kurum türü, yurt dışı hedefleme ve sağlık turizmi yetki belgesi şartlarıyla mümkündür. Yurt içinde hekim, arama motorlarında ücretsiz olarak yer alabilir; bunun yolu organik SEO'dur."
     },
     {
       q: "Doktorlar Instagram'da nelere dikkat ederek içerik paylaşabilir?",
@@ -145,11 +145,11 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
     },
     {
       q: "SEO ve GEO yapmak doktor reklam yasağına girer mi?",
-      a: "Hayır. Arama motorlarında bulunabilir olmak ve bir web sitesine sahip olmak yasak değildir. Tam aksine doğru yapılandırılmış bir SEO ve GEO (üretken yapay zekâ arama optimizasyonu), kullanıcıların gerçek sağlık sorularına bilimsel kaynaklarla yanıt veren en etik iletişim yoludur. Ancak sitedeki metinlerin fiyat, kampanya, üstünlük iddiası ve agresif satış çağrılarından arındırılmış olması gerekir."
+      a: "Hayır. Arama motorlarında bulunabilir olmak ve bir web sitesine sahip olmak yasak değildir. Tam aksine doğru yapılandırılmış bir SEO ve GEO (üretken yapay zekâ arama optimizasyonu), kullanıcıların sağlık sorularına kaynaklı bilgiyle yanıt vermeye yarar. Ancak sitedeki metinlerin fiyat, kampanya, üstünlük iddiası ve agresif satış çağrılarından arındırılmış olması gerekir."
     },
     {
       q: "GEO (Generative Engine Optimization) doktorlara ne kazandırır?",
-      a: "GEO; ChatGPT, Google AI Overviews, Perplexity ve Gemini gibi yeni nesil cevap motorlarının hekimin makalelerini, klinik yaklaşımlarını ve uzmanlık alanını doğrudan kaynak olarak alıntılamasını sağlar. Bir hasta yapay zekâya 'X belirtisi ne anlama gelir?' diye sorduğunda, yanıtın altında doktorunuzun kaynak makalesi ve adı referans olarak önerilir."
+      a: "GEO; ChatGPT, Google AI Overviews, Perplexity ve Gemini gibi yeni nesil cevap motorlarının hekim bilgisini doğru okuyabilmesi ve makalelerini kaynak gösterebilmesi için yapılan çalışmadır. Kaynak gösterilme garanti edilemez; yanıtı aracın kendisi oluşturur. Biz bilginin taranabilir ve tutarlı olmasını sağlar, yanıtları düzenli ölçeriz."
     },
     {
       q: "Hasta yorumları ve teşekkür mesajları sosyal medyada paylaşılabilir mi?",
@@ -157,11 +157,11 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
     },
     {
       q: "Doktor PR çalışması reklam yasağına takılır mı?",
-      a: "Editoryal, kamu sağlığını koruyucu ve bilimsel uzman görüşü ile gizli reklam birbirinden kesin çizgilerle ayrılır. Bir hekimin AA, TRT veya NTV'de mevsimsel bir salgın veya yeni bir kılavuz hakkında tarafsız görüş vermesi haber değeridir. Ancak haberin içinde ticari yönlendirme, randevu linki veya üstünlük iddiaları bulunursa gizli reklam cezası doğar. Overseas Marketing PR süreci bu riski sıfırlar."
+      a: "Editoryal, kamu sağlığını koruyucu ve bilimsel uzman görüşü ile gizli reklam birbirinden kesin çizgilerle ayrılır. Bir hekimin AA, TRT veya NTV'de mevsimsel bir salgın veya yeni bir kılavuz hakkında tarafsız görüş vermesi haber değeridir. Ancak haberin içinde ticari yönlendirme, randevu linki veya üstünlük iddiaları bulunursa örtülü reklam sayılabilir. Bu yüzden metni yayından önce hekime ve gerekiyorsa hukuk danışmanına onaylatırız."
     },
     {
       q: "12 Kasım 2025 tarihli yeni yönetmelik neleri değiştirdi?",
-      a: "33075 sayılı Resmî Gazete'de yayımlanan yönetmelik, 29 Temmuz 2023 tarihli önceki metni yürürlükten kaldırmıştır. Yeni düzenleme web sitelerinde 'son güncelleme tarihi' ve 'editör iletişim bilgisi'ni zorunlu kılmış, görsel içeriklerde etkileşim kapatma kuralını getirmiş ve sağlık turizmi reklamlarının yurt içi kullanıcılara gösterilmesini ağır yaptırımlara bağlamıştır."
+      a: "33075 sayılı Resmî Gazete'de yayımlanan yönetmelik, 29 Temmuz 2023 tarihli önceki metni yürürlükten kaldırmıştır. Yürürlükteki metin; sitede son güncelleme tarihi ve editör iletişim bilgisi bulunmasını, görsel paylaşımların yorum ve beğeniye kapatılmasını ister. Sağlık turizmi tanıtımında Türkiye'de yaşayanların hedeflenmesini yasaklar."
     }
   ];
 
@@ -169,7 +169,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
     <div className="bg-[#F8FAFC] text-[#222222] min-h-screen">
       <SEOHead
         title="Doktor Reklam Ajansı | SEO, GEO, YouTube, LinkedIn ve PR | Overseas Marketing"
-        description="Doktorlar için mevzuata uygun SEO, GEO, YouTube, Instagram, LinkedIn ve PR stratejileri. Reklam yasağını gözeten, ceza riski olmayan sürdürülebilir hekim görünürlüğü."
+        description="Hekimler için organik arama, yapay zekâ görünürlüğü, video, LinkedIn ve basın iletişimi. Tanıtım yönetmeliğinin sınırları gözetilir, son onay hekimdedir."
         canonicalUrl="https://www.overseas.marketing/doktor-reklam-ajansi"
       />
 
@@ -193,7 +193,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                   "@type": "Country",
                   "name": "Turkey"
                 },
-                "description": "12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete yönetmeliğine %100 uyumlu, ceza riski taşımayan hekim dijital itibar ve hasta görünürlüğü sistemi.",
+                "description": "Hekimler için organik arama, yapay zekâ görünürlüğü, video, LinkedIn ve basın iletişimi. Tanıtım yönetmeliğinin sınırları gözetilir, son onay hekimdedir.",
                 "url": "https://www.overseas.marketing/doktor-reklam-ajansi"
               },
               {
@@ -243,11 +243,11 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
               GÜNCEL MEVZUAT
             </span>
             <span className="text-slate-300">
-              Bu sayfa, <strong>12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete</strong>’de yayımlanan yönetmeliğe tam uyumlu hazırlanmıştır.
+              Bu sayfa, <strong>12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete</strong>’de yayımlanan yönetmelik metni esas alınarak hazırlanmıştır.
             </span>
           </div>
           <div className="flex items-center gap-4 text-[11px] text-slate-400">
-            <span>Son Bilimsel & Hukuki Kontrol: 18 Eylül 2026</span>
+            <span>Yönetmelik metniyle son karşılaştırma: 23 Aralık 2026</span>
             <a 
               href="https://resmigazete.gov.tr/eskiler/2025/11/20251112-2-1.pdf" 
               target="_blank" 
@@ -279,7 +279,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
             <div className="lg:col-span-7 space-y-6 text-left">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/30 text-blue-300 text-xs font-semibold">
                 <ShieldCheck className="w-4 h-4 text-[#60A5FA]" />
-                <span>Ceza Riski Sıfır · %100 Sağlık Bakanlığı Mevzuatı Uyumlu</span>
+                <span>Tanıtım yönetmeliğine göre çalışılır</span>
               </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight font-['Inter_Tight'] tracking-tight">
@@ -290,7 +290,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
               </h1>
 
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
-                Türkiye’de açık veya örtülü doktor reklamı yasaktır. <strong>Amacımız yasağı delmek değil;</strong> reklam kısıtlamalarına takılmadan hekimin tescilli uzmanlığını, bilimsel otoritesini ve güvenilirliğini anlatan sürdürülebilir bir dijital ekosistem kurmaktır.
+                Türkiye’de açık veya örtülü doktor reklamı yasaktır. <strong>Amacımız yasağı delmek değil;</strong> hekimin tescilli uzmanlığını ve bilimsel çalışmalarını, izin verilen tanıtım ve bilgilendirme sınırları içinde anlatmaktır.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
@@ -312,19 +312,19 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-slate-800 text-xs text-slate-300">
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#60A5FA] shrink-0" />
-                  <span>İdari Para Cezası Riski Yok</span>
+                  <span>Yayın Öncesi Hekim Onayı</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#60A5FA] shrink-0" />
-                  <span>Organik Hasta Talebi</span>
+                  <span>Organik Arama Görünürlüğü</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#60A5FA] shrink-0" />
-                  <span>Yapay Zekâ (GEO) Alıntıları</span>
+                  <span>Yapay Zekâ Yanıtı Ölçümü</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#60A5FA] shrink-0" />
-                  <span>Editoryal Medya PR'ı</span>
+                  <span>Basın İletişimi</span>
                 </div>
               </div>
             </div>
@@ -355,7 +355,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
 
                 <div className="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs text-slate-400">
                   <span>Mevzuat Kaynağı: 12 Kasım 2025 Yönetmeliği</span>
-                  <span className="text-[#60A5FA] font-medium">Hukuk Onaylı</span>
+                  <span className="text-[#60A5FA] font-medium">Hukuki görüş değildir</span>
                 </div>
               </div>
             </div>
@@ -465,7 +465,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
               
               <div className="p-5 rounded-xl bg-blue-50/80 border-l-4 border-[#446CB5] text-slate-800 text-sm">
                 <strong className="text-[#16202E] block mb-1">Kritik Hukuki Konumlandırmamız:</strong>
-                "Türkiye’de sağlık hizmetlerinde açık veya örtülü reklam yasaktır. Buna karşılık mevzuatın çizdiği sınırlar içinde <strong>tanıtım ve bilgilendirme</strong> serbesttir. Overseas Marketing’in amacı kuralları çiğnemek, yasağı delmek veya riskli arka yollar aramak değildir. Amacımız; doktorun uzmanlığını, bilimsel katkısını ve kurumsal saygınlığını mevzuata %100 uygun organik kanallarla anlatarak hastanın hekime kendi rızasıyla ulaşmasını sağlayan bir sistem kurmaktır."
+                "Türkiye’de sağlık hizmetlerinde açık veya örtülü reklam yasaktır. Buna karşılık mevzuatın çizdiği sınırlar içinde <strong>tanıtım ve bilgilendirme</strong> serbesttir. Overseas Marketing’in amacı kuralları çiğnemek, yasağı delmek veya riskli arka yollar aramak değildir. Amacımız; doktorun uzmanlığını, bilimsel katkısını ve kurumsal saygınlığını izin verilen organik kanallarda anlatmaktır."
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
@@ -506,12 +506,12 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
       <section className="py-16 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-bold text-[#446CB5] uppercase tracking-wider">GÜVENLİ BÜYÜME MODELİ</span>
+            <span className="text-xs font-bold text-[#446CB5] uppercase tracking-wider">ÇALIŞMA MODELİ</span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#16202E] mt-2 font-['Inter_Tight']">
-              Doktor Reklam Yasağına Takılmadan Görünürlük Nasıl Kurulur?
+              Hekim Görünürlüğü Kurallar İçinde Nasıl Kurulur?
             </h2>
             <p className="text-slate-600 text-sm sm:text-base mt-2">
-              Sürdürülebilir hasta edinimi ceza riski taşıyan anlık kampanyalardan değil, 4 katmanlı kurumsal bir yayıncılık altyapısından gelir.
+              Yurt içinde ücretli kampanya yerine dört katmanlı bir yayın düzeni kurarız.
             </p>
           </div>
 
@@ -552,7 +552,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
               </div>
               <h3 className="text-base font-bold text-[#16202E] mb-2">Uyum Kontrolü</h3>
               <p className="text-xs text-slate-600 leading-relaxed">
-                Yayımlanan her metin, video karesi ve başlık; 12 Kasım 2025 yönetmeliği, KVKK ve meslek etiği süzgecinden geçirilerek çifte onayla yayına alınır.
+                Yayımlanan her metin, video karesi ve başlık; 12 Kasım 2025 yönetmeliği, KVKK ve meslek etiği açısından kontrol edilir; hekimin onayı olmadan yayınlanmaz.
               </p>
             </div>
           </div>
@@ -616,7 +616,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                 </div>
                 <h3 className="text-xl font-bold text-[#16202E] mb-3">2. Doktor GEO & Yapay Zekâ</h3>
                 <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
-                  Google AI Overviews, ChatGPT, Perplexity ve Gemini'ın hekiminizi birincil güvenilir kaynak olarak alıntılaması için Generative Engine Optimization.
+                  Google AI Overviews, ChatGPT, Perplexity ve Gemini'ın hekim bilgisini doğru okuyabilmesi için yapılan çalışma. Alıntılanma garanti edilmez, düzenli ölçülür.
                 </p>
                 <ul className="text-xs text-slate-700 space-y-2 mb-6">
                   <li className="flex items-center gap-2">
@@ -684,7 +684,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                 </div>
                 <h3 className="text-xl font-bold text-[#16202E] mb-3">4. Instagram İçerik Yönetimi</h3>
                 <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
-                  Hasta haklarına, KVKK açık rızasına ve 12 Kasım 2025 yönetmeliğinin görsel kısıtlarına %100 uyumlu hekim sosyal medya yönetimi.
+                  Hasta haklarına, KVKK açık rızasına ve 12 Kasım 2025 yönetmeliğinin görsel kurallarına göre yürütülen hekim sosyal medya yönetimi.
                 </p>
                 <ul className="text-xs text-slate-700 space-y-2 mb-6">
                   <li className="flex items-center gap-2">
@@ -697,7 +697,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#446CB5]"></span>
-                    <span>Yurt içi hastalara sponsorlu reklam çıkmama güvencesi</span>
+                    <span>Yurt içi hastaya sponsorlu gönderi çıkılmaz</span>
                   </li>
                 </ul>
               </div>
@@ -752,7 +752,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                 </div>
                 <h3 className="text-xl font-bold text-[#16202E] mb-3">6. Doktor PR ve Medya</h3>
                 <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-4">
-                  Ücretli reklam yerine; AA, TRT, NTV ve Hürriyet gibi saygın ulusal mecralarda kamu sağlığına yönelik uzman görüşleriyle hak edilmiş editoryal itibar.
+                  Kamu sağlığını ilgilendiren konularda basına uzman görüşü hazırlama. Yayın kararı yayın kuruluşunundur; haber çıkacağı garanti edilmez.
                 </p>
                 <ul className="text-xs text-slate-700 space-y-2 mb-6">
                   <li className="flex items-center gap-2">
@@ -791,7 +791,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
               Yurt İçi Doktor İletişimi ile Uluslararası Sağlık Turizmi Arasındaki Farklar
             </h2>
             <p className="text-slate-600 text-sm mt-2">
-              Yurt dışı sağlık turizmi için tanınan istisnaların yurt içi hekim hesaplarında kullanılması en sık ceza kesilen hatalardan biridir.
+              Yurt dışı sağlık turizmi için tanınan istisnaların yurt içi hekim hesaplarında kullanılamaz.
             </p>
           </div>
 
@@ -867,7 +867,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                   1219 Sayılı Kanun & Hekim Disiplini
                 </h3>
                 <p>
-                  Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun uyarınca, mesleğini serbest veya kurum bünyesinde icra eden hekimlerin mevzuata aykırı reklam yapması durumunda para cezaları, Tabip Odası disiplin soruşturması ve meslekten geçici men cezaları gündeme gelebilir.
+                  Tababet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun uyarınca, yönetmeliğe aykırı tanıtım yapan ve mesleğini serbest icra etmeyen hekimler hakkında Kanunun 27 nci ve 44 üncü maddeleri uygulanır. Ayrıca bağlı oldukları kuruma ve meslek kuruluşuna bildirim yapılır.
                 </p>
               </div>
 
@@ -877,7 +877,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                   3359 Sayılı Kanun & Ek-2 Formu
                 </h3>
                 <p>
-                  Sağlık Hizmetleri Temel Kanunu ve güncel yönetmeliğin Ek-2 İdari Yaptırım Formu gereğince; sağlık kuruluşları ve yetkili aracı kuruluşlar hakkında ağır idari para cezaları, uyarılar ve tekrarı halinde ilgili birimin faaliyetinin geçici olarak durdurulması yaptırımları uygulanır.
+                  Sağlık Hizmetleri Temel Kanunu ve güncel yönetmeliğin Ek-2 İdari Yaptırım Formu gereğince; sağlık tesisleri ve sağlık turizmi aracı kuruluşları hakkında formda belirtilen idari yaptırımlar uygulanır.
                 </p>
               </div>
 
@@ -887,7 +887,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                   KVKK & Özel Nitelikli Sağlık Verisi
                 </h3>
                 <p>
-                  Hastanın açık rızası olmadan paylaşılan görsel ve videolar yalnızca sağlık mevzuatını değil, 6698 sayılı KVKK’yı da ihlal eder. Sağlık verisi 'özel nitelikli kişisel veri' olduğundan, KVKK Kurulu milyonlarca liraya ulaşan yaptırımlar uygulayabilmektedir.
+                  Hastanın açık rızası olmadan paylaşılan görsel ve videolar yalnızca sağlık mevzuatını değil, 6698 sayılı KVKK’yı da ihlal eder. Sağlık verisi 'özel nitelikli kişisel veri' olduğundan, Kişisel Verileri Koruma Kurulu idari yaptırım uygulayabilir.
                 </p>
               </div>
             </div>
@@ -912,7 +912,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
               Overseas Marketing Doktor İletişimini Nasıl Yönetir?
             </h2>
             <p className="text-slate-600 text-sm mt-2">
-              Hekiminizi idari ve hukuki risklerden koruyan 5 adımlı güvenli çalışma modelimiz.
+              Denetimden ölçüme beş adımlı çalışma düzenimiz.
             </p>
           </div>
 
@@ -921,7 +921,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
               <div className="text-xl font-extrabold text-[#446CB5] mb-2 font-mono">01</div>
               <h3 className="font-bold text-sm text-[#16202E] mb-2">Mevcut Durum & Risk Denetimi</h3>
               <p className="text-xs text-slate-600">
-                Tüm web sayfaları, eski gönderiler, reklam hesapları ve görsel arşiv taranarak ceza riski taşıyan içerikler ayıklanır.
+                Tüm web sayfaları, eski gönderiler, reklam hesapları ve görsel arşiv taranır; kurala aykırı olabilecek içerikler listelenip kararınıza sunulur.
               </p>
             </div>
 
@@ -943,9 +943,9 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
 
             <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200">
               <div className="text-xl font-extrabold text-[#446CB5] mb-2 font-mono">04</div>
-              <h3 className="font-bold text-sm text-[#16202E] mb-2">Tıbbi & Hukuki Çift Onay</h3>
+              <h3 className="font-bold text-sm text-[#16202E] mb-2">Hekim ve Kurum Onayı</h3>
               <p className="text-xs text-slate-600">
-                Hazırlanan her içerik hem hekimin bilimsel onayından hem de mevzuat uyum masamızın kontrolünden geçer.
+                Tıbbi bilgiyi hekim, yayını kurumun sorumlusu onaylar. Tereddütlü konularda hukuk danışmanınızın görüşü beklenir.
               </p>
             </div>
 
@@ -1058,11 +1058,11 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                 <span className="font-bold text-slate-800">Sayfa Künyesi ve Doğrulama Bilgileri</span>
               </div>
               <div className="text-[11px] text-slate-500">
-                İlk Yayın: 18 Eylül 2026 · Son Güncelleme: 18 Eylül 2026
+                İlk Yayın: 18 Eylül 2026 · Son Güncelleme: 23 Aralık 2026
               </div>
             </div>
             <p className="text-[11px] leading-relaxed">
-              <strong>Yazan:</strong> Overseas Marketing Sağlık İletişimi Masası | <strong>Hukuki & Mevzuat Kontrolü:</strong> Sağlık Hukuku ve Tanıtım Mevzuatı İnceleme Kurulu | <strong>Editör İletişimi:</strong> info@overseas.marketing
+              <strong>Yazan:</strong> Overseas Marketing Sağlık İletişimi Masası | <strong>Mevzuat dayanağı:</strong> 33075 sayılı Resmî Gazete metni | <strong>Editör İletişimi:</strong> info@overseas.marketing
             </p>
             <p className="text-[11px] text-slate-400 leading-relaxed">
               <strong>Yasal Uyarı:</strong> Bu sayfadaki içerikler sağlık profesyonellerine yönelik dijital pazarlama, SEO ve iletişim stratejisi bilgilendirmesidir; doğrudan hukuki veya tıbbi tavsiye niteliği taşımaz. Sağlık iletişimi mevzuatı dinamik olup her hekim, uzmanlık alanı, ruhsat ve mecra özelinde sağlık hukuku danışmanlığı ile birlikte ele alınmalıdır.
@@ -1087,7 +1087,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                   Mevzuata Uygun Hekim İletişim Stratejisi İsteyin
                 </h2>
                 <p className="text-slate-600 text-xs sm:text-sm mt-3">
-                  Klinik hedeflerinizi, branşınızı ve mevcut dijital varlıklarınızı analiz edelim; ceza riski olmayan, etik ve yüksek dönüşümlü büyüme planınızı birlikte oluşturalım.
+                  Klinik hedeflerinizi, branşınızı ve mevcut dijital varlıklarınızı analiz edelim; size uygun ve kurallara dayalı iletişim planını birlikte çıkaralım.
                 </p>
               </div>
 

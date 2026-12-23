@@ -483,7 +483,9 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/saglik-turizmi-icerik-pazarlamasi" element={<ServicePageWrapper serviceIdProp="icerik-produksiyon" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
 
             {/* Branch Routes */}
-            {MASTER_BRANCHES.map((b) => (
+            {/* Kendi metni olan sayfa; İngilizce sürümü yok, her iki dilde Türkçe metin gösterilir. */}
+            <Route path="/klinik-reklam-ajansi" element={<HealthTourismSeoPage topic="clinic" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            {MASTER_BRANCHES.filter((b) => b.slug !== 'klinik-reklam-ajansi').map((b) => (
               <Route
                 key={b.slug}
                 path={`/${b.slug}`}

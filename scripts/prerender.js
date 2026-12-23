@@ -5,6 +5,7 @@ import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
+import { CLINIC_AD_PAGE } from '../src/data/clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
@@ -284,21 +285,22 @@ const ROUTES = [
   {
     path: '/doktor-reklam-ajansi',
     title: 'Doktor Reklam Ajansı | SEO, GEO, YouTube, LinkedIn ve PR | Overseas Marketing',
-    description: 'Doktorlar için mevzuata uygun SEO, GEO, YouTube, Instagram, LinkedIn ve PR stratejileri. Reklam yasağını gözeten, ceza riski olmayan sürdürülebilir hekim görünürlüğü.',
+    description: 'Hekimler için organik arama, yapay zekâ görünürlüğü, video, LinkedIn ve basın iletişimi. Tanıtım yönetmeliğinin sınırları gözetilir, son onay hekimdedir.',
+    lastmod: '2026-12-23',
     h1: 'Doktor Reklam Ajansı: Mevzuata Uygun Dijital Görünürlük ve Uzmanlık İletişimi',
     content: `
       <section>
-        <h2>Mevzuata Uygun Hekim Tanıtımı ve Dijital Otorite Modeli</h2>
-        <p>Türkiye’de 12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete’de yayımlanan yönetmelik uyarınca sağlık hizmetlerinde açık veya örtülü reklam kesinlikle yasaktır. Overseas Marketing; yasağı delmek yerine mevzuatın izin verdiği organik SEO, GEO, YouTube eğitici serileri, LinkedIn düşünce liderliği ve saygın basında kamu yararına uzman görüşü sunarak hekiminizi ceza riski olmadan arama motorlarında ve yapay zekâ cevaplarında bir numaralı güvenilir uzman konumuna taşır.</p>
-        <p>1219 sayılı Kanun, 3359 sayılı Temel Kanun ve 6698 sayılı KVKK standartlarına tam uyumlu yayın öncesi çift göz denetimi ile çalışıyoruz.</p>
+        <h2>Hekim Tanıtımı Hangi Sınırlar İçinde Yapılır?</h2>
+        <p>Türkiye’de 12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete’de yayımlanan yönetmelik uyarınca sağlık hizmetlerinde açık veya örtülü reklam kesinlikle yasaktır. Hekim için yapılabilen iş tanıtım ve bilgilendirmedir: tescilli uzmanlık, unvan, çalışma yeri ve sağlık bilgisi. Overseas Marketing bu sınırlar içinde organik arama, yapay zekâ görünürlüğü, video, LinkedIn ve basın iletişimi yürütür.</p>
+        <p>Tıbbi bilgiyi hekim, yayını kurumun sorumlusu onaylar. Sıralama, haber çıkması, alıntılanma veya ceza almama garantisi verilmez.</p>
       </section>
       <section style="margin-top: 30px;">
-        <h2>Doktorlar İçin 6 Temel Hizmet Sütunumuz</h2>
+        <h2>Doktorlar İçin Temel Hizmetlerimiz</h2>
         <ul style="line-height: 1.8;">
           <li><a href="/doktorlar-icin-seo-ve-geo"><strong>Doktor SEO ve GEO Hizmeti:</strong></a> Google ve yapay zekâ yanıtlarında hekim bilgilerinin doğruluğunu ve kaynak bağlantılarını izleme.</li>
           <li><a href="/doktorlar-icin-youtube-instagram-icerik-pazarlamasi"><strong>YouTube ve Instagram İçerik Yönetimi:</strong></a> Deontolojiye uygun hasta bilgilendirme serileri ve mit kırma formatları.</li>
           <li><a href="/doktorlar-icin-linkedin-pazarlamasi"><strong>LinkedIn Düşünce Liderliği:</strong></a> Akademi, meslektaşlar ve sağlık yöneticileri nezdinde hekim kişisel marka yönetimi.</li>
-          <li><a href="/doktor-pr-medya-tanitimi"><strong>Doktor Medya PR ve Basın Danışmanlığı:</strong></a> AA, TRT, NTV gibi ulusal kanallarda editoryal uzman görüşü sunma.</li>
+          <li><a href="/doktor-pr-medya-tanitimi"><strong>Doktor Medya PR ve Basın Danışmanlığı:</strong></a> Basına uzman görüşü hazırlama; yayın kararı yayın kuruluşunundur.</li>
           <li><a href="/saglik-turizmi-reklami-nasil-verilir"><strong>Uluslararası Sağlık Turizmi Tanıtımı:</strong></a> Yetki belgesi şartıyla çok dilli yurt dışı reklam kurulumu.</li>
         </ul>
       </section>
@@ -919,16 +921,12 @@ const ROUTES = [
 
   // --- 8. Yeni Branş Sayfaları (6 Branş) ---
   {
-    path: '/klinik-reklam-ajansi',
-    title: 'Klinik Reklam Ajansı | Özel Klinik Dijital Pazarlama | Overseas',
-    description: 'Özel poliklinikler, tıp merkezleri ve butik klinikler için Google Ads, Meta reklamları, yerel SEO ve hasta randevu otomasyonu sunan dijital büyüme ajansı.',
-    h1: 'Klinik Reklam Ajansı: Özel Klinikler ve Tıp Merkezleri İçin Büyüme',
-    content: `
-      <section>
-        <h2>Özel Klinik ve Polikliniklere Özel Hasta Kazanım Modeli</h2>
-        <p>Hekim uzmanlığını ve kliniğin konforunu öne çıkaran çok branşlı reklam mimarisi, WhatsApp randevu otomasyonu ve yerel SEO çalışmaları.</p>
-      </section>
-    `
+    path: CLINIC_AD_PAGE.path,
+    title: CLINIC_AD_PAGE.title,
+    description: CLINIC_AD_PAGE.description,
+    h1: CLINIC_AD_PAGE.h1,
+    lastmod: CLINIC_AD_PAGE.updated,
+    content: healthSeoPageHtml(CLINIC_AD_PAGE)
   },
   {
     path: '/dermatoloji-reklam-ajansi',
