@@ -68,12 +68,15 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
           clinicName: formData.clinicName,
           email: formData.email,
           phone: formData.phone,
-          organizationType: formData.organizationType,
-          authorizationStatus: formData.authorizationStatus,
-          branch: formData.branch,
-          targetMarket: formData.targetMarket,
-          monthlyBudget: formData.monthlyBudget,
-          message: formData.notes,
+          // The API only mails the fields it knows, so the rest travels in the message.
+          targetCountries: formData.targetMarket,
+          message: [
+            `Kuruluş türü: ${formData.organizationType}`,
+            `Yetki belgesi: ${formData.authorizationStatus}`,
+            `Branş: ${formData.branch}`,
+            `Aylık bütçe: ${formData.monthlyBudget}`,
+            formData.notes && `Not: ${formData.notes}`
+          ].filter(Boolean).join('\n'),
           formType: isEn ? 'B2B Healthcare Strategy & Eligibility Review' : 'Sağlık Turizmi Yetki & Pazar Uygunluk Değerlendirmesi'
         })
       });

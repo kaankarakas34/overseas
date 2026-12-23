@@ -16,6 +16,8 @@ import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { JsonLdSchema } from './JsonLdSchema';
 import { useLanguage } from '../context/LanguageContext';
+import { sendLead } from '../lib/sendLead';
+import { FormError } from './ui/form-error';
 
 export const ContactPage: React.FC = () => {
   const { isEn } = useLanguage();
@@ -29,38 +31,33 @@ export const ContactPage: React.FC = () => {
     message: ''
   });
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
-  const [errorMessage, setErrorMessage] = useState('');
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus('loading');
-    setErrorMessage('');
 
     try {
-      const res = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...formData,
-          sourcePage: '/iletisim',
-          submittedAt: new Date().toISOString()
-        })
+      await sendLead({
+        fullName: formData.fullName,
+        clinicName: formData.institution,
+        email: formData.email,
+        phone: formData.phone,
+        selectedServices: [formData.serviceNeed],
+        targetCountries: formData.targetMarket,
+        message: formData.message,
+        formType: 'İletişim Sayfası Formu',
+        sourcePage: '/iletisim'
       });
 
-      if (res.ok) {
-        setStatus('success');
-        if (typeof window !== 'undefined' && (window as any).gtag) {
-          (window as any).gtag('event', 'generate_lead', {
-            event_category: 'Contact',
-            event_label: formData.serviceNeed
-          });
-        }
-      } else {
-        throw new Error('Form iletilirken bir sorun oluştu.');
-      }
-    } catch (err: any) {
-      // Fallback grace for offline/dev
       setStatus('success');
+      if (typeof window !== 'undefined' && (window as any).gtag) {
+        (window as any).gtag('event', 'generate_lead', {
+          event_category: 'Contact',
+          event_label: formData.serviceNeed
+        });
+      }
+    } catch {
+      setStatus('error');
     }
   };
 
@@ -238,6 +235,7 @@ export const ContactPage: React.FC = () => {
                   <span>{isEn ? "Protected under strict medical confidentiality & KVKK standards." : "Verileriniz KVKK standartları ve gizlilik ilkeleriyle korunmaktadır."}</span>
                 </div>
 
+                {status === 'error' && <FormError />}
                 <button
                   type="submit"
                   disabled={status === 'loading'}

@@ -22,6 +22,8 @@ import {
   ArrowUpRight
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { sendLead } from '../lib/sendLead';
+import { FormError } from './ui/form-error';
 import { MASTER_SERVICES, ServiceItem } from '../data/masterPlanData';
 import { MASTER_SERVICES_EN } from '../i18n/masterPlanData.en';
 import { SERVICE_RELATIONS } from '../data/serviceRelations';
@@ -49,6 +51,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
   const [faqSearchQuery, setFaqSearchQuery] = useState<string>('');
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [formLoading, setFormLoading] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
   const [formData, setFormData] = useState({
     fullName: '',
     clinicName: '',
@@ -69,17 +72,16 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
     setFaqCategory('Tümü');
     setFaqSearchQuery('');
     setFormSubmitted(false);
+    setSendFailed(false);
   }, [serviceId]);
 
   const handleFormSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setFormLoading(true);
+    setSendFailed(false);
 
     try {
-      await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      await sendLead({
           fullName: formData.fullName,
           clinicName: formData.clinicName,
           email: formData.email,
@@ -87,18 +89,17 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           message: formData.message,
           serviceInterest: service.title,
           formType: `Hizmet Özel Teklif Formu: ${service.title}`
-        })
-      });
-    } catch (err) {
-      console.warn('Form email call background:', err);
-    } finally {
-      setFormLoading(false);
+        });
       setFormSubmitted(true);
       confetti({
         particleCount: 80,
         spread: 60,
         origin: { y: 0.6 }
       });
+    } catch {
+      setSendFailed(true);
+    } finally {
+      setFormLoading(false);
     }
   };
 
@@ -1691,6 +1692,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                 </label>
               </div>
 
+              {sendFailed && <FormError />}
               <button
                 type="submit"
                 disabled={formLoading}

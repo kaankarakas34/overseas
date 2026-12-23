@@ -10,6 +10,8 @@ import {
   Send
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { sendLead } from '../lib/sendLead';
+import { FormError } from './ui/form-error';
 import { SEOHead } from './SEOHead';
 
 const LinkedInIcon: React.FC<{ className?: string }> = ({ className = "w-4 h-4 fill-current" }) => (
@@ -31,16 +33,15 @@ export const B2BOutreachLandingPage: React.FC = () => {
   });
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    setSendFailed(false);
 
     try {
-      await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      await sendLead({
           fullName: formData.fullName,
           clinicName: formData.companyName,
           email: formData.email,
@@ -49,18 +50,17 @@ export const B2BOutreachLandingPage: React.FC = () => {
           targetCountries: formData.targetAudience,
           message: formData.message,
           formType: 'B2B LinkedIn Outreach Landing Page'
-        })
-      });
-    } catch (err) {
-      console.warn('Form submission background error:', err);
-    } finally {
-      setLoading(false);
+        });
       setSubmitted(true);
       confetti({
         particleCount: 120,
         spread: 70,
         origin: { y: 0.6 }
       });
+    } catch {
+      setSendFailed(true);
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -389,6 +389,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
                     />
                   </div>
 
+                  {sendFailed && <FormError />}
                   <button
                     type="submit"
                     disabled={loading}

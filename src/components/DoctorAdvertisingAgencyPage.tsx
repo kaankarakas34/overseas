@@ -41,6 +41,8 @@ const LinkedinIcon: React.FC<{ className?: string }> = ({ className = "w-6 h-6" 
   </svg>
 );
 import confetti from 'canvas-confetti';
+import { sendLead } from '../lib/sendLead';
+import { FormError } from './ui/form-error';
 import { SEOHead } from './SEOHead';
 import { DOCTOR_ARTICLES } from '../data/doctorArticlesData';
 
@@ -64,6 +66,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
     kvkkConsent: false
   });
   const [submitting, setSubmitting] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
   const availableServices = [
@@ -92,12 +95,10 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitting(true);
+    setSendFailed(false);
 
     try {
-      await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      await sendLead({
           fullName: formData.fullName,
           clinicName: `${formData.clinicName} (${formData.institutionType} - ${formData.specialty})`,
           email: formData.email,
@@ -105,8 +106,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
           selectedServices: formData.selectedServices,
           message: `[DOKTOR REKLAM AJANSI FORMU]\nBranş: ${formData.specialty}\nKurum Türü: ${formData.institutionType}\nNotlar: ${formData.notes}`,
           formType: 'Doktor Reklam Ajansı Başvuru Formu'
-        })
-      });
+        });
 
       confetti({
         particleCount: 80,
@@ -114,10 +114,8 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
         origin: { y: 0.6 }
       });
       setSubmitted(true);
-    } catch (err) {
-      console.error('Form submission failed:', err);
-      // Still show success fallback so doctor can reach out
-      setSubmitted(true);
+    } catch {
+      setSendFailed(true);
     } finally {
       setSubmitting(false);
     }
@@ -1260,6 +1258,7 @@ export const DoctorAdvertisingAgencyPage: React.FC<DoctorAdvertisingAgencyPagePr
                     </label>
                   </div>
 
+                  {sendFailed && <FormError />}
                   <button
                     type="submit"
                     disabled={submitting}

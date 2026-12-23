@@ -42,7 +42,18 @@ export const GetQuotePage: React.FC = () => {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          ...formData,
+          fullName: formData.fullName,
+          clinicName: formData.institution,
+          email: formData.email,
+          phone: formData.phone,
+          // The API only mails the fields it knows, so the rest travels in the message.
+          targetCountries: formData.targetCountry,
+          message: [
+            `Branş: ${formData.specialty}`,
+            `Aylık bütçe: ${formData.monthlyBudget}`,
+            formData.notes && `Not: ${formData.notes}`
+          ].filter(Boolean).join('\n'),
+          formType: 'Teklif Al Formu',
           sourcePage: '/teklif-al',
           submittedAt: new Date().toISOString()
         })

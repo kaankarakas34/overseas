@@ -9,6 +9,8 @@ import {
   Sparkles 
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { sendLead } from '../lib/sendLead';
+import { FormError } from './ui/form-error';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../i18n/translations';
 
@@ -29,6 +31,7 @@ export const ContactSection: React.FC = () => {
 
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
 
   const availableServices = isEn
     ? [
@@ -63,12 +66,10 @@ export const ContactSection: React.FC = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setLoading(true);
+    setSendFailed(false);
 
     try {
-      await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      await sendLead({
           fullName: formData.fullName,
           clinicName: formData.companyName,
           email: formData.email,
@@ -77,18 +78,17 @@ export const ContactSection: React.FC = () => {
           targetCountries: formData.targetCountries,
           message: formData.message,
           formType: isEn ? 'Homepage Contact Form (EN)' : 'Ana Sayfa İletişim Formu'
-        })
-      });
-    } catch (err) {
-      console.warn('Form email call background:', err);
-    } finally {
-      setLoading(false);
+        });
       setSubmitted(true);
       confetti({
         particleCount: 100,
         spread: 70,
         origin: { y: 0.6 }
       });
+    } catch {
+      setSendFailed(true);
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -368,6 +368,7 @@ export const ContactSection: React.FC = () => {
                   </div>
 
                   {/* Submit Button */}
+                  {sendFailed && <FormError />}
                   <button
                     type="submit"
                     disabled={loading}
