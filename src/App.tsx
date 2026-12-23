@@ -40,6 +40,7 @@ const CityDetailPage = lazy(() => import('./components/CityDetailPage').then(m =
 const SeoArticlePage = lazy(() => import('./components/SeoArticlePage').then(m => ({ default: m.SeoArticlePage })));
 const NotFoundPage = lazy(() => import('./components/NotFoundPage').then(m => ({ default: m.NotFoundPage })));
 const B2BOutreachLandingPage = lazy(() => import('./components/B2BOutreachLandingPage').then(m => ({ default: m.B2BOutreachLandingPage })));
+const HealthTourismSeoPage = lazy(() => import('./components/HealthTourismSeoPage').then(m => ({ default: m.HealthTourismSeoPage })));
 const HealthcareGeoLandingPage = lazy(() => import('./components/HealthcareGeoLandingPage').then(m => ({ default: m.HealthcareGeoLandingPage })));
 
 const ServicesDirectoryPage = lazy(() => import('./components/ServicesDirectoryPage').then(m => ({ default: m.ServicesDirectoryPage })));
@@ -120,6 +121,14 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
       />
     </>
   );
+};
+
+// Türkçe sayfanın kendi içeriği vardır; İngilizce sürüm yazılana kadar İngilizce ziyaretçi uluslararası SEO hizmetini görür.
+const HealthTourismSeoRoute: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
+  const { isEn } = useLanguage();
+  return isEn
+    ? <ServicePageWrapper serviceIdProp="uluslararasi-seo-hizmeti" onOpenConsultation={onOpenConsultation} />
+    : <HealthTourismSeoPage onOpenConsultation={onOpenConsultation} />;
 };
 
 // Branch Wrapper
@@ -457,7 +466,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/saglik-turizmi-dijital-pazarlama" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-dijital-pazarlama" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/uluslararasi-hasta-kazanimi" element={<ServicePageWrapper serviceIdProp="uluslararasi-hasta-kazanimi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-reklam-ajansi" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-reklam-ajansi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            <Route path="/saglik-turizmi-seo" element={<ServicePageWrapper serviceIdProp="uluslararasi-seo-hizmeti" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/saglik-turizmi-seo" element={<HealthTourismSeoRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-geo" element={<ServicePageWrapper serviceIdProp="geo-generative-engine-optimization" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-yapay-zeka-gorunurluk-testi" element={<HealthcareGeoLandingPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-google-ads" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-google-ads" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />

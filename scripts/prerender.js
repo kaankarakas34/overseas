@@ -5,6 +5,7 @@ import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
+import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -1167,20 +1168,12 @@ const ROUTES = [
     `
   },
   {
-    path: '/saglik-turizmi-seo',
-    title: 'Sağlık Turizmi SEO Ajansı | Çok Dilli Organik Büyüme | Overseas',
-    description: 'Klinikler ve doktorlar için İngiltere, DACH ve Avrupa odaklı uluslararası SEO mimarisi, teknik altyapı ve E-E-A-T içerik stratejisi.',
-    h1: 'Sağlık Turizmi SEO Ajansı: Uluslararası Organik Hasta Büyümesi',
-    content: `
-      <section>
-        <h2>Doğrudan Cevap: Sağlık Turizmi SEO Nedir?</h2>
-        <p>Sağlık turizmi SEO çalışması, bir kliniğin veya sağlık kuruluşunun hedef ülkelerde tedavi ve güven odaklı aramalarda organik olarak bulunmasını amaçlar. Teknik SEO, çok dilli bilgi mimarisi, tedavi içerikleri, yerelleştirme, kurum ve uzmanlık sinyalleri, iç linkleme ve dönüşüm optimizasyonu birlikte ele alınır.</p>
-      </section>
-      <section style="margin-top: 24px;">
-        <h2>Çok Dilli Medikal SEO ve Hreflang Mimarisi</h2>
-        <p>Hedef ülkelerin arama motorlarında üst sıralara çıkaran semantik içerik kurgusu, teknik denetim ve yerel otorite inşası.</p>
-      </section>
-    `
+    path: HEALTH_SEO_PAGE.path,
+    title: HEALTH_SEO_PAGE.title,
+    description: HEALTH_SEO_PAGE.description,
+    h1: HEALTH_SEO_PAGE.h1,
+    lastmod: HEALTH_SEO_PAGE.updated,
+    content: healthSeoPageHtml()
   },
   {
     path: '/saglik-turizmi-geo',
@@ -1700,7 +1693,7 @@ ${indexableRoutes.map(r => {
   const changefreq = r.path === '/' ? 'weekly' : 'monthly';
   return `  <url>
     <loc>${loc}</loc>
-    <lastmod>${r.isAuthorProfile ? '2026-12-12' : today}</lastmod>
+    <lastmod>${r.lastmod ?? (r.isAuthorProfile ? '2026-12-12' : today)}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
   </url>`;

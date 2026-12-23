@@ -1,0 +1,152 @@
+import React from 'react';
+import { ArrowRight, Plus } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { HEALTH_SEO_PAGE as page, plainText, splitLinks } from '../data/healthTourismSeoPage.mjs';
+import type { ServiceItem } from '../data/masterPlanData';
+import { JsonLdSchema } from './JsonLdSchema';
+import { SEOHead } from './SEOHead';
+
+const URL = `https://www.overseas.marketing${page.path}`;
+const H2 = 'text-[28px] font-semibold leading-[1.15] text-[var(--om-navy)] sm:text-[38px] text-balance';
+const BODY = 'text-[17px] leading-[1.7] text-[var(--om-muted)]';
+
+function Rich({ text }: { text: string }) {
+  return (
+    <>
+      {splitLinks(text).map((part: { text: string; href?: string }, index: number) => part.href
+        ? <Link key={index} to={part.href} className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">{part.text}</Link>
+        : <React.Fragment key={index}>{part.text}</React.Fragment>)}
+    </>
+  );
+}
+
+function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; label: string }) {
+  return (
+    <div className="mt-8 overflow-x-auto rounded-3xl border border-[var(--om-border)] bg-white" role="region" aria-label={label} tabIndex={0}>
+      <table className="w-full min-w-[640px] border-collapse text-left text-[16px] leading-[1.55]">
+        <thead className="bg-[var(--om-arctic)] text-[var(--om-navy)]">
+          <tr>{head.map(cell => <th key={cell} scope="col" className="px-6 py-4 font-semibold">{cell}</th>)}</tr>
+        </thead>
+        <tbody>
+          {rows.map(row => (
+            <tr key={row[0]} className="border-t border-[var(--om-border)] align-top">
+              {row.map((cell, index) => (
+                <td key={index} className={`px-6 py-4 ${index === 0 ? 'font-medium text-[var(--om-navy)]' : 'text-[var(--om-muted)]'}`}>{cell}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+export function HealthTourismSeoPage({ onOpenConsultation }: { onOpenConsultation: () => void }) {
+  const service = {
+    id: 'saglik-turizmi-seo',
+    title: 'Sağlık Turizmi SEO Ajansı',
+    metaDesc: page.description,
+    shortDesc: page.description,
+    category: 'Sağlık turizmi SEO',
+  } as unknown as ServiceItem;
+
+  return (
+    <div className="om-page bg-white pb-20 pt-32 sm:pt-40" lang="tr">
+      <SEOHead title={page.title} description={page.description} canonicalUrl={URL} contentLanguage="tr" hasEnAlternate={false} />
+      <JsonLdSchema type="service" service={service} customUrl={URL} faqs={page.faq.map(([q, a]) => ({ q, a: plainText(a) }))} />
+
+      <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
+        <header className="max-w-[900px]">
+          <h1 className="text-[36px] font-semibold leading-[1.08] text-[var(--om-navy)] sm:text-[56px] text-balance">{page.h1}</h1>
+          <p className="mt-6 max-w-[720px] text-[18px] leading-[1.65] text-[var(--om-muted)] sm:text-[20px]">{page.lede}</p>
+          <button type="button" onClick={onOpenConsultation} className="om-btn om-btn-primary mt-8">
+            {page.cta.button} <ArrowRight size={18} aria-hidden="true" />
+          </button>
+        </header>
+
+        <section className="mt-16 rounded-3xl bg-[var(--om-arctic)] p-7 sm:p-10" aria-labelledby="seo-nedir">
+          <h2 id="seo-nedir" className="text-[24px] font-semibold leading-tight text-[var(--om-navy)] sm:text-[30px]">{page.answer.title}</h2>
+          <p className="mt-4 max-w-[860px] text-[17px] leading-[1.7] text-[var(--om-navy)]"><Rich text={page.answer.text} /></p>
+        </section>
+
+        <div className="mt-16 grid gap-12 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-16">
+          <nav aria-label="İçindekiler" className="lg:sticky lg:top-32 lg:self-start">
+            <p className="text-[15px] font-semibold text-[var(--om-navy)]">İçindekiler</p>
+            <ul className="mt-3 space-y-1">
+              {[...page.sections, { id: 'sorular', title: page.faqTitle }].map(({ id, title }) => (
+                <li key={id}><a href={`#${id}`} className="om-focus block py-1.5 text-[15px] leading-snug text-[var(--om-muted)] hover:text-[var(--om-blue)]">{title}</a></li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className="min-w-0 space-y-20">
+            {page.sections.map((section: any) => (
+              <section key={section.id} id={section.id} className="scroll-mt-32">
+                <h2 className={H2}>{section.title}</h2>
+                {section.intro && <p className={`mt-5 ${BODY}`}><Rich text={section.intro} /></p>}
+                {section.table && <DataTable {...section.table} label={section.title} />}
+                {section.items && (
+                  <div className="mt-6 divide-y divide-[var(--om-border)]">
+                    {section.items.map(([title, text]: string[]) => (
+                      <div key={title} className="grid gap-2 py-6 sm:grid-cols-[220px_minmax(0,1fr)] sm:gap-8">
+                        <h3 className="text-[19px] font-semibold leading-snug text-[var(--om-navy)]">{title}</h3>
+                        <p className={BODY}><Rich text={text} /></p>
+                      </div>
+                    ))}
+                  </div>
+                )}
+                {section.steps && (
+                  <ol className="mt-8 space-y-8">
+                    {section.steps.map(([title, text]: string[], index: number) => (
+                      <li key={title} className="flex gap-5">
+                        <span aria-hidden="true" className="flex size-10 shrink-0 items-center justify-center rounded-full bg-[var(--om-arctic)] text-[16px] font-semibold text-[var(--om-blue)]">{index + 1}</span>
+                        <div>
+                          <h3 className="pt-1.5 text-[19px] font-semibold leading-snug text-[var(--om-navy)]">{title}</h3>
+                          <p className={`mt-2 ${BODY}`}><Rich text={text} /></p>
+                        </div>
+                      </li>
+                    ))}
+                  </ol>
+                )}
+                {section.bullets && (
+                  <ul className={`mt-6 list-disc space-y-3 pl-5 marker:text-[var(--om-blue)] ${BODY}`}>
+                    {section.bullets.map((item: string) => <li key={item}><Rich text={item} /></li>)}
+                  </ul>
+                )}
+                {section.outro && <p className={`mt-6 ${BODY}`}><Rich text={section.outro} /></p>}
+              </section>
+            ))}
+
+            <section id="sorular" className="scroll-mt-32">
+              <h2 className={H2}>{page.faqTitle}</h2>
+              <div className="mt-6 divide-y divide-[var(--om-border)] border-y border-[var(--om-border)]">
+                {page.faq.map(([question, answer]) => (
+                  <details key={question} className="group py-5">
+                    <summary className="om-focus flex cursor-pointer list-none items-center justify-between gap-6 text-[18px] font-semibold leading-snug text-[var(--om-navy)] [&::-webkit-details-marker]:hidden">
+                      {question}
+                      <Plus size={20} aria-hidden="true" className="shrink-0 text-[var(--om-blue)] transition-transform group-open:rotate-45" />
+                    </summary>
+                    <p className={`mt-3 ${BODY}`}><Rich text={answer} /></p>
+                  </details>
+                ))}
+              </div>
+            </section>
+
+            <section>
+              <h2 className="text-[24px] font-semibold text-[var(--om-navy)]">{page.related.title}</h2>
+              <p className={`mt-3 ${BODY}`}><Rich text={page.related.text} /></p>
+            </section>
+          </div>
+        </div>
+
+        <section className="mt-20 rounded-3xl bg-[var(--om-navy)] p-8 sm:p-14">
+          <h2 className="max-w-[640px] text-[28px] font-semibold leading-[1.15] text-white sm:text-[38px] text-balance">{page.cta.title}</h2>
+          <p className="mt-4 max-w-[560px] text-[17px] leading-[1.65] text-white/80">{page.cta.text}</p>
+          <button type="button" onClick={onOpenConsultation} className="om-btn om-btn-primary mt-8">
+            {page.cta.button} <ArrowRight size={18} aria-hidden="true" />
+          </button>
+        </section>
+      </div>
+    </div>
+  );
+}
