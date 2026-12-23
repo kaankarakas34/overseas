@@ -123,12 +123,13 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
   );
 };
 
-// Türkçe sayfanın kendi içeriği vardır; İngilizce sürüm yazılana kadar İngilizce ziyaretçi uluslararası SEO hizmetini görür.
-const HealthTourismSeoRoute: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
+// Türkçe sayfaların kendi içeriği vardır; İngilizce sürüm yazılana kadar İngilizce ziyaretçi ilgili genel hizmeti görür.
+const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization' };
+const HealthTourismSeoRoute: React.FC<{ topic?: 'seo' | 'geo'; onOpenConsultation: () => void }> = ({ topic = 'seo', onOpenConsultation }) => {
   const { isEn } = useLanguage();
   return isEn
-    ? <ServicePageWrapper serviceIdProp="uluslararasi-seo-hizmeti" onOpenConsultation={onOpenConsultation} />
-    : <HealthTourismSeoPage onOpenConsultation={onOpenConsultation} />;
+    ? <ServicePageWrapper serviceIdProp={EN_SERVICE[topic]} onOpenConsultation={onOpenConsultation} />
+    : <HealthTourismSeoPage key={topic} topic={topic} onOpenConsultation={onOpenConsultation} />;
 };
 
 // Branch Wrapper
@@ -467,7 +468,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/uluslararasi-hasta-kazanimi" element={<ServicePageWrapper serviceIdProp="uluslararasi-hasta-kazanimi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-reklam-ajansi" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-reklam-ajansi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-seo" element={<HealthTourismSeoRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            <Route path="/saglik-turizmi-geo" element={<ServicePageWrapper serviceIdProp="geo-generative-engine-optimization" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/saglik-turizmi-geo" element={<HealthTourismSeoRoute topic="geo" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-yapay-zeka-gorunurluk-testi" element={<HealthcareGeoLandingPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-google-ads" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-google-ads" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-meta-ads" element={<ServicePageWrapper serviceIdProp="saglik-turizmi-meta-reklamlari" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />

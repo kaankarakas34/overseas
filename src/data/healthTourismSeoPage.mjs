@@ -3,6 +3,8 @@
 
 export const HEALTH_SEO_PAGE = {
   path: '/saglik-turizmi-seo',
+  serviceName: 'Sağlık Turizmi SEO Ajansı',
+  serviceCategory: 'Sağlık turizmi SEO',
   updated: '2026-12-23',
   title: 'Sağlık Turizmi SEO Ajansı | Klinik ve Hastaneler | Overseas',
   description: 'İstanbul merkezli Overseas, klinik ve hastanelerin hedef ülkelerdeki Google aramalarında bulunması için tedavi sayfası, çok dilli içerik ve teknik SEO çalışır.',
@@ -133,7 +135,8 @@ export function healthSeoPageHtml(page = HEALTH_SEO_PAGE) {
       s.outro && `<p>${rich(s.outro)}</p>`,
     ].filter(Boolean).join('')}</section>`),
     `<section id="sorular"><h2>${escapeHtml(page.faqTitle)}</h2>${pairs(page.faq)}</section>`,
+    page.sources && `<section><h2>${escapeHtml(page.sourcesTitle)}</h2><ul>${page.sources.map(([label, url]) => `<li><a href="${escapeHtml(url)}" rel="noopener">${escapeHtml(label)}</a></li>`).join('')}</ul></section>`,
     `<section><h2>${escapeHtml(page.related.title)}</h2><p>${rich(page.related.text)}</p></section>`,
     `<section><h2>${escapeHtml(page.cta.title)}</h2><p>${escapeHtml(page.cta.text)}</p></section>`,
-  ].join('\n');
+  ].filter(Boolean).join('\n');
 }

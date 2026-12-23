@@ -5,6 +5,7 @@ import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
+import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
 import path from 'path';
@@ -1177,20 +1178,12 @@ const ROUTES = [
     content: healthSeoPageHtml()
   },
   {
-    path: '/saglik-turizmi-geo',
-    title: 'Sağlık Turizmi GEO Ajansı | Generative Engine Optimization | Overseas',
-    description: 'Klinik bilgilerinin erişilebilirliğini ve kaynak gösterilmeye uygunluğunu geliştirir; görünürlüğü düzenli örnek sorgularla ölçeriz.',
-    h1: 'Generative Engine Optimization (GEO): AI Aramalarında Görünürlük',
-    content: `
-      <section>
-        <h2>Doğrudan Cevap: Sağlık Turizmi GEO Nedir?</h2>
-        <p>Sağlık turizmi GEO, bir sağlık kuruluşunun veya uzman markanın ChatGPT, Gemini, Perplexity ve Google'ın yapay zekâ destekli arama deneyimlerinde doğru bağlamla anlaşılmasını ve uygun sorularda kaynak ya da seçenek olarak değerlendirilebilmesini hedefleyen çalışmalardır. Bunun temeli taranabilir teknik yapı, açık entity bilgileri, özgün uzmanlık içeriği, güvenilir kaynaklandırma ve güçlü klasik SEO'dur.</p>
-      </section>
-      <section style="margin-top: 24px;">
-        <h2>Klinik bilgileri hangi kaynaklardan doğrulanabiliyor?</h2>
-        <p>Kurum adı, uzmanlık alanı ve kaynak adreslerini sayfadaki bilgilerle karşılaştırırız. Her testte kullanılan soruyu, tarihi ve varsa alıntı bağlantısını kaydederiz.</p>
-      </section>
-    `
+    path: HEALTH_GEO_PAGE.path,
+    title: HEALTH_GEO_PAGE.title,
+    description: HEALTH_GEO_PAGE.description,
+    h1: HEALTH_GEO_PAGE.h1,
+    lastmod: HEALTH_GEO_PAGE.updated,
+    content: healthSeoPageHtml(HEALTH_GEO_PAGE)
   },
   {
     path: '/saglik-turizmi-crm',

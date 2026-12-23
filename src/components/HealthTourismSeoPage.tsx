@@ -1,13 +1,13 @@
 import React from 'react';
 import { ArrowRight, Plus } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { HEALTH_SEO_PAGE as page, plainText, splitLinks } from '../data/healthTourismSeoPage.mjs';
+import { HEALTH_GEO_PAGE } from '../data/healthTourismGeoPage.mjs';
+import { HEALTH_SEO_PAGE, plainText, splitLinks } from '../data/healthTourismSeoPage.mjs';
 import type { ServiceItem } from '../data/masterPlanData';
 import { JsonLdSchema } from './JsonLdSchema';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 
-const URL = `https://www.overseas.marketing${page.path}`;
 const H2 = 'text-[28px] font-semibold leading-[1.15] text-[var(--om-navy)] sm:text-[38px] text-balance';
 const BODY = 'text-[17px] leading-[1.7] text-[var(--om-muted)]';
 
@@ -42,20 +42,26 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
   );
 }
 
-export function HealthTourismSeoPage({ onOpenConsultation }: { onOpenConsultation: () => void }) {
+const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE };
+
+/** Kendi metni olan sağlık turizmi hizmet sayfaları (SEO ve GEO) aynı düzeni kullanır. */
+export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { topic?: keyof typeof PAGES; onOpenConsultation: () => void }) {
+  const page = PAGES[topic];
+  const sources = 'sources' in page ? page.sources : [];
+  const url = `https://www.overseas.marketing${page.path}`;
   const service = {
-    id: 'saglik-turizmi-seo',
-    title: 'Sağlık Turizmi SEO Ajansı',
+    id: page.path.slice(1),
+    title: page.serviceName,
     metaDesc: page.description,
     shortDesc: page.description,
-    category: 'Sağlık turizmi SEO',
+    category: page.serviceCategory,
   } as unknown as ServiceItem;
 
   return (
     <div className="om-page  pb-20 pt-32 sm:pt-40" lang="tr">
       <ArcticBackdrop />
-      <SEOHead title={page.title} description={page.description} canonicalUrl={URL} contentLanguage="tr" hasEnAlternate={false} />
-      <JsonLdSchema type="service" service={service} customUrl={URL} faqs={page.faq.map(([q, a]) => ({ q, a: plainText(a) }))} />
+      <SEOHead title={page.title} description={page.description} canonicalUrl={url} contentLanguage="tr" hasEnAlternate={false} />
+      <JsonLdSchema type="service" service={service} customUrl={url} faqs={page.faq.map(([q, a]) => ({ q, a: plainText(a) }))} />
 
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
         <header className="max-w-[900px]">
@@ -66,8 +72,8 @@ export function HealthTourismSeoPage({ onOpenConsultation }: { onOpenConsultatio
           </button>
         </header>
 
-        <section className="mt-16 rounded-3xl bg-[var(--om-arctic)] p-7 sm:p-10" aria-labelledby="seo-nedir">
-          <h2 id="seo-nedir" className="text-[24px] font-semibold leading-tight text-[var(--om-navy)] sm:text-[30px]">{page.answer.title}</h2>
+        <section className="mt-16 rounded-3xl bg-[var(--om-arctic)] p-7 sm:p-10" aria-labelledby="kisa-cevap">
+          <h2 id="kisa-cevap" className="text-[24px] font-semibold leading-tight text-[var(--om-navy)] sm:text-[30px]">{page.answer.title}</h2>
           <p className="mt-4 max-w-[860px] text-[17px] leading-[1.7] text-[var(--om-navy)]"><Rich text={page.answer.text} /></p>
         </section>
 
@@ -133,6 +139,17 @@ export function HealthTourismSeoPage({ onOpenConsultation }: { onOpenConsultatio
                 ))}
               </div>
             </section>
+
+            {sources.length > 0 && (
+              <section>
+                <h2 className="text-[24px] font-semibold text-[var(--om-navy)]">{'sourcesTitle' in page && page.sourcesTitle}</h2>
+                <ul className={`mt-3 list-disc space-y-2 pl-5 marker:text-[var(--om-blue)] ${BODY}`}>
+                  {sources.map(([label, href]) => (
+                    <li key={href}><a href={href} target="_blank" rel="noopener" className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">{label}</a></li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             <section>
               <h2 className="text-[24px] font-semibold text-[var(--om-navy)]">{page.related.title}</h2>
