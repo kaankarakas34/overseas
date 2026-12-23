@@ -11,6 +11,7 @@ import {
   Building2
 } from 'lucide-react';
 import { SEOHead } from './SEOHead';
+import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { JsonLdSchema } from './JsonLdSchema';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -65,7 +66,8 @@ export const GetQuotePage: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-[#222222] pt-28 pb-20">
+    <div className="om-page min-h-screen overflow-x-clip pt-32 pb-24 sm:pt-36">
+      <ArcticBackdrop />
       <SEOHead
         title={isEn ? "Get Custom Proposal & Budget Analysis | Overseas Marketing" : "Sağlık Turizmi Teklif Al | Bütçe ve CPL Analizi | Overseas Marketing"}
         description={isEn
@@ -75,36 +77,36 @@ export const GetQuotePage: React.FC = () => {
       />
       <JsonLdSchema type="home" />
 
-      <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-16 text-center">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EEF3FB] border border-[#446CB5]/20 text-xs font-semibold text-[#446CB5] mb-4">
+      <section className="mx-auto mb-12 w-full max-w-[960px] px-5 text-center sm:px-8">
+        <div className="mb-3 inline-flex items-center gap-2 text-[15px] font-semibold text-om-blue">
           <FileCheck className="w-3.5 h-3.5" />
           <span>{isEn ? "Confidential Clinic Proposal" : "Kliniğe Özel Büyüme Teklifi"}</span>
         </div>
-        <h1 className="font-['Inter_Tight'] text-3xl sm:text-5xl font-extrabold text-[#16202E] tracking-tight leading-tight mb-4">
+        <h1 className="mb-6 text-[clamp(36px,4.8vw,62px)] font-bold leading-[1.07] text-om-navy text-balance">
           {isEn ? (
-            <>Get a customized <span className="text-[#446CB5]">patient acquisition proposal</span></>
+            <>Get a customized <span className="text-om-blue">patient acquisition proposal</span></>
           ) : (
-            <>Kliniğinize özel <span className="text-[#446CB5]">sağlık turizmi büyüme teklifi</span> alın</>
+            <>Kliniğinize özel <span className="text-om-blue">sağlık turizmi büyüme teklifi</span> alın</>
           )}
         </h1>
-        <p className="text-base sm:text-lg text-[#595F69] max-w-2xl mx-auto leading-relaxed">
+        <p className="mx-auto max-w-2xl text-[18px] leading-[1.6] text-om-muted sm:text-[20px]">
           {isEn
             ? "Tell us your specialty and target countries. We will analyze your competitors, calculate realistic CPL ranges, and propose a full-funnel strategy."
             : "Branşınızı ve hedef pazarınızı belirtin. Rakiplerinizi analiz edip hedef ülkedeki ortalama başvuru maliyetlerini (CPL) ve büyüme yol haritanızı 24 saatte iletelim."}
         </p>
       </section>
 
-      <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#DDE2E8] shadow-sm">
+      <section className="mx-auto w-full max-w-[880px] px-5 sm:px-8">
+        <div className="om-glass p-8 sm:p-12">
           {status === 'success' ? (
             <div className="py-12 text-center space-y-4">
-              <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-om-arctic text-om-blue">
                 <CheckCircle2 className="w-10 h-10" />
               </div>
-              <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-bold text-emerald-950">
+              <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
                 {isEn ? "Proposal Request Received!" : "Teklif Talebiniz Başarıyla Alındı!"}
               </h2>
-              <p className="text-sm sm:text-base text-emerald-800/80 max-w-lg mx-auto">
+              <p className="mx-auto max-w-lg text-[17px] leading-[1.6] text-om-muted">
                 {isEn
                   ? "Our medical growth director will compile your market report, CPL benchmarks, and send your proposal to your email within 24 hours."
                   : "Strateji direktörümüz kliniğinizin hedef pazarına özel CPL tahminleri ve büyüme önerisini hazırlayarak 24 saat içinde sizinle paylaşacaktır."}
@@ -114,7 +116,7 @@ export const GetQuotePage: React.FC = () => {
             <form onSubmit={handleSubmit} className="space-y-6">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-xs font-bold text-[#16202E] uppercase tracking-wider mb-2">
+                  <label className="mb-2 block text-[15px] font-semibold text-om-navy">
                     {isEn ? "Full Name *" : "Adınız Soyadınız *"}
                   </label>
                   <input
@@ -123,11 +125,11 @@ export const GetQuotePage: React.FC = () => {
                     placeholder="Dr. Ayşe Kaya"
                     value={formData.fullName}
                     onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] border border-[#DDE2E8] focus:border-[#446CB5] focus:outline-none text-sm"
+                    className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-bold text-[#16202E] uppercase tracking-wider mb-2">
+                  <label className="mb-2 block text-[15px] font-semibold text-om-navy">
                     {isEn ? "Clinic / Practice Name *" : "Klinik / Muayenehane Adı *"}
                   </label>
                   <input
@@ -136,14 +138,14 @@ export const GetQuotePage: React.FC = () => {
                     placeholder="İstanbul Dental Kliniği"
                     value={formData.institution}
                     onChange={(e) => setFormData({ ...formData, institution: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] border border-[#DDE2E8] focus:border-[#446CB5] focus:outline-none text-sm"
+                    className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-xs font-bold text-[#16202E] uppercase tracking-wider mb-2">
+                  <label className="mb-2 block text-[15px] font-semibold text-om-navy">
                     {isEn ? "WhatsApp / Phone *" : "Telefon / WhatsApp *"}
                   </label>
                   <input
@@ -152,11 +154,11 @@ export const GetQuotePage: React.FC = () => {
                     placeholder="+90 532 000 00 00"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] border border-[#DDE2E8] focus:border-[#446CB5] focus:outline-none text-sm"
+                    className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-bold text-[#16202E] uppercase tracking-wider mb-2">
+                  <label className="mb-2 block text-[15px] font-semibold text-om-navy">
                     {isEn ? "Email Address *" : "E-posta Adresiniz *"}
                   </label>
                   <input
@@ -165,20 +167,20 @@ export const GetQuotePage: React.FC = () => {
                     placeholder="info@klinik.com"
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] border border-[#DDE2E8] focus:border-[#446CB5] focus:outline-none text-sm"
+                    className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                   />
                 </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-xs font-bold text-[#16202E] uppercase tracking-wider mb-2">
+                  <label className="mb-2 block text-[15px] font-semibold text-om-navy">
                     {isEn ? "Clinical Specialty" : "Ana Tedavi Branşı"}
                   </label>
                   <select
                     value={formData.specialty}
                     onChange={(e) => setFormData({ ...formData, specialty: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] border border-[#DDE2E8] focus:border-[#446CB5] focus:outline-none text-sm"
+                    className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                   >
                     <option value="Diş Kliniği & İmplant">{isEn ? "Dental & Smile Design" : "Diş Kliniği & İmplant"}</option>
                     <option value="Saç Ekimi">{isEn ? "Hair Restoration" : "Saç Ekimi"}</option>
@@ -191,13 +193,13 @@ export const GetQuotePage: React.FC = () => {
                   </select>
                 </div>
                 <div>
-                  <label className="block text-xs font-bold text-[#16202E] uppercase tracking-wider mb-2">
+                  <label className="mb-2 block text-[15px] font-semibold text-om-navy">
                     {isEn ? "Target Country" : "Hedef Pazar / Ülke"}
                   </label>
                   <select
                     value={formData.targetCountry}
                     onChange={(e) => setFormData({ ...formData, targetCountry: e.target.value })}
-                    className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] border border-[#DDE2E8] focus:border-[#446CB5] focus:outline-none text-sm"
+                    className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                   >
                     <option value="İngiltere (UK)">İngiltere (UK)</option>
                     <option value="Almanya (DACH)">Almanya, Avusturya, İsviçre</option>
@@ -210,13 +212,13 @@ export const GetQuotePage: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-[#16202E] uppercase tracking-wider mb-2">
+                <label className="mb-2 block text-[15px] font-semibold text-om-navy">
                   {isEn ? "Estimated Monthly Advertising Budget" : "Öngörülen Aylık Reklam Bütçesi"}
                 </label>
                 <select
                   value={formData.monthlyBudget}
                   onChange={(e) => setFormData({ ...formData, monthlyBudget: e.target.value })}
-                  className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] border border-[#DDE2E8] focus:border-[#446CB5] focus:outline-none text-sm"
+                  className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                 >
                   <option value="50.000 TL – 100.000 TL">50.000 TL – 100.000 TL</option>
                   <option value="100.000 TL – 250.000 TL">100.000 TL – 250.000 TL</option>
@@ -226,7 +228,7 @@ export const GetQuotePage: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-xs font-bold text-[#16202E] uppercase tracking-wider mb-2">
+                <label className="mb-2 block text-[15px] font-semibold text-om-navy">
                   {isEn ? "Additional Goals or Requirements" : "Özel Hedefleriniz veya Notlarınız"}
                 </label>
                 <textarea
@@ -234,17 +236,17 @@ export const GetQuotePage: React.FC = () => {
                   placeholder={isEn ? "Any specific surgeries or languages you want to prioritize..." : "Öne çıkarmak istediğiniz ameliyatlar, mevcut CRM yapınız veya sormak istedikleriniz..."}
                   value={formData.notes}
                   onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-                  className="w-full px-4 py-3 rounded-xl bg-[#F8FAFC] border border-[#DDE2E8] focus:border-[#446CB5] focus:outline-none text-sm"
+                  className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                 />
               </div>
 
-              <div className="flex items-center gap-2 text-xs text-[#595F69]">
-                <ShieldCheck className="w-4 h-4 text-[#446CB5] shrink-0" />
+              <div className="flex items-start gap-2 text-[15px] text-om-muted">
+                <ShieldCheck className="w-4 h-4 text-om-blue shrink-0" />
                 <span>{isEn ? "Your data is strictly confidential and protected under KVKK/GDPR." : "Verileriniz gizlilik sözleşmesi ve KVKK kapsamında korunur; 3. taraflarla paylaşılmaz."}</span>
               </div>
 
               {status === 'error' && (
-                <p role="alert" className="text-red-700">
+                <p role="alert" className="rounded-xl border border-red-200 bg-red-50 px-5 py-3 text-[16px] text-red-700">
                   {isEn ? "We couldn’t confirm your request. Your details are still here. Please try again."
                     : "Talebinizin iletildiğini doğrulayamadık. Bilgileriniz formda duruyor. Lütfen tekrar deneyin."}
                 </p>
@@ -252,7 +254,7 @@ export const GetQuotePage: React.FC = () => {
               <button
                 type="submit"
                 disabled={status === 'loading'}
-                className="w-full py-4 rounded-xl bg-[#446CB5] hover:bg-[#345999] text-white font-bold text-base transition-colors shadow-lg shadow-[#446CB5]/25 flex items-center justify-center gap-2"
+                className="om-btn om-btn-primary w-full cursor-pointer disabled:opacity-50"
               >
                 {status === 'loading' ? (
                   <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin" />
