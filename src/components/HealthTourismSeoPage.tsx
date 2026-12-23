@@ -5,6 +5,7 @@ import { HEALTH_SEO_PAGE as page, plainText, splitLinks } from '../data/healthTo
 import type { ServiceItem } from '../data/masterPlanData';
 import { JsonLdSchema } from './JsonLdSchema';
 import { SEOHead } from './SEOHead';
+import { ArcticBackdrop } from './ui/arctic-backdrop';
 
 const URL = `https://www.overseas.marketing${page.path}`;
 const H2 = 'text-[28px] font-semibold leading-[1.15] text-[var(--om-navy)] sm:text-[38px] text-balance';
@@ -51,7 +52,8 @@ export function HealthTourismSeoPage({ onOpenConsultation }: { onOpenConsultatio
   } as unknown as ServiceItem;
 
   return (
-    <div className="om-page bg-white pb-20 pt-32 sm:pt-40" lang="tr">
+    <div className="om-page  pb-20 pt-32 sm:pt-40" lang="tr">
+      <ArcticBackdrop />
       <SEOHead title={page.title} description={page.description} canonicalUrl={URL} contentLanguage="tr" hasEnAlternate={false} />
       <JsonLdSchema type="service" service={service} customUrl={URL} faqs={page.faq.map(([q, a]) => ({ q, a: plainText(a) }))} />
 

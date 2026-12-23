@@ -34,7 +34,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
   };
 
   return (
-    <footer className="bg-[#16202E] text-white pt-16 pb-12 border-t border-slate-800 text-left">
+    <footer className="relative z-[1] bg-[#16202E] text-white pt-16 pb-12 border-t border-slate-800 text-left">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Top Grid: 4 Rich Columns */}

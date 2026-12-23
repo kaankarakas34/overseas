@@ -241,30 +241,17 @@
 }
 .om-backdrop-photo {
   position: absolute; inset: 0;
-  background: url('/brand/desktop/05-arctic-background-desktop.webp') right bottom / cover no-repeat;
-  transform: scaleX(-1); /* glass rods sit behind the globe, the text side stays clear */
+  background: url('/brand/desktop/05-arctic-background-desktop-soft.webp') right bottom / cover no-repeat;
 }
 @media (max-width: 767px) {
-  .om-backdrop-photo { background-image: url('/brand/mobile/05-arctic-background-mobile.webp'); }
-}
-.om-backdrop-flutes {
-  position: absolute; inset: -10% -5%;
-  background: repeating-linear-gradient(96deg,
-    rgb(255 255 255 / 0) 0 46px,
-    rgb(175 216 255 / 0.42) 58px,
-    rgb(255 255 255 / 0.7) 64px,
-    rgb(255 255 255 / 0) 84px);
-  filter: blur(7px);
-  mask-image: radial-gradient(60% 55% at 82% 28%, #000 0%, transparent 72%);
-  -webkit-mask-image: radial-gradient(60% 55% at 82% 28%, #000 0%, transparent 72%);
-  opacity: 0.75;
+  .om-backdrop-photo { background-image: url('/brand/mobile/05-arctic-background-mobile-soft.webp'); }
 }
 .om-backdrop-pool {
   position: absolute; border-radius: 50%; filter: blur(70px);
   animation: omDrift 26s ease-in-out infinite alternate;
 }
-.om-backdrop-pool.a { width: 46vw; height: 46vw; left: -8vw; top: -6vw; background: rgb(175 216 255 / 0.75); }
-.om-backdrop-pool.b { width: 34vw; height: 34vw; left: 38vw; top: 30vh; background: rgb(37 99 235 / 0.16); animation-duration: 32s; animation-delay: -8s; }
+.om-backdrop-pool.a { width: 46vw; height: 46vw; left: -8vw; top: -6vw; background: rgb(175 216 255 / 0.4); }
+.om-backdrop-pool.b { width: 34vw; height: 34vw; left: 38vw; top: 30vh; background: rgb(37 99 235 / 0.07); animation-duration: 32s; animation-delay: -8s; }
 .om-backdrop-pool.c { width: 40vw; height: 40vw; right: -10vw; top: -12vw; background: rgb(234 244 255 / 0.95); animation-duration: 38s; }
 @keyframes omDrift {
   from { transform: translate3d(0, 0, 0) scale(1); }

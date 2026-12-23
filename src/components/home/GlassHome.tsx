@@ -1,6 +1,7 @@
 import React, { Suspense, lazy } from 'react';
 import { Link } from 'react-router-dom';
 import { GlowButton } from '@/components/ui/glow-button';
+import { ArcticBackdrop } from '@/components/ui/arctic-backdrop';
 import { SheenPillLink } from '@/components/ui/sheen-pill-button';
 import { ArrowRight, ArrowUpRight, Check, Plus } from 'lucide-react';
 import {
@@ -51,14 +52,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
   return (
     <div className="om-page overflow-x-clip">
       {/* Fixed arctic ground the glass refracts */}
-      <div aria-hidden="true" className="om-backdrop">
-        <div className="om-backdrop-photo" />
-        <div className="om-backdrop-pool a" />
-        <div className="om-backdrop-pool b" />
-        <div className="om-backdrop-pool c" />
-        <div className="om-backdrop-flutes" />
-        <div className="om-backdrop-veil" />
-      </div>
+      <ArcticBackdrop />
       {/* 01 — Hero: globe left, message right */}
       <section aria-labelledby="hero-title" className="om-hero-ground relative flex min-h-[100svh] items-center pt-28 pb-16 lg:pt-32">
         <div className={`${wrap} grid items-center gap-10 lg:grid-cols-12 lg:gap-12`}>
