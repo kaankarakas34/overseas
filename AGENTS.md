@@ -20,8 +20,12 @@
 ## S11 çalışma sırası
 - Görevleri tek tek ele al. NAV-01 ile başla.
 - Kullanıcı “devam” demeden sonraki göreve başlama.
-- Tamamlanan işi, doğrulamayı ve eksik veriyi Linear'a kaydet. Eksik kabul kriteri bulunan görevi Done yapma.
+- Overseas SEO / GEO görevlerinin güncel kaydı Notion’dur. Tamamlanan işi, doğrulamayı ve eksik veriyi görev sayfasına işle. Eksik kabul kriteri bulunan görevi Done yapma. Linear bağlantılarını kaynak olarak kullan.
 - Yalnızca Overseas SEO projesindeki görevleri kullan; Event4Network işleriyle karıştırma.
+
+## Kısa devir
+- Token bütçesi azalırken veya oturum/model değişirken, devretmeden önce `../seogeo/Overseas_Project/DEVIR.md` dosyasını baştan yaz. En fazla 8 satırda son işin sonucu, aktif Notion görev bağlantısı, ilk yetkili adım ve varsa engel yer alsın. Eski metni sil. Bir önceki konu ancak gerekli olduğunda tek kısa satırda kalabilir.
+- Devralan önce `DEVIR.md` dosyasını, ardından yalnız ilgili Notion görevini ve gereken kanıtı okur. Göreve Notion’daki güncel durumdan ve mevcut kullanıcı yetkisinden devam eder.
 
 ## Git
 - `GEMINI.md` içindeki proje Git senkronizasyonu kuralını uygula: tamamlanan dosya değişikliklerini anlamlı Türkçe commit mesajıyla commit et ve push et.
