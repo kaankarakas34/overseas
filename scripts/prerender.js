@@ -5,6 +5,7 @@ import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
+import { HOSPITAL_AD_PAGE } from '../src/data/hospitalAdAgencyPage.mjs';
 import { CLINIC_AD_PAGE } from '../src/data/clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
@@ -588,16 +589,12 @@ const ROUTES = [
     `
   },
   {
-    path: '/hastane-reklam-ajansi',
-    title: 'Hastane Reklam Ajansı | A Plus Sağlık Grubu Pazarlaması',
-    description: 'Büyük ölçekli genel hastaneler ve sağlık grupları için çok branşlı uluslararası hasta kazanım yönetimi.',
-    h1: 'Hastane Reklam Ajansı',
-    content: `
-      <section>
-        <h2>A Plus Hastaneler İçin Kurumsal Sağlık Turizmi Yönetimi</h2>
-        <p>Kardiyoloji, onkoloji ve cerrahi branşlarda yabancı sigorta ve özel hasta akışını yöneten entegre ajans desteği.</p>
-      </section>
-    `
+    path: HOSPITAL_AD_PAGE.path,
+    title: HOSPITAL_AD_PAGE.title,
+    description: HOSPITAL_AD_PAGE.description,
+    h1: HOSPITAL_AD_PAGE.h1,
+    lastmod: HOSPITAL_AD_PAGE.updated,
+    content: healthSeoPageHtml(HOSPITAL_AD_PAGE)
   },
 
   // 5. Hedef Pazarlar (4 Ülke)

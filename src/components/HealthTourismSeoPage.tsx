@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowRight, Plus } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { HOSPITAL_AD_PAGE } from '../data/hospitalAdAgencyPage.mjs';
 import { CLINIC_AD_PAGE } from '../data/clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from '../data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../data/healthTourismGeoPage.mjs';
@@ -44,9 +45,9 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
   );
 }
 
-const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE };
+const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE };
 
-/** Kendi metni olan hizmet sayfaları (SEO, GEO, sağlık ve klinik reklam ajansı) aynı düzeni kullanır. */
+/** Kendi metni olan hizmet sayfaları (SEO, GEO, sağlık, klinik ve hastane reklam ajansı) aynı düzeni kullanır. */
 export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { topic?: keyof typeof PAGES; onOpenConsultation: () => void }) {
   const page = PAGES[topic];
   const sources = 'sources' in page ? page.sources : [];

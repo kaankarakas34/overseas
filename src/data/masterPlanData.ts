@@ -53,7 +53,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
       'Google Ads yüksek tedavi niyetli aramalar ve Meta video kreatiflerinin entegrasyonu',
       '2 saniyenin altında açılan çok dilli ve yüksek dönüşümlü Landing Page tasarımları',
       'WhatsApp entegrasyonlu ve ilk yanıt süresini 90 saniyenin altına indiren özel CRM altyapısı',
-      'Sağlık tanıtım mevzuatına ve uluslararası reklam kurallarına %100 uyum'
+      'Yayın öncesinde tanıtım yönetmeliği ve reklam platformu kuralları kontrolü'
     ],
     deliverables: [
       'Pazar Araştırması ve Hedef Ülke Rekabet Analizi',
@@ -1187,10 +1187,10 @@ export const MASTER_BRANCHES: BranchItem[] = [
     id: 'hastane-reklam-ajansi',
     slug: 'hastane-reklam-ajansi',
     title: 'Hastane Reklam Ajansı',
-    h1: 'Tam Teşekküllü Hastaneler ve Tıp Merkezleri İçin Uluslararası Pazarlama',
-    seoTitle: 'Hastane Reklam Ajansı | Genel Hastane Pazarlaması | Overseas',
-    metaDesc: 'A Sınıfı hastaneler ve tıp merkezleri için çok branşlı uluslararası pazarlama, B2B acente ağları ve medikal turizm stratejileri.',
-    shortDesc: 'Genel hastaneler, onkoloji, kardiyoloji ve ortopedi branşlarında küresel sağlık pazarlaması ve kurumsal B2B ağları.',
+    h1: 'Hastaneler için reklam ajansı ve kurumsal dijital büyüme',
+    seoTitle: 'Hastane Reklam Ajansı | Hastane Dijital Pazarlama | Overseas',
+    metaDesc: 'Çok branşlı hastaneler için branş önceliği, hastane SEO ve GEO, içerik onay düzeni, başvuru yönlendirme ve yetki belgesiyle yurt dışı reklam yönetimi.',
+    shortDesc: 'Çok branşlı hastaneler için branş önceliği, içerik onayı ve başvuru yönlendirme; yetki belgesi olanlara yurt dışı kampanyası.',
     heroBadge: 'Kurumsal Hastane Pazarlaması',
     overview: 'Hastaneler çok branşlı yapılardır. Hem B2C doğrudan hasta kazanımı hem de B2B acente/sigorta iş ortaklıkları için entegre stratejiler yürütürüz.',
     highlights: [
@@ -1429,7 +1429,7 @@ export const MASTER_MARKETS: MarketItem[] = [
     insights: [
       'Almanca ana dil seviyesinde yazılmış reklam metinleri ve açılış sayfaları mutlak zorunluluktur; İngilizce içerikler DACH bölgesinde güven kaybına yol açar.',
       'Alman hastalar karar vermeden önce cerrahın uzmanlık unvanını, eğitim kurumlarını ve vaka sayılarını titizlikle inceler.',
-      'Avrupa Veri Koruma Yönetmeliği (DSGVO / GDPR) kurallarına ve açık rıza metinlerine %100 uyum gerekir.',
+      'Avrupa Veri Koruma Yönetmeliği (DSGVO / GDPR) kurallarına uyulması ve açık rıza metinlerinin hazırlanması gerekir.',
       'Almanya\'da yaşayan Türk toplumu (gurbetçiler) ile yerli Alman hastaların arama niyetleri ve kültürel dinamikleri birbirinden tamamen farklıdır.',
       'Karar verme süreci 4 ila 8 hafta arasında olup, detaylı yazılı tedavi planı ve maliyet tablosu (Heil- und Kostenplan) beklentisi vardır.'
     ],
