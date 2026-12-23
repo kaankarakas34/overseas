@@ -9,8 +9,8 @@ const articles = ['seoArticlesData', 'doctorArticlesData'].flatMap(name =>
   JSON.parse(fs.readFileSync('src/data/' + name + '.json', 'utf8')));
 let checked = 0;
 for (const article of articles) {
-  // This path has a dedicated static landing page before the guide collection is loaded.
-  if (article.url === '/saglik-turizmi-reklami-nasil-verilir') continue;
+  // These paths have a dedicated static page before the guide collection is loaded.
+  if (['/saglik-turizmi-reklami-nasil-verilir', '/saglik-turizmi-ajansi'].includes(article.url)) continue;
   const html = fs.readFileSync('dist' + article.url + '/index.html', 'utf8');
   const schemas = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)]
     .map(match => JSON.parse(match[1])).filter(schema => schema['@type'] === 'Article');

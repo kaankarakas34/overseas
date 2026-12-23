@@ -5,6 +5,7 @@ import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
+import { AGENCY_GUIDE_PAGE, guideArticleSchema, guideBreadcrumbSchema } from '../src/data/agencySelectionGuide.mjs';
 import { GEO_AGENCY_PAGE } from '../src/data/geoAgencyPage.mjs';
 import { HOSPITAL_AD_PAGE } from '../src/data/hospitalAdAgencyPage.mjs';
 import { CLINIC_AD_PAGE } from '../src/data/clinicAdAgencyPage.mjs';
@@ -1116,6 +1117,15 @@ const ROUTES = [
     `
   },
   {
+    path: AGENCY_GUIDE_PAGE.path,
+    title: AGENCY_GUIDE_PAGE.title,
+    description: AGENCY_GUIDE_PAGE.description,
+    h1: AGENCY_GUIDE_PAGE.h1,
+    lastmod: AGENCY_GUIDE_PAGE.updated,
+    schemas: [guideArticleSchema(AGENCY_GUIDE_PAGE), guideBreadcrumbSchema(AGENCY_GUIDE_PAGE)],
+    content: healthSeoPageHtml(AGENCY_GUIDE_PAGE)
+  },
+  {
     path: HEALTH_AD_PAGE.path,
     title: HEALTH_AD_PAGE.title,
     description: HEALTH_AD_PAGE.description,
@@ -1235,6 +1245,7 @@ const seoArticlesJsonPath = path.resolve(__dirname, '../src/data/seoArticlesData
 if (fs.existsSync(seoArticlesJsonPath)) {
   const seoArticles = JSON.parse(fs.readFileSync(seoArticlesJsonPath, 'utf-8'));
   for (const art of seoArticles) {
+    if (art.url === AGENCY_GUIDE_PAGE.path) continue;
     let sectionsHtml = '';
     if (art.sections && art.sections.length > 0) {
       for (const sec of art.sections) {
@@ -1509,7 +1520,7 @@ for (const route of ROUTES) {
   }
 
   // Inject Standardized BreadcrumbList Schema into <head>
-  const breadcrumbSchema = route.isAuthorProfile ? null : generateBreadcrumbSchema(route);
+  const breadcrumbSchema = route.isAuthorProfile || route.schemas ? null : generateBreadcrumbSchema(route);
   if (breadcrumbSchema) {
     pageHtml = pageHtml.replace(
       /<\/head>/i,
@@ -1520,6 +1531,11 @@ for (const route of ROUTES) {
   if (route.path === '/') {
     const identity = fs.readFileSync(new URL('../src/data/organizationIdentity.json', import.meta.url), 'utf8');
     pageHtml = pageHtml.replace('</head>', () => `<script data-prerender-organization type="application/ld+json">${identity}</script>\n</head>`);
+  }
+
+  for (const schema of route.schemas ?? []) {
+    const json = JSON.stringify(schema).replaceAll('<', '\\u003c');
+    pageHtml = pageHtml.replace('</head>', () => `<script data-rh="true" type="application/ld+json">${json}</script>\n</head>`);
   }
 
   if (route.article) {
