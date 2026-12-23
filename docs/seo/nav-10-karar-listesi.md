@@ -1,6 +1,6 @@
 # NAV-10 · Benzeyen hizmet sayfaları için karar önerisi
 
-Tarih: 24.12.2026. **1. satır kullanıcı tarafından 24.12.2026'da onaylandı ve aynı gün canlıya alındı (`2e16853`).** 3. satır da aynı gün uygulandı ve canlıda (`c9be826`). 4. satırın hizmet metni de canlıda (`c35c5b3`). 5. satırın hizmet sayfası canlıda (`7b15548`), rehber `/saglik-turizmi-reklami-nasil-verilir` adresinde yenilendi (`34fa98a`); `/saglik-turizmi-reklam` kullanıcı onayıyla bu rehbere birleştirildi (`a24a345`). Diğer satırlar öneridir.
+Tarih: 24.12.2026. **1. satır kullanıcı tarafından 24.12.2026'da onaylandı ve aynı gün canlıya alındı (`2e16853`).** 3. satır da aynı gün uygulandı ve canlıda (`c9be826`). 4. satırın hizmet metni de canlıda (`c35c5b3`). 5. satırın hizmet sayfası canlıda (`7b15548`), rehber `/saglik-turizmi-reklami-nasil-verilir` adresinde yenilendi (`34fa98a`); `/saglik-turizmi-reklam` kullanıcı onayıyla bu rehbere birleştirildi (`a24a345`). 6. satır da canlıda (`b7e8128`). 7 ve 8. satırlar www arama verisini bekliyor.
 
 ## Kanıtın sınırı
 
