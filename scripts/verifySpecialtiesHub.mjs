@@ -12,10 +12,10 @@ const escape = text => text.replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;'
 const compiled = ts.transpileModule(fs.readFileSync('src/data/masterPlanData.ts', 'utf8'), { compilerOptions: {module: ts.ModuleKind.CommonJS} }).outputText;
 const sandbox = { exports: {} };
 vm.runInNewContext(compiled, sandbox);
-assert.equal(hub.branches.length, 15);
+assert.equal(hub.branches.length, 16);
 assert.deepEqual(hub.branches.map(b => b.slug).sort(), Array.from(sandbox.exports.MASTER_BRANCHES, b => b.slug).sort(), 'Match the existing branch registry');
-assert.equal(new Set(hub.branches.map(b => b.slug)).size, 15);
-assert.deepEqual(hub.categories.map(c => hub.branches.filter(b => b.category === c.id).length), [5, 1, 3, 2, 4]);
+assert.equal(new Set(hub.branches.map(b => b.slug)).size, 16);
+assert.deepEqual(hub.categories.map(c => hub.branches.filter(b => b.category === c.id).length), [6, 1, 3, 2, 4]);
 for (const branch of hub.branches) {
   assert.ok(hub.categories.some(c => c.id === branch.category));
   assert.ok(main.includes(`href="/${branch.slug}"`));
@@ -40,7 +40,7 @@ assert.ok(!/7\s*[–-]\s*21|3 kata|%100|12 Ay Takip Garantisi|Mevzuata Tam Uyuml
 for (const file of ['src/components/Navbar.tsx', 'src/data/headerNavigation.json', 'src/data/masterPlanData.ts', 'src/i18n/masterPlanData.en.ts', 'src/App.tsx', 'public/sitemap.xml']) {
   assert.equal(execFileSync('git', ['diff', 'HEAD', '--', file], {encoding:'utf8'}).trim(), '', 'Protected file unchanged: ' + file);
 }
-console.log('PASS: 15 registered branches, 5 categories, 6 family links and real static targets; H1/canonical/robots, shared copy/FAQ schema, breadcrumb, claim regression and protected files');
+console.log('PASS: 16 registered branches, 5 categories, 6 family links and real static targets; H1/canonical/robots, shared copy/FAQ schema, breadcrumb, claim regression and protected files');
 
 const baselinePath = process.argv[2];
 if (baselinePath) {

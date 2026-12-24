@@ -1,14 +1,12 @@
-// Tüp bebek, göz ve ortopedi sayfalarının iki dilde özgün metni; branchPages.mjs üzerinden kullanılır.
+// Tüp bebek ve göz sayfalarının iki dilde özgün metni; branchPages.mjs üzerinden kullanılır.
 // Dayanaklar (24.12.2026'da okundu): Üremeye Yardımcı Tedavi Yönetmeliği (RG 29135) madde 1, 24, 28; RG 33075 madde 8;
-// HFEA yurt dışında tedavi; FDA LASIK sayfaları; MedlinePlus diz protezi; CDC medikal turizm.
+// HFEA yurt dışında tedavi; FDA LASIK sayfaları.
 
 const IVF_REG = 'https://www.resmigazete.gov.tr/eskiler/2014/09/20140930-4.htm';
 const PROMO_REG = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
 const HFEA = 'https://www.hfea.gov.uk/treatments/explore-all-treatments/fertility-treatment-abroad/';
 const FDA_LASIK = 'https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me';
 const FDA_NOT = 'https://www.fda.gov/medical-devices/lasik/when-lasik-not-me';
-const KNEE = 'https://medlineplus.gov/ency/article/002974.htm';
-const CDC = 'https://wwwnc.cdc.gov/travel/page/medical-tourism';
 
 export const IVF_TR = {
   h1: 'Tüp bebek ve IVF klinikleri için sağlık turizmi iletişim stratejisi',
@@ -277,140 +275,6 @@ export const EYE_EN = {
       text: [
         'We first collect the twenty questions your surgeon hears most. SEO pages answer them in the target language; a German page is written in the words people in Germany use, not translated from Turkish. Our [Germany page](/almanya-saglik-turizmi-reklamlari) explains how that market differs.',
         'For GEO, we give the same facts briefly and with sources: who the surgeon is, which measurements are taken and who is not suitable. See [SEO](/saglik-turizmi-seo) and [GEO](/saglik-turizmi-geo). We measure people examined and accepted by the surgeon, not clicks.',
-      ],
-    },
-  ],
-};
-
-export const ORTHO_TR = {
-  h1: 'Ortopedi klinikleri için sağlık turizmi ve dijital pazarlama',
-  metaDesc: 'Ortopedi reklam ajansı: protez, omurga ve spor cerrahisi için ayrı sayfa, refakatçi ve rehabilitasyon planı, MR paylaşımı, SEO, GEO ve CRM takibi.',
-  overview: 'Ortopedi hastası yalnız ameliyatı değil, sonraki haftaları da planlamak zorundadır: yürüteç, uçuş, refakatçi, fizik tedavi. Sayfalarınızı ve başvuru takibinizi bu uzun yola göre kurarız.',
-  faq: [
-    { q: 'Bekleme süresini reklamda kullanabilir miyiz?', a: 'Güncel ve resmî bir kaynağınız varsa sayfada tarihiyle yazabilirsiniz. Kaynaksız “şu kadar ay bekliyorsunuz” cümlesi kullanmayız; süre bölgeye ve ameliyata göre değişir.' },
-    { q: 'Hasta MR görüntüsünü WhatsApp’tan gönderebilir mi?', a: 'Bunu standart yol yapmayın. İlk mesajda görüntü istemeyin; izin alındıktan sonra güvenli bir yükleme yolu gönderin ve dosyayı yalnız tıbbi ekibin açabildiğinden emin olun.' },
-    { q: 'Robotik cerrahiyi öne çıkarmalı mıyız?', a: 'Kullanıyorsanız anlatın, ama “daha iyi sonuç” sözü vermeyin. Hangi hastada, neden kullanıldığını cerrahınız açıklasın. Reklamın ana konusu cihaz değil, hastanın süreci olmalıdır.' },
-  ],
-  cta: 'Ortopedi kliniğiniz için plan isteyin',
-  sections: [
-    {
-      id: 'ortopedi-reklam-ajansi-ne-yapar',
-      kicker: 'Kısa cevap',
-      title: 'Ortopedi reklam ajansı ne yapar?',
-      text: [
-        'Ortopedi reklam ajansı, ortopedi kliniğini yurt dışında tedavi seçeneği arayan kişilere tanıtır, ameliyat ve iyileşme bilgisini anlaşılır hâle getirir, başvuruyu ortopedi ekibine düzenli iletir. Kimin ameliyat olacağına ajans değil, cerrah karar verir.',
-        'Cerrahınızın kendi adı ve uzmanlığı için yapılacak çalışma ayrıdır; onu [doktor marka yönetimi](/doktor-marka-yonetimi) sayfasında anlattık.',
-      ],
-    },
-    {
-      id: 'ortopedi-sayfa-ayrimi',
-      kicker: 'Sayfa düzeni',
-      title: 'Ortopedi sağlık turizmi için hangi sayfalar gerekir?',
-      text: ['Diz protezi düşünen 68 yaşındaki kişiyle bağ yaralanması olan sporcu aynı sayfayı okumaz. Ortopedi kliniği pazarlama planında her gruba kendi sorusundan başlayan bir sayfa veririz.'],
-      table: {
-        head: ['Grup', 'İlk sorusu', 'Seyahat ayrıntısı'],
-        rows: [
-          ['Diz ve kalça protezi', 'Ne zaman yardımsız yürürüm?', 'Refakatçi, merdivensiz konaklama, havaalanı desteği'],
-          ['Omurga', 'Ameliyatsız seçenek var mı?', 'İkinci görüş ve uzun oturma sorunu'],
-          ['Spor yaralanması', 'Spora ne zaman dönerim?', 'Ülkesinde fizyoterapiye devam'],
-        ],
-      },
-    },
-    {
-      id: 'ortopedi-iyilesme-plani',
-      kicker: 'İyileşme',
-      title: 'Protez hastasına ameliyattan sonrası nasıl anlatılmalı?',
-      text: [
-        'Rakam vermeden önce süreci anlatın. ABD Ulusal Tıp Kütüphanesi’nin MedlinePlus sayfasına göre bazı diz protezi hastaları hastaneden sonra eve gitmeden önce kısa süre rehabilitasyon merkezinde kalır ve sonrasında cerrahıyla düzenli kontrole devam eder. Yurt dışından gelen kişi için bu, “kim takip edecek?” sorusunun cevabının baştan verilmesi demektir.',
-        'Uçuş da planın parçasıdır. ABD’nin halk sağlığı kurumu CDC, ameliyattan sonra uçmanın kan pıhtısı riskini artırabileceğini yazıyor. Dönüş tarihini satış ekibi değil cerrah belirlemeli, bilet değişikliği olasılığı da teklifte yazmalıdır.',
-      ],
-      sources: [['MedlinePlus: diz protezi (İngilizce)', KNEE], ['CDC: medikal turizm ve uçuş (İngilizce)', CDC]],
-    },
-    {
-      id: 'ortopedi-basvuru',
-      kicker: 'Klinik CRM',
-      title: 'Klinik CRM ortopedi başvurusunda neyi göstermeli?',
-      text: ['Ortopedide karar yavaştır ve işin içinde çoğu zaman aile de vardır. Başvuru kaydı bu yüzden yalnız telefon numarasından oluşmamalıdır.'],
-      steps: [
-        ['Kim başvurdu?', 'Hastanın kendisi mi, çocuğu mu? Bilgi paylaşmadan önce hastanın izni kaydedilir.'],
-        ['Cerrah ne dedi?', 'Görüntü istendi, değerlendirildi, muayene önerildi veya ameliyat önerilmedi. Her sonuç [CRM](/hizmetler/saglik-turizmi-crm-yazilimi) içinde ayrı aşamadır.'],
-        ['Evde kim ilgilenecek?', 'Ülkesindeki hekim, fizyoterapist ve kontrol tarihleri yazılmadan ameliyat günü verilmez.'],
-      ],
-    },
-    {
-      id: 'ortopedi-seo-geo',
-      kicker: 'Görünürlük',
-      title: 'Ortopedi kliniği SEO ve ortopedi GEO için ne yazılmalı?',
-      text: [
-        'Ortopedi kliniği SEO çalışmasında en değerli sayfalar çoğu zaman ameliyat tanıtımı değil, hazırlık ve iyileşme rehberleridir: evi nasıl hazırlamalı, hangi soruları sormalı, hangi belirtide hekimi aramalı? Bu metinleri cerrah veya fizik tedavi uzmanı kontrol eder ve tarihini yazar.',
-        'Ortopedi GEO için cerrahın uzmanlığı, yapılan ameliyatlar ve hastane bilgisi bütün kaynaklarda aynı olmalıdır. Teknik tarafı [web sitesi](/hizmetler/web-sitesi-landing-page), yöntemi [SEO](/saglik-turizmi-seo) ve [GEO](/saglik-turizmi-geo) sayfalarında anlattık. Başarıyı form sayısıyla değil, cerrahın değerlendirdiği dosya ve planlanan muayeneyle ölçeriz.',
-      ],
-    },
-  ],
-};
-
-export const ORTHO_EN = {
-  h1: 'Health tourism marketing for orthopaedic clinics',
-  metaDesc: 'Orthopaedic advertising: separate pages for joint, spine and sports surgery, companion and rehabilitation plans, sharing scans, SEO, GEO and CRM.',
-  overview: 'Orthopaedic patients must plan the weeks after surgery as well as the operation: walking aids, flights, a companion and physiotherapy. We build your pages and follow-up around that longer journey.',
-  faq: [
-    { q: 'Can we mention waiting times in ads?', a: 'With a current official source, you can state them on the page with the date. We do not use unsourced claims about months of waiting, because times vary by region and operation.' },
-    { q: 'Can patients send MRI scans by WhatsApp?', a: 'Do not make it the standard route. Do not request scans in the first message; after consent, send a secure upload link and make sure only the medical team can open the file.' },
-    { q: 'Should we promote robotic surgery?', a: 'Explain it if you use it, but do not promise better results. Let the surgeon say when and why it is used. The ad should focus on the patient’s journey, not the device.' },
-  ],
-  cta: 'Request a plan for your orthopaedic clinic',
-  sections: [
-    {
-      id: 'ortopedi-reklam-ajansi-ne-yapar',
-      kicker: 'Short answer',
-      title: 'What does an orthopaedic advertising agency do?',
-      text: [
-        'It presents the clinic to people abroad who are looking at treatment options, makes surgery and recovery easy to understand, and passes inquiries to the orthopaedic team in an orderly way. The surgeon, not the agency, decides who has surgery.',
-        'Work on the surgeon’s own name and expertise is separate; see [doctor brand management](/doktor-marka-yonetimi).',
-      ],
-    },
-    {
-      id: 'ortopedi-sayfa-ayrimi',
-      kicker: 'Page structure',
-      title: 'Which pages does orthopaedic health tourism need?',
-      text: ['A 68-year-old considering a knee replacement and an athlete with a ligament injury do not read the same page. Each group gets a page that begins with its own question.'],
-      table: {
-        head: ['Group', 'First question', 'Travel detail'],
-        rows: [
-          ['Knee and hip replacement', 'When will I walk without help?', 'Companion, step-free accommodation, airport assistance'],
-          ['Spine', 'Is there an option without surgery?', 'Second opinion and difficulty sitting for long'],
-          ['Sports injury', 'When can I return to sport?', 'Continuing physiotherapy at home'],
-        ],
-      },
-    },
-    {
-      id: 'ortopedi-iyilesme-plani',
-      kicker: 'Recovery',
-      title: 'How should recovery be explained to joint replacement patients?',
-      text: [
-        'Explain the process before giving numbers. According to MedlinePlus, from the US National Library of Medicine, some knee replacement patients stay briefly in a rehabilitation centre between hospital and home, then have regular check-ups with their surgeon. For someone from abroad, “who will follow up?” needs an answer from the start.',
-        'The flight is part of the plan. The US public health agency CDC says flying after surgery can increase the risk of blood clots. The surgeon, not the sales team, should set the return date, and the offer should mention possible ticket changes.',
-      ],
-      sources: [['MedlinePlus: knee joint replacement', KNEE], ['CDC: medical tourism and air travel', CDC]],
-    },
-    {
-      id: 'ortopedi-basvuru',
-      kicker: 'Clinic CRM',
-      title: 'What should the CRM show for an orthopaedic inquiry?',
-      text: ['Orthopaedic decisions are slow and often involve the family. The record needs more than a phone number.'],
-      steps: [
-        ['Who contacted you?', 'The patient or a son or daughter? Record the patient’s permission before sharing information.'],
-        ['What did the surgeon say?', 'Scan requested, assessed, examination suggested or surgery not advised: each is a separate [CRM](/hizmetler/saglik-turizmi-crm-yazilimi) stage.'],
-        ['Who helps at home?', 'No surgery date is given until the local doctor, physiotherapist and check-up dates are written down.'],
-      ],
-    },
-    {
-      id: 'ortopedi-seo-geo',
-      kicker: 'Visibility',
-      title: 'What should SEO and GEO content for orthopaedics cover?',
-      text: [
-        'The most useful pages are often guides to preparation and recovery rather than pages promoting an operation: how to prepare the home, what to ask and which symptoms need a call to the doctor. A surgeon or rehabilitation physician checks and dates them.',
-        'For GEO, the surgeon’s specialty, operations and hospital details should match across sources. See [website design](/hizmetler/web-sitesi-landing-page), [SEO](/saglik-turizmi-seo) and [GEO](/saglik-turizmi-geo). We measure files assessed by the surgeon and planned examinations, not the number of forms.',
       ],
     },
   ],

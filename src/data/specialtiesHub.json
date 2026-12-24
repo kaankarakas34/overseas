@@ -9,6 +9,7 @@
   "branches": [
     {"slug":"sac-ekimi-reklam-ajansi","category":"surgery","tr":"Saç ekimi merkezleri","en":"Hair transplant clinics","summary":{"tr":"Hedef dilde hizmet anlatımı, başvuru kanalları ve CRM üzerinden görüşme takibi.","en":"Service information in the target language, enquiry channels and consultation tracking in CRM."}},
     {"slug":"plastik-cerrahi-reklam-ajansi","category":"surgery","tr":"Plastik cerrahi klinikleri","en":"Plastic surgery clinics","summary":{"tr":"Hekim ve hizmet bilgilerinin doğrulanması, içerik planı ve başvurudan görüşmeye geçişin ölçümü.","en":"Verification of physician and service information, content planning and enquiry-to-consultation measurement."}},
+    {"slug":"yuz-cerrahisi-reklam-ajansi","category":"surgery","tr":"Yüz cerrahisi klinikleri","en":"Facial surgery clinics","summary":{"tr":"Burun, yüz germe ve göz kapağı için ayrı ameliyat sayfaları, iyileşme takvimi ve başvuru takibi.","en":"Separate pages for rhinoplasty, facelift and eyelid surgery, recovery timelines and enquiry tracking."}},
     {"slug":"obezite-cerrahisi-reklam-ajansi","category":"surgery","tr":"Obezite cerrahisi klinikleri","en":"Bariatric surgery clinics","summary":{"tr":"Hizmet kapsamını açıklayan içerik, ülke ve dil planlaması, başvuru kaynağı takibi.","en":"Content explaining service scope, country and language planning, and enquiry source tracking."}},
     {"slug":"ortopedi-reklam-ajansi","category":"surgery","tr":"Ortopedi klinikleri","en":"Orthopaedic clinics","summary":{"tr":"Uzmanlık alanına göre içerik mimarisi, arama niyeti eşlemesi ve nitelikli başvuru ölçümü.","en":"Specialty-specific content architecture, search intent mapping and qualified enquiry measurement."}},
     {"slug":"goz-klinigi-reklam-ajansi","category":"surgery","tr":"Göz klinikleri","en":"Eye clinics","summary":{"tr":"Hedef dilde hizmet sayfaları, reklam mesajı ile sayfa uyumu ve görüşme kaynağı takibi.","en":"Service pages in the target language, ad-to-page message alignment and consultation source tracking."}},
@@ -34,10 +35,10 @@
   "copy": {
     "tr": {
       "title":"Hizmet Verdiğimiz Sağlık Branşları ve Sektörler | Overseas Marketing",
-      "description":"Diş klinikleri, saç ekimi, plastik cerrahi, tüp bebek, obezite, göz ve hastaneler için özel sağlık turizmi pazarlama çözümleri ve 15 branş rehberi.",
+      "description":"Diş klinikleri, saç ekimi, plastik cerrahi, tüp bebek, obezite, göz ve hastaneler için özel sağlık turizmi pazarlama çözümleri ve 16 branş rehberi.",
       "home":"Ana Sayfa","directory":"Uzmanlık Alanları",
       "h1":"Klinik branşlarına ve kurum türüne göre sağlık turizmi pazarlaması",
-      "intro":"Klinik sahibi, hastane yöneticisi ve uluslararası hasta departmanı için branşa göre reklam, SEO ve CRM planlaması. Mevcut 15 branş ve kurum rehberinden ihtiyacınıza uygun olanı seçin; hedef dil, hizmet kapsamı ve nitelikli başvuru ölçümünü birlikte değerlendirin.",
+      "intro":"Klinik sahibi, hastane yöneticisi ve uluslararası hasta departmanı için branşa göre reklam, SEO ve CRM planlaması. Mevcut 16 branş ve kurum rehberinden ihtiyacınıza uygun olanı seçin; hedef dil, hizmet kapsamı ve nitelikli başvuru ölçümünü birlikte değerlendirin.",
       "all":"Tüm alanlar","filterLabel":"Uzmanlık alanlarını filtrele","results":"rehber gösteriliyor",
       "directoryTitle":"Branş ve kurum rehberleri","detail":"Branş rehberini incele",
       "matrixTitle":"Branşa göre pazarlama planında hangi veriler gerekir?",
@@ -56,10 +57,10 @@
     },
     "en": {
       "title":"Healthcare Sectors & Clinical Specialties | Overseas Marketing",
-      "description":"Marketing, international SEO and CRM planning for clinics, hospitals and medical tourism intermediaries. Explore 15 specialty and organisation guides.",
+      "description":"Marketing, international SEO and CRM planning for clinics, hospitals and medical tourism intermediaries. Explore 16 specialty and organisation guides.",
       "home":"Home","directory":"Clinical Specialties",
       "h1":"Medical tourism marketing by clinical specialty and organisation type",
-      "intro":"Advertising, SEO and CRM planning for clinic owners, hospital managers and international patient teams. Choose from 15 specialty and organisation guides to explore target languages, service scope and qualified enquiry measurement.",
+      "intro":"Advertising, SEO and CRM planning for clinic owners, hospital managers and international patient teams. Choose from 16 specialty and organisation guides to explore target languages, service scope and qualified enquiry measurement.",
       "all":"All areas","filterLabel":"Filter specialty guides","results":"guides shown",
       "directoryTitle":"Specialty and organisation guides","detail":"Explore specialty guide",
       "matrixTitle":"What data informs a specialty marketing plan?",

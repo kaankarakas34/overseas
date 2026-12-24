@@ -264,6 +264,7 @@ const ROUTES = [
           <a href="/dis-klinigi-reklam-ajansi">Diş Kliniği & Dental Turizm</a> | 
           <a href="/estetik-klinigi-reklam-ajansi">Estetik Kliniği</a> | 
           <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a> | 
+          <a href="/yuz-cerrahisi-reklam-ajansi">Yüz Cerrahisi</a> | 
           <a href="/obezite-cerrahisi-reklam-ajansi">Obezite Cerrahisi</a> | 
           <a href="/tup-bebek-reklam-ajansi">Tüp Bebek (IVF)</a> | 
           <a href="/goz-klinigi-reklam-ajansi">Göz Cerrahisi</a> | 
@@ -291,7 +292,7 @@ const ROUTES = [
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka Yönetimi Merkezi</a></p>
         <p><strong>İlgili Çözümler:</strong> <a href="/hizmetler/sosyal-medya-yonetimi">Sosyal Medya Yönetimi</a> | <a href="/hizmetler/icerik-produksiyon">İçerik ve Prodüksiyon</a> | <a href="/doktor-reklam-ajansi">Doktor Reklam Ajansı</a></p>
-        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar (15 Branş)</a> | <a href="/ulkeler">Hedef Pazarlar ve Koridorlar</a> | <a href="/blog">Hekim Bilgi Merkezi</a></p>
+        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar (16 Branş)</a> | <a href="/ulkeler">Hedef Pazarlar ve Koridorlar</a> | <a href="/blog">Hekim Bilgi Merkezi</a></p>
       </section>
     `
   },
@@ -508,6 +509,13 @@ const ROUTES = [
         <p>Rinoplasti ve kombine vücut şekillendirme operasyonlarında cerrahın imzasını öne çıkaran video prodüksiyon ve reklam mimarisi.</p>
       </section>
     `
+  },
+  {
+    path: '/yuz-cerrahisi-reklam-ajansi',
+    title: 'Yüz Cerrahisi Reklam Ajansı | Burun ve Yüz Germe | Overseas',
+    description: '',
+    h1: '',
+    content: '' // Metin BRANCH_PAGES içinden gelir.
   },
   {
     path: '/obezite-cerrahisi-reklam-ajansi',
@@ -1305,6 +1313,7 @@ const navFooterHtml = `
           <li><a href="/dis-klinigi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Diş Kliniği Ajansı</a></li>
           <li><a href="/estetik-klinigi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Estetik Kliniği Ajansı</a></li>
           <li><a href="/plastik-cerrahi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Plastik Cerrahi Ajansı</a></li>
+          <li><a href="/yuz-cerrahisi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Yüz Cerrahisi Ajansı</a></li>
           <li><a href="/obezite-cerrahisi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Obezite Cerrahisi Ajansı</a></li>
           <li><a href="/tup-bebek-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Tüp Bebek (IVF) Ajansı</a></li>
         </ul>

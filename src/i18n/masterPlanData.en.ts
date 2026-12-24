@@ -409,6 +409,18 @@ export const MASTER_BRANCHES_EN: BranchItem[] = [
     ]
   },
   {
+    slug: 'yuz-cerrahisi-reklam-ajansi',
+    title: 'Facial Surgery Advertising Agency',
+    badge: 'Facial Surgery',
+    heroBadge: 'Facial Surgery',
+    seoTitle: 'Facial Surgery Marketing Agency | Rhinoplasty and Facelift | Overseas',
+    metaDesc: 'Separate pages, recovery timelines, advertising and inquiry tracking for rhinoplasty, facelift and eyelid surgery.',
+    h1: 'Marketing agency for facial surgery clinics in health tourism',
+    overview: 'Communication that clearly explains the surgeon, risks and recovery for facial operations.',
+    highlights: [],
+    faq: [],
+  },
+  {
     slug: 'obezite-cerrahisi-reklam-ajansi',
     title: 'Bariatric Surgery Advertising Agency',
     badge: 'Bariatric & Metabolic Surgery',

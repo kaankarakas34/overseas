@@ -1051,6 +1051,21 @@ export const MASTER_BRANCHES: BranchItem[] = [
     ]
   },
   {
+    id: 'yuz-cerrahisi-reklam-ajansi',
+    slug: 'yuz-cerrahisi-reklam-ajansi',
+    title: 'Yüz Cerrahisi Reklam Ajansı',
+    h1: 'Yüz cerrahisi klinikleri için reklam ajansı ve sağlık turizmi iletişimi',
+    seoTitle: 'Yüz Cerrahisi Reklam Ajansı | Burun ve Yüz Germe | Overseas',
+    metaDesc: 'Burun, yüz germe ve göz kapağı ameliyatları için ayrı sayfa, iyileşme takvimi, reklam ve başvuru takibi.',
+    shortDesc: 'Burun, yüz germe ve göz kapağı ameliyatlarında cerrah tanıtımı, ameliyat sayfaları ve başvuru takibi.',
+    heroBadge: 'Yüz Cerrahisi',
+    overview: 'Yüz ameliyatlarında cerrahı, riski ve iyileşme takvimini açıkça anlatan iletişim.',
+    highlights: [],
+    deliverables: ['Ameliyat sayfaları', 'Cerrah profili', 'Reklam ve başvuru takibi'],
+    keywordsCovered: [],
+    faq: []
+  },
+  {
     id: 'obezite-cerrahisi-reklam-ajansi',
     slug: 'obezite-cerrahisi-reklam-ajansi',
     title: 'Obezite Cerrahisi Reklam Ajansı',

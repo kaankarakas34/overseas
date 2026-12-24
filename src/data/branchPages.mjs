@@ -3,8 +3,8 @@
 // Dayanaklar (24.12.2026'da okundu): GDC yurt dışında diş tedavisi, ISHRS hasta soruları ve tüketici uyarısı,
 // CDC medikal turizm, Meta kişisel nitelikler ilkesi, WordStream 2026 (ABD, medyan).
 
-import { CLINIC_EN, CLINIC_TR, MEDICAL_EN, MEDICAL_TR } from './branchPagesAesthetic.mjs';
-import { EYE_EN, EYE_TR, IVF_EN, IVF_TR, ORTHO_EN, ORTHO_TR } from './branchPagesMedical.mjs';
+import { FACE_EN, FACE_TR } from './branchPagesFace.mjs';
+import { EYE_EN, EYE_TR, IVF_EN, IVF_TR } from './branchPagesMedical.mjs';
 
 const GDC = 'https://www.gdc-uk.org/standards-guidance/information-for-patients-public/going-abroad-for-dental-treatment';
 const ISHRS_Q = 'https://ishrs.org/before-you-choose-a-surgeon/';
@@ -381,7 +381,7 @@ const PLASTIC_TR = {
       title: 'Plastik cerrahi reklam ajansı ne yapar?',
       text: [
         'Plastik cerrahi reklam ajansı, cerrahi kliniğin yurt dışında doğru hastaya ulaşmasını, hastanın ameliyatı ve riskini anlayarak başvurmasını ve başvurunun cerraha kadar takip edilmesini sağlar.',
-        'Ameliyat dışı uygulamalar bu sayfanın konusu değildir; onlar için [medikal estetik reklam ajansı](/medikal-estetik-reklam-ajansi) sayfasına bakın.',
+        'Ameliyat dışı uygulamalar bu sayfanın konusu değildir; onlar için [medikal estetik reklam ajansı](/medikal-estetik-reklam-ajansi) sayfasına bakın. Burun, yüz germe ve göz kapağı ameliyatlarını [yüz cerrahisi reklam ajansı](/yuz-cerrahisi-reklam-ajansi) sayfasında ayrıca anlattık.',
       ],
     },
     {
@@ -467,7 +467,7 @@ const PLASTIC_EN = {
       title: 'What does a plastic surgery advertising agency do?',
       text: [
         'It helps a surgical clinic reach the right patients abroad, makes sure they understand the operation and its risks before contacting you, and follows each inquiry until it reaches the surgeon.',
-        'Non-surgical treatments are not covered here; see [medical aesthetics advertising](/medikal-estetik-reklam-ajansi).',
+        'Non-surgical treatments are not covered here; see [medical aesthetics advertising](/medikal-estetik-reklam-ajansi). Rhinoplasty, facelift and eyelid surgery have their own [facial surgery](/yuz-cerrahisi-reklam-ajansi) page.',
       ],
     },
     {
@@ -540,11 +540,9 @@ export const BRANCH_PAGES = {
   'dis-klinigi-reklam-ajansi': { tr: DENTAL_TR, en: DENTAL_EN },
   'sac-ekimi-reklam-ajansi': { tr: HAIR_TR, en: HAIR_EN },
   'plastik-cerrahi-reklam-ajansi': { tr: PLASTIC_TR, en: PLASTIC_EN },
-  'estetik-klinigi-reklam-ajansi': { tr: CLINIC_TR, en: CLINIC_EN },
-  'medikal-estetik-reklam-ajansi': { tr: MEDICAL_TR, en: MEDICAL_EN },
+  'yuz-cerrahisi-reklam-ajansi': { tr: FACE_TR, en: FACE_EN },
   'tup-bebek-reklam-ajansi': { tr: IVF_TR, en: IVF_EN },
   'goz-klinigi-reklam-ajansi': { tr: EYE_TR, en: EYE_EN },
-  'ortopedi-reklam-ajansi': { tr: ORTHO_TR, en: ORTHO_EN },
 };
 
 export const branchPage = (slug, isEn = false) => BRANCH_PAGES[slug]?.[isEn ? 'en' : 'tr'];

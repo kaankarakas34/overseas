@@ -409,6 +409,7 @@ const CORE_ROUTES = [
   { path: '/dis-klinigi-reklam-ajansi', priority: '0.90' },
   { path: '/estetik-klinigi-reklam-ajansi', priority: '0.85' },
   { path: '/plastik-cerrahi-reklam-ajansi', priority: '0.85' },
+  { path: '/yuz-cerrahisi-reklam-ajansi', priority: '0.85' },
   { path: '/obezite-cerrahisi-reklam-ajansi', priority: '0.85' },
   { path: '/tup-bebek-reklam-ajansi', priority: '0.85' },
   { path: '/goz-klinigi-reklam-ajansi', priority: '0.85' },
