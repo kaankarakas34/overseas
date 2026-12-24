@@ -218,32 +218,34 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'sosyal-medya-yonetimi',
     title: 'Medical Social Media & PR',
-    shortDesc: 'International brand building and clinical credibility management on Instagram, YouTube, and TikTok.',
+    shortDesc: 'Multilingual content planning, physician approval and compliant publishing for clinic and hospital accounts.',
     iconName: 'Share2',
     category: 'İçerik',
-    h1: 'Health Tourism Social Media Management & Brand Authority',
-    seoTitle: 'Medical Social Media Management Agency | Overseas Marketing',
-    metaDesc: 'Social media management for surgeons and clinics: doctor branding, patient stories, surgical insights, and international credibility.',
-    fullDesc: 'Social media is where prospective international patients scrutinize your surgical competence. We curate high-trust content architectures—from surgical explanations and patient testimonials to clean before/after journeys—positioning your clinic as a world-class destination.',
+    h1: 'Social media management for medical tourism and clinics',
+    seoTitle: 'Medical Tourism Social Media Management | Overseas',
+    metaDesc: 'Social media management for clinics and hospitals: multilingual content, physician approval, before and after rules and reports focused on inquiries.',
+    fullDesc: 'We help patients abroad find accurate information on your accounts. We prepare content in the target country’s language, have physicians approve it and make sure messages reach your coordinator.',
     highlights: [
-      'Strategic content calendars targeting European aesthetic and surgical patients',
-      'Doctor-led educational video formats and operating theater insights',
-      'Compliant before/after presentation strategies complying with health ad codes',
-      'Active community management in English, German, and French',
-      'Influencer and international patient advocacy collaborations'
+      'Content prepared in the target country’s language',
+      'Physician approval for medical information',
+      'Separate plans for Türkiye and abroad',
+      'Consent and date checks for patient images',
+      'Reports focused on inquiries, not followers'
     ],
     deliverables: [
-      'Monthly Strategic Content Plan & Visual Grid',
-      'Reels, TikTok & YouTube Shorts Video Editing',
-      'Multilingual Community Engagement Protocols',
-      'Monthly Brand Sentiment & Engagement Analytics'
+      'Monthly Multilingual Content Calendar',
+      'Post and Short Video Designs',
+      'Physician and Clinic Approval List',
+      'Message Routing Guide',
+      'Monthly Social Media Report'
     ],
     subChannels: ['Instagram', 'YouTube', 'TikTok', 'Facebook', 'LinkedIn'],
     faq: [
-      {
-        q: 'Are before/after pictures allowed in medical social media marketing?',
-        a: 'We strictly follow medical advertising regulations in Turkey and target destination countries, framing patient journeys ethically with full consent.'
-      }
+      { q: 'Do you guarantee follower growth?', a: 'No. We do not buy followers or promise numbers. We look at reach and inquiries from the target country.' },
+      { q: 'What determines the price?', a: 'The number of accounts and languages, monthly content, filming needs and the scope of message follow-up. The advertising budget is separate and listed separately in the quote.' },
+      { q: 'Can one account serve both Türkiye and other countries?', a: 'If you plan sponsored promotion abroad, Turkish regulation requires a separate account or website. We recommend separating them from the start.' },
+      { q: 'Do you manage physicians’ personal accounts?', a: 'That is separate work. The physician remains responsible and the rules differ from those for a clinic account, so we agree the scope separately.' },
+      { q: 'Can we work with influencers?', a: 'This is risky in healthcare. Hidden advertising is banned in Türkiye, and visual content must be shared by the facility or physician. We do not recommend it without approval from your legal adviser.' }
     ]
   },
   {

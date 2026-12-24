@@ -505,32 +505,34 @@ export const MASTER_SERVICES: ServiceItem[] = [
   {
     id: 'sosyal-medya-yonetimi',
     title: 'Sosyal Medya Yönetimi',
-    shortDesc: 'Uluslararası hedef kitleye uygun stratejik içerik planı, hekim anlatımları ve mevzuata uygun yayıncılık.',
+    shortDesc: 'Klinik ve hastane hesapları için çok dilli içerik takvimi, hekim onayı ve mevzuata uygun yayın düzeni.',
     iconName: 'Share2',
     category: 'İçerik',
-    h1: 'Sağlık Turizmi İçin Sosyal Medya Yönetimi',
+    h1: 'Sağlık turizmi ve klinikler için sosyal medya yönetimi',
     seoTitle: 'Sağlık Turizmi Sosyal Medya Yönetimi | Overseas',
-    metaDesc: 'Sağlık kuruluşları için stratejik sosyal medya yönetimi. İçerik planı, yerelleştirme, yayın onayı ve performans değerlendirmesi.',
-    fullDesc: 'Sosyal medya hesaplarınızı yalnızca bir paylaşım takvimi olarak değil, uluslararası hastanın güven inşa sürecinin ana merkezi olarak ele alıyoruz. Kurum kimliği, hedef ülkelerin beklentileri ve mevzuat sınırlarını harmanlayan tutarlı bir yayın modeli sunuyoruz.',
+    metaDesc: 'Klinik ve hastaneler için sağlık turizmi sosyal medya yönetimi: çok dilli içerik, hekim onayı, öncesi/sonrası kuralları ve başvuruya bakan rapor.',
+    fullDesc: 'Yurt dışındaki hasta adayının hesabınızda doğru bilgiyi bulmasını sağlarız. İçeriği hedef ülkenin dilinde hazırlar, hekim onayından geçirir ve gelen mesajların koordinatörünüze ulaşmasını düzenleriz.',
     highlights: [
-      'Hedef ülke diline ve kültürüne uygun yerelleştirilmiş içerik üretimi',
-      'Hekim uzmanlığı, teknoloji ve klinik atmosferini yansıtan video kurguları',
-      'Organik topluluk etkileşimi ve güvenli başvuru yönlendirmeleri',
-      'Sağlık tanıtım mevzuatı ve platform etik kurallarına uygun yayın onayı',
-      'Aylık erişim, profil ziyareti ve lead dönüşüm raporlaması'
+      'Hedef ülkenin dilinde hazırlanan içerik',
+      'Tıbbi bilgi için hekim onayı',
+      'Türkiye ve yurt dışı hesapları için ayrı plan',
+      'Hasta görsellerinde izin ve tarih kontrolü',
+      'Takipçi yerine başvuruya bakan rapor'
     ],
     deliverables: [
-      'Aylık Çok Dilli İçerik ve Görsel Yayın Takvimi',
-      'Özel Post, Carousel ve Reels/Shorts Tasarımları',
-      'Yayın Öncesi Kurumsal ve Hekim Onay Süreci Yönetimi',
-      'Topluluk Yönetimi ve Doğru Kanala Yönlendirme Kılavuzu',
-      'Dönemsel Sosyal Medya Etki Raporu'
+      'Aylık Çok Dilli İçerik Takvimi',
+      'Gönderi ve Kısa Video Tasarımları',
+      'Hekim ve Kurum Onay Listesi',
+      'Mesaj Yönlendirme Kılavuzu',
+      'Aylık Sosyal Medya Raporu'
     ],
     faq: [
-      {
-        q: 'Takipçi artışı garantisi veriyor musunuz?',
-        a: 'Hayır. Satın alma veya sahte etkileşimler marka güvenine zarar verir. Nitelikli, gerçek ve hasta adayı olabilecek hedef kitleye organik ve sponsorlu stratejilerle ulaşırız.'
-      }
+      { q: 'Takipçi artışı garantisi veriyor musunuz?', a: 'Hayır. Takipçi satın almayız ve sayı sözü vermeyiz. Hedef ülkeden gelen erişime ve başvuruya bakarız.' },
+      { q: 'Klinik sosyal medya yönetimi fiyatı neye göre değişir?', a: 'Hesap ve dil sayısı, aylık içerik miktarı, çekim ihtiyacı ve mesaj takibinin kapsamı belirler. Reklam bütçesi bu bedele dahil değildir; teklifte ayrı yazılır.' },
+      { q: 'Tek hesapla hem Türkiye’ye hem yurt dışına seslenebilir miyiz?', a: 'Yurt dışına sponsorlu tanıtım yapacaksanız yönetmelik ayrı bir hesap veya site ister. Bu nedenle iki hesabı baştan ayırmayı öneririz.' },
+      { q: 'Hekimin kişisel hesabını da yönetiyor musunuz?', a: 'Hekim hesabı ayrı bir çalışmadır. Sorumluluk hekimde kalır ve kurallar kurum hesabından farklıdır; kapsamını ayrıca konuşuruz.' },
+      { q: 'Influencer ile çalışabilir miyiz?', a: 'Sağlıkta bu konu risklidir. Örtülü reklam yasaktır; görsel paylaşımının da sağlık tesisi veya hekim tarafından yapılması gerekir. Hukuk danışmanınız onaylamadan önermeyiz.' },
+      { q: 'Yalnız sosyal medya danışmanlığı alabilir miyiz?', a: 'Evet. Paylaşımı kendi ekibiniz yapıyorsa hesabı inceler, konu planını ve onay düzenini kurar, belirli aralıklarla birlikte değerlendiririz.' }
     ]
   },
   {
