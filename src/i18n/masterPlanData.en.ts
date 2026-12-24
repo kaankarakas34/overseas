@@ -185,36 +185,34 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'yapay-zeka-otomasyon',
     title: 'AI Automation & Voice Call Agents',
-    shortDesc: '24/7 multilingual AI voice and chat assistants that qualify incoming patient leads instantly across global time zones.',
+    shortDesc: 'AI automation that receives patient messages and calls, records details in your CRM and hands over to a person when needed.',
     iconName: 'Cpu',
     category: 'Teknoloji',
-    h1: 'AI & Automation for Medical Tourism: 24/7 Patient Intake',
-    seoTitle: 'AI Voice Agents & Automation for Healthcare | Overseas Marketing',
-    metaDesc: 'Automate patient triage and intake with 24/7 AI voice agents and smart WhatsApp bots. Zero lead leakage across time zones.',
-    fullDesc: 'When a patient in London or New York reaches out at 2:00 AM, our conversational AI agents answer immediately in fluent English, collect treatment requirements, answer procedural questions, and book consultation slots directly onto your doctor’s calendar.',
+    h1: 'AI automation, chatbots and call agents for medical tourism',
+    seoTitle: 'AI Automation & Chatbots for Medical Tourism | Overseas',
+    metaDesc: 'AI automation for clinics and hospitals: chatbots, WhatsApp and AI call agents, set up with clear rules for human handover and quality checks.',
+    fullDesc: 'We set up chatbots and voice agents so that inquiries after hours or in another language do not go unanswered. AI shares approved information and records notes in the CRM; medical questions and decisions go to your team.',
     highlights: [
-      'Natural human-like AI Voice Agents handling inbound and outbound calls',
-      'Multilingual WhatsApp intake chatbots operating 24 hours a day, 7 days a week',
-      'Automatic medical pre-qualification and consultation scheduling',
-      'Instant synchronization with your CRM and clinical calendar',
-      'Continuous machine learning on your clinic’s specific pricing and medical FAQs'
+      'Separate solutions for messages and phone calls',
+      'Answers limited to information you have approved',
+      'Human handover rules written before launch',
+      'Conversation notes sent to your CRM',
+      'Regular quality checks of conversations'
     ],
     deliverables: [
-      'Custom Voice AI Agent Trained on Clinic Knowledge',
-      'Multilingual WhatsApp Conversational Workflow',
-      'Calendar Integration (Google Meet / Zoom / Cliniko)',
-      'Automated Lead Qualification & Notification Logic'
+      'List of Tasks to Automate',
+      'Approved Answers and Forbidden Topics',
+      'Chatbot or Voice Agent Setup',
+      'CRM Connection and Handover Rules',
+      'Test Records and Quality Report'
     ],
-    subChannels: ['AI Voice Agents', 'WhatsApp AI Bots', 'Calendar Sync', 'Zapier / Webhooks', 'LLM Fine-Tuning'],
+    subChannels: ['Web Chatbot', 'WhatsApp Automation', 'AI Call Agent', 'Email Drafts', 'CRM Connection'],
     faq: [
-      {
-        q: 'Does the AI voice agent sound like a real person?',
-        a: 'Yes. It leverages ultra-low latency conversational speech synthesis with natural pauses, tone modulation, and multilingual fluency.'
-      },
-      {
-        q: 'Can the AI handle clinical consultations?',
-        a: 'No. The AI provides pre-intake guidance, collects patient requirements, and schedules appointments with your licensed physicians.'
-      }
+      { q: 'Does AI replace our patient coordinators?', a: 'No. It handles the first reply and reminders. Building trust, preparing quotes and solving problems remain your team’s work.' },
+      { q: 'Can AI give medical advice?', a: 'No. It can share general information you have approved. It does not diagnose or recommend treatment, and it passes personal medical questions to a physician.' },
+      { q: 'Which languages does it support?', a: 'That depends on the tool. We test each language with someone who speaks it. If the quality is not good enough, people keep answering in that language.' },
+      { q: 'What happens if it gives a wrong answer?', a: 'The risk is never zero. We limit answers to approved information, record conversations and check them regularly, then correct the source of the error.' },
+      { q: 'What determines the price?', a: 'The number of channels and languages, conversation volume, the CRM connection and how often quality is checked. Setup and tool usage costs are listed separately.' }
     ]
   },
   {

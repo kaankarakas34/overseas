@@ -15,6 +15,7 @@ import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
 import { AD_MANAGEMENT_TR } from '../src/data/adManagementPage.mjs';
 import { INTERNATIONAL_SEO_TR } from '../src/data/internationalSeoPage.mjs';
+import { AI_AUTOMATION_TR } from '../src/data/aiAutomationPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
@@ -406,15 +407,12 @@ const ROUTES = [
   },
   {
     path: '/hizmetler/yapay-zeka-otomasyon',
-    title: 'Sağlık Turizminde Yapay Zekâ ve Otomasyon | AI Call Agent',
-    description: '7/24 çok dilli yapay zekâ sesli asistanları, otomatik lead kalifikasyonu ve akıllı randevu otomasyonları.',
-    h1: 'Sağlık Turizmi Yapay Zekâ ve Otomasyon',
+    title: 'Sağlık Turizmi Yapay Zekâ Otomasyonu ve Chatbot | Overseas',
+    description: 'Klinik ve hastaneler için sağlık turizmi yapay zekâ otomasyonu: chatbot, WhatsApp ve AI Call Agent. İnsana devir kuralları ve ölçümle kurulur.',
+    h1: 'Sağlık turizminde yapay zekâ otomasyonu, chatbot ve AI Call Agent',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> / Yapay Zekâ & Otomasyon</p>
-      <section>
-        <h2>Gece Gelen Hastayı Anında Karşılayan AI Sistemleri</h2>
-        <p>Saat farkı olan ülkelerden gelen aramaları ve mesajları ana dilinde karşılayıp ön nitelikten geçiren yapay zekâ asistanları.</p>
-      </section>
+      ${serviceSectionsHtml(AI_AUTOMATION_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon Merkezi</a></p>

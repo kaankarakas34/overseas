@@ -31,12 +31,12 @@ import { SERVICE_RELATIONS } from '../data/serviceRelations';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton, SheenPillLink } from './ui/sheen-pill-button';
 import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs';
+import { AI_AUTOMATION_EN, AI_AUTOMATION_TR } from '../data/aiAutomationPage.mjs';
 import { CRM_EN, CRM_TR } from '../data/crmPage.mjs';
 import { GEO_SERVICE_EN } from '../data/geoServiceEn.mjs';
 import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
 import { WEB_DESIGN_EN, WEB_DESIGN_TR } from '../data/webDesignPage.mjs';
 import { ServiceSections } from './ServiceSections';
-import { SiteImage } from './ui/site-image';
 import { useLanguage } from '../context/LanguageContext';
 
 interface ServiceDetailPageProps {
@@ -353,109 +353,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
         ) : serviceId === 'web-sitesi-landing-page' || serviceId === 'web-sitesi' ? (
           <ServiceSections content={isEn ? WEB_DESIGN_EN : WEB_DESIGN_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'yapay-zeka-otomasyon' || serviceId === 'yapay-zeka' ? (
-          <div className="space-y-20 pt-10">
-            
-            {/* AI Section 1: Yapay Zeka Destekli Otomasyon Nedir? */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Geleceğin Dijital Satış Operasyonu
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Yapay Zeka ve Otomasyon Çözümleri
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Yapay zeka artık yalnızca soru cevaplayan bir araç değil. Doğru kurgulandığında arama yapabilir, mesajlara cevap verebilir, leadleri takip edebilir, e-posta gönderebilir, CRM’e veri işleyebilir ve satış ekibiniz adına aksiyonları otomatik başlatabilir. Overseas Marketing olarak CRM ile entegre çalışan bütünleşik AI ve otomasyon sistemleri geliştiriyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="ai_automation_ecosystem" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* AI Section 2: AI Call Agent & Sesli Arama Yönetimi */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Voice AI & Telefon Aramaları
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  AI Call Agent: Gelen ve Giden Aramaları Otomatikleştiriın
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Satış ekiplerinde en büyük sorun kaçırılan telefon aramaları ve geç dönüşlerdir. AI Call Agent 7/24 gelen çağrıları karşılar, hastanın sorularını yanıtlar, randevu talebi oluşturur ve bilgileri CRM'e aktarır. Ayrıca ulaşılmayan leadler için otomatik dış arama senaryoları çalıştırır.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="ai_call_agent_mockup" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* AI Section 3: Omnichannel Chatbot (WhatsApp, Instagram, Facebook & Web) */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Omnichannel AI Chatbot
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  WhatsApp, Instagram, Facebook ve Web Chat Yapay Zeka Botu
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Farklı mesajlaşma kanallarından gelen yüksek hacimli mesajları tek bir CRM altyapısında buluşturuyoruz. WhatsApp, Instagram DM, Facebook Messenger ve Web Chat botlarımız müşterilerin ilk sorularını yanıtlar, dil ve ülke bazlı triyaj yapar ve hazır lead'leri satış danışmanına iletir.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="crm_software_dashboard" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* AI Section 4: E-posta Botu & Otomatik Takip Akışları */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Smart Mail Bot & Drip Flows
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Yapay Zeka E-posta Botu ve Otomatik Takip Sistemleri
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Gelen e-postaların konusunu ve müşteri niyetini analiz eden yapay zeka botumuz, taslak yanıtlar hazırlar ve teklif gönderildikten sonra 3. ve 7. günlerde cevapsız kalan mailler için otomatik hatırlatma akışları çalıştırır.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="crm_ai_dashboard" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* AI Section 5: Lead Scoring & Konuşma Analizi */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Lead Scoring & Conversation Intelligence
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Yapay Zeka Destekli Lead Scoring ve Konuşma Analizi
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Her lead aynı değerde değildir. Yapay zeka sistemimiz mesaj içerikleri, etkileşim sıklığı ve satın alma niyetine göre leadleri puanlar. Ses kayıtları ve mesajlaşmalar analiz edilerek müşterilerin en çok hangi konularda tereddüt ettiği satış ekibine raporlanır.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="hero_health_tech" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* AI Advisory Conclusion Block */}
-            <div className="p-8 sm:p-10 rounded-3xl bg-white/55 border border-om-blue/20 space-y-4">
-              <h3 className="text-xl font-semibold text-om-navy">
-                7/24 Kesintisiz Dijital Satış Operasyonu
-              </h3>
-              <p className="text-[16px] text-om-muted leading-relaxed">
-                Yapay zeka insan satış ekibinin yerini almak için değil, tekrar eden rutin işleri sıfırlayarak ekibinizin daha yüksek değerli görüşmelere odaklanmasını sağlamak için konumlandırılır. Kurumunuza özel AI ve otomasyon mimarisi için bizimle iletişime geçin.
-              </p>
-            </div>
-
-          </div>
+          <ServiceSections content={isEn ? AI_AUTOMATION_EN : AI_AUTOMATION_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'geo-generative-engine-optimization' || serviceId === 'geo' ? (
           // Türkçe GEO sayfasını HealthTourismSeoPage açar; buraya yalnız İngilizce sürüm gelir.
           <ServiceSections content={GEO_SERVICE_EN} onOpenConsultation={onOpenConsultation} />
