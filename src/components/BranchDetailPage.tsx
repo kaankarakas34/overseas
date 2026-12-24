@@ -20,6 +20,7 @@ import { findBranchEn } from '../i18n/extraBranches.en';
 import { FACILITATOR_EN, FACILITATOR_TR } from '../data/facilitatorPage.mjs';
 import { ServiceSections } from './ServiceSections';
 import { useLanguage } from '../context/LanguageContext';
+import { sourcedTable } from '../data/sourcedTables.mjs';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 
 interface BranchDetailPageProps {
@@ -255,6 +256,7 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
                 : 'Yalnızca genel reklam kampanyaları yürütmek yerine; ilgili operasyonun fiyat algısı, cerrahın E-E-A-T otoritesi, vaka şeffaflığı ve hasta psikolojisine uygun dil ve görsel stratejileri inşa edilir.'}
             </p>
           </div>
+          <ServiceSections content={sourcedTable(slug, isEn)} />
         </div>
       </section>
       )}

@@ -22,7 +22,7 @@ const Rich = ({ text }: { text: string }) => (
 );
 
 /** Hizmet sayfasının gövdesi; metin src/data altındaki sayfa dosyasından, seçili dilde gelir. */
-export function ServiceSections({ content, onOpenConsultation }: { content: { cta: string; sections: unknown[] }; onOpenConsultation: () => void }) {
+export function ServiceSections({ content, onOpenConsultation }: { content: { cta?: string; sections: unknown[] }; onOpenConsultation?: () => void }) {
   const sections = content.sections as ServiceSection[];
   const withImage = sections.filter(section => section.image);
 
@@ -92,9 +92,11 @@ export function ServiceSections({ content, onOpenConsultation }: { content: { ct
         );
       })}
 
-      <button type="button" onClick={onOpenConsultation} className="om-btn om-btn-primary">
-        {content.cta}
-      </button>
+      {content.cta && (
+        <button type="button" onClick={onOpenConsultation} className="om-btn om-btn-primary">
+          {content.cta}
+        </button>
+      )}
     </div>
   );
 }

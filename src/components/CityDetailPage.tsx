@@ -5,6 +5,8 @@ import confetti from 'canvas-confetti';
 import { CityItem, MASTER_CITIES } from '../data/masterPlanData';
 import { MASTER_CITIES_EN } from '../i18n/masterPlanData.en';
 import { useLanguage } from '../context/LanguageContext';
+import { sourcedTable } from '../data/sourcedTables.mjs';
+import { ServiceSections } from './ServiceSections';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton } from './ui/sheen-pill-button';
 
@@ -223,6 +225,7 @@ export const CityDetailPage: React.FC<CityDetailPageProps> = ({
                 : 'Yoğun yerel rekabet ortamında tıklama başı maliyetleri optimize eder ve gelen hastaların kliniğe transferine kadar olan iletişim zincirini yapılandırır.'}
             </p>
           </div>
+          <ServiceSections content={sourcedTable(slug, isEn)} />
         </div>
       </section>
 

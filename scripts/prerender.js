@@ -19,6 +19,7 @@ import { AI_AUTOMATION_TR } from '../src/data/aiAutomationPage.mjs';
 import { SOCIAL_MEDIA_TR } from '../src/data/socialMediaPage.mjs';
 import { CONTENT_PRODUCTION_TR } from '../src/data/contentProductionPage.mjs';
 import { GOOGLE_ADS_TR, LANDING_PAGE_TR, META_ADS_TR } from '../src/data/adChannelPages.mjs';
+import { SOURCED_TABLE_PATHS, sourcedTable } from '../src/data/sourcedTables.mjs';
 import { FACILITATOR_TR } from '../src/data/facilitatorPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
@@ -1329,6 +1330,13 @@ const navFooterHtml = `
 `;
 
 let generatedCount = 0;
+
+// Branş, ülke ve şehir sayfalarındaki kaynaklı tablo statik metinde de bulunur.
+for (const path of SOURCED_TABLE_PATHS) {
+  const route = ROUTES.find(r => r.path === path);
+  if (!route) throw new Error(`Kaynaklı tablo için sayfa bulunamadı: ${path}`);
+  route.content += serviceSectionsHtml(sourcedTable(path.slice(1)));
+}
 
 // Kısa hizmet adresleri kendi metnini taşımaz; asıl sayfanın statik metnini gösterir.
 for (const [alias, main] of Object.entries(SERVICE_ALIASES)) {

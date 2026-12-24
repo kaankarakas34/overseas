@@ -6,6 +6,8 @@ import confetti from 'canvas-confetti';
 import { MarketItem, MASTER_MARKETS } from '../data/masterPlanData';
 import { MASTER_MARKETS_EN } from '../i18n/masterPlanData.en';
 import { useLanguage } from '../context/LanguageContext';
+import { sourcedTable } from '../data/sourcedTables.mjs';
+import { ServiceSections } from './ServiceSections';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 
 interface MarketDetailPageProps {
@@ -242,6 +244,7 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
             </p>
           </div>
           </>}
+          <ServiceSections content={sourcedTable(slug, isEn)} />
         </div>
       </section>
 
