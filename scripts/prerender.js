@@ -18,6 +18,7 @@ import { INTERNATIONAL_SEO_TR } from '../src/data/internationalSeoPage.mjs';
 import { AI_AUTOMATION_TR } from '../src/data/aiAutomationPage.mjs';
 import { SOCIAL_MEDIA_TR } from '../src/data/socialMediaPage.mjs';
 import { CONTENT_PRODUCTION_TR } from '../src/data/contentProductionPage.mjs';
+import { GOOGLE_ADS_TR, LANDING_PAGE_TR, META_ADS_TR } from '../src/data/adChannelPages.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
@@ -943,14 +944,11 @@ const ROUTES = [
   {
     path: '/saglik-turizmi-google-ads',
     title: 'Sağlık Turizmi Google Ads Ajansı | Klinik Google Reklamları | Overseas',
-    description: 'Diş, saç ekimi ve cerrahi kliniklerine özel çok dilli Google Ads arama kampanyaları, negatif anahtar kelime filtreleri ve offline dönüşüm takibi.',
-    h1: 'Sağlık Turizmi Google Ads Ajansı ve Uluslararası Arama Reklamları',
+    description: 'Yetkili klinik ve hastaneler için sağlık turizmi Google Ads: arama niyeti, negatif kelimeler, konum kuralları, açılış sayfası ve lead takibi.',
+    h1: 'Sağlık turizmi Google Ads ajansı ve reklam danışmanlığı',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / <a href="/hizmetler/performans-pazarlama">Performans Pazarlama</a> / Google Ads</p>
-      <section>
-        <h2>Yüksek Niyetli Arama Trafiğini Hastaya Dönüştürün</h2>
-        <p>Google Ads arama ağında yüksek tedavi niyetli sorgular (Search Intent), negatif kelime optimizasyonu ve CRM offline dönüşüm entegrasyonu.</p>
-      </section>
+      ${serviceSectionsHtml(GOOGLE_ADS_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/performans-pazarlama">Performans Pazarlama Hub</a></p>
@@ -962,14 +960,11 @@ const ROUTES = [
   {
     path: '/saglik-turizmi-meta-reklamlari',
     title: 'Sağlık Turizmi Meta Reklam Ajansı | Instagram Klinik Reklamları | Overseas',
-    description: 'Klinik ve cerrahlar için Instagram ve Facebook video reklamları, çok dilli hedef kitle segmentasyonu ve doğrudan WhatsApp lead akışı.',
-    h1: 'Sağlık Turizmi Meta Reklamları: Instagram ve Facebook Hasta Edinimi',
+    description: 'Yetkili klinikler için sağlık turizmi Meta reklamları: kurala uygun reklam metni, yurt dışı hedefleme, form ve WhatsApp akışı, CPL ve başvuru kalitesi.',
+    h1: 'Sağlık turizmi Meta reklam ajansı: Instagram ve Facebook',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / <a href="/hizmetler/performans-pazarlama">Performans Pazarlama</a> / Meta Reklamları</p>
-      <section>
-        <h2>Görsel Güven ve Video Prodüksiyon Odaklı Meta Reklamları</h2>
-        <p>Avrupa ve İngiltere hastaları için ameliyat öncesi/sonrası süreç anlatımları, hekim güveni ve doğrudan WhatsApp sohbet reklamları.</p>
-      </section>
+      ${serviceSectionsHtml(META_ADS_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/performans-pazarlama">Performans Pazarlama Hub</a></p>
@@ -980,15 +975,12 @@ const ROUTES = [
   },
   {
     path: '/saglik-turizmi-landing-page',
-    title: 'Sağlık Turizmi Landing Page Tasarımı | Hasta Dönüşüm Sayfası | Overseas',
-    description: 'Yabancı hastaların güven bariyerini aşan, çok dilli, hızlı ve yüksek dönüşüm oranlı sağlık turizmi açılış sayfaları ve CRO optimizasyonu.',
-    h1: 'Sağlık Turizmi İçin Dönüşüm Odaklı Landing Page Tasarımı',
+    title: 'Sağlık Turizmi Landing Page Tasarımı | Overseas',
+    description: 'Sağlık turizmi reklamları için landing page tasarımı: tek tedavi, tek dil, hekim onaylı bilgi, kısa form ve ölçülebilir başvuru.',
+    h1: 'Sağlık turizmi landing page tasarımı',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / <a href="/hizmetler/web-sitesi-landing-page">Web & Landing Page</a> / Landing Page Tasarımı</p>
-      <section>
-        <h2>2 Saniyenin Altında Açılan Hızlı ve Yüksek Dönüşümlü Sayfalar</h2>
-        <p>UX araştırması, şeffaf tedavi aşamaları, E-E-A-T rozetleri ve sürtünmesiz lead formlarıyla yabancı ziyaretçileri randevuya dönüştürün.</p>
-      </section>
+      ${serviceSectionsHtml(LANDING_PAGE_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/web-sitesi-landing-page">Web & Landing Page Hub</a></p>

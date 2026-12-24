@@ -571,96 +571,92 @@ export const MASTER_SERVICES: ServiceItem[] = [
   {
     id: 'saglik-turizmi-google-ads',
     title: 'Sağlık Turizmi Google Ads Yönetimi',
-    shortDesc: 'İngiltere, DACH ve Körfez ülkelerinde tedavi arayan yüksek niyetli hastaları yakalayan arama ağı ve remarketing reklamları.',
+    shortDesc: 'Yurt dışında tedavi arayan kişiler için ülkeye, dile ve arama niyetine göre kurulan arama ağı ve remarketing reklamları.',
     iconName: 'Search',
     category: 'Görünürlük',
-    h1: 'Sağlık Turizmi Google Ads Yönetimi ve Uluslararası Arama Reklamları',
+    h1: 'Sağlık turizmi Google Ads ajansı ve reklam danışmanlığı',
     seoTitle: 'Sağlık Turizmi Google Ads Ajansı | Klinik Google Reklamları | Overseas',
-    metaDesc: 'Diş, saç ekimi ve cerrahi kliniklerine özel çok dilli Google Ads arama kampanyaları, negatif anahtar kelime filtreleri ve offline dönüşüm takibi.',
-    fullDesc: 'Google Ads, tedavi kararı almış veya aktif cerrah araştıran yabancı hastaları yakalamanın en hızlı yoludur. Dil, arama niyeti ve negatif kelime kurgusuyla bütçenizi israf etmeden nitelikli hasta başvurusu üretiyoruz.',
+    metaDesc: 'Yetkili klinik ve hastaneler için sağlık turizmi Google Ads: arama niyeti, negatif kelimeler, konum kuralları, açılış sayfası ve lead takibi.',
+    fullDesc: 'Google Ads, tedaviyi zaten arayan kişiye ulaşır. Kampanyayı ülkeye, dile ve arama niyetine göre kurar, ilgisiz aramaları çıkarır, gelen başvuruyu CRM kaydına kadar izleriz.',
     highlights: [
-      'İngiltere, DACH, Fransa ve Körfez hedefli yerelleştirilmiş anahtar kelime yapıları',
-      'Negatif kelime mimarisi ile kalitesiz ve alakasız arama tıklamalarının elenmesi',
-      'Yüksek Kalite Puanı (Quality Score) sağlayan tedavi spesifik açılış sayfaları',
-      'CRM entegrasyonu ile offline conversion (tedavi kabul) verilerinin Google Ads\'e aktarılması',
-      'Google Sağlık Reklam Politikalarına (Healthcare Policy) tam uyumlu reklam metinleri'
+      'Her ülke ve dil için ayrı kampanya',
+      'Gerçek arama terimlerine göre negatif liste',
+      'Türkiye’yi hedeflemeyen konum ayarı',
+      'Tedaviye özel açılış sayfası',
+      'Uygun başvuruya kadar izlenen sonuç'
     ],
     deliverables: [
       'Arama Ağı & Remarketing Hesap Mimarisi',
-      'Çok Dilli Reklam Metinleri ve Uzantıları',
-      'Dönüşüm & Form Takip Kodları Entegrasyonu',
-      'Haftalık Arama Terimleri Raporu ve Negatif Liste Güncellemesi'
+      'Çok Dilli Reklam Metinleri',
+      'Form, Telefon ve WhatsApp Ölçümü',
+      'Arama Terimi Raporu ve Negatif Liste'
     ],
-    subChannels: ['Google Search', 'Performance Max', 'YouTube Video', 'Display Remarketing'],
+    subChannels: ['Google Arama', 'YouTube', 'Performance Max', 'Display Remarketing'],
     faq: [
-      {
-        q: 'Google Ads sağlık politikalarında hesap askıya alınma riski nasıl önlenir?',
-        a: 'Google\'ın sertifikasyon süreçleri ve kısıtlı tıbbi terim kurallarına uygun, onaylanmış reklam metinleri ve mevzuata uygun açılış sayfaları kullanıyoruz.'
-      },
-      {
-        q: 'Google Ads reklamlarında lead başına maliyet (CPL) neye göre değişir?',
-        a: 'Hedeflenen ülke (ör. İngiltere vs Romanya), tedavi türü (implant vs rinoplasti) ve açılış sayfasının dönüşüm oranına göre şekillenir.'
-      }
+      { q: 'Hesabın askıya alınmayacağını garanti eder misiniz?', a: 'Hayır, bunu hiçbir ajans garanti edemez. Onay gereken konuları, yasak terimleri ve açılış sayfasını yayından önce kontrol ederek riski azaltırız.' },
+      { q: 'Başvuru başına maliyet ne olur?', a: 'Hedef ülke, tedavi, rekabet ve açılış sayfası belirler. Bunları görmeden rakam vermeyiz; ilk test döneminden sonra gerçek veriyle konuşuruz.' },
+      { q: 'Hesap kimin adına açılır?', a: 'Kurumunuzun adına açılır. Çalışma bitince hesap ve geçmiş veri sizde kalır.' }
     ]
   },
   {
     id: 'saglik-turizmi-meta-reklamlari',
     title: 'Sağlık Turizmi Meta Reklamları (Instagram & Facebook)',
-    shortDesc: 'Estetik, saç ekimi ve diş tedavilerinde güven inşa eden video kreatifler ve çok dilli Meta lead reklam yönetimi.',
+    shortDesc: 'Kliniği, hekimi ve süreci yurt dışındaki kişilere tanıtan Instagram ve Facebook reklamları.',
     iconName: 'TrendingUp',
     category: 'Görünürlük',
-    h1: 'Sağlık Turizmi Meta Reklamları: Instagram & Facebook Hasta Edinimi',
+    h1: 'Sağlık turizmi Meta reklam ajansı: Instagram ve Facebook',
     seoTitle: 'Sağlık Turizmi Meta Reklam Ajansı | Instagram Klinik Reklamları | Overseas',
-    metaDesc: 'Klinik ve cerrahlar için Instagram ve Facebook video reklamları, çok dilli hedef kitle segmentasyonu ve doğrudan WhatsApp lead akışı.',
-    fullDesc: 'Meta reklamları; hastaların estetik kaygılarını ve tedavi hayallerini güven duygusuna dönüştürür. Sinematik hekim videoları, hasta yolculuğu anlatımları ve hızlı form/WhatsApp kurgularıyla Avrupa pazarında görünürlük sağlıyoruz.',
+    metaDesc: 'Yetkili klinikler için sağlık turizmi Meta reklamları: kurala uygun reklam metni, yurt dışı hedefleme, form ve WhatsApp akışı, CPL ve başvuru kalitesi.',
+    fullDesc: 'Meta reklamları, henüz arama yapmayan kişiye kliniği ve hekimi tanıtır. Reklamı hedef ülkenin dilinde hazırlar, yayından önce kural kontrolünden geçirir ve başvurunun kalitesine göre geliştiririz.',
     highlights: [
-      'İngiltere ve Avrupa hastalarına özel kültürel video hook ve kreatif tasarımı',
-      'Meta reklam politikalarına uyumlu öncesi/sonrası güven sunumu',
-      'Doğrudan WhatsApp sohbeti başlatan yüksek niyetli Instagram reklamları',
-      'Web sitesi ziyaretçilerini cerrahi danışmaya ikna eden dinamik remarketing'
+      'Hedef ülkenin dilinde hazırlanan reklam',
+      'Yayından önce Meta ve yönetmelik kontrolü',
+      'Form, WhatsApp veya açılış sayfası seçimi',
+      'Tek tek denenen reklam fikirleri',
+      'Web sitesi ziyaretçilerini cerrahi danışmaya ikna eden dinamik remarketing',
+      'CPL ile birlikte başvuru kalitesi raporu'
     ],
     deliverables: [
-      'Meta Kampanya Mimarisi & Hedef Kitle Kurgusu',
-      'Haftalık Yeni Kreatif ve Video Reklam Testleri',
-      'WhatsApp & Anlık Form Entegrasyonları',
-      'Reklam Politikası Uyum Güvencesi'
+      'Kampanya ve Hedef Kitle Yapısı',
+      'Reklam Metni ve Görsel Denemeleri',
+      'WhatsApp ve Form Bağlantısı',
+      'Yayın Öncesi Kural Kontrolü'
     ],
-    subChannels: ['Instagram Reels', 'Instagram Stories', 'Facebook Feed', 'WhatsApp Direct Ads'],
+    subChannels: ['Instagram Reels', 'Instagram Hikâyeler', 'Facebook Akışı', 'WhatsApp’a Yönlenen Reklam'],
     faq: [
-      {
-        q: 'Meta sağlık reklamları neden reddedilir?',
-        a: 'Kişisel sağlık durumuna doğrudan atıfta bulunan soru kalıpları veya uygunsuz görsel kullanımı ret sebebidir. Politikaları aşan güven ve bilgi odaklı kreatifler tasarlıyoruz.'
-      }
+      { q: 'Meta sağlık reklamları neden reddedilir?', a: 'Kişinin sağlık durumuna gönderme yapan cümleler, görünümü aşağılayan ifadeler ve abartılı sonuç vaatleri sık karşılaşılan nedenlerdir. Metni ve görseli yayından önce kontrol ederiz.' },
+      { q: 'Hekimin kişisel hesabından reklam verilir mi?', a: 'Yurt dışına sponsorlu tanıtım, yetki belgeli sağlık tesisi ve aracı kuruluşlar için düzenlenmiştir. Hekimin kişisel hesabı için önce hukuk danışmanınıza sorun.' },
+      { q: 'Kaç reklam fikriyle başlanır?', a: 'Bütçeye bağlıdır. Az bütçeyle çok fikir denemek hiçbirine yeterli veri bırakmaz; bu durumda iki veya üç fikirle başlarız.' }
     ]
   },
   {
     id: 'saglik-turizmi-landing-page',
     title: 'Sağlık Turizmi Landing Page Tasarımı',
-    shortDesc: 'Yabancı hastayı ikna eden, 2 saniyenin altında açılan ve form tamamlama oranını artıran yüksek dönüşümlü açılış sayfaları.',
+    shortDesc: 'Reklamı tıklayan kişiye tek tedaviyi, tek dilde anlatan ve başvuruyu kolaylaştıran açılış sayfası.',
     iconName: 'Layout',
     category: 'Dönüşüm',
-    h1: 'Sağlık Turizmi İçin Dönüşüm Odaklı Landing Page Tasarımı',
-    seoTitle: 'Sağlık Turizmi Landing Page Tasarımı | Hasta Dönüşüm Sayfası | Overseas',
-    metaDesc: 'Yabancı hastaların güven bariyerini aşan, çok dilli, hızlı ve yüksek dönüşüm oranlı sağlık turizmi açılış sayfaları ve CRO optimizasyonu.',
-    fullDesc: 'Tıklamayı hastaya dönüştüren şey reklam değil, açılış sayfasıdır (Landing Page). Tedavi aşamalarını, cerrah yetkinliğini, şeffaf fiyat aralığını ve VIP transfer detaylarını sunan hızlı ve mobil uyumlu sayfalar inşa ediyoruz.',
+    h1: 'Sağlık turizmi landing page tasarımı',
+    seoTitle: 'Sağlık Turizmi Landing Page Tasarımı | Overseas',
+    metaDesc: 'Sağlık turizmi reklamları için landing page tasarımı: tek tedavi, tek dil, hekim onaylı bilgi, kısa form ve ölçülebilir başvuru.',
+    fullDesc: 'Reklamda verilen sözü sayfada sürdürürüz. Tek tedavi ve tek dil için süreci, hekimi, tesisi ve başvuru yolunu anlatan bir sayfa hazırlar, ziyaretçinin ne yaptığını ölçeriz.',
     highlights: [
-      'Mobil cihazlarda 2 saniyenin altında açılan hafif ve optimize kod mimarisi',
-      'Yabancı hastanın güvenini kazanan E-E-A-T rozetleri ve hekim biyografisi',
-      '5 alanı geçmeyen, sürtünmesiz lead toplama formları ve doğrudan WhatsApp butonu',
-      'İngilizce, Almanca, Fransızca ve Felemenkçe yerelleştirilmiş dil seçenekleri'
+      'Tek tedavi ve tek hedef dil',
+      'Önce telefon ekranı için tasarım',
+      'Doğrulanabilir hekim ve tesis bilgisi',
+      'Ayrı ölçülen form, telefon ve WhatsApp'
     ],
     deliverables: [
-      'UX Araştırması ve Tel Kafes (Wireframe) Tasarımı',
-      'Çok Dilli Telifsiz Medikal Metin Yazımı',
-      'Hızlı Web Geliştirme (React / Tailwind)',
-      'GA4 Etkinlik & CRM Form Entegrasyonu'
+      'Sayfa Planı ve Metni',
+      'Mobil ve Masaüstü Tasarım',
+      'Form ve WhatsApp Bağlantısı',
+      'Ölçüm Kurulumu ve Deneme Başvurusu'
     ],
-    subChannels: ['Mobile CRO', 'A/B Testing', 'Multilingual UX', 'Speed Optimization'],
+    subChannels: ['Açılış Sayfası', 'Metin Yazımı', 'Dönüşüm İyileştirme', 'Ölçüm'],
     faq: [
-      {
-        q: 'Landing page ile klasik kurumsal web sitesi arasındaki fark nedir?',
-        a: 'Klasik web sitesi genel bilgi verirken, landing page hastayı dikkatini dağıtmadan tek bir aksiyona (teklif alma veya WhatsApp görüşmesi) yönlendirir.'
-      }
+      { q: 'Reklamı ana sayfamıza yönlendirsek olmaz mı?', a: 'Olur, ama ana sayfa herkese seslenir. Tek bir tedavi arayan kişi, yanıtı o tedavi için yazılmış sayfada daha çabuk bulur.' },
+      { q: 'Her ülke için ayrı sayfa gerekir mi?', a: 'Dil, süreç veya sorular değişiyorsa evet. Aynı dili konuşan iki ülkede önce tek sayfayla başlayıp farkı ölçebiliriz.' },
+      { q: 'Formda kaç soru olmalı?', a: 'İlk dönüş için gereken kadar: ad, iletişim, ülke ve ilgilenilen tedavi çoğu zaman yeter. Tıbbi belgeyi ilk formda istemeyiz.' },
+      { q: 'Sayfanın hızını garanti eder misiniz?', a: 'Kesin süre vermeyiz; telefon, bağlantı ve ülke sonucu değiştirir. Yayından önce ölçer, yavaşlatan parçaları düzeltiriz.' }
     ]
   }
 ];

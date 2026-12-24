@@ -1,0 +1,425 @@
+// /saglik-turizmi-google-ads, /saglik-turizmi-meta-reklamlari ve /saglik-turizmi-landing-page sayfalarının iki dilde gövde metni.
+// Kullanan yerler: ServiceSections.tsx (iki dil) ve scripts/prerender.js (Türkçe statik HTML).
+// Dayanaklar (24.12.2026'da okundu): Google konum hedefleme ve sağlık reklamları sayfaları, Meta kişisel nitelikler ve
+// sağlık ilkeleri, Resmî Gazete 33075 madde 5, 7, 8. Sınır: bütçe, 30 günlük plan ve kanal seçimi reklam yönetimi sayfasındadır.
+
+const REG = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
+const G_LOC = 'https://support.google.com/google-ads/answer/1722038';
+const G_HEALTH = 'https://support.google.com/adspolicy/answer/176031';
+const M_ATTR = 'https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/';
+const M_HEALTH = 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/';
+
+export const GOOGLE_ADS_TR = {
+  cta: 'Google Ads hesabınızı birlikte inceleyelim',
+  sections: [
+    {
+      id: 'kimler-icin',
+      kicker: 'Uygunluk',
+      title: 'Sağlık turizmi Google reklamları kimler için uygundur?',
+      image: 'international_seo_analytics',
+      alt: 'Ülkelere göre arama sıralaması ve teknik SEO sonuçlarını gösteren örnek SEO paneli',
+      text: [
+        'Sağlık turizmi Google Ads, yurt dışında bir tedaviyi veya kliniği zaten arayan kişilere ulaşır. Sağlık turizmi yetki belgesi olan, hedef dilde yanıt verebilen ve başvuruyu kaydeden kurumlar için uygundur.',
+        'Bir Google Ads ajansı aramayı artıramaz; var olan aramada doğru kişiye doğru cevabı göstermeye çalışır. Tedavinizi hedef ülkede az kişi arıyorsa [Meta reklamları](/saglik-turizmi-meta-reklamlari) daha iyi bir başlangıç olabilir.',
+      ],
+    },
+    {
+      id: 'kurallar',
+      kicker: 'Kurallar',
+      title: 'Hedefleme ayarında hangi kurallar geçerli?',
+      text: ['Sağlık reklamında bazı alışılmış ayarlar kullanılamaz. Hesabı kurmadan önce bu üç konuyu kontrol ederiz.'],
+      table: {
+        head: ['Konu', 'Kural', 'Hesapta karşılığı'],
+        rows: [
+          ['Türkiye', 'Türkiye’de yaşayanlara dönük talep oluşturulamaz', 'Yalnız hedef ülkede bulunan kişiler seçilir; ilgi gösterenler ayarı kapatılır'],
+          ['Dil', 'Sponsorlu tanıtım Türkçe dışındaki dillerde yapılır', 'Reklam ve açılış sayfası hedef dilde hazırlanır'],
+          ['İlaç ve özel tedaviler', 'Bazı konular ülkeye göre onay ister ya da yasaktır', 'Reklam metni ve açılış sayfası önceden taranır'],
+        ],
+      },
+      sources: [
+        ['Google: konum hedefleme seçenekleri (İngilizce)', G_LOC],
+        ['Google: sağlık ve ilaç reklamları (İngilizce)', G_HEALTH],
+        ['Resmî Gazete 33075, madde 8: yurt dışına yönelik tanıtım', REG],
+      ],
+    },
+    {
+      id: 'arama-niyeti',
+      kicker: 'Anahtar kelime',
+      title: 'Hangi aramalara reklam verilir?',
+      text: ['Aynı tedaviyi arayan iki kişi aynı şeyi istemeyebilir. Kampanyayı kelime sayısına göre değil, kişinin ne istediğine göre ayırırız. Örnekler hedef ülkenin dilinde yeniden araştırılır.'],
+      table: {
+        head: ['Arama', 'Kişi ne istiyor?', 'Ne yaparız?'],
+        rows: [
+          ['Tedavi + Türkiye veya İstanbul', 'Klinik karşılaştırıyor', 'Önce bu grubu açarız'],
+          ['Yalnız tedavi adı', 'Kendi ülkesinde de arıyor olabilir', 'Küçük bütçeyle deneriz'],
+          ['Nedir, riskleri, iyileşme', 'Bilgi topluyor', 'Reklam yerine rehber hazırlarız'],
+          ['İş ilanı, eğitim, ücretsiz', 'Hasta değil', 'Negatif listeye ekleriz'],
+        ],
+      },
+    },
+    {
+      id: 'yonetim',
+      kicker: 'Yönetim',
+      title: 'Google Ads yönetimi nasıl ilerler?',
+      text: ['Google tarafı, bütün [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) çalışmasının bir parçasıdır. Kendiniz kurmak isterseniz [Google Ads kurulum rehberine](/blog/saglik-turizmi-icin-google-ads-nasil-yapilir) bakabilirsiniz.'],
+      steps: [
+        ['Ölçümü kurarız', 'Form, telefon ve WhatsApp tıklamasını ayrı ayrı sayarız. Ölçüm çalışmadan bütçe açmayız.'],
+        ['Dar başlarız', 'Tek ülke, tek dil ve birkaç tedaviyle başlarız. Her tedavi kendi açılış sayfasına gider.'],
+        ['Arama terimlerini okuruz', 'Gerçekte ne arandığına bakar, ilgisiz aramaları çıkarır, işe yarayan grubu büyütürüz.'],
+      ],
+    },
+    {
+      id: 'butce-ve-lead',
+      kicker: 'Bütçe ve sonuç',
+      title: 'Google Ads bütçesi neye göre artırılır?',
+      image: 'crm_ai_dashboard',
+      alt: 'Ülkelere göre başvuruları, aday hunisini ve kanal dağılımını gösteren örnek sağlık turizmi CRM paneli',
+      text: [
+        'Form sayısı arttığı için değil, ekibin görüşebildiği uygun başvuru arttığı için. Bu yüzden lead takibi reklam hesabında değil, CRM kaydında biter. Kaynak bilgisi olmayan başvuru hangi kelimenin işe yaradığını göstermez.',
+        'Google’a sağlık bilgisi göndermeyiz. Başvurunun hangi aşamaya geldiğini paylaşmak gerekiyorsa bunun izin ve hukuk tarafını önce kurumunuzla netleştiririz. Tutarı hesaplamak için [reklam bütçesi rehberini](/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir) kullanabilirsiniz.',
+      ],
+    },
+  ],
+};
+
+export const GOOGLE_ADS_EN = {
+  cta: 'Review your Google Ads account with us',
+  sections: [
+    {
+      id: 'kimler-icin',
+      kicker: 'Suitability',
+      title: 'Who are Google Ads suitable for in medical tourism?',
+      image: 'international_seo_analytics',
+      text: [
+        'Google Ads reaches people abroad who are already searching for a treatment or clinic. It suits organisations that hold a health tourism authorisation, can reply in the target language and record every inquiry.',
+        'An agency cannot create more searches. It works to show the right answer to the right person in searches that already exist. If few people search for your treatment in the target country, [Meta Ads](/saglik-turizmi-meta-reklamlari) may be a better start.',
+      ],
+    },
+    {
+      id: 'kurallar',
+      kicker: 'Rules',
+      title: 'Which targeting rules apply?',
+      text: ['Some familiar settings cannot be used for health advertising. We check these three points before building the account.'],
+      table: {
+        head: ['Topic', 'Rule', 'In the account'],
+        rows: [
+          ['Türkiye', 'Demand must not be created among people living in Türkiye', 'Only people present in the target country are selected; the interest option is switched off'],
+          ['Language', 'Sponsored promotion must be in languages other than Turkish', 'Ads and landing pages are prepared in the target language'],
+          ['Medicines and special treatments', 'Some topics need approval or are banned, depending on the country', 'Ad text and landing pages are checked first'],
+        ],
+      },
+      sources: [
+        ['Google: location targeting options', G_LOC],
+        ['Google: healthcare and medicines policy', G_HEALTH],
+        ['Official Gazette 33075, article 8: promotion aimed abroad (in Turkish)', REG],
+      ],
+    },
+    {
+      id: 'arama-niyeti',
+      kicker: 'Keywords',
+      title: 'Which searches should trigger your ads?',
+      text: ['Two people searching for the same treatment may want different things. We separate campaigns by what the person wants, not by the number of keywords. The examples are researched again in the target language.'],
+      table: {
+        head: ['Search', 'What does the person want?', 'What do we do?'],
+        rows: [
+          ['Treatment + Türkiye or Istanbul', 'Comparing clinics', 'Open this group first'],
+          ['Treatment name only', 'May be looking in their own country', 'Test with a small budget'],
+          ['What is it, risks, recovery', 'Collecting information', 'Prepare a guide instead of an ad'],
+          ['Jobs, courses, free', 'Not a patient', 'Add to the negative list'],
+        ],
+      },
+    },
+    {
+      id: 'yonetim',
+      kicker: 'Management',
+      title: 'How does Google Ads management work?',
+      text: ['Google is one part of our wider [advertising management](/hizmetler/performans-pazarlama) work.'],
+      steps: [
+        ['Set up measurement', 'We count forms, calls and WhatsApp clicks separately. We do not start spending until measurement works.'],
+        ['Start narrow', 'We begin with one country, one language and a few treatments. Each treatment has its own landing page.'],
+        ['Read the search terms', 'We look at what people really searched for, remove irrelevant searches and grow the groups that work.'],
+      ],
+    },
+    {
+      id: 'butce-ve-lead',
+      kicker: 'Budget and results',
+      title: 'When should the Google Ads budget grow?',
+      image: 'crm_ai_dashboard',
+      text: [
+        'When your team can speak to more suitable patients, not simply when there are more forms. That is why tracking ends in the CRM, not in the ad account. An inquiry without a source cannot show which keyword worked.',
+        'We do not send health information to Google. If sharing the stage of an inquiry is necessary, we first settle consent and the legal side with your organisation.',
+      ],
+    },
+  ],
+};
+
+export const META_ADS_TR = {
+  cta: 'İlk reklam fikirlerini birlikte seçelim',
+  sections: [
+    {
+      id: 'ne-ise-yarar',
+      kicker: 'Tanım',
+      title: 'Sağlık turizmi Meta reklamları ne işe yarar?',
+      image: 'aesthetic_case_visual',
+      alt: 'Estetik klinik ekibi dijital masada tedavi planı üzerinde çalışıyor',
+      text: [
+        'Sağlık turizmi Meta reklamları, tedaviyi henüz aramayan ama ilgilenebilecek kişilere kliniği, hekimi ve süreci tanıtır. Reklamlar Instagram ve Facebook’ta görünür; kişi forma, web sitesine veya WhatsApp’a geçer.',
+        'Ücretsiz paylaşımla karıştırılmamalıdır. Hesabın günlük yönetimini [sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi) sayfasında, reklamı kendiniz kurmanın adımlarını [sağlık turizmi Instagram reklamları](/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir) rehberinde anlattık.',
+      ],
+    },
+    {
+      id: 'kurallar',
+      kicker: 'Kurallar',
+      title: 'Meta sağlık reklamlarında neye izin veriyor?',
+      text: ['Reklam iki kapıdan geçer: Meta’nın ilkeleri ve Türkiye’deki yönetmelik. Birinin izin verdiğini diğeri sınırlayabilir.'],
+      table: {
+        head: ['Konu', 'Meta', 'Türkiye’deki yönetmelik'],
+        rows: [
+          ['Yaş', 'Kozmetik işlem reklamı en az 18 yaşa gösterilir', 'Küçüklerin görseli için veli veya vasi rızası gerekir'],
+          ['Öncesi/sonrası', '18 yaş üstüne gösterilebilir', 'Hasta rızası, aynı çekim koşulu ve tarih gerekir; düzeltme yapılamaz'],
+          ['Hitap', 'Kişinin sağlık durumunu bildiğinizi ima edemezsiniz', 'Yanıltıcı ve üstünlük bildiren ifade kullanılamaz'],
+          ['Hedef kitle', 'Ülke ve yaş seçilir', 'Türkiye seçilemez, otomatik hedef kitle kapatılır'],
+        ],
+      },
+      sources: [
+        ['Meta: sağlık ve zindelik reklamları', M_HEALTH],
+        ['Meta: gizlilik ihlalleri ve kişisel nitelikler', M_ATTR],
+        ['Resmî Gazete 33075, madde 5, 7 ve 8', REG],
+      ],
+    },
+    {
+      id: 'reklam-metni',
+      kicker: 'Reklam metni',
+      title: 'Kurala uygun reklam metni nasıl yazılır?',
+      image: 'dental_case_visual',
+      alt: 'Diş hekimi muayenehanede hastaya tablet üzerinden tedavi planını anlatıyor',
+      text: [
+        'Kişiyi değil, hizmeti anlatın. “Saçlarınız mı dökülüyor?” sorusu kişinin sağlık durumuna gönderme yapar. “Saç ekimi süreci İstanbul’da nasıl ilerliyor?” ise süreci anlatır. Onayı yine Meta verir; hiçbir ajans bunu garanti edemez.',
+        'Bedeninden utandıran veya kesin sonuç vadeden metin kullanmayız. Yönetmelik tanıtımda ücret, indirim ve kampanya bilgisini de yasaklar; fiyat sorusunu ekibiniz görüşmede yanıtlar.',
+      ],
+    },
+    {
+      id: 'form-mu-whatsapp-mi',
+      kicker: 'Başvuru',
+      title: 'Form mu, WhatsApp mı, web sitesi mi?',
+      text: ['Sağlık turizmi lead reklamları hızlı başvuru getirir, ama kolay doldurulan form daha az düşünülmüş olabilir. Seçimi ekibin yanıt düzenine göre yaparız.'],
+      table: {
+        head: ['Yol', 'Ne zaman uygundur?', 'Zayıf yanı'],
+        rows: [
+          ['Meta formu', 'Ekip gün içinde arayabiliyorsa', 'İlgisi zayıf kişiler de doldurabilir'],
+          ['WhatsApp', 'Hedef dilde hızlı yazışılabiliyorsa', 'Kaydedilmezse takip kaybolur'],
+          ['Açılış sayfası', 'Tedavi açıklama istiyorsa', 'Sayfa yavaşsa ziyaretçi ayrılır'],
+        ],
+      },
+    },
+    {
+      id: 'olcum',
+      kicker: 'Ölçüm',
+      title: 'Meta reklam yönetiminde CPL yeterli mi?',
+      image: 'crm_ai_dashboard',
+      alt: 'Ülkelere göre başvuruları, aday hunisini ve kanal dağılımını gösteren örnek sağlık turizmi CRM paneli',
+      text: [
+        'Değil. CPL, yani başvuru başına maliyet, ucuz ama ulaşılamayan başvuruları da iyi gösterir. Biz ulaşılan, uygun bulunan ve randevu alan kişi başına maliyete de bakarız. Uygunluğun ölçüsünü [lead kalitesi](/blog/saglik-turizminde-lead-kalitesi) rehberinde bulabilirsiniz.',
+        'Reklam fikirlerini tek tek deneriz: önce konu, sonra ilk cümle, sonra biçim. Hepsini birden değiştirince neyin işe yaradığı anlaşılmaz.',
+      ],
+    },
+  ],
+};
+
+export const META_ADS_EN = {
+  cta: 'Choose the first ad ideas with us',
+  sections: [
+    {
+      id: 'ne-ise-yarar',
+      kicker: 'Definition',
+      title: 'What can Meta Ads do for medical tourism?',
+      image: 'aesthetic_case_visual',
+      text: [
+        'Meta Ads introduce the clinic, physician and process to people who are not searching yet but may be interested. Ads appear on Instagram and Facebook and lead to a form, website or WhatsApp.',
+        'This is different from unpaid posting, which we cover on our [social media management](/hizmetler/sosyal-medya-yonetimi) page.',
+      ],
+    },
+    {
+      id: 'kurallar',
+      kicker: 'Rules',
+      title: 'What does Meta allow in health advertising?',
+      text: ['An ad passes two gates: Meta’s policies and the Turkish regulation. What one allows, the other may restrict.'],
+      table: {
+        head: ['Topic', 'Meta', 'Turkish regulation'],
+        rows: [
+          ['Age', 'Ads for cosmetic procedures must target people aged 18 or over', 'Images of minors need consent from a parent or guardian'],
+          ['Before and after', 'Can be shown to people aged 18 or over', 'Needs patient consent, the same shooting conditions and dates; no retouching'],
+          ['Wording', 'You must not imply that you know a person’s health condition', 'No misleading or superiority claims'],
+          ['Audience', 'Country and age are selected', 'Türkiye cannot be selected and automatic audiences are switched off'],
+        ],
+      },
+      sources: [
+        ['Meta: health and wellness advertising', M_HEALTH],
+        ['Meta: privacy violations and personal attributes', M_ATTR],
+        ['Official Gazette 33075, articles 5, 7 and 8 (in Turkish)', REG],
+      ],
+    },
+    {
+      id: 'reklam-metni',
+      kicker: 'Ad text',
+      title: 'How do you write an ad that respects the rules?',
+      image: 'dental_case_visual',
+      text: [
+        'Describe the service, not the person. “Are you losing your hair?” refers to someone’s health. “How does a hair transplant in Istanbul work?” explains the process. Meta still makes the decision, and no agency can guarantee approval.',
+        'We do not use text that shames people or promises certain results. The Turkish regulation also bans prices, discounts and campaigns in promotion, so your team answers price questions in conversation.',
+      ],
+    },
+    {
+      id: 'form-mu-whatsapp-mi',
+      kicker: 'Inquiries',
+      title: 'Form, WhatsApp or website?',
+      text: ['Lead ads bring quick inquiries, but a form that is easy to fill in may also be less considered. We choose according to how your team replies.'],
+      table: {
+        head: ['Route', 'When does it suit?', 'Weak point'],
+        rows: [
+          ['Meta form', 'The team can call the same day', 'People with little interest may also fill it in'],
+          ['WhatsApp', 'The team can reply quickly in the target language', 'Follow-up is lost if chats are not recorded'],
+          ['Landing page', 'The treatment needs explaining', 'Visitors leave if the page is slow'],
+        ],
+      },
+    },
+    {
+      id: 'olcum',
+      kicker: 'Measurement',
+      title: 'Is cost per lead enough?',
+      image: 'crm_ai_dashboard',
+      text: [
+        'No. Cost per lead also makes cheap inquiries that nobody can reach look good. We also look at the cost per person reached, found suitable and booked.',
+        'We test one idea at a time: first the topic, then the opening line, then the format. If everything changes at once, nobody knows what worked.',
+      ],
+    },
+  ],
+};
+
+export const LANDING_PAGE_TR = {
+  cta: 'İlk açılış sayfanızı planlayalım',
+  sections: [
+    {
+      id: 'ne-zaman',
+      kicker: 'İhtiyaç',
+      title: 'Sağlık turizmi landing page ne zaman gerekir?',
+      image: 'web_landing_page_design',
+      alt: 'Dizüstü bilgisayar ve telefonda açık örnek sağlık turizmi web sitesi tasarımı',
+      text: [
+        'Belirli bir tedavi için, belirli bir ülkeye reklam verecekseniz gerekir. Landing page, reklamı tıklayan kişinin geldiği tek konulu sayfadır: bir tedavi, bir dil ve bir sonraki adım.',
+        'Kurumun bütün hizmetlerini anlatacaksanız önce [sağlık turizmi web sitesi tasarımı](/hizmetler/web-sitesi-landing-page) gerekir. Sayfayı kendiniz hazırlayacaksanız [landing page rehberini](/blog/saglik-turizmi-landing-page-nasil-olmali) kullanabilirsiniz.',
+      ],
+    },
+    {
+      id: 'reklamla-uyum',
+      kicker: 'Sayfa planı',
+      title: 'Sayfada hangi soru nerede yanıtlanır?',
+      text: ['Kişi reklamda ne okuduysa sayfanın başında onu bulmalıdır. Sıra, hastanın sorma sırasını izler.'],
+      table: {
+        head: ['Bölüm', 'Hastanın sorusu', 'Ne yazılır?'],
+        rows: [
+          ['Giriş', 'Doğru yere mi geldim?', 'Reklamdaki tedavi ve şehir, tek iletişim yolu'],
+          ['Süreç', 'Kaç gün kalacağım, ne olacak?', 'Başvurudan kontrole kadar adımlar'],
+          ['Hekim ve tesis', 'Kime güveneceğim?', 'Hekimin adı, uzmanlığı ve doğrulanabilir yetki belgesi'],
+          ['Riskler', 'Bana uygun olmayabilir mi?', 'Hekim onaylı kısa bilgi'],
+          ['Başvuru', 'Şimdi ne yapmalıyım?', 'Kısa form ve ne zaman aranacağı'],
+        ],
+      },
+    },
+    {
+      id: 'fiyat-ve-gorsel',
+      kicker: 'Kurallar',
+      title: 'Landing page’e fiyat ve hasta görseli konur mu?',
+      text: [
+        'Yönetmelik, sağlık tanıtımında ücret, indirim ve kampanya bilgisini yasaklar. Bu yüzden sayfaya fiyat yazmak yerine fiyatı nelerin değiştirdiğini anlatır, teklifi görüşmeye bırakırız.',
+        'Hasta görseli ve yorumu yalnız yetki belgeli sağlık tesisinin yurt dışına dönük sitesinde, belgelenmiş açık rızayla kullanılır. Yetki belgesi ve HealthTürkiye logosu da bu sitede bulunmalıdır.',
+      ],
+      sources: [['Resmî Gazete 33075, madde 5, 7 ve 8', REG]],
+    },
+    {
+      id: 'surec',
+      kicker: 'Süreç',
+      title: 'Bir açılış sayfası nasıl hazırlanır?',
+      text: ['Her dil için sayfayı yeniden kurmayız; ama metni kelime kelime de çevirmeyiz. O ülkedeki kişinin sorularına göre düzenleriz.'],
+      steps: [
+        ['Soruları toplarız', 'Reklam metnini, arama terimlerini ve ekibinize gelen mesajları birlikte okuruz.'],
+        ['Yazar ve tasarlarız', 'Önce telefon ekranını hazırlarız. Tıbbi bilgiyi hekim onaylar.'],
+        ['Bağlar ve deneriz', 'Form, WhatsApp ve ölçümü gerçek bir deneme başvurusuyla sınarız, sonra reklamı açarız.'],
+      ],
+    },
+    {
+      id: 'olcum',
+      kicker: 'İyileştirme',
+      title: 'Yayından sonra ne değiştirilir?',
+      image: 'crm_ai_dashboard',
+      alt: 'Ülkelere göre başvuruları, aday hunisini ve kanal dağılımını gösteren örnek sağlık turizmi CRM paneli',
+      text: [
+        'Tek seferde tek şey: başlık, form uzunluğu veya bölüm sırası. Az ziyaretçiyle yapılan karşılaştırma yanıltır; böyle durumda kişilerin sayfayı nerede bıraktığına ve ekibe ne sorduğuna bakarız.',
+        'Başarıyı form sayısıyla değil, görüşülebilen uygun başvuruyla ölçeriz. Reklam tarafı için [Google Ads](/saglik-turizmi-google-ads) ve [Meta reklamları](/saglik-turizmi-meta-reklamlari) sayfalarına bakabilirsiniz.',
+      ],
+    },
+  ],
+};
+
+export const LANDING_PAGE_EN = {
+  cta: 'Plan your first landing page with us',
+  sections: [
+    {
+      id: 'ne-zaman',
+      kicker: 'When you need one',
+      title: 'When does a clinic need a landing page?',
+      image: 'web_landing_page_design',
+      text: [
+        'You need one when you advertise a specific treatment in a specific country. A landing page is the single-topic page people reach after clicking the ad: one treatment, one language and one next step.',
+        'If you want to present everything your organisation offers, start with a [medical tourism website](/hizmetler/web-sitesi-landing-page).',
+      ],
+    },
+    {
+      id: 'reklamla-uyum',
+      kicker: 'Page plan',
+      title: 'Which question is answered where?',
+      text: ['Visitors should find what they read in the ad at the top of the page. The order follows the order in which patients ask.'],
+      table: {
+        head: ['Section', 'Patient’s question', 'What do we write?'],
+        rows: [
+          ['Opening', 'Am I in the right place?', 'The treatment and city from the ad, and one way to get in touch'],
+          ['Process', 'How long will I stay and what happens?', 'The steps from inquiry to follow-up'],
+          ['Physician and facility', 'Who can I trust?', 'The physician’s name and specialty, and an authorisation that can be verified'],
+          ['Risks', 'Could it be unsuitable for me?', 'Short information approved by the physician'],
+          ['Inquiry', 'What should I do now?', 'A short form and when to expect a call'],
+        ],
+      },
+    },
+    {
+      id: 'fiyat-ve-gorsel',
+      kicker: 'Rules',
+      title: 'Can the page show prices and patient images?',
+      text: [
+        'The Turkish regulation bans prices, discounts and campaigns in health promotion. Instead of a price, we explain what affects it and leave the quote to a conversation.',
+        'Patient images and reviews may appear only on the website for abroad of an authorised health facility, with documented explicit consent. The authorisation certificate and HealthTürkiye logo must also be on that site.',
+      ],
+      sources: [['Official Gazette 33075, articles 5, 7 and 8 (in Turkish)', REG]],
+    },
+    {
+      id: 'surec',
+      kicker: 'Process',
+      title: 'How is a landing page prepared?',
+      text: ['We do not rebuild the page for each language, but we do not translate word for word either. The text is adapted to the questions people ask in that country.'],
+      steps: [
+        ['Collect the questions', 'We read the ad text, search terms and messages your team receives.'],
+        ['Write and design', 'We design for the phone screen first. The physician approves medical information.'],
+        ['Connect and test', 'We check the form, WhatsApp and measurement with a real test inquiry, then start the ads.'],
+      ],
+    },
+    {
+      id: 'olcum',
+      kicker: 'Improvement',
+      title: 'What changes after launch?',
+      image: 'crm_ai_dashboard',
+      text: [
+        'One thing at a time: the headline, form length or section order. Comparisons with few visitors are misleading, so in that case we look at where people leave and what they ask your team.',
+        'We measure success by suitable inquiries your team can speak to, not by the number of forms. See also [Google Ads](/saglik-turizmi-google-ads) and [Meta Ads](/saglik-turizmi-meta-reklamlari).',
+      ],
+    },
+  ],
+};

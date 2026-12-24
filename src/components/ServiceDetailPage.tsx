@@ -34,6 +34,7 @@ import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs
 import { AI_AUTOMATION_EN, AI_AUTOMATION_TR } from '../data/aiAutomationPage.mjs';
 import { SOCIAL_MEDIA_EN, SOCIAL_MEDIA_TR } from '../data/socialMediaPage.mjs';
 import { CONTENT_PRODUCTION_EN, CONTENT_PRODUCTION_TR } from '../data/contentProductionPage.mjs';
+import { GOOGLE_ADS_EN, GOOGLE_ADS_TR, META_ADS_EN, META_ADS_TR, LANDING_PAGE_EN, LANDING_PAGE_TR } from '../data/adChannelPages.mjs';
 import { CRM_EN, CRM_TR } from '../data/crmPage.mjs';
 import { GEO_SERVICE_EN } from '../data/geoServiceEn.mjs';
 import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
@@ -365,6 +366,12 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           <ServiceSections content={isEn ? SOCIAL_MEDIA_EN : SOCIAL_MEDIA_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'icerik-produksiyon' ? (
           <ServiceSections content={isEn ? CONTENT_PRODUCTION_EN : CONTENT_PRODUCTION_TR} onOpenConsultation={onOpenConsultation} />
+        ) : serviceId === 'saglik-turizmi-google-ads' ? (
+          <ServiceSections content={isEn ? GOOGLE_ADS_EN : GOOGLE_ADS_TR} onOpenConsultation={onOpenConsultation} />
+        ) : serviceId === 'saglik-turizmi-meta-reklamlari' ? (
+          <ServiceSections content={isEn ? META_ADS_EN : META_ADS_TR} onOpenConsultation={onOpenConsultation} />
+        ) : serviceId === 'saglik-turizmi-landing-page' ? (
+          <ServiceSections content={isEn ? LANDING_PAGE_EN : LANDING_PAGE_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'saglik-turizmi-araci-kurulus-pazarlama' ? (
           /* Dedicated Section for Authorized Intermediaries (Aracı Kuruluşlar) */
           <div className="space-y-12 text-left">
@@ -462,10 +469,10 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           <div className="p-8 sm:p-12 rounded-3xl om-glass space-y-8">
             <div className="max-w-2xl space-y-2">
               <div className="text-[15px] font-semibold text-om-blue">
-                Kapsam & Teslimatlar
+                {isEn ? 'Scope & Deliverables' : 'Kapsam & Teslimatlar'}
               </div>
               <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                Bu Hizmette Ne Teslim Edilir?
+                {isEn ? 'What Do You Receive?' : 'Bu Hizmette Ne Teslim Edilir?'}
               </h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
