@@ -180,7 +180,7 @@ const ANT_TR = {
   metaDesc: 'Antalya sağlık turizmi reklam ajansı: diş poliklinikleri ağırlıklı pazarda sezon planı, çok dilli site, Google Ads, SEO, GEO ve CRM ile başvuru takibi.',
   overview: 'Antalya’da yabancı ziyaretçi çoktur, fakat tatile gelen herkes hasta değildir. Tedavi arayan kişiyi yola çıkmadan önce bulan ve randevuyu tatil takvimiyle uyumlu kuran bir plan hazırlarız.',
   faq: [
-    { q: 'Antalya’da ofisiniz var mı?', a: 'Merkezimiz İstanbul’da. Antalya’daki kliniklerle çevrim içi çalışırız; yerinde yapılması gereken bir iş varsa ayrıca planlanır.' },
+    { q: 'Antalya’da ofisiniz var mı?', a: 'Merkezimiz İstanbul’da. Antalya’daki kliniklerle hem çevrim içi çalışır hem de kliniğe geliriz.' },
     { q: 'Otelde kalan turiste reklam gösterebilir miyiz?', a: 'Sağlık turizmi tanıtımı Türkiye’ye yönelik yapılamaz; hedef kişinin kendi ülkesidir. Tatildeki kişi için reklam yerine doğru işletme bilgisi, yabancı dilde site ve hızlı telefon cevabı hazırlanır.' },
     { q: 'Bize hasta gönderir misiniz?', a: 'Hayır. Biz tanıtım ve takip sistemini kurarız. Hasta yönlendirmek yetkili aracı kuruluşun işidir ve ayrı sözleşme ister.' },
   ],
@@ -262,7 +262,7 @@ const ANT_EN = {
   metaDesc: 'Health tourism advertising for Antalya clinics: a season plan for a market full of dental clinics, multilingual website, Google Ads, SEO, GEO and CRM tracking.',
   overview: 'Antalya has many foreign visitors, but not every holidaymaker is a patient. We prepare a plan that reaches people looking for treatment before they travel and fits the appointment into their trip.',
   faq: [
-    { q: 'Do you have an office in Antalya?', a: 'We are based in Istanbul. We work with clinics in Antalya online; anything that has to be done on site is planned separately.' },
+    { q: 'Do you have an office in Antalya?', a: 'We are based in Istanbul. We work with clinics in Antalya online and also visit them on site.' },
     { q: 'Can we show ads to tourists staying in hotels?', a: 'Health tourism promotion may not target Turkey; the target is the person’s home country. For people already on holiday, prepare accurate business information, a site in their language and quick phone replies instead.' },
     { q: 'Will you send us patients?', a: 'No. We set up promotion and tracking. Referring patients is the job of an authorised facilitator and needs a separate contract.' },
   ],
@@ -344,7 +344,7 @@ const IZM_TR = {
   metaDesc: 'İzmir sağlık turizmi reklam ajansı: 343 yetkili tesisli şehirde tek branşla başlayan plan, dış hat verisi, SEO, GEO, Google Ads ve başvuru raporu.',
   overview: 'İzmir’de yetkili tesis sayısı İstanbul’dan çok daha az. Bu, küçük bütçeyle bile tek bir branşta ve tek bir ülkede tanınmayı denemek için uygun bir başlangıçtır.',
   faq: [
-    { q: 'İzmir’deki kliniğe uzaktan nasıl hizmet veriyorsunuz?', a: 'Merkezimiz İstanbul’da. Görüşme ve rapor çevrim içi yürür. Hekim çekimi gibi yerinde yapılacak işler teklifte ayrıca belirtilir.' },
+    { q: 'İzmir’deki kliniğe geliyor musunuz?', a: 'Evet. Merkezimiz İstanbul’da, İzmir’deki kliniklere yerinde de hizmet veriyoruz. Düzenli rapor ve kısa görüşmeler çevrim içi yürür.' },
     { q: 'Hedef kelimede mutlaka İzmir geçmeli mi?', a: 'Hayır. Yabancı hasta çoğu zaman önce ülkeyi ve tedaviyi arar. İzmir’i ulaşım, konaklama ve hekim bilgisini tamamlayan bölümde anlatırız.' },
     { q: 'Çeşme veya Kuşadası’ndaki kliniğimiz bu sayfaya girer mi?', a: 'Çeşme İzmir’e, Kuşadası Aydın’a bağlıdır. Yetki belgesindeki adres hangisiyse site ve işletme profili de onu göstermelidir.' },
   ],
@@ -423,7 +423,7 @@ const IZM_EN = {
   metaDesc: 'Health tourism advertising in Izmir: a plan that starts with one branch in a city with 343 authorised facilities, flight data, SEO, GEO, Google Ads and reports.',
   overview: 'Izmir has far fewer authorised facilities than Istanbul. That makes it a good place to try becoming known in one branch and one country, even with a small budget.',
   faq: [
-    { q: 'How do you serve a clinic in Izmir remotely?', a: 'We are based in Istanbul. Calls and reports run online. Work on site, such as filming the doctor, is listed separately in the quote.' },
+    { q: 'Do you visit clinics in Izmir?', a: 'Yes. We are based in Istanbul and also work on site with clinics in Izmir. Regular reports and short calls run online.' },
     { q: 'Must the target keyword include Izmir?', a: 'No. Foreign patients often search for the country and treatment first. We cover Izmir in the section on travel, accommodation and the doctor.' },
     { q: 'Our clinic is in Çeşme or Kuşadası. Does this page apply?', a: 'Çeşme belongs to Izmir province and Kuşadası to Aydın. Your website and business profile should show the address on the authorisation.' },
   ],
@@ -502,6 +502,7 @@ const ANK_TR = {
   metaDesc: 'Ankara sağlık turizmi reklam ajansı: 52 yetkili hastaneli şehirde bölüm bazlı tanıtım, hekim sayfası, onay akışı, SEO, GEO, Google Ads ve CRM planı.',
   overview: 'Ankara’da sağlık turizmi kararı çoğu zaman tek hekimden değil, hastanenin birkaç biriminden geçer. Önce onay ve başvuru akışını düzenler, sonra bölüm bölüm tanıtıma başlarız.',
   faq: [
+    { q: 'Ankara’daki kuruma geliyor musunuz?', a: 'Evet. Merkezimiz İstanbul’da; Ankara’daki hastane ve kliniklere yerinde de hizmet veriyoruz. Günlük takip çevrim içi yapılır.' },
     { q: 'Kamu veya üniversite hastanesiyle çalışır mısınız?', a: 'Çalışma biçimi kurumun satın alma ve tanıtım kurallarına bağlıdır. Önce yetkili birimle kapsamı ve onay yolunu yazılı belirleriz.' },
     { q: 'Tüp bebek merkezi için reklam verir misiniz?', a: 'Hayır, tüp bebek reklamı vermeyiz. Merkezler için yönetmelikte ayrı ve sıkı bir tanıtım yasağı vardır. Site düzeni gibi işleri de ancak kurumun hukuk danışmanı uygun bulursa yaparız.' },
     { q: 'Akademik unvan reklamda kullanılabilir mi?', a: 'Unvan ve uzmanlık resmî belgedeki biçimiyle bilgi olarak yazılır. “En iyi” veya “alanında tek” gibi karşılaştırma eklenmez.' },
@@ -592,6 +593,7 @@ const ANK_EN = {
   metaDesc: 'Health tourism advertising in Ankara: department-based promotion in a city with 52 authorised hospitals, doctor pages, approval flow, SEO, GEO, Google Ads, CRM.',
   overview: 'In Ankara a health tourism decision often passes through several hospital units rather than one doctor. We first organise approvals and inquiry handling, then promote one department at a time.',
   faq: [
+    { q: 'Do you visit institutions in Ankara?', a: 'Yes. We are based in Istanbul and also work on site with hospitals and clinics in Ankara. Daily follow-up is online.' },
     { q: 'Do you work with public or university hospitals?', a: 'That depends on the institution’s purchasing and promotion rules. We first agree the scope and approval route in writing with the responsible unit.' },
     { q: 'Do you run ads for IVF centres?', a: 'No, we do not run IVF ads. A separate regulation sets a strict ban on promotion for these centres. We do work such as site structure only if the institution’s legal adviser agrees.' },
     { q: 'Can academic titles appear in ads?', a: 'Title and specialty are stated as information, exactly as on the official document. We add no comparison such as “the best” or “the only one”.' },
