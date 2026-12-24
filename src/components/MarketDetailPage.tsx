@@ -6,7 +6,6 @@ import confetti from 'canvas-confetti';
 import { MarketItem, MASTER_MARKETS } from '../data/masterPlanData';
 import { MASTER_MARKETS_EN } from '../i18n/masterPlanData.en';
 import { useLanguage } from '../context/LanguageContext';
-import { BenchmarkTable } from './BenchmarkTable';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 
 interface MarketDetailPageProps {
@@ -211,7 +210,7 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
         </div>
       </section>
 
-      {/* PASSAGE-FIRST DIRECT ANSWER & BENCHMARK TABLE */}
+      {/* PASSAGE-FIRST DIRECT ANSWER */}
       <section className="py-12 text-left">
         <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
           {ukPlan ? (
@@ -242,9 +241,6 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
                 : 'Google Ads arama ağında yüksek niyetli tedavi sorguları hedeflenirken, Meta ve video kanallarında öncesi/sonrası ve hekim güveni işlenir.'}
             </p>
           </div>
-
-          {/* Benchmark Table */}
-          <BenchmarkTable type="market" slug={slug} />
           </>}
         </div>
       </section>

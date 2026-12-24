@@ -5,7 +5,6 @@ import confetti from 'canvas-confetti';
 import { CityItem, MASTER_CITIES } from '../data/masterPlanData';
 import { MASTER_CITIES_EN } from '../i18n/masterPlanData.en';
 import { useLanguage } from '../context/LanguageContext';
-import { BenchmarkTable } from './BenchmarkTable';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton } from './ui/sheen-pill-button';
 
@@ -203,7 +202,7 @@ export const CityDetailPage: React.FC<CityDetailPageProps> = ({
         </div>
       </section>
 
-      {/* PASSAGE-FIRST DIRECT ANSWER & BENCHMARK TABLE */}
+      {/* PASSAGE-FIRST DIRECT ANSWER */}
       <section className="py-12 text-left">
         <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
           <div className="om-glass mb-8 p-6 sm:p-10">
@@ -224,9 +223,6 @@ export const CityDetailPage: React.FC<CityDetailPageProps> = ({
                 : 'Yoğun yerel rekabet ortamında tıklama başı maliyetleri optimize eder ve gelen hastaların kliniğe transferine kadar olan iletişim zincirini yapılandırır.'}
             </p>
           </div>
-
-          {/* Benchmark Table */}
-          <BenchmarkTable type="city" slug={slug} title={city.cityName} />
         </div>
       </section>
 

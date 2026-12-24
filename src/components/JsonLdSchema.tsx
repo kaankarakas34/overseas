@@ -274,33 +274,12 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
     itemListElement: breadcrumbItems,
   };
 
-  // 5. 2026 Healthcare Tourism Benchmark Dataset Schema (Information Gain & AI Citation)
-  const datasetSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Dataset',
-    name: '2026 Türkiye Sağlık Turizmi Dijital Reklam & CPL Benchmark Veritabanı',
-    description: 'Saç ekimi, diş kliniği, estetik cerrahi ve genel hastane branşlarında İngiltere, DACH ve Avrupa pazarlarında ortalama lead maliyetleri (CPL), karar süreleri ve dönüşüm oranları veri seti.',
-    creator: {
-      '@type': 'Organization',
-      name: 'Overseas Marketing',
-      url: DOMAIN,
-    },
-    license: 'https://creativecommons.org/licenses/by/4.0/',
-    keywords: [
-      'Sağlık Turizmi Reklam Maliyetleri',
-      'Saç Ekimi CPL Benchmark',
-      'Diş Kliniği Hasta Edinme Maliyeti',
-      'İngiltere Sağlık Turizmi Fiyat Karşılaştırması'
-    ]
-  };
-
   return (
     <Helmet>
       <script type="application/ld+json">{JSON.stringify(organizationSchema)}</script>
       {serviceSchema && <script type="application/ld+json">{JSON.stringify(serviceSchema)}</script>}
       {faqSchema && <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>}
       {breadcrumbItems.length > 1 && <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>}
-      <script type="application/ld+json">{JSON.stringify(datasetSchema)}</script>
     </Helmet>
   );
 };

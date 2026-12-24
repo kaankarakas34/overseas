@@ -20,7 +20,6 @@ import { findBranchEn } from '../i18n/extraBranches.en';
 import { FACILITATOR_EN, FACILITATOR_TR } from '../data/facilitatorPage.mjs';
 import { ServiceSections } from './ServiceSections';
 import { useLanguage } from '../context/LanguageContext';
-import { BenchmarkTable } from './BenchmarkTable';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 
 interface BranchDetailPageProps {
@@ -228,7 +227,7 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
         </div>
       </section>
 
-      {/* PASSAGE-FIRST DIRECT ANSWER & BENCHMARK TABLE */}
+      {/* PASSAGE-FIRST DIRECT ANSWER */}
       {isFacilitator ? (
         <section className="py-12">
           <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
@@ -256,9 +255,6 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
                 : 'Yalnızca genel reklam kampanyaları yürütmek yerine; ilgili operasyonun fiyat algısı, cerrahın E-E-A-T otoritesi, vaka şeffaflığı ve hasta psikolojisine uygun dil ve görsel stratejileri inşa edilir.'}
             </p>
           </div>
-
-          {/* Benchmark Table */}
-          <BenchmarkTable type="branch" slug={slug} />
         </div>
       </section>
       )}
