@@ -16,8 +16,9 @@ import {
 import confetti from 'canvas-confetti';
 import { BranchItem, MASTER_BRANCHES } from '../data/masterPlanData';
 import { MASTER_BRANCHES_EN } from '../i18n/masterPlanData.en';
-import { findBranchEn } from '../i18n/extraBranches.en';
+import { branchFor } from '../i18n/extraBranches.en';
 import { FACILITATOR_EN, FACILITATOR_TR } from '../data/facilitatorPage.mjs';
+import { branchPage } from '../data/branchPages.mjs';
 import { ServiceSections } from './ServiceSections';
 import { useLanguage } from '../context/LanguageContext';
 import { sourcedTable } from '../data/sourcedTables.mjs';
@@ -38,8 +39,10 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
 }) => {
   const { isEn } = useLanguage();
   const branchesList = isEn ? MASTER_BRANCHES_EN : MASTER_BRANCHES;
-  const branch: BranchItem = (isEn && findBranchEn(slug)) || MASTER_BRANCHES.find(b => b.slug === slug) || branchesList[0];
+  const branch: BranchItem = branchFor(slug, isEn) || branchesList[0];
   const isFacilitator = slug === 'saglik-turizmi-araci-kurulus-pazarlama';
+
+  const ownPage = isFacilitator ? (isEn ? FACILITATOR_EN : FACILITATOR_TR) : branchPage(slug, isEn);
 
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [formSubmitted, setFormSubmitted] = useState(false);
@@ -229,10 +232,10 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
       </section>
 
       {/* PASSAGE-FIRST DIRECT ANSWER */}
-      {isFacilitator ? (
+      {ownPage ? (
         <section className="py-12">
           <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
-            <ServiceSections content={isEn ? FACILITATOR_EN : FACILITATOR_TR} onOpenConsultation={onOpenConsultation} />
+            <ServiceSections content={ownPage} onOpenConsultation={onOpenConsultation} />
           </div>
         </section>
       ) : (

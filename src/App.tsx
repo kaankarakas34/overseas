@@ -26,7 +26,7 @@ import { SEOHead } from './components/SEOHead';
 import { JsonLdSchema } from './components/JsonLdSchema';
 import { MASTER_SERVICES, MASTER_BRANCHES, MASTER_MARKETS, MASTER_CITIES } from './data/masterPlanData';
 import { findServiceEn } from './i18n/rootServices.en';
-import { findBranchEn } from './i18n/extraBranches.en';
+import { branchFor } from './i18n/extraBranches.en';
 import { MASTER_MARKETS_EN, MASTER_CITIES_EN } from './i18n/masterPlanData.en';
 import { useLanguage } from './context/LanguageContext';
 import { SEO_ARTICLES, SeoArticleItem } from './data/seoArticlesData';
@@ -138,7 +138,7 @@ const BranchPageWrapper: React.FC<{ slug?: string; onOpenConsultation: () => voi
   const { branchSlug } = useParams<{ branchSlug: string }>();
   const navigate = useNavigate();
   const activeSlug = propSlug || branchSlug || 'sac-ekimi-reklam-ajansi';
-  const branch = (isEn && findBranchEn(activeSlug)) || MASTER_BRANCHES.find((b) => b.slug === activeSlug);
+  const branch = branchFor(activeSlug, isEn);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

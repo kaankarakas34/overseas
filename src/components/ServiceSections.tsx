@@ -75,7 +75,7 @@ export function ServiceSections({ content, onOpenConsultation }: { content: { ct
                 {section.steps.map(([title, text]) => (
                   <li key={title} className="om-glass p-6 space-y-2">
                     <h3 className="text-[17px] font-semibold text-om-navy">{title}</h3>
-                    <p className="text-[16px] text-om-muted leading-relaxed">{text}</p>
+                    <p className="text-[16px] text-om-muted leading-relaxed"><Rich text={text} /></p>
                   </li>
                 ))}
               </ol>

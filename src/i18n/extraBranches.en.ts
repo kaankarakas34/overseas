@@ -1,4 +1,5 @@
-import type { BranchItem } from '../data/masterPlanData';
+import { MASTER_BRANCHES, type BranchItem } from '../data/masterPlanData';
+import { branchPage } from '../data/branchPages.mjs';
 import { MASTER_BRANCHES_EN } from './masterPlanData.en';
 
 // Listede İngilizcesi olmayan branşlar. Footer ve diğer listeleri değiştirmemek için MASTER_BRANCHES_EN'e eklenmez;
@@ -84,5 +85,14 @@ const EXTRA_BRANCHES_EN: BranchItem[] = [
   },
 ];
 
-export const findBranchEn = (slug: string) =>
+const findBranchEn = (slug: string) =>
   MASTER_BRANCHES_EN.find((branch) => branch.slug === slug) || EXTRA_BRANCHES_EN.find((branch) => branch.slug === slug);
+
+/** Seçili dildeki branş kaydı. Özgün sayfa metni varsa ortak başlık, giriş ve SSS'nin yerine o geçer. */
+export const branchFor = (slug: string, isEn: boolean): BranchItem | undefined => {
+  const base = (isEn && findBranchEn(slug)) || MASTER_BRANCHES.find((branch) => branch.slug === slug);
+  const page = branchPage(slug, isEn);
+  if (!base || !page) return base;
+  const { h1, metaDesc, overview, faq } = page;
+  return { ...base, h1, metaDesc, overview, faq, highlights: [], keywordsCovered: [] };
+};
