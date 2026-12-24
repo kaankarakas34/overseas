@@ -130,7 +130,6 @@ export function sourcedTable(slug, isEn = false) {
 
 /** Statik HTML'e tablo eklenen adresler; özgün metni olan branşlar (branchPages.mjs) burada yer almaz (BranchDetailPage, MarketDetailPage ve CityDetailPage ile çizilenler). */
 export const SOURCED_TABLE_PATHS = [
-  'estetik-klinigi', 'obezite-cerrahisi', 'tup-bebek', 'goz-klinigi',
-  'dermatoloji', 'medikal-estetik', 'fizik-tedavi', 'ortopedi',
+  'obezite-cerrahisi', 'dermatoloji', 'fizik-tedavi',
   'istanbul-saglik-turizmi', 'antalya-saglik-turizmi', 'izmir-saglik-turizmi', 'ankara-saglik-turizmi',
 ].map((name) => `/${name}-reklam-ajansi`).concat(['ingiltere', 'almanya', 'fransa', 'hollanda'].map((name) => `/${name}-saglik-turizmi-reklamlari`));

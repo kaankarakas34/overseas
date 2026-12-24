@@ -3,6 +3,9 @@
 // Dayanaklar (24.12.2026'da okundu): GDC yurt dışında diş tedavisi, ISHRS hasta soruları ve tüketici uyarısı,
 // CDC medikal turizm, Meta kişisel nitelikler ilkesi, WordStream 2026 (ABD, medyan).
 
+import { CLINIC_EN, CLINIC_TR, MEDICAL_EN, MEDICAL_TR } from './branchPagesAesthetic.mjs';
+import { EYE_EN, EYE_TR, IVF_EN, IVF_TR, ORTHO_EN, ORTHO_TR } from './branchPagesMedical.mjs';
+
 const GDC = 'https://www.gdc-uk.org/standards-guidance/information-for-patients-public/going-abroad-for-dental-treatment';
 const ISHRS_Q = 'https://ishrs.org/before-you-choose-a-surgeon/';
 const ISHRS_ALERT = 'https://ishrs.org/patients/consumer-alert/';
@@ -537,6 +540,11 @@ export const BRANCH_PAGES = {
   'dis-klinigi-reklam-ajansi': { tr: DENTAL_TR, en: DENTAL_EN },
   'sac-ekimi-reklam-ajansi': { tr: HAIR_TR, en: HAIR_EN },
   'plastik-cerrahi-reklam-ajansi': { tr: PLASTIC_TR, en: PLASTIC_EN },
+  'estetik-klinigi-reklam-ajansi': { tr: CLINIC_TR, en: CLINIC_EN },
+  'medikal-estetik-reklam-ajansi': { tr: MEDICAL_TR, en: MEDICAL_EN },
+  'tup-bebek-reklam-ajansi': { tr: IVF_TR, en: IVF_EN },
+  'goz-klinigi-reklam-ajansi': { tr: EYE_TR, en: EYE_EN },
+  'ortopedi-reklam-ajansi': { tr: ORTHO_TR, en: ORTHO_EN },
 };
 
 export const branchPage = (slug, isEn = false) => BRANCH_PAGES[slug]?.[isEn ? 'en' : 'tr'];
