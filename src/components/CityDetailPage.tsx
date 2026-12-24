@@ -5,8 +5,8 @@ import confetti from 'canvas-confetti';
 import { CityItem, MASTER_CITIES } from '../data/masterPlanData';
 import { MASTER_CITIES_EN } from '../i18n/masterPlanData.en';
 import { useLanguage } from '../context/LanguageContext';
-import { sourcedTable } from '../data/sourcedTables.mjs';
-import { ServiceSections } from './ServiceSections';
+import { placePage, withPlacePage } from '../data/placePages.mjs';
+import { PlacePageBody } from './PlacePageBody';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton } from './ui/sheen-pill-button';
 
@@ -25,7 +25,8 @@ export const CityDetailPage: React.FC<CityDetailPageProps> = ({
 }) => {
   const { isEn } = useLanguage();
   const citiesList = isEn ? MASTER_CITIES_EN : MASTER_CITIES;
-  const city: CityItem = citiesList.find(c => c.slug === slug) || citiesList[0];
+  const city: CityItem = withPlacePage(citiesList.find(c => c.slug === slug) || citiesList[0], isEn);
+  const ownPage = placePage(city.slug, isEn);
 
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [formLoading, setFormLoading] = useState(false);
@@ -204,136 +205,7 @@ export const CityDetailPage: React.FC<CityDetailPageProps> = ({
         </div>
       </section>
 
-      {/* PASSAGE-FIRST DIRECT ANSWER */}
-      <section className="py-12 text-left">
-        <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
-          <div className="om-glass mb-8 p-6 sm:p-10">
-            <div className="mb-3 flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-              <ShieldCheck className="w-3.5 h-3.5" /> {isEn ? 'Regional Healthcare Ecosystem Framework' : 'Şehir ve Bölgesel Ekosistem Çerçevesi'}
-            </div>
-            <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance mb-4">
-              {isEn ? `What Does a Medical Tourism Agency in ${city.cityName} Do?` : `${city.cityName} Sağlık Turizmi Reklam Ajansı Ne Yapar?`}
-            </h2>
-            <p className="mb-4 max-w-[80ch] text-[18px] leading-[1.6] text-om-navy">
-              <strong>{city.cityName} {isEn ? 'medical tourism advertising agency' : 'sağlık turizmi reklam ajansı'}</strong>; {isEn
-                ? `A specialized partner integrating local destination assets (international flight connections, hotel recovery partnerships, academic surgical faculty) into high-performance digital marketing campaigns (Google Ads, Meta, SEO, and GEO) to drive foreign patient revenue.`
-                : `${city.cityName} merkezli klinik ve hastanelerin uluslararası hasta potansiyelini artırmak amacıyla yerel avantajları (uçuş hatları, otel iş birlikleri, cerrahi kadrolar) dijital pazarlama kampanyalarına (Google Ads, Meta, SEO ve GEO) entegre eden uzman kuruluştur.`}
-            </p>
-            <p className="max-w-[80ch] text-[17px] leading-[1.6] text-om-muted">
-              {isEn
-                ? 'We optimize cost-per-acquisition in competitive regional environments and orchestrate the patient follow-up pipeline until airport arrival.'
-                : 'Yoğun yerel rekabet ortamında tıklama başı maliyetleri optimize eder ve gelen hastaların kliniğe transferine kadar olan iletişim zincirini yapılandırır.'}
-            </p>
-          </div>
-          <ServiceSections content={sourcedTable(slug, isEn)} />
-        </div>
-      </section>
-
-      {/* ADVANTAGES */}
-      {city.localAdvantages && city.localAdvantages.length > 0 && (
-        <section className="py-16 text-left">
-          <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
-            <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance mb-10 text-center">
-              {isEn ? `${city.cityName} Regional Digital Advantages` : `${city.cityName} Şehri Yerel Dijital Avantajları`}
-            </h2>
-            <div className="grid md:grid-cols-2 gap-6">
-              {city.localAdvantages.map((adv, idx) => (
-                <div key={idx} className="om-glass flex items-start gap-4 p-6">
-                  <div className="w-8 h-8 rounded-lg bg-om-blue/10 text-om-blue flex items-center justify-center font-semibold text-[15px] shrink-0">
-                    0{idx + 1}
-                  </div>
-                  <p className="text-[16px] text-om-muted leading-relaxed pt-1">{adv}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* ANTALYA DEDICATED CLINIC GROWTH ARCHITECTURE */}
-      {slug === 'antalya-saglik-turizmi-reklam-ajansi' && (
-        <section className="py-16 text-left">
-          <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8 space-y-12">
-            <div>
-              <div className="mb-3 flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                <Sparkles className="w-3.5 h-3.5" /> {isEn ? 'Antalya Market Strategy' : 'Antalya Sağlık Turizmi Ajansı Özel Stratejisi'}
-              </div>
-              <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance mb-4">
-                {isEn ? 'Antalya Dental & Aesthetics Patient Acquisition Architecture' : 'Antalya Diş ve Estetik Klinikleri İçin Uluslararası Büyüme Modeli'}
-              </h2>
-              <p className="text-om-muted leading-relaxed max-w-4xl text-[17px]">
-                {isEn
-                  ? 'Overseas Marketing provides performance advertising, international SEO, GEO, and WhatsApp CRM systems for authorized clinics in Antalya. We are a marketing and technology agency, not a medical provider or travel agency.'
-                  : 'Overseas Marketing; Antalya’daki yetkili diş klinikleri, estetik merkezleri ve hekimler için çok dilli Google Ads, Meta video kampanyaları, uluslararası SEO, GEO (AI arama motoru görünürlüğü) ve WhatsApp CRM sistemleri kurar. Kuruluşumuz bir sağlık tesisi veya seyahat acentesi değildir; büyüme ve pazarlama teknolojisi danışmanlığı sunar.'}
-              </p>
-            </div>
-
-            {/* SCENARIOS: DENTAL & AESTHETICS */}
-            <div className="grid md:grid-cols-2 gap-8">
-              <div className="om-glass p-8">
-                <h3 className="text-xl font-semibold text-om-navy mb-3">
-                  {isEn ? 'Dental Tourism Scenario: UK & European Patients' : '1. Dental Turizm Senaryosu: İngiltere ve Avrupa Hastası'}
-                </h3>
-                <p className="text-[16px] text-om-muted leading-relaxed mb-4">
-                  Antalya, İngiltere pazarından implant, All-on-4, All-on-6 ve zirkonyum kaplama arayan hastalar için bir numaralı destinasyondur. Direkt uçuş hatlarının sunduğu avantajla, tatil ve tedaviyi birleştiren yüksek niyetli Google Arama Ağı kampanyaları kurguluyoruz.
-                </p>
-                <ul className="space-y-3 text-[16px] text-om-muted">
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 shrink-0 text-om-blue" /> İngiltere NHS bekleme sürelerine alternatif şeffaf tedavi adımları</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 shrink-0 text-om-blue" /> Kullanılan implant markalarının (Straumann, Nobel vb.) açık sunumu</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 shrink-0 text-om-blue" /> Röntgen ve tedavi planının 5 dakikada incelendiği WhatsApp CRM</li>
-                </ul>
-              </div>
-
-              <div className="om-glass p-8">
-                <h3 className="text-xl font-semibold text-om-navy mb-3">
-                  {isEn ? 'Aesthetics & Hair Transplant Scenario: DACH & Gulf' : '2. Estetik Cerrahi ve Saç Ekimi: DACH ve Körfez Pazarı'}
-                </h3>
-                <p className="text-[16px] text-om-muted leading-relaxed mb-4">
-                  Rinoplasti, liposuction, meme estetiği ve Safir FUE / DHI saç ekimi operasyonlarında hekimin E-E-A-T cerrahi otoritesi ve vaka güveni öne çıkarılır. 12 Kasım 2025 tanıtım mevzuatına uygun olarak fiyat manipülasyonundan uzak, kanıta dayalı bilgilendirme yapılır.
-                </p>
-                <ul className="space-y-3 text-[16px] text-om-muted">
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 shrink-0 text-om-blue" /> Tescilli uzman hekim kimliği ve cerrahi geçmişin ön plana çıkarılması</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 shrink-0 text-om-blue" /> İyileşme süreci ve otel istirahat konseptinin detaylı anlatımı</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 shrink-0 text-om-blue" /> HealthTürkiye portalı yetki tescili ile güven inşası</li>
-                </ul>
-              </div>
-            </div>
-
-            {/* AGENCY VS INTERMEDIARY DISTINCTION & REGULATORY NOTICE */}
-            <div className="p-6 rounded-2xl bg-om-arctic border border-om-glacier text-om-navy text-[16px] leading-relaxed">
-              <h4 className="font-semibold text-base mb-2">Antalya'da Ajans ve Aracı Kuruluş (Acente) Ayrımı:</h4>
-              <p>
-                Overseas Marketing, sağlık turizmi yapan yetkili kliniklere ve aracı kuruluşlara dijital pazarlama danışmanlığı verir. Şirketimiz sağlık turizmi yetki belgesi vermez veya satmaz; seyahat acentesi gibi komisyonla hasta transferi yapmaz. Sağlık tesislerinin HealthTürkiye tescilini ve yetki belgelerini doğrulayarak yalnızca mevzuata uygun uluslararası tanıtım yürütürüz.
-              </p>
-            </div>
-
-            {/* INTERNAL LINKS TO RELEVANT GUIDES */}
-            <div className="pt-6 border-t border-om-border">
-              <h4 className="font-semibold text-base text-om-navy mb-4">Antalya ve Büyüme Ekosistemi İlgili Rehberler:</h4>
-              <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4 text-[15px] font-semibold">
-                <Link to="/antalya-saglik-turizmi" className="block rounded-xl border border-om-border bg-om-arctic/60 px-5 py-3 text-[16px] transition-colors hover:border-om-blue hover:text-om-blue">
-                  Antalya Sağlık Turizmi Ekosistemi →
-                </Link>
-                <Link to="/antalya-saglik-turizmi/acentalari" className="block rounded-xl border border-om-border bg-om-arctic/60 px-5 py-3 text-[16px] transition-colors hover:border-om-blue hover:text-om-blue">
-                  Antalya Yetkili Acentalar Listesi →
-                </Link>
-                <Link to="/blog/antalya-saglik-turizmi-danismanligi" className="block rounded-xl border border-om-border bg-om-arctic/60 px-5 py-3 text-[16px] transition-colors hover:border-om-blue hover:text-om-blue">
-                  Antalya Sağlık Turizmi Danışmanlığı →
-                </Link>
-                <Link to="/blog/antalya-saglik-turizmi-web-sitesi" className="block rounded-xl border border-om-border bg-om-arctic/60 px-5 py-3 text-[16px] transition-colors hover:border-om-blue hover:text-om-blue">
-                  Antalya Klinik Web Tasarımı & SEO →
-                </Link>
-                <Link to="/hizmetler/performans-pazarlama" className="block rounded-xl border border-om-border bg-om-arctic/60 px-5 py-3 text-[16px] transition-colors hover:border-om-blue hover:text-om-blue">
-                  Sağlık Turizmi Performans Pazarlama →
-                </Link>
-                <Link to="/hizmetler/geo-generative-engine-optimization" className="block rounded-xl border border-om-border bg-om-arctic/60 px-5 py-3 text-[16px] transition-colors hover:border-om-blue hover:text-om-blue">
-                  Generative Engine Optimization (GEO) →
-                </Link>
-              </div>
-            </div>
-          </div>
-        </section>
-      )}
+      {ownPage && <PlacePageBody page={ownPage} isEn={isEn} onOpenConsultation={onOpenConsultation} />}
 
       {/* OTHER CITIES */}
       <section className="py-16 text-left">

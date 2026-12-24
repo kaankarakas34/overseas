@@ -28,6 +28,7 @@ import { MASTER_SERVICES, MASTER_BRANCHES, MASTER_MARKETS, MASTER_CITIES } from 
 import { findServiceEn } from './i18n/rootServices.en';
 import { branchFor } from './i18n/extraBranches.en';
 import { MASTER_MARKETS_EN, MASTER_CITIES_EN } from './i18n/masterPlanData.en';
+import { withPlacePage } from './data/placePages.mjs';
 import { useLanguage } from './context/LanguageContext';
 import { SEO_ARTICLES, SeoArticleItem } from './data/seoArticlesData';
 import { DOCTOR_ARTICLES } from './data/doctorArticlesData';
@@ -173,7 +174,7 @@ const MarketPageWrapper: React.FC<{ slug?: string; onOpenConsultation: () => voi
   const navigate = useNavigate();
   const activeSlug = propSlug || marketSlug || 'ingiltere-saglik-turizmi-reklamlari';
   const marketsList = isEn ? MASTER_MARKETS_EN : MASTER_MARKETS;
-  const market = marketsList.find((m) => m.slug === activeSlug) || MASTER_MARKETS.find((m) => m.slug === activeSlug);
+  const market = withPlacePage(marketsList.find((m) => m.slug === activeSlug) || MASTER_MARKETS.find((m) => m.slug === activeSlug), isEn);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -208,7 +209,7 @@ const CityPageWrapper: React.FC<{ slug?: string; onOpenConsultation: () => void 
   const navigate = useNavigate();
   const activeSlug = propSlug || citySlug || 'istanbul-saglik-turizmi-reklam-ajansi';
   const citiesList = isEn ? MASTER_CITIES_EN : MASTER_CITIES;
-  const city = citiesList.find((c) => c.slug === activeSlug) || MASTER_CITIES.find((c) => c.slug === activeSlug);
+  const city = withPlacePage(citiesList.find((c) => c.slug === activeSlug) || MASTER_CITIES.find((c) => c.slug === activeSlug), isEn);
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });

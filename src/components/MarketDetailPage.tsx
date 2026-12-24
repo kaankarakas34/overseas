@@ -7,6 +7,8 @@ import { MarketItem, MASTER_MARKETS } from '../data/masterPlanData';
 import { MASTER_MARKETS_EN } from '../i18n/masterPlanData.en';
 import { useLanguage } from '../context/LanguageContext';
 import { sourcedTable } from '../data/sourcedTables.mjs';
+import { placePage, withPlacePage } from '../data/placePages.mjs';
+import { PlacePageBody } from './PlacePageBody';
 import { ServiceSections } from './ServiceSections';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 
@@ -25,7 +27,8 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
 }) => {
   const { isEn } = useLanguage();
   const marketsList = isEn ? MASTER_MARKETS_EN : MASTER_MARKETS;
-  const market: MarketItem = marketsList.find(m => m.slug === slug) || marketsList[0];
+  const market: MarketItem = withPlacePage(marketsList.find(m => m.slug === slug) || marketsList[0], isEn);
+  const ownPage = placePage(market.slug, isEn);
 
   const [formSubmitted, setFormSubmitted] = useState(false);
   const [formLoading, setFormLoading] = useState(false);
@@ -212,10 +215,11 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
         </div>
       </section>
 
-      {/* PASSAGE-FIRST DIRECT ANSWER */}
-      <section className="py-12 text-left">
+      {ownPage && <PlacePageBody page={ownPage} isEn={isEn} onOpenConsultation={onOpenConsultation} />}
+
+      {/* İNGİLTERE PLANI */}
+      {ukPlan && <section className="py-12 text-left">
         <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
-          {ukPlan ? (
             <section id="uk-klinik-plani" className="om-glass space-y-5 p-6 text-[18px] leading-[1.6] text-om-muted sm:p-10">
               <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">{ukPlan.heading}</h2>
               <p>{ukPlan.measure}</p><p>{ukPlan.evidence}</p>
@@ -224,50 +228,9 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
               ))}</ul>
               <Link className="font-semibold text-om-blue underline underline-offset-4" to={isEn ? '/saglik-turizmi-google-ads?lang=en' : '/saglik-turizmi-google-ads'}>{ukPlan.cta}</Link>
             </section>
-          ) : <>
-          <div className="om-glass mb-8 p-6 sm:p-10">
-            <div className="mb-3 flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-              <ShieldCheck className="w-3.5 h-3.5" /> {isEn ? 'Market Strategic Blueprint' : 'Pazar Odaklı Stratejik Çerçeve'}
-            </div>
-            <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance mb-4">
-              {isEn ? `How to Acquire Patients from ${market.countryName || market.title}` : `${market.countryName} Pazarından Nasıl Hasta Kazanılır?`}
-            </h2>
-            <p className="mb-4 max-w-[80ch] text-[18px] leading-[1.6] text-om-navy">
-              <strong>{market.countryName || market.title} {isEn ? 'medical tourism marketing' : 'sağlık turizmi pazarlaması'}</strong>; {isEn
-                ? 'The strategic process of driving foreign patient flow to Turkey by addressing local healthcare bottlenecks (long NHS/public waiting lists, high private treatment fees) with localized ad copy, surgeon credentials, and transparent package pricing.'
-                : 'ilgili ülkedeki hastaların arama niyetlerine ve yerel sağlık sistemlerindeki darboğazlara (yüksek tedavi maliyetleri, bekleme süreleri) yanıt veren, yerelleştirilmiş reklam metinleri ve şeffaf paket fiyatlandırmalarıyla Türkiye\'ye hasta akışı sağlama sürecidir.'}
-            </p>
-            <p className="max-w-[80ch] text-[17px] leading-[1.6] text-om-muted">
-              {isEn
-                ? 'High-intent treatment searches are captured on Google Ads Search while Meta and Instagram video creatives build clinical trust and surgeon authority.'
-                : 'Google Ads arama ağında yüksek niyetli tedavi sorguları hedeflenirken, Meta ve video kanallarında öncesi/sonrası ve hekim güveni işlenir.'}
-            </p>
-          </div>
-          </>}
           <ServiceSections content={sourcedTable(slug, isEn)} />
         </div>
-      </section>
-
-      {/* 2. INSIGHTS */}
-      {!ukPlan && market.insights && market.insights.length > 0 && (
-        <section className="py-16 text-left">
-          <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
-            <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance mb-10 text-center">
-              {isEn ? `Critical Patient Behavior in ${market.countryName || market.title}` : `${market.countryName} Pazarı Kritik Hasta Davranışları`}
-            </h2>
-            <div className="grid md:grid-cols-3 gap-6">
-              {market.insights.map((ins, i) => (
-                <div key={i} className="om-glass p-6">
-                  <div className="w-8 h-8 rounded-lg bg-om-blue text-white flex items-center justify-center font-semibold text-[15px] mb-4">
-                    {i + 1}
-                  </div>
-                  <p className="text-[16px] text-om-muted leading-relaxed">{ins}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
+      </section>}
 
       {/* 3. OTHER MARKETS */}
       <section className="py-16 text-left">

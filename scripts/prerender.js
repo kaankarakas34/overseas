@@ -21,6 +21,7 @@ import { CONTENT_PRODUCTION_TR } from '../src/data/contentProductionPage.mjs';
 import { GOOGLE_ADS_TR, LANDING_PAGE_TR, META_ADS_TR } from '../src/data/adChannelPages.mjs';
 import { BRANCH_PAGES } from '../src/data/branchPages.mjs';
 import { SOURCED_TABLE_PATHS, sourcedTable } from '../src/data/sourcedTables.mjs';
+import { PLACE_PAGES } from '../src/data/placePages.mjs';
 import { FACILITATOR_TR } from '../src/data/facilitatorPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
@@ -1341,16 +1342,16 @@ const navFooterHtml = `
 
 let generatedCount = 0;
 
-// Özgün metni yazılmış branşlar: başlık, açıklama ve gövde ekrandaki Türkçe metinle aynı kaynaktan gelir.
-for (const [slug, { tr }] of Object.entries(BRANCH_PAGES)) {
+// Özgün metni yazılmış branş, ülke ve şehirler: başlık, açıklama ve gövde ekrandaki Türkçe metinle aynı kaynaktan gelir.
+for (const [slug, { tr }] of Object.entries({ ...BRANCH_PAGES, ...PLACE_PAGES })) {
   const route = ROUTES.find(r => r.path === `/${slug}`);
-  if (!route) throw new Error(`Branş sayfası bulunamadı: ${slug}`);
+  if (!route) throw new Error(`Özgün metnin sayfası bulunamadı: ${slug}`);
   route.h1 = tr.h1;
   route.description = tr.metaDesc;
   route.content = `<p>${tr.overview}</p>${serviceSectionsHtml(tr)}<section><h2>Sıkça Sorulan Sorular</h2>${tr.faq.map(({ q, a }) => `<h3>${q}</h3><p>${a}</p>`).join('')}</section>`;
 }
 
-// Branş, ülke ve şehir sayfalarındaki kaynaklı tablo statik metinde de bulunur.
+// Ortak metinli branşlardaki ve İngiltere sayfasındaki kaynaklı tablo statik metinde de bulunur.
 for (const path of SOURCED_TABLE_PATHS) {
   const route = ROUTES.find(r => r.path === path);
   if (!route) throw new Error(`Kaynaklı tablo için sayfa bulunamadı: ${path}`);

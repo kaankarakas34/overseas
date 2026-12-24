@@ -1,4 +1,4 @@
-// Branş, ülke ve şehir sayfalarındaki kaynaklı veri tabloları (24.12.2026'da asıl kaynaklarından okundu).
+// Ortak metinli branşlar, İngiltere ve İstanbul sayfalarındaki kaynaklı veri tabloları (24.12.2026'da asıl kaynaklarından okundu).
 // Kaynağı gösterilemeyen rakam eklenmez. Kaynak güncellenince satırlar ve okuma tarihi birlikte değiştirilir.
 // USHAŞ: 2019-2024 kişi ve gelir (TÜİK). ONS: 2025 tıbbi seyahat, gelişmekte olan resmî istatistik.
 // WordStream/LocaliQ 2026: ABD arama kampanyaları (Nisan 2025-Mart 2026) ve Facebook aday kampanyaları (Nisan 2025-Haziran 2026), medyan.
@@ -40,7 +40,7 @@ const AD_COSTS_EN = {
   sources: [['WordStream: 2026 Google Ads benchmarks', WS_GOOGLE], ['WordStream: 2026 Facebook Ads benchmarks', WS_META]],
 };
 
-const TURKIYE_TR = {
+export const TURKIYE_TR = {
   id: 'turkiye-saglik-turizmi-verisi',
   kicker: 'Kaynaklı veri',
   title: 'Türkiye’ye sağlık için kaç kişi geliyor?',
@@ -60,7 +60,7 @@ const TURKIYE_TR = {
   sources: [['USHAŞ: sağlık turizmi verileri (kaynak: TÜİK)', USHAS]],
 };
 
-const TURKIYE_EN = {
+export const TURKIYE_EN = {
   id: 'turkiye-saglik-turizmi-verisi',
   kicker: 'Sourced data',
   title: 'How many people come to Türkiye for healthcare?',
@@ -123,13 +123,12 @@ const UK_EN = {
 /** Sayfa adresine göre gösterilecek kaynaklı tablo; ServiceSections ve serviceSectionsHtml ile aynı biçimdedir. */
 export function sourcedTable(slug, isEn = false) {
   const section = slug === 'ingiltere-saglik-turizmi-reklamlari' ? (isEn ? UK_EN : UK_TR)
-    : /-saglik-turizmi-(reklamlari|reklam-ajansi)$/.test(slug) ? (isEn ? TURKIYE_EN : TURKIYE_TR)
-      : (isEn ? AD_COSTS_EN : AD_COSTS_TR);
+    : (isEn ? AD_COSTS_EN : AD_COSTS_TR);
   return { sections: [section] };
 }
 
 /** Statik HTML'e tablo eklenen adresler; özgün metni olan branşlar (branchPages.mjs) burada yer almaz (BranchDetailPage, MarketDetailPage ve CityDetailPage ile çizilenler). */
 export const SOURCED_TABLE_PATHS = [
-  'estetik-klinigi', 'obezite-cerrahisi', 'dermatoloji', 'medikal-estetik', 'fizik-tedavi', 'ortopedi',
-  'istanbul-saglik-turizmi', 'antalya-saglik-turizmi', 'izmir-saglik-turizmi', 'ankara-saglik-turizmi',
-].map((name) => `/${name}-reklam-ajansi`).concat(['ingiltere', 'almanya', 'fransa', 'hollanda'].map((name) => `/${name}-saglik-turizmi-reklamlari`));
+  ...['estetik-klinigi', 'obezite-cerrahisi', 'dermatoloji', 'medikal-estetik', 'fizik-tedavi', 'ortopedi'].map((name) => `/${name}-reklam-ajansi`),
+  '/ingiltere-saglik-turizmi-reklamlari',
+];
