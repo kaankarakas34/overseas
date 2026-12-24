@@ -19,6 +19,7 @@ import { AI_AUTOMATION_TR } from '../src/data/aiAutomationPage.mjs';
 import { SOCIAL_MEDIA_TR } from '../src/data/socialMediaPage.mjs';
 import { CONTENT_PRODUCTION_TR } from '../src/data/contentProductionPage.mjs';
 import { GOOGLE_ADS_TR, LANDING_PAGE_TR, META_ADS_TR } from '../src/data/adChannelPages.mjs';
+import { FACILITATOR_TR } from '../src/data/facilitatorPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
@@ -929,14 +930,11 @@ const ROUTES = [
   },
   {
     path: '/saglik-turizmi-araci-kurulus-pazarlama',
-    title: 'Sağlık Turizmi Aracı Kuruluş Pazarlama | Acente Büyüme Ajansı | Overseas',
-    description: 'Sağlık Bakanlığı yetki belgeli aracı kuruluşlar ve sağlık turizmi acenteleri için çok dilli Google Ads, Meta reklamları, CRM ve operasyonel büyüme yönetimi.',
-    h1: 'Sağlık Turizmi Aracı Kuruluş Pazarlama ve Acente Büyüme Yönetimi',
+    title: 'Sağlık Turizmi Aracı Kuruluş Pazarlama ve Acente CRM | Overseas',
+    description: 'Yetki belgeli sağlık turizmi aracı kuruluşları için web sitesi, yurt dışı reklam ve acente CRM: tanıtım kuralları, tesis yönlendirmesi ve başvuru takibi.',
+    h1: 'Sağlık turizmi aracı kuruluşları için pazarlama ve CRM',
     content: `
-      <section>
-        <h2>Yetkili Aracı Kuruluşlar İçin Küresel Hasta Ağları</h2>
-        <p>Anlaşmalı hastane ağlarını, VIP transfer ve otel paketlerini şeffafça sunan yüksek dönüşümlü acente büyüme altyapısı.</p>
-      </section>
+      ${serviceSectionsHtml(FACILITATOR_TR)}
     `
   },
 

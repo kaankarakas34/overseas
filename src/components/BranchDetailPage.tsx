@@ -16,6 +16,9 @@ import {
 import confetti from 'canvas-confetti';
 import { BranchItem, MASTER_BRANCHES } from '../data/masterPlanData';
 import { MASTER_BRANCHES_EN } from '../i18n/masterPlanData.en';
+import { findBranchEn } from '../i18n/extraBranches.en';
+import { FACILITATOR_EN, FACILITATOR_TR } from '../data/facilitatorPage.mjs';
+import { ServiceSections } from './ServiceSections';
 import { useLanguage } from '../context/LanguageContext';
 import { BenchmarkTable } from './BenchmarkTable';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
@@ -35,7 +38,8 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
 }) => {
   const { isEn } = useLanguage();
   const branchesList = isEn ? MASTER_BRANCHES_EN : MASTER_BRANCHES;
-  const branch: BranchItem = branchesList.find(b => b.slug === slug) || branchesList[0];
+  const branch: BranchItem = (isEn && findBranchEn(slug)) || MASTER_BRANCHES.find(b => b.slug === slug) || branchesList[0];
+  const isFacilitator = slug === 'saglik-turizmi-araci-kurulus-pazarlama';
 
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const [formSubmitted, setFormSubmitted] = useState(false);
@@ -127,7 +131,7 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
                   onClick={onOpenConsultation}
                   className="om-btn om-btn-primary cursor-pointer"
                 >
-                  <Phone className="w-4 h-4" /> {isEn ? 'Get Strategy for Your Clinic' : 'Kliniğiniz İçin Strateji Alın'}
+                  <Phone className="w-4 h-4" /> {isFacilitator ? (isEn ? 'Plan a Meeting' : 'Görüşme Planla') : isEn ? 'Get Strategy for Your Clinic' : 'Kliniğiniz İçin Strateji Alın'}
                 </button>
               </div>
             </div>
@@ -138,7 +142,9 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
                 <Stethoscope className="w-5 h-5 text-om-blue" /> {branch.title} {isEn ? 'Analysis' : 'Analizi'}
               </h3>
               <p className="text-[15px] text-om-muted mb-6">
-                {isEn ? 'We will prepare a customized market growth proposal for your clinic.' : 'Hedef ülkeniz ve kliniğiniz için teklif ve strateji hazırlayalım.'}
+                {isFacilitator
+                  ? (isEn ? 'Tell us your target country and current process.' : 'Hedef ülkenizi ve bugünkü başvuru düzeninizi yazın.')
+                  : isEn ? 'We will prepare a customized market growth proposal for your clinic.' : 'Hedef ülkeniz ve kliniğiniz için teklif ve strateji hazırlayalım.'}
               </p>
 
               {formSubmitted ? (
@@ -161,11 +167,11 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
                     />
                   </div>
                   <div>
-                    <label className="block text-[15px] font-semibold text-om-muted mb-1">{isEn ? 'Clinic / Hospital Name' : 'Klinik / Kurum Adı'}</label>
+                    <label className="block text-[15px] font-semibold text-om-muted mb-1">{isEn ? (isFacilitator ? 'Company Name' : 'Clinic / Hospital Name') : isFacilitator ? 'Kurum Adı' : 'Klinik / Kurum Adı'}</label>
                     <input
                       type="text"
                       required
-                      placeholder={isEn ? "Clinic Name" : "Klinik Adı"}
+                      placeholder={isFacilitator ? (isEn ? 'Company Name' : 'Kurum Adı') : isEn ? 'Clinic Name' : 'Klinik Adı'}
                       value={formData.clinicName}
                       onChange={(e) => setFormData({ ...formData, clinicName: e.target.value })}
                       className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
@@ -223,6 +229,13 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
       </section>
 
       {/* PASSAGE-FIRST DIRECT ANSWER & BENCHMARK TABLE */}
+      {isFacilitator ? (
+        <section className="py-12">
+          <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+            <ServiceSections content={isEn ? FACILITATOR_EN : FACILITATOR_TR} onOpenConsultation={onOpenConsultation} />
+          </div>
+        </section>
+      ) : (
       <section className="py-12 text-left">
         <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
           <div className="om-glass mb-8 p-6 sm:p-10">
@@ -248,6 +261,7 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
           <BenchmarkTable type="branch" slug={slug} />
         </div>
       </section>
+      )}
 
       {/* 2. HIGHLIGHTS SECTION */}
       {branch.highlights && branch.highlights.length > 0 && (

@@ -1263,22 +1263,17 @@ export const MASTER_BRANCHES: BranchItem[] = [
     id: 'saglik-turizmi-araci-kurulus-pazarlama',
     slug: 'saglik-turizmi-araci-kurulus-pazarlama',
     title: 'Sağlık Turizmi Aracı Kuruluş Pazarlama',
-    h1: 'Yetkili Sağlık Turizmi Aracı Kuruluşları ve Acenteler İçin Büyüme Ajansı',
-    seoTitle: 'Sağlık Turizmi Aracı Kuruluş Pazarlama | Acente Büyüme Ajansı | Overseas',
-    metaDesc: 'Sağlık Bakanlığı yetki belgeli aracı kuruluşlar ve sağlık turizmi acenteleri için çok dilli Google Ads, Meta reklamları, CRM ve operasyonel büyüme yönetimi.',
-    shortDesc: 'Yetkili aracı kuruluşların çoklu anlaşmalı hastane ağlarını global hastalara ulaştıran entegre pazarlama altyapısı.',
+    h1: 'Sağlık turizmi aracı kuruluşları için pazarlama ve CRM',
+    seoTitle: 'Sağlık Turizmi Aracı Kuruluş Pazarlama ve Acente CRM | Overseas',
+    metaDesc: 'Yetki belgeli sağlık turizmi aracı kuruluşları için web sitesi, yurt dışı reklam ve acente CRM: tanıtım kuralları, tesis yönlendirmesi ve başvuru takibi.',
+    shortDesc: 'Yetkili aracı kuruluşlar için web sitesi, yurt dışı reklam ve tesis yönlendirmeli CRM.',
     heroBadge: 'Yetkili Aracı Kuruluşlar',
-    overview: 'Aracı kuruluşlar hastaya tek bir klinik yerine tedavi, otel, VIP transfer ve konsiyerj hizmetlerini bir arada sunar. Pazarlamada güvenilirlik ve organizasyon gücü esastır.',
-    highlights: [
-      'Sağlık Bakanlığı yetki belgesini öne çıkaran güven odaklı uluslararası reklamlar',
-      'Çok dilli satış ekipleri için geliştirilmiş çağrı ve WhatsApp CRM altyapısı',
-      'Tedavi + Otel + Transfer paketlerini şeffafça sunan yüksek dönüşümlü landing page\'ler',
-      'Farklı ülkelerdeki acente partnerlikleri ve B2B iş geliştirme ağları'
-    ],
-    deliverables: ['Aracı Kuruluş Global Reklam Mimarisi', 'Çok Dilli Satış CRM Sistemi', 'Yetki Belgesi Uyumlu Landing Page', 'Lead Kalifikasyon Eğitimi'],
-    keywordsCovered: ['sağlık turizmi aracı kuruluş pazarlama', 'sağlık turizmi acente reklamları', 'sağlık turizmi acentesi açmak', 'aracı kurum büyüme ajansı'],
+    overview: 'Yetkili aracı kuruluşun ne yaptığını açıkça anlatır, yurt dışındaki kişiye ulaştırır ve her başvuruyu doğru tesise yönlendiren takibi kurarız.',
+    deliverables: ['Kurallara uygun web sitesi', 'Yurt dışı reklam yönetimi', 'Tesis yönlendirmeli CRM', 'Başvuru takip raporu'],
     faq: [
-      { q: 'Yetkili aracı kuruluşlar reklam verirken nelere dikkat etmelidir?', a: 'Sağlık Bakanlığı yetki belgesi numarasını şeffafça belirtmeli, anlaşmalı olduğu sağlık tesislerini açıkça göstermeli ve tıbbi teşhis koymadan organizasyonel gücünü vurgulamalıdır.' }
+      { q: 'Aracı kuruluş, çalıştığı klinikleri sitesinde gösterebilir mi?', a: 'Protokol imzaladıysanız bilgi amacıyla gösterebilirsiniz. Sağlık hizmetini o tesisin verdiğini ve kendinizin sağlık tesisi olmadığını belirtmeniz gerekir.' },
+      { q: 'Yetki belgemiz çıkmadan başlayabilir miyiz?', a: 'Web sitesini ve başvuru takibini planlayabiliriz. Sağlık turizmi reklamını yetki belgesi çıkmadan başlatmayız.' },
+      { q: 'Bize hasta veya anlaşmalı hastane bulur musunuz?', a: 'Hayır. Pazarlamanızı ve başvuru takibinizi yönetiriz. Tesislerle anlaşma ve hasta koordinasyonu sizde kalır.' }
     ]
   }
 ];

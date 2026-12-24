@@ -7,7 +7,6 @@ import {
   CheckCircle2, 
   ChevronDown, 
   Phone, 
-  ShieldCheck, 
   Sparkles, 
   Globe2, 
   TrendingUp, 
@@ -372,98 +371,6 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           <ServiceSections content={isEn ? META_ADS_EN : META_ADS_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'saglik-turizmi-landing-page' ? (
           <ServiceSections content={isEn ? LANDING_PAGE_EN : LANDING_PAGE_TR} onOpenConsultation={onOpenConsultation} />
-        ) : serviceId === 'saglik-turizmi-araci-kurulus-pazarlama' ? (
-          /* Dedicated Section for Authorized Intermediaries (Aracı Kuruluşlar) */
-          <div className="space-y-12 text-left">
-            {/* Header & Framework */}
-            <div className="om-glass p-8 sm:p-12 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-[15px] font-semibold bg-om-blue/10 text-om-blue">
-                <ShieldCheck className="w-3.5 h-3.5" /> 2025 Yönetmeliği ve USHAŞ Uyumlu Acente Büyüme Modeli
-              </div>
-              <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                Yetkili Sağlık Turizmi Aracı Kuruluşları İçin B2B Hasta Kazanım Ekosistemi
-              </h2>
-              <p className="text-[17px] text-om-muted leading-relaxed max-w-4xl">
-                26 Nisan 2025 tarihli Resmî Gazete’de yayımlanan yönetmelik uyarınca sağlık turizmi aracı kuruluşları; anlaşmalı yetkili sağlık tesisleriyle birlikte yabancı hastaya ulaşım, konaklama ve tedavi organizasyonu sunan ruhsatlı seyahat acenteleridir. Overseas Marketing; yetki belgeli aracı kuruluşların küresel pazarda güven inşa etmesi, sözleşmeli hastane ağlarını şeffafça sunması ve 7/24 çok dilli CRM ile başvuru kaçırmamasını sağlayan büyüme altyapısını kurar.
-              </p>
-            </div>
-
-            {/* 3 Strategic Pillars for Facilitators */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-              <div className="om-glass p-8 space-y-4">
-                <div className="w-10 h-10 rounded-xl bg-om-arctic text-om-blue flex items-center justify-center font-semibold text-base">
-                  01
-                </div>
-                <h3 className="text-lg font-semibold text-om-navy">
-                  Şeffaf Hastane & Hekim Ağı İletişimi
-                </h3>
-                <p className="text-[16px] text-om-muted leading-relaxed">
-                  Hastalar acenteden çok tedavi olacakları hekime güvenir. Acentenizin sözleşmeli çalıştığı A Plus hastaneleri, hekimlerin cerrahi uzmanlıklarını ve vaka sonuçlarını mevzuata uygun biçimde açılış sayfalarında konumlandırıyoruz.
-                </p>
-              </div>
-
-              <div className="om-glass p-8 space-y-4">
-                <div className="w-10 h-10 rounded-xl bg-om-arctic text-om-blue flex items-center justify-center font-semibold text-base">
-                  02
-                </div>
-                <h3 className="text-lg font-semibold text-om-navy">
-                  7/24 Çok Dilli WhatsApp Satış Hunisi
-                </h3>
-                <p className="text-[16px] text-om-muted leading-relaxed">
-                  İngiltere, DACH veya Körfez’den gelen aracı kuruluş başvurularını anında karşılayan, dil tespit eden ve hastadan tedavi röntgeni/fotoğrafı toplayarak koordinatörün önüne hazır dosya koyan akıllı CRM sistemleri kuruyoruz.
-                </p>
-              </div>
-
-              <div className="om-glass p-8 space-y-4">
-                <div className="w-10 h-10 rounded-xl bg-om-arctic text-om-blue flex items-center justify-center font-semibold text-base">
-                  03
-                </div>
-                <h3 className="text-lg font-semibold text-om-navy">
-                  Mevzuata Uygun Performans Reklamları
-                </h3>
-                <p className="text-[16px] text-om-muted leading-relaxed">
-                  12 Kasım 2025 Tanıtım Yönetmeliği ve HealthTürkiye portalı kriterlerine tam uyumlu, Türkiye IP’lerinin hariç tutulduğu, ceza riski taşımayan Google Ads ve Meta Ads kampanyaları yönetiyoruz.
-                </p>
-              </div>
-            </div>
-
-            {/* Sabit Marka Ayrımı ve Hukuki Uyarı */}
-            <div className="p-6 sm:p-8 rounded-2xl bg-white/60 border border-om-border text-om-navy space-y-2 text-[16px] leading-relaxed">
-              <h4 className="font-semibold text-[16px] text-om-navy flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-om-blue" /> Önemli Kurumsal ve Hukuki Ayrım:
-              </h4>
-              <p>
-                Overseas Marketing bir uluslararası sağlık turizmi aracı kuruluşu veya seyahat acentesi <strong>değildir</strong>. Kuruluşumuz yetki belgesi vermez, satmaz veya hastane aracılığı yapmaz. Biz; Sağlık Bakanlığı yetki belgesine sahip aracı kuruluşlara ve kliniklere dijital pazarlama, uluslararası SEO, GEO ve CRM otomasyonu danışmanlığı sunan bir büyüme ajansıyız.
-              </p>
-            </div>
-
-            {/* Bilgilendirici İç Linkler */}
-            <div className="om-glass p-8 space-y-4">
-              <h4 className="font-semibold text-base text-om-navy">
-                Aracı Kuruluşlar İçin İlgili Resmî Mevzuat ve Strateji Rehberleri:
-              </h4>
-              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 text-[15px] font-semibold">
-                <Link to="/blog/saglik-turizmi-araci-kurulus-yetki-belgesi" className="p-3.5 rounded-xl border border-om-border hover:border-om-blue hover:text-om-blue transition-colors block bg-om-arctic">
-                  Aracı Kuruluş Yetki Belgesi Şartları →
-                </Link>
-                <Link to="/saglik-turizmi-acentesi-acmak" className="p-3.5 rounded-xl border border-om-border hover:border-om-blue hover:text-om-blue transition-colors block bg-om-arctic">
-                  Sağlık Turizmi Acentası Nasıl Kurulur? →
-                </Link>
-                <Link to="/blog/tursab-saglik-turizmi-belgesi-farki" className="p-3.5 rounded-xl border border-om-border hover:border-om-blue hover:text-om-blue transition-colors block bg-om-arctic">
-                  TÜRSAB ile USHAŞ Yetki Belgesi Farkı →
-                </Link>
-                <Link to="/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari" className="p-3.5 rounded-xl border border-om-border hover:border-om-blue hover:text-om-blue transition-colors block bg-om-arctic">
-                  Yetki Belgesi Başvuru Formları (EK-1/B) →
-                </Link>
-                <Link to="/blog/turkiyede-saglik-turizmi-yapan-acentalar" className="p-3.5 rounded-xl border border-om-border hover:border-om-blue hover:text-om-blue transition-colors block bg-om-arctic">
-                  Yetkili Aracı Kuruluş Sicil Sorgulama →
-                </Link>
-                <Link to="/blog/saglik-turizminde-chatbot" className="p-3.5 rounded-xl border border-om-border hover:border-om-blue hover:text-om-blue transition-colors block bg-om-arctic">
-                  Acenteler İçin Chatbot & WhatsApp CRM →
-                </Link>
-              </div>
-            </div>
-          </div>
         ) : (
           /* Fallback Standard Modular View for other services */
           <div className="p-8 sm:p-12 rounded-3xl om-glass space-y-8">
