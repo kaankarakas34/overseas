@@ -33,6 +33,7 @@ import { SheenPillButton, SheenPillLink } from './ui/sheen-pill-button';
 import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs';
 import { GEO_SERVICE_EN } from '../data/geoServiceEn.mjs';
 import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
+import { WEB_DESIGN_EN, WEB_DESIGN_TR } from '../data/webDesignPage.mjs';
 import { ServiceSections } from './ServiceSections';
 import { SiteImage } from './ui/site-image';
 import { useLanguage } from '../context/LanguageContext';
@@ -349,109 +350,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
         ) : serviceId === 'uluslararasi-seo-hizmeti' || serviceId === 'seo' ? (
           <ServiceSections content={isEn ? INTERNATIONAL_SEO_EN : INTERNATIONAL_SEO_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'web-sitesi-landing-page' || serviceId === 'web-sitesi' ? (
-          <div className="space-y-20 pt-10">
-            
-            {/* Web Section 1: Dönüşüm Odaklı Web Tasarımı */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Dönüşüm Odaklı Tasarım Mimarisi
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Dönüşüm Odaklı Web Sitesi ve Landing Page Tasarımı
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Bir web sitesi yalnızca güzel görünmek için yapılmamalı. Özellikle sağlık turizmi, ihracat, hizmet sektörü ve performans pazarlama tarafında web sitenizin asıl görevi ziyaretçiyi doğru şekilde yönlendirmek, güven oluşturmak ve potansiyel müşteriyi iletişime geçmeye teşvik etmektir. Amacımız yalnızca ziyaretçi çekmek değil; ziyaretçiyi nitelikli lead'e dönüştürmektir.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="web_landing_page_design" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* Web Section 2: Yüksek Dönüşüm Sağlayan Landing Page Yapıları */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  High-Converting Landing Pages
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Google Ads ve Meta Ads İçin Özel Landing Page'ler
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Reklam Kampanyalarında kullanıcıyı genel ana sayfaya göndermek veri kaybıdır. Google Ads arama niyetine özel teklif sayfaları; Meta Ads (Instagram/Facebook) için ise ikna süreci güçlü, video, referans ve sosyal kanıt odaklı landing page'ler hazırlıyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="crm_software_dashboard" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* Web Section 3: Sağlık Turizmi & Hedef Ülkeye Özel Tasarımlar */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Sağlık Turizmi & Hedef Ülke Tasarımları
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Sağlık Turizmine ve Hedef Ülkeye Özel Tasarımlar
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Diş klinikleri, saç ekim merkezleri, estetik cerrahi, tüp bebek ve obezite cerrahisi gibi spesifik tedaviler için İngiltere, Almanya, Fransa ve Körfez ülkelerinin hasta psikolojisine, para birimine ve güven kriterlerine uygun dilde ve yapıda sayfalar tasarlıyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="dental_case_visual" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* Web Section 4: CRM ve Otomasyon Entegrasyonları */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Anlık CRM & Otomasyon Bağlantısı
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  CRM ve Otomasyonlarla Birlikte Çalışan Web Siteleri
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Form doldurulan veri bir e-posta kutusunda beklemez. Form gönderildiği anda veri CRM'e aktarılır, kampanya kaynağı etiketlenir, ilgili satış danışmanına atama yapılır ve anında otomatik WhatsApp/E-posta mesaj akışı tetiklenir.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="crm_ai_dashboard" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* Web Section 5: Hızlı, Mobil Uyumlu, SEO & GEO Altyapısı */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Core Web Vitals & SEO/GEO Mimarisi
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Mobil Öncelikli, Ultra Hızlı, SEO & GEO Uyumlu Kodlama
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Mobilde birkaç saniyelik gecikme kullanıcının sayfayı terk etmesine neden olur. Kod yapısı, Core Web Vitals, mobil UX, semantik HTML, Schema.org ve GA4/Tag Manager/Meta Pixel dönüşüm takibi altyapıda doğuştan hazır olarak sunulur.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="international_seo_analytics" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* Web Advisory Conclusion Block */}
-            <div className="p-8 sm:p-10 rounded-3xl bg-white/55 border border-om-blue/20 space-y-4">
-              <h3 className="text-xl font-semibold text-om-navy">
-                Web Sitesi + CRM + Reklam + Otomasyon Birlikteliği
-              </h3>
-              <p className="text-[16px] text-om-muted leading-relaxed">
-                Web sitesini tek başına bir tasarım işi olarak görmüyoruz; reklam, satış, CRM ve otomasyon süreçlerinizin merkezinde çalışan bir dijital satış altyapısı kuruyoruz. Projenizi başlatmak için bizimle iletişime geçin.
-              </p>
-            </div>
-
-          </div>
+          <ServiceSections content={isEn ? WEB_DESIGN_EN : WEB_DESIGN_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'yapay-zeka-otomasyon' || serviceId === 'yapay-zeka' ? (
           <div className="space-y-20 pt-10">
             

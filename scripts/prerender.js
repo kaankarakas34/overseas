@@ -15,6 +15,7 @@ import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
 import { AD_MANAGEMENT_TR } from '../src/data/adManagementPage.mjs';
 import { INTERNATIONAL_SEO_TR } from '../src/data/internationalSeoPage.mjs';
+import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
@@ -370,22 +371,19 @@ const ROUTES = [
   },
   {
     path: '/hizmetler/web-sitesi-landing-page',
-    title: 'Sağlık Turizmi Web Sitesi & Landing Page Tasarımı | Dönüşüm Odaklı',
-    description: 'Yabancı hastalar için özel tasarlanmış, çok dilli, hızlı ve yüksek dönüşüm oranlı sağlık turizmi açılış sayfaları.',
-    h1: 'Sağlık Turizmi Web Sitesi ve Landing Page',
+    title: 'Sağlık Turizmi Web Sitesi Tasarımı ve Landing Page | Overseas',
+    description: 'Klinik ve hastaneler için sağlık turizmi web sitesi tasarımı: sayfa planı, çok dilli yapı, form ve CRM bağlantısı, hız ve başvuru ölçümü.',
+    h1: 'Sağlık turizmi web sitesi ve landing page tasarımı',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / Web & Landing Page</p>
-      <section>
-        <h2>Yabancı Hastayı Randevuya Dönüştüren Sayfalar</h2>
-        <p>3 saniyenin altında açılan, güven unsurları ve hekim yetkinliğini öne çıkaran çok dilli landing page tasarımları.</p>
-      </section>
+      ${serviceSectionsHtml(WEB_DESIGN_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Alt Hizmetler ve Çapraz Çözümler</h3>
-        <p><strong>Alt Hizmetler:</strong> <a href="/hizmetler/web-sitesi-landing-page">Klinik Web Tasarım</a> | <a href="/saglik-turizmi-landing-page">Sağlık Turizmi Landing Page</a></p>
+        <p><strong>Alt Hizmetler:</strong> <a href="/saglik-turizmi-landing-page">Sağlık Turizmi Landing Page</a></p>
         <p><strong>Kardeş Hizmet Merkezleri:</strong> <a href="/hizmetler/performans-pazarlama">Performans Pazarlama</a> | <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> | <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a></p>
         <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/obezite-cerrahisi-reklam-ajansi">Obezite</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Hedef Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>)</p>
-        <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-landing-page-nasil-olmali">Yüksek Dönüşümlü Landing Page Kılavuzu</a></p>
+        <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-landing-page-nasil-olmali">Sağlık turizmi landing page nasıl olmalı?</a></p>
       </section>
     `
   },

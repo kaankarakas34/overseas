@@ -119,36 +119,34 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'web-sitesi-landing-page',
     title: 'Medical Web Design & Landing Pages',
-    shortDesc: 'Multilingual, lightning-fast landing pages built to turn skeptical foreign visitors into booked patient consultations.',
+    shortDesc: 'Multilingual, phone-friendly websites and landing pages for clinics and hospitals, with inquiries sent to your CRM.',
     iconName: 'Layout',
     category: 'Dönüşüm',
-    h1: 'High-Converting Medical Tourism Web Sites & Landing Pages',
-    seoTitle: 'Medical Tourism Web Design & Landing Pages | Overseas Marketing',
-    metaDesc: 'Conversion-rate optimized, multilingual medical landing pages that load in under 3 seconds and showcase surgeon authority to foreign patients.',
-    fullDesc: 'An international patient decides whether to trust your clinic within 5 seconds. We design lightning-fast, multilingual landing pages engineered specifically for medical tourism, spotlighting surgeon credentials, before/after standards, and seamless WhatsApp booking.',
+    h1: 'Medical tourism website and landing page design',
+    seoTitle: 'Medical Tourism Website Design & Landing Pages | Overseas',
+    metaDesc: 'Medical tourism website design for clinics and hospitals: page plan, multilingual structure, form and CRM connection, speed and inquiry tracking.',
+    fullDesc: 'We build websites that answer patients abroad in their own language and make it easy to contact you. One team handles the work from page plan to form connection and measurement.',
     highlights: [
-      'Sub-3-second load speeds optimized for UK and European mobile networks',
-      'Conversion-centered design: clear CTAs, trust badges, and floating WhatsApp triggers',
-      'Multilingual architecture (English, German, French, Arabic, Italian)',
-      'GDPR & international patient data compliance',
-      'Seamless webhook integrations with HubSpot, Salesforce, and custom CRMs'
+      'A page plan based on patients’ questions',
+      'Simple screens designed for the phone first',
+      'A separate address, form and messages for each language',
+      'Inquiries sent to your CRM with their source',
+      'A redirect plan for old addresses'
     ],
     deliverables: [
-      'UX/UI Medical Design Wireframes & Interactive Prototypes',
-      'High-Speed Multilingual Web Development',
-      'Pre-treatment Assessment Form & Lead Funnel Architecture',
-      'A/B Split Testing & Conversion Rate Optimization (CRO)'
+      'Page and Language Plan',
+      'Phone and Desktop Designs',
+      'Developed and Tested Website',
+      'Form, CRM and Tracking Connections',
+      'Redirect List and User Notes'
     ],
-    subChannels: ['React / Next.js', 'WordPress / Headless', 'Tailwind CSS', 'Mobile First UX', 'Speed Optimization'],
+    subChannels: ['Corporate Website', 'Landing Page', 'Multilingual Structure', 'CRM Connection', 'Tracking Setup'],
     faq: [
-      {
-        q: 'Why are dedicated landing pages necessary for medical ads?',
-        a: 'General websites confuse visitors with excessive navigation. A dedicated landing page focuses strictly on a single treatment, answering patient concerns and driving conversions.'
-      },
-      {
-        q: 'How fast do your landing pages load?',
-        a: 'Our pages achieve 90+ Google PageSpeed scores, typically loading in under 1.8 seconds globally via Cloudflare CDN caching.'
-      }
+      { q: 'What determines the price of a medical tourism website?', a: 'The number of pages and languages, whether the text is ready, the CRM connection and the content to move from the old site. We quote after seeing these and list each item.' },
+      { q: 'How long does a website take?', a: 'The number of pages, languages and text approvals affect the time most. We put stages and dates in the quote once the scope is clear.' },
+      { q: 'Will we lose our Google position if we renew the site?', a: 'Some movement is possible with any redesign. To reduce the risk we keep pages that receive visits, redirect every changed address and watch for errors after launch.' },
+      { q: 'Who writes the content?', a: 'We can prepare the draft. Your physician approves the medical information, and your compliance contact checks it against promotion rules.' },
+      { q: 'Can you connect the CRM we already use?', a: 'Yes, if it accepts data from outside. We check its connection options first.' }
     ]
   },
   {
