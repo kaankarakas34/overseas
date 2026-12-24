@@ -248,22 +248,22 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
             {isEn ? 'Corporate, Methodology & Legal' : 'Kurumsal Mimarimiz, Metodoloji & Yasal'}
           </div>
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs">
-            <Link to="/hakkimizda" className="text-slate-300 hover:text-white transition-colors">Hakkımızda</Link>
-            <Link to="/yayin-ilkeleri" className="text-slate-300 hover:text-white transition-colors">Yayın İlkeleri</Link>
-            <Link to="/ekip" className="text-slate-300 hover:text-white transition-colors">Ekibimiz</Link>
-            <Link to="/referanslar" className="text-slate-300 hover:text-white transition-colors">Referanslar</Link>
-            <Link to="/basari-hikayeleri" className="text-slate-300 hover:text-white transition-colors">Başarı Hikayeleri</Link>
-            <Link to="/metodoloji" className="text-slate-300 hover:text-white transition-colors">Metodoloji</Link>
-            <Link to="/sektorler" className="text-slate-300 hover:text-white transition-colors">Sektörler & Branşlar</Link>
-            <Link to="/ulkeler" className="text-slate-300 hover:text-white transition-colors">Hedef Ülkeler</Link>
-            <Link to="/blog" className="text-slate-300 hover:text-white transition-colors">Rehber & Blog</Link>
-            <Link to="/sozluk" className="text-[#60A5FA] font-medium hover:text-white transition-colors">Sağlık Turizmi Sözlüğü</Link>
-            <Link to="/yazarlar" className="text-slate-300 hover:text-white transition-colors">Yazarlar</Link>
-            <Link to="/teklif-al" className="text-slate-300 hover:text-white transition-colors">Teklif Al</Link>
-            <Link to="/iletisim" className="text-slate-300 hover:text-white transition-colors">İletişim</Link>
-            <Link to="/kvkk" className="text-slate-400 hover:text-white transition-colors">KVKK</Link>
-            <Link to="/gizlilik-politikasi" className="text-slate-400 hover:text-white transition-colors">Gizlilik Politikası</Link>
-            <Link to="/cerez-politikasi" className="text-slate-400 hover:text-white transition-colors">Çerez Politikası</Link>
+            <Link to="/hakkimizda" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'About Us' : 'Hakkımızda'}</Link>
+            <Link to="/yayin-ilkeleri" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Editorial Policy' : 'Yayın İlkeleri'}</Link>
+            <Link to="/ekip" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Our Team' : 'Ekibimiz'}</Link>
+            <Link to="/referanslar" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'References' : 'Referanslar'}</Link>
+            <Link to="/basari-hikayeleri" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Case Studies' : 'Başarı Hikayeleri'}</Link>
+            <Link to="/metodoloji" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Methodology' : 'Metodoloji'}</Link>
+            <Link to="/sektorler" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Specialties' : 'Sektörler & Branşlar'}</Link>
+            <Link to="/ulkeler" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Target Countries' : 'Hedef Ülkeler'}</Link>
+            <Link to="/blog" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Guides & Blog' : 'Rehber & Blog'}</Link>
+            <Link to="/sozluk" className="text-[#60A5FA] font-medium hover:text-white transition-colors">{isEn ? 'Health Tourism Glossary' : 'Sağlık Turizmi Sözlüğü'}</Link>
+            <Link to="/yazarlar" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Authors' : 'Yazarlar'}</Link>
+            <Link to="/teklif-al" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Get a Quote' : 'Teklif Al'}</Link>
+            <Link to="/iletisim" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Contact' : 'İletişim'}</Link>
+            <Link to="/kvkk" className="text-slate-400 hover:text-white transition-colors">{isEn ? 'Data Protection' : 'KVKK'}</Link>
+            <Link to="/gizlilik-politikasi" className="text-slate-400 hover:text-white transition-colors">{isEn ? 'Privacy Policy' : 'Gizlilik Politikası'}</Link>
+            <Link to="/cerez-politikasi" className="text-slate-400 hover:text-white transition-colors">{isEn ? 'Cookie Policy' : 'Çerez Politikası'}</Link>
           </div>
         </div>
 
