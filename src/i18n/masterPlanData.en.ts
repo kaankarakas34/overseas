@@ -85,36 +85,35 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'geo-generative-engine-optimization',
     title: 'GEO (Generative Engine Optimization)',
-    shortDesc: 'Track how AI answers describe your clinic and which sources they cite.',
+    shortDesc: 'We record how AI answers describe your brand, correct what can be corrected and measure again.',
     iconName: 'Bot',
     category: 'Görünürlük',
-    h1: 'GEO: AI Search Engine Optimization for Medical Clinics',
-    seoTitle: 'GEO Agency | AI Search Optimization & LLM Visibility',
-    metaDesc: 'Review clinic information, source links and mentions across a documented sample of AI search answers.',
-    fullDesc: 'Patients no longer just browse blue links on Google. They ask ChatGPT: "Which is the best hair transplant clinic in Turkey?" or ask Perplexity to compare dental packages in Istanbul. We compare the answers with the clinic’s published information and record the date, market and any source links.',
+    h1: 'GEO agency: AI search optimization and measurement',
+    seoTitle: 'GEO Agency | AI Search Optimization & Visibility | Overseas',
+    metaDesc: 'GEO consulting: we measure your brand in ChatGPT, Gemini, Perplexity and Google AI answers, fix access and content gaps and report the change.',
+    fullDesc: 'We record what AI tools say about your brand. We find the cause of wrong or missing information, correct what can be corrected and ask the same questions again.',
     highlights: [
-      'Sampled checks across ChatGPT Search, Perplexity and Google AI Overviews',
-      'Entity-based medical knowledge graph optimization & structured citations',
-      'Editorial review of publicly accessible clinic information and references',
-      'Comparison of observed brand mentions across the same questions',
-      'Documented test questions and citation tracking'
+      'A question list written for your market and language',
+      'Dated records of answers, mentions and cited sources',
+      'Crawler access and indexing audit',
+      'Clear answers with sources on the right pages',
+      'Repeat measurement with the same method'
     ],
     deliverables: [
-      'AI Search Visibility & Citation Benchmark Report',
-      'Knowledge Graph & Entity Schema Optimization',
-      'LLM Referenceable Medical Fact Sheet Architecture',
-      'Monthly AI Engine Mention & Brand Sentiment Audit'
+      'Question List',
+      'Baseline Report',
+      'Access Audit',
+      'Prioritised Correction List',
+      'Comparison Report'
     ],
-    subChannels: ['ChatGPT Search', 'Perplexity AI', 'Google AI Overviews', 'Gemini AI', 'Claude AI'],
+    subChannels: ['ChatGPT Search', 'Perplexity', 'Google AI features', 'Gemini', 'Microsoft Copilot'],
     faq: [
-      {
-        q: 'What is Generative Engine Optimization (GEO)?',
-        a: 'GEO involves checking whether clinic information is accessible, consistent and supported by sources, then measuring mentions and citations in sampled AI answers.'
-      },
-      {
-        q: 'How does GEO differ from traditional SEO?',
-        a: 'SEO targets keyword ranking algorithms in traditional search engines, whereas GEO structures facts, reviews, and clinical authority for Large Language Models (LLMs).'
-      }
+      { q: 'How is GEO different from SEO?', a: 'SEO aims for a page that is clicked in search results. GEO aims for correct mentions and citations inside AI answers. Both need a crawlable site and original content.' },
+      { q: 'Can you guarantee that ChatGPT will mention us?', a: 'No. The tool creates the answer and it can change. We can improve access, clarity and consistency, then measure what happens.' },
+      { q: 'Can we appear in organic ChatGPT answers by advertising?', a: 'No. Advertising and organic answers are separate. This service covers organic answers.' },
+      { q: 'What determines the price?', a: 'The number of questions, tools and languages, the pages to correct and how often we measure. We quote after seeing these and list each item.' },
+      { q: 'How often should we measure?', a: 'Once a month is enough for most brands. Daily changes can mislead because answers vary on their own.' },
+      { q: 'What if another website has wrong information about us?', a: 'We document the source and the wrong statement and prepare the text of a correction request. The decision belongs to that website.' }
     ]
   },
   {

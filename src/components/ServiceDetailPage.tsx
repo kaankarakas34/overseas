@@ -31,6 +31,7 @@ import { SERVICE_RELATIONS } from '../data/serviceRelations';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton, SheenPillLink } from './ui/sheen-pill-button';
 import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs';
+import { GEO_SERVICE_EN } from '../data/geoServiceEn.mjs';
 import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
 import { ServiceSections } from './ServiceSections';
 import { SiteImage } from './ui/site-image';
@@ -556,121 +557,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
 
           </div>
         ) : serviceId === 'geo-generative-engine-optimization' || serviceId === 'geo' ? (
-          <div className="space-y-20 pt-10">
-            
-            {/* GEO Section 1: GEO Nedir? & Yapay Zeka Arama Dönüşümü */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Generative Engine Optimization
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Sağlık Turizmi GEO: Yapay Zekâ Aramalarında Doğru Klinik Bilgisi
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Klinik ve hekim bilgilerinizin yapay zekâ destekli araştırmalarda doğru anlaşılması için teknik erişilebilirlik, açık kurum kimliği, kaynaklı içerik ve tutarlı dijital bilgiler üzerinde çalışıyoruz. Görünürlüğü örnek sorgular, kaynak bağlantıları ve erişilebilen yönlendirme verileriyle izliyoruz.
-                </p>
-                <div className="p-4 rounded-2xl bg-om-arctic border border-om-border space-y-2 text-[16px] text-om-muted">
-                  <strong className="text-om-navy block font-semibold">GEO çalışmasında neleri düzenliyoruz?</strong>
-                  <p>
-                    Kurum adı, konum, hekim profilleri ve hizmet kapsamını tutarlı bir bilgi yapısına dönüştürüyoruz. Mevcut içeriklerin erişilebilirliğini, soruları cevaplama kalitesini ve ilgili sayfalar arasındaki bağlantıları geliştiriyoruz. Yapılandırılmış veriyi sayfadaki gerçek bilgilerle eşleştiriyor, farklı araştırma sorularındaki görünürlüğü düzenli örneklerle değerlendiriyoruz.
-                  </p>
-                  <p className="pt-1">
-                    Marka anılması, kaynak olarak gösterilme, siteye ziyaret ve iletişim talebi ayrı göstergelerdir. Tek bir testte görünmek kalıcı görünürlük anlamına gelmez. Yapay zekâ sistemlerinin cevapları ve kaynak seçimi değişebilir; öneri veya sıralama garantisi verilmez.
-                  </p>
-                  <p className="pt-2 font-medium text-om-blue">
-                    GEO'nun reklam, web sitesi ve CRM ile ilişkisini <a href="/blog/yurt-disindan-hasta-nasil-bulunur" className="underline font-semibold hover:text-om-blue">uluslararası hasta kazanım rehberinde</a> inceleyebilirsiniz.
-                  </p>
-                </div>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="geo_ai_search" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* GEO Section 2: Hedef Ülkede Görünmek */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  International GEO & Target Markets
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Asıl Hedef Türkiye'de Değil, Hastanın Bulunduğu Ülkede Görünmek
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Uluslararası çalışan markaların yaptığı en büyük hatalardan biri SEO çalışmalarını yalnızca kendi bulunduğu ülkeye göre planlamaktır. Manchester'da, Birmingham'da veya Londra'da yaşayan ve Türkiye'de implant yaptırmayı düşünen hastanın ChatGPT veya Gemini'ye sorabileceği soruları hedef pazar analiziyle GEO stratejisine dönüştürüyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="hero_health_tech" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* GEO Section 3: İngiltere Dental Implant Vaka Örneği & Prompt Araştırması */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Conversational Search & Prompt Research
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Soru Niyeti ve Prompt Analizi
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  İngiltere'den hasta hedefleyen bir diş kliniği için yalnızca "Dental implant Turkey" kelimesine odaklanmak yetmez. "Is Turkey safe for dental implants?", "Why are dental implants cheaper in Turkey?", "Which dental clinic in Istanbul is best for British patients?" gibi karar verme evresindeki doğal konuşma dili sorularına yanıt veren bilgi ekosistemi kuruyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="dental_case_visual" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* GEO Section 4: Entity SEO & "Best Dental Clinic in Istanbul" */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Entity SEO & Digital Footprint
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  “Best Dental Clinic in Istanbul” Aramasında Nasıl Görünülür?
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Web sitenize yüzlerce kez "best clinic" yazmak sizi en iyi klinik yapmaz. Yapay zeka sistemlerinin markayı anlaması için doktor deneyimi, tedavi teknolojileri, JCI akreditasyonu, gerçek hasta yorumları, Schema.org veri yapıları ve otoriter üçüncü taraf kaynaklarda dijital marka otoritesi inşa ediyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="aesthetic_case_visual" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* GEO Section 5: Topical Authority & Teknik SEO */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Topical Authority & Multilingual Hreflang
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Topical Authority ve Teknik SEO Altyapısı
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Teknik SEO, GEO çalışmalarının altyapısını oluşturur. Sayfaların indekslenmesi, sitemap, canonical, hreflang implementasyonu, llms.txt bot yönetimi, sayfa performansı ve mobil deneyim ile yapay zekanın sitenizi eksiksiz taramasını sağlıyoruz.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="crm_ai_dashboard" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* GEO Advisory Conclusion Block */}
-            <div className="p-8 sm:p-10 rounded-3xl bg-white/55 border border-om-blue/20 space-y-4">
-              <h3 className="text-xl font-semibold text-om-navy">
-                Overseas Marketing GEO Danışmanlığı
-              </h3>
-              <p className="text-[16px] text-om-muted leading-relaxed">
-                Hedef pazarınızı ve izlemek istediğiniz soruları paylaşın. Klinik bilgilerinin doğruluğunu, marka anılmalarını ve kaynak bağlantılarını ölçmek için birlikte bir plan hazırlayalım.
-              </p>
-            </div>
-
-          </div>
+          // Türkçe GEO sayfasını HealthTourismSeoPage açar; buraya yalnız İngilizce sürüm gelir.
+          <ServiceSections content={GEO_SERVICE_EN} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'saglik-turizmi-crm-yazilimi' || serviceId === 'ozel-crm-yazilimi' || serviceId === 'ozel-crm' ? (
           <div className="space-y-20 pt-10">
             
