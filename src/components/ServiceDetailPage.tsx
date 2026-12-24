@@ -31,6 +31,7 @@ import { SERVICE_RELATIONS } from '../data/serviceRelations';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton, SheenPillLink } from './ui/sheen-pill-button';
 import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs';
+import { CRM_EN, CRM_TR } from '../data/crmPage.mjs';
 import { GEO_SERVICE_EN } from '../data/geoServiceEn.mjs';
 import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
 import { WEB_DESIGN_EN, WEB_DESIGN_TR } from '../data/webDesignPage.mjs';
@@ -459,117 +460,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           // Türkçe GEO sayfasını HealthTourismSeoPage açar; buraya yalnız İngilizce sürüm gelir.
           <ServiceSections content={GEO_SERVICE_EN} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'saglik-turizmi-crm-yazilimi' || serviceId === 'ozel-crm-yazilimi' || serviceId === 'ozel-crm' ? (
-          <div className="space-y-20 pt-10">
-            
-            {/* CRM Section 1: Klasik CRM Neden Yeterli Değil? */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Başvuru Takibi ve Ekip Koordinasyonunu Düzenleyen CRM
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Başvurunun hangi aşamada beklediğini görün
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Form, WhatsApp ve çağrı üzerinden gelen başvuruları tekilleştirilmiş kayıtlarla takip edin. Her kayıt için sorumlu kişi, iletişim dili, aşama ve bir sonraki işlem zamanı tanımlayın. Otomatik karşılama ile nitelikli insan yanıtını ayrı ölçün; kayıp nedenlerini reklam ve koordinasyon ekiplerinin birlikte kullanabileceği raporlara dönüştürün.
-                </p>
-                <div className="p-4 rounded-2xl bg-om-arctic border border-om-border space-y-2 text-[16px] text-om-muted">
-                  <p>
-                    Piyasadaki hazır CRM yazılımları kullanıcı başına aylık ücretlerle çalışır ve sağlık turizmine özel aşamaları içermez. Overseas Marketing olarak operasyonunuza göre şekillenen, kişi başı lisans sınırına takılmayan özelleştirilebilir sağlık turizmi CRM altyapısı sunuyoruz.
-                  </p>
-                  <p className="pt-2 font-medium text-om-blue">
-                    Başvuruları operasyonel kriterlerle değerlendirmek için <a href="/blog/saglik-turizminde-lead-kalitesi" className="underline font-semibold hover:text-om-blue">lead kalitesi rehberini</a>, edinim giderlerini sonuçlarla ilişkilendirmek için <a href="/blog/saglik-turizminde-hasta-kazanma-maliyeti" className="underline font-semibold hover:text-om-blue">hasta kazanma maliyeti rehberini</a> inceleyin.
-                  </p>
-                </div>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="crm_software_dashboard" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* CRM Section 2: Siz Hastayı Unutabilirsiniz, Sistem Unutmaz */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Otomatik Takip & Yeniden Kazanım
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Siz Hastayı Unutabilirsiniz, Sistem Unutmaz
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Bir yıl önce iletişime geçmiş ancak o dönem tedaviye hazır olmayan hastayı satış ekibiniz unutabilir. Ancak hasta veriniz en değerli pazarlama varlığınızdır. Geliştirdiğimiz CRM altyapısı 3 ay, 6 ay ve 1 yıl sonra otomatik hatırlatmalar ve takip senaryoları oluşturarak unutulan leadleri yeniden aktif satış ekosistemine dahil eder.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="crm_ai_dashboard" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* CRM Section 3: Yapay Zeka Destekli CRM & Konuşma Analizi */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Yapay Zeka Destekli Analiz
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  Yapay Zeka Destekli Sağlık Turizmi CRM
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Yapay zeka modülümüz hasta mesajlarını analiz eder, konuşmaları özetler, hastanın tedavi niyetini ve satın alma olasılığını belirler. Uzun süredir yanıt verilmeyen leadleri tespit eder ve satış ekibinizin en kaliteli hasta adaylarına odaklanmasını sağlar.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="ai_call_agent_mockup" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* CRM Section 4: WhatsApp, Instagram, Facebook ve Telefon Kaydı */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 lg:order-2 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Omnichannel İletişim & Veri Güvenliği
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  WhatsApp, Instagram, Facebook ve Telefon Görüşmeleri Tek CRM'de
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Satış danışmanının telefonunda kalan WhatsApp mesajları veya telefon kayıtsızlığı şirket için veri kaybıdır. Tüm temas noktaları tek bir hasta profilinde birleşir. Telefon görüşmeleri kayıt altına alınabilir ve ses kaydı yapay zeka tarafından analiz edilerek danışman performans raporlarına dönüştürülür.
-                </p>
-              </div>
-              <div className="lg:col-span-6 lg:order-1 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="hero_health_tech" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* CRM Section 5: CRM + AI Call Agent + Otomasyon Ekosistemi */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center lg:gap-14">
-              <div className="lg:col-span-6 space-y-4">
-                <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
-                  Bütünleşik Sağlık Turizmi Ekosistemi
-                </div>
-                <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">
-                  CRM + AI Call Agent + Otomasyon Birlikteliği
-                </h2>
-                <p className="text-[17px] text-om-muted leading-relaxed">
-                  Geliştirdiğimiz CRM; AI Call Agent (Yapay Zeka Sesli Çağrı Temsilcisi), WhatsApp otomasyonları ve cron job sistemleriyle entegre çalışır. Yeni lead geldiğinde otomatik mesaj atar, sesli arama planlar ve görüşme sonuçlarını anında satış temsilcisinin paneline aktarır.
-                </p>
-              </div>
-              <div className="lg:col-span-6 rounded-3xl overflow-hidden border border-om-border">
-                <SiteImage name="dental_case_visual" className="block h-auto w-full" />
-              </div>
-            </div>
-
-            {/* CRM Advisory Conclusion Block */}
-            <div className="p-8 sm:p-10 rounded-3xl bg-white/55 border border-om-blue/20 space-y-4">
-              <h3 className="text-xl font-semibold text-om-navy">
-                Hazır CRM Değil, İş Modelinize Göre Geliştirilen Bir Sistem
-              </h3>
-              <p className="text-[16px] text-om-muted leading-relaxed">
-                Hastaneler, diş klinikleri, saç ekim merkezleri, estetik cerrahi klinikleri ve uluslararası hasta departmanları için iş süreçlerinizi analiz ediyor ve operasyonunuza birebir uyan özel CRM yazılımını kuruyoruz. Demo ve analiz için bizimle iletişime geçin.
-              </p>
-            </div>
-
-          </div>
+          <ServiceSections content={isEn ? CRM_EN : CRM_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'saglik-turizmi-araci-kurulus-pazarlama' ? (
           /* Dedicated Section for Authorized Intermediaries (Aracı Kuruluşlar) */
           <div className="space-y-12 text-left">

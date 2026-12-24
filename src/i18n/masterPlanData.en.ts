@@ -152,36 +152,34 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'saglik-turizmi-crm-yazilimi',
     title: 'Health Tourism CRM Software',
-    shortDesc: 'WhatsApp-integrated, multi-currency CRM software tailored specifically for medical tourism sales teams.',
+    shortDesc: 'A CRM that shows patient inquiries from forms, WhatsApp and phone in one list, with an owner and a next step.',
     iconName: 'Database',
     category: 'Teknoloji',
-    h1: 'Specialized Medical Tourism CRM Software & Pipeline Management',
-    seoTitle: 'Health Tourism CRM Software | WhatsApp Integrated Patient Tracking',
-    metaDesc: 'Custom health tourism CRM with multi-language lead tracking, WhatsApp automation, automated treatment proposals, and revenue attribution.',
-    fullDesc: 'Unanswered patient inquiries are lost revenue. Our dedicated health tourism CRM unifies WhatsApp chats, web forms, and calls into a single pipeline, automating photo uploads, doctor reviews, and multi-currency treatment quotes (GBP, EUR, USD).',
+    h1: 'Medical tourism CRM software and patient inquiry tracking',
+    seoTitle: 'Medical Tourism CRM Software | Patient Inquiry Tracking | Overseas',
+    metaDesc: 'Medical tourism CRM for clinics and hospitals: form, WhatsApp and phone inquiries in one list with their owner, stage and source.',
+    fullDesc: 'We help you see where inquiries from abroad are waiting. Form, WhatsApp and phone records come together in one list, and each inquiry has an owner and a next step.',
     highlights: [
-      'Native WhatsApp Business API integration with shared team inbox',
-      'Automated patient triage: routing by language, country, and specialty',
-      'Interactive quotation builder with flight, hotel, and treatment packages',
-      'Real-time conversion tracking linking ad clicks directly to clinic revenue',
-      'Role-based access control complying with healthcare data protection laws'
+      'One list for all inquiries',
+      'An owner, language and next step on every record',
+      'Reminders when a follow-up is due',
+      'Access rights based on each person’s role',
+      'A report showing which source brings appointments'
     ],
     deliverables: [
-      'Custom CRM Setup & Migration Support',
-      'WhatsApp Multi-Agent Inbox Setup',
-      'Treatment Proposal Template Generator',
-      'Sales Team Onboarding & KPI Training'
+      'Inquiry Flow and Stage Definitions',
+      'CRM Setup and Screen Layout',
+      'Form and Messaging Connections',
+      'Access and Retention Table',
+      'Team Training and Report Screen'
     ],
-    subChannels: ['WhatsApp API', 'Lead Pipeline', 'Quotation Engine', 'Call Center Hub', 'Analytics Dashboard'],
+    subChannels: ['Web Forms', 'WhatsApp Business', 'Meta Lead Ads', 'Phone Records', 'Reporting'],
     faq: [
-      {
-        q: 'Can our international sales coordinators use the CRM simultaneously?',
-        a: 'Yes. Multiple agents can manage WhatsApp conversations simultaneously from desktop and mobile without session conflicts.'
-      },
-      {
-        q: 'Can we generate treatment proposals directly inside the CRM?',
-        a: 'Yes. With one click, coordinators can produce branded PDF proposals in British Pounds or Euros containing doctor notes and itemized package costs.'
-      }
+      { q: 'Do we have to replace our current CRM?', a: 'No. We review your current system first. If it covers your stages, permissions and connections, improving it may be enough.' },
+      { q: 'What determines the price?', a: 'The number of users and branches, the channels to connect, old records to move and any custom screens. We list setup, licence and maintenance costs separately in the quote.' },
+      { q: 'Can we message all our old inquiries?', a: 'Only people who agreed to receive messages, and only within the rules of the channel. We do not send bulk messages to lists without clear permission.' },
+      { q: 'Does AI decide whether a patient is suitable for treatment?', a: 'No. AI can help summarise a chat and show missing information. The physician decides on suitability.' },
+      { q: 'Will a CRM increase sales?', a: 'Not by itself. It makes forgotten inquiries and late replies visible. The result depends on the team keeping records up to date.' }
     ]
   },
   {

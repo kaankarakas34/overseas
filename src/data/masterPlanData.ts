@@ -437,42 +437,35 @@ export const MASTER_SERVICES: ServiceItem[] = [
   {
     id: 'saglik-turizmi-crm-yazilimi',
     title: 'Sağlık Turizmi İçin Özel CRM Yazılımı',
-    shortDesc: 'Sağlık turizminde lead kaybını önleyen, WhatsApp, Instagram ve AI otomasyonlarıyla entegre çalışan özel CRM yazılımı.',
+    shortDesc: 'Form, WhatsApp ve telefondan gelen hasta başvurularını tek listede, sorumlusu ve sıradaki adımıyla gösteren CRM.',
     iconName: 'Database',
     category: 'Teknoloji',
-    h1: 'Sağlık Turizmi İçin Özel CRM Yazılımı',
-    seoTitle: 'Sağlık Turizmi İçin Özel CRM Yazılımı | Overseas Marketing',
-    metaDesc: 'Sağlık turizminde lead kaybını önleyen, WhatsApp, Instagram ve AI otomasyonlarıyla entegre çalışan özel CRM yazılımı. Geleceğin sağlık turizmi teknolojisi.',
-    fullDesc: 'Sağlık turizminde CRM yalnızca hasta bilgilerini kaydettiğiniz bir yazılım olmamalı. Google Ads, Meta Ads, Instagram, Facebook, WhatsApp, web sitesi, telefon aramaları ve farklı iletişim kanallarından gelen hasta verisini yalnızca saklayan değil; analiz eden, hatırlayan ve otomatik aksiyon alan özel bir altyapı inşa ediyoruz.',
+    h1: 'Sağlık turizmi CRM yazılımı ve hasta takip sistemi',
+    seoTitle: 'Sağlık Turizmi CRM Yazılımı ve Hasta Takip Sistemi | Overseas',
+    metaDesc: 'Klinik ve hastaneler için sağlık turizmi CRM yazılımı: form, WhatsApp ve telefon başvuruları tek listede, sorumlusu, aşaması ve kaynağıyla.',
+    fullDesc: 'Yurt dışından gelen başvuruların nerede beklediğini görmenizi sağlarız. Form, WhatsApp ve telefon kayıtlarını tek listede toplar, her başvuruya bir sorumlu ve sıradaki adımı ekleriz.',
     highlights: [
-      'Kullanıcı/Kişi başı lisans ücreti olmadan ölçeklenen kuruma özel mimari',
-      'WhatsApp, Instagram, Facebook ve Web Chat iletişimlerinin tek ekranda toplanması',
-      'Yapay Zeka Destekli Hasta Konuşma Analizi & Niyet Değerlendirmesi',
-      'Siz Hastayı Unutsanız Da Unutmayan 3 Ay / 6 Ay / 1 Yıl Otomatik Takip Senaryoları',
-      'Telefon Görüşmesi Ses Kaydı, AI Analizi ve Satış Ekibi Dönüşüm Raporları'
+      'Bütün başvurular için tek liste',
+      'Her kayıtta sorumlu kişi, dil ve sıradaki iş',
+      'Zamanı gelen takipler için hatırlatma',
+      'Göreve göre ayrılmış erişim yetkileri',
+      'Randevunun hangi kaynaktan geldiğini gösteren rapor'
     ],
     deliverables: [
-      'Kuruma Özel CRM Veri Akış Mimarisi ve Panel Geliştirme',
-      'Çok Kanallı WhatsApp, Meta & Webform Entegrasyonu',
-      'Yapay Zekâ Konuşma Özetleme ve Niyet Değerlendirme Modülü',
-      'Otomatik Görev, Hatırlatma ve Yeniden Kazanım Senaryoları',
-      'Satış Ekibi Performans ve Kanal Gelir Raporlama Paneli'
+      'Başvuru Akışı ve Aşama Tanımları',
+      'CRM Kurulumu ve Ekran Düzeni',
+      'Form ve Mesaj Kanalı Bağlantıları',
+      'Yetki ve Saklama Süresi Tablosu',
+      'Ekip Eğitimi ve Rapor Ekranı'
     ],
-    subChannels: ['WhatsApp CRM', 'Instagram DM', 'Meta Lead Ads', 'Call Recording AI', 'Custom Workflows'],
+    subChannels: ['Web Formu', 'WhatsApp Business', 'Meta Lead Ads', 'Telefon Kaydı', 'Raporlama'],
     faq: [
-      { q: 'Sağlık turizmi CRM yazılımı nedir?', a: 'Sağlık turizmi CRM yazılımı uluslararası hasta adaylarının ilk iletişimden tedavi sonrası sürece kadar takip edilmesini sağlayan hasta ilişkileri yönetim sistemidir. Lead takibi, mesajlaşma, teklif süreçleri, satış yönetimi ve hasta iletişim geçmişi tek sistem üzerinden yönetilebilir.' },
-      { q: 'Sağlık turizmi CRM sistemi WhatsApp ile entegre olabilir mi?', a: 'Evet. WhatsApp Business altyapısına ve kullanılan sisteme bağlı olarak WhatsApp görüşmeleri CRM içerisine aktarılabilir, hasta profilleriyle eşleştirilebilir ve otomatik mesaj senaryoları oluşturulabilir.' },
-      { q: 'Instagram ve Facebook mesajları CRM\'e aktarılabilir mi?', a: 'Uygun Meta entegrasyonları kullanılarak Instagram ve Facebook üzerinden gelen lead ve mesajların CRM sistemine aktarılması mümkündür.' },
-      { q: 'Sağlık turizmi CRM sistemi Google Ads leadlerini takip edebilir mi?', a: 'Evet. Web sitesi formları, landing page formları ve farklı entegrasyonlar üzerinden gelen Google Ads leadleri CRM içerisine aktarılabilir ve reklam kaynağıyla birlikte takip edilebilir.' },
-      { q: 'Yapay zeka CRM içerisinde nasıl kullanılır?', a: 'Yapay zeka hasta konuşmalarının analiz edilmesi, görüşmelerin özetlenmesi, hasta niyetinin belirlenmesi, leadlerin önceliklendirilmesi ve yeniden iletişim kurulması gereken hastaların tespit edilmesi gibi süreçlerde kullanılır.' },
-      { q: 'CRM otomatik olarak hastaya mesaj gönderebilir mi?', a: 'Evet. Belirlenen iş akışları ve izin verilen mesajlaşma altyapıları üzerinden otomatik takip mesajları ve hatırlatmalar oluşturulabilir.' },
-      { q: 'Eski leadler tekrar değerlendirilebilir mi?', a: 'Evet. Geçmişte iletişime geçmiş ancak satışa dönüşmemiş hastalar filtrelenerek yeniden kazanım kampanyalarına dahil edilebilir.' },
-      { q: 'Sağlık turizmi CRM sistemi satış ekibini takip eder mi?', a: 'CRM sistemi kullanıcı aktiviteleri, lead takibi, teklif süreçleri, dönüş süreleri ve satış sonuçları üzerinden satış ekibi performansının analiz edilmesine yardımcı olur.' },
-      { q: 'Telefon görüşmeleri CRM\'e kaydedilebilir mi?', a: 'Kullanılan telefon ve VoIP altyapısına bağlı olarak görüşmeler CRM içerisinde hasta profiline bağlanabilir. Uygun altyapıda görüşme kayıtları yapay zeka tarafından analiz de edilebilir.' },
-      { q: 'Sağlık turizmi CRM yazılımı özelleştirilebilir mi?', a: 'Evet. Overseas Marketing tarafından geliştirilen CRM altyapısı şirketinizin hasta yolculuğuna, satış süreçlerine, departmanlarına ve otomasyon ihtiyaçlarına göre özelleştirilebilir.' },
-      { q: 'CRM kullanıcı başına ücretli mi?', a: 'Klasik CRM platformlarında kullanıcı başına aylık ücretlendirme oldukça yaygındır. Geliştirdiğimiz özel projelerde ise lisanslama ve altyapı modeli şirketin ihtiyacına göre planlanabilir.' },
-      { q: 'CRM ile yapay zeka çağrı sistemi birlikte kullanılabilir mi?', a: 'Evet. AI Call Agent sistemi CRM ile entegre edilerek hastaları arayabilir, görüşme sonuçlarını CRM\'e aktarabilir ve satış ekibi için yeni görevler oluşturabilir.' },
-      { q: 'Sağlık turizminde CRM neden önemlidir?', a: 'Çünkü sağlık turizmi satış süreci çoğu zaman haftalar veya aylar sürebilir. Hastaların doğru zamanda takip edilmesi, geçmiş iletişimlerin korunması ve hiçbir leadin unutulmaması satış dönüşümünü doğrudan etkiler.' }
+      { q: 'Kullandığımız CRM’i değiştirmek zorunda mıyız?', a: 'Hayır. Önce mevcut sisteminizi inceleriz. Aşama, yetki ve bağlantı ihtiyacınızı karşılıyorsa onu düzenlemek yeterli olabilir.' },
+      { q: 'Sağlık turizmi CRM yazılımı fiyatı neye göre değişir?', a: 'Kullanıcı ve şube sayısı, bağlanacak kanallar, taşınacak eski kayıtlar ve özel ekran ihtiyacı fiyatı belirler. Kurulum, lisans ve bakım bedelini teklifte ayrı yazarız.' },
+      { q: 'Eski başvurulara toplu mesaj gönderebilir miyiz?', a: 'Yalnız mesaj almaya izin vermiş kişilere ve kanalın kurallarına uyarak. İzni belli olmayan listelere toplu gönderim yapmayız.' },
+      { q: 'Telefon görüşmeleri kaydedilebilir mi?', a: 'Telefon altyapınız destekliyorsa teknik olarak mümkündür. Kayıt için bilgilendirme ve hukuki dayanak gerekir; bunu kurumunuzun hukuk danışmanıyla netleştiririz.' },
+      { q: 'Yapay zekâ hastanın tedaviye uygun olduğuna karar verir mi?', a: 'Hayır. Yapay zekâ yazışmayı özetlemeye ve eksik bilgiyi göstermeye yardım edebilir. Uygunluk kararını hekim verir.' },
+      { q: 'CRM kullanmak satışı artırır mı?', a: 'Tek başına garanti etmez. Unutulan başvuruları ve geciken yanıtları görünür kılar; sonuç, ekibin kaydı düzenli tutmasına bağlıdır.' }
     ]
   },
   {

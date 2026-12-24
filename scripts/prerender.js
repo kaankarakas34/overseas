@@ -15,6 +15,7 @@ import { HEALTH_AD_PAGE } from '../src/data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../src/data/healthTourismGeoPage.mjs';
 import { AD_MANAGEMENT_TR } from '../src/data/adManagementPage.mjs';
 import { INTERNATIONAL_SEO_TR } from '../src/data/internationalSeoPage.mjs';
+import { CRM_TR } from '../src/data/crmPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
@@ -389,15 +390,12 @@ const ROUTES = [
   },
   {
     path: '/hizmetler/saglik-turizmi-crm-yazilimi',
-    title: 'Sağlık Turizmi CRM Yazılımı | Çok Dilli Hasta Takip Sistemi',
-    description: 'WhatsApp entegrasyonlu, çok dilli satış ekibi için optimize edilmiş ve teklif yönetimli özel sağlık turizmi CRM sistemi.',
-    h1: 'Sağlık Turizmi CRM Yazılımı',
+    title: 'Sağlık Turizmi CRM Yazılımı ve Hasta Takip Sistemi | Overseas',
+    description: 'Klinik ve hastaneler için sağlık turizmi CRM yazılımı: form, WhatsApp ve telefon başvuruları tek listede, sorumlusu, aşaması ve kaynağıyla.',
+    h1: 'Sağlık turizmi CRM yazılımı ve hasta takip sistemi',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> / CRM Yazılımı</p>
-      <section>
-        <h2>Kayıp Lead'leri Sıfırlayan Hasta Yönetim Sistemi</h2>
-        <p>WhatsApp, form ve çağrı kanallarından gelen başvuruları tek panelde toplayan ve satış danışmanlarının dönüşüm hızını artıran özel CRM.</p>
-      </section>
+      ${serviceSectionsHtml(CRM_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon Merkezi</a></p>
