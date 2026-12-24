@@ -33,6 +33,7 @@ import { SheenPillButton, SheenPillLink } from './ui/sheen-pill-button';
 import { AD_MANAGEMENT_EN, AD_MANAGEMENT_TR } from '../data/adManagementPage.mjs';
 import { AI_AUTOMATION_EN, AI_AUTOMATION_TR } from '../data/aiAutomationPage.mjs';
 import { SOCIAL_MEDIA_EN, SOCIAL_MEDIA_TR } from '../data/socialMediaPage.mjs';
+import { CONTENT_PRODUCTION_EN, CONTENT_PRODUCTION_TR } from '../data/contentProductionPage.mjs';
 import { CRM_EN, CRM_TR } from '../data/crmPage.mjs';
 import { GEO_SERVICE_EN } from '../data/geoServiceEn.mjs';
 import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
@@ -362,6 +363,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           <ServiceSections content={isEn ? CRM_EN : CRM_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'sosyal-medya-yonetimi' ? (
           <ServiceSections content={isEn ? SOCIAL_MEDIA_EN : SOCIAL_MEDIA_TR} onOpenConsultation={onOpenConsultation} />
+        ) : serviceId === 'icerik-produksiyon' ? (
+          <ServiceSections content={isEn ? CONTENT_PRODUCTION_EN : CONTENT_PRODUCTION_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'saglik-turizmi-araci-kurulus-pazarlama' ? (
           /* Dedicated Section for Authorized Intermediaries (Aracı Kuruluşlar) */
           <div className="space-y-12 text-left">

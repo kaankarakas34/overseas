@@ -251,32 +251,34 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
   {
     id: 'icerik-produksiyon',
     title: 'Cinematic Clinic & Doctor Video Production',
-    shortDesc: 'On-site 4K cinematic video shoots, surgeon interviews, and patient documentary stories that build undeniable trust.',
+    shortDesc: 'Physician videos, patient process films, photography and multilingual written content for clinics and hospitals.',
     iconName: 'Video',
     category: 'İçerik',
-    h1: 'Medical Video Production & Clinic Documentary Shoots',
-    seoTitle: 'Health Tourism Video Production & Clinic Shoots | Overseas Marketing',
-    metaDesc: 'Professional 4K medical video production in Istanbul and Turkey. High-converting doctor interviews, patient journey documentaries, and facility showcases.',
-    fullDesc: 'Before traveling thousands of miles, foreign patients must visualize your hospital, your hygiene standards, and your surgeons. Our specialized medical film crew records high-definition clinical documentaries, patient stories, and surgeon interviews designed for maximum conversion.',
+    h1: 'Content and video production for medical tourism',
+    seoTitle: 'Medical Tourism Content & Video Production | Overseas',
+    metaDesc: 'Content production for clinics and hospitals: physician videos, clinic shoots and multilingual text, prepared with consent and physician approval.',
+    fullDesc: 'We answer the questions of patients abroad with text, photos and video. Topics come from what your team is asked, filming fits around your clinic’s day, and physicians approve the content before it is published.',
     highlights: [
-      'On-site cinematic 4K video filming in clinics and operating theaters',
-      'Doctor interview directing with multilingual subtitles and motion graphics',
-      'International patient arrival, consultation, and departure journey documentaries',
-      'High-impact social media short-form edits (Reels / TikTok / Shorts)',
-      'Licensed audio, professional lighting, and medical-grade color grading'
+      'A shoot list based on real patient questions',
+      'Physicians explaining in their own words',
+      'Consents completed before filming',
+      'Subtitles checked in the target language',
+      'Separate formats for website, social media and ads'
     ],
     deliverables: [
-      '1x Master Clinic Brand Film (4K, 90-120 sec)',
-      'Doctor Introduction & Philosophy Videos',
-      'Patient Transformation Journey Stories',
-      'Vertical Video Social Media Creative Pack'
+      'Shoot List and Question Flow',
+      'Video and Photo Shoot',
+      'Editing and Multilingual Subtitles',
+      'Horizontal, Vertical and Square Versions',
+      'Approval List and Media Archive'
     ],
-    subChannels: ['4K Cinema Cameras', 'Drone Aerials', 'Multilingual Subtitles', 'Sound Design', 'Color Grading'],
+    subChannels: ['Physician Videos', 'Clinic Photography', 'Short Videos', 'Multilingual Subtitles', 'Written Content'],
     faq: [
-      {
-        q: 'Do you bring your own video equipment to our clinic?',
-        a: 'Yes. Our production crew brings professional cinema cameras, studio lighting, audio gear, and stabilization rigs, operating seamlessly without disrupting clinic flow.'
-      }
+      { q: 'What if our physicians have no camera experience?', a: 'We use short questions instead of a script to memorise. Physicians can repeat any part, and we use the clearest sections in the edit.' },
+      { q: 'Does filming stop the clinic’s work?', a: 'Usually not. We plan areas and times around appointments. We do not film where patient privacy cannot be protected.' },
+      { q: 'What determines the price?', a: 'The number of shooting days, the city, the number of videos and languages, and the scope of editing. We list these separately in the quote.' },
+      { q: 'Can you use footage we already have?', a: 'Yes, if the sound and picture are good enough. We do not use it when consent or usage rights are unclear.' },
+      { q: 'Do you create patient images with AI?', a: 'We do not create images that look like real patients or treatment results. That would mislead patients.' }
     ]
   }
 ];

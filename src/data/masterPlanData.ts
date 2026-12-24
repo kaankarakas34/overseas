@@ -538,32 +538,34 @@ export const MASTER_SERVICES: ServiceItem[] = [
   {
     id: 'icerik-produksiyon',
     title: 'İçerik ve Prodüksiyon',
-    shortDesc: 'Klinik çekimleri, profesyonel hekim röportajları, süreç rehberleri ve çok dilli video içerik üretimi.',
+    shortDesc: 'Klinik ve hastaneler için hekim anlatımı, süreç videosu, fotoğraf ve çok dilli yazılı içerik üretimi.',
     iconName: 'Video',
     category: 'İçerik',
-    h1: 'Sağlık Turizmi İçin İçerik ve Prodüksiyon',
-    seoTitle: 'Sağlık Turizmi İçerik ve Video Prodüksiyonu | Overseas',
-    metaDesc: 'Klinik ve hastaneler için yazılı içerik, hekim videoları, kurum çekimleri ve kampanya kreatifleri. Marka dilinize uygun içerik üretimi.',
-    fullDesc: 'Web sitesi, sosyal medya ve reklam çalışmalarında kullanılacak metin, görsel ve video içerikleri baştan sona üretiyoruz. Aynı materyali kopyalamak yerine, hastanın sorularına net yanıt veren yüksek kaliteli bir prodüksiyon standardı sunuyoruz.',
+    h1: 'Sağlık turizmi içerik üretimi ve medikal prodüksiyon',
+    seoTitle: 'Sağlık Turizmi İçerik Üretimi ve Medikal Prodüksiyon | Overseas',
+    metaDesc: 'Klinik ve hastaneler için sağlık turizmi içerik üretimi: hekim videoları, klinik çekimi ve çok dilli metin. İzin ve hekim onayıyla hazırlanır.',
+    fullDesc: 'Yurt dışındaki hasta adayının sorularını metin, fotoğraf ve videoyla yanıtlarız. Konuyu ekibinize gelen sorulardan seçer, çekimi klinik düzenini bozmadan yapar, yayından önce hekim ve kurum onayı alırız.',
     highlights: [
-      'Klinik içi profesyonel 4K video ve fotoğraf çekimleri',
-      'Hekim anlatımlı tedavi süreç videoları ve soru-cevap serileri',
-      'Uluslararası dillerde altyazı, seslendirme ve yerel uyarlamalar',
-      'Reklam kampanyaları için yüksek dönüşüm sağlayan Hook kreatifleri',
-      'Klinik ve etik onay süreçlerine tam uyum'
+      'Hastaların gerçek sorularından çıkan çekim listesi',
+      'Hekimin kendi cümleleriyle anlatımı',
+      'Çekimden önce tamamlanan izinler',
+      'Hedef dilde kontrol edilen altyazı',
+      'Site, sosyal medya ve reklam için ayrı boyutlar'
     ],
     deliverables: [
-      'Çekim Senaryosu ve Görsel Akış Planı',
-      'Yerinde Profesyonel Prodüksiyon (Kamera, Işık, Ses)',
-      'Kurgu, Renk Düzenleme, Hareketli Grafik ve Altyazılar',
-      'Farklı Platform Formatları (16:9, 9:16, 1:1, 4:5)',
-      'Tüm Ham ve İşlenmiş Medya Arşivi Teslimi'
+      'Çekim Listesi ve Soru Akışı',
+      'Video ve Fotoğraf Çekimi',
+      'Kurgu ve Çok Dilli Altyazı',
+      'Yatay, Dikey ve Kare Sürümler',
+      'Onay Listesi ve Medya Arşivi'
     ],
     faq: [
-      {
-        q: 'Hekimlerimizin kamera karşısında deneyimi yoksa ne yapıyoruz?',
-        a: 'Prodüksiyon ekibimiz çekim öncesi soru akışını hazırlar, prompter veya doğal röportaj teknikleriyle hekimlerimizin en rahat şekilde bilgi aktarmasını sağlar.'
-      }
+      { q: 'Hekimlerimizin kamera deneyimi yoksa ne yapıyoruz?', a: 'Ezber metin yerine kısa sorularla ilerleriz. Hekim istediği bölümü tekrar anlatabilir; kurguda en anlaşılır kısımları kullanırız.' },
+      { q: 'Çekim klinik çalışmasını durdurur mu?', a: 'Genellikle gerekmez. Alanları ve saatleri randevulara göre önceden planlarız. Hasta mahremiyeti sağlanamayan yerde çekim yapmayız.' },
+      { q: 'Klinik video çekimi fiyatı neye göre değişir?', a: 'Çekim günü sayısı, şehir, video adedi, dil sayısı ve kurgu kapsamı belirler. Bu kalemleri teklifte ayrı yazarız.' },
+      { q: 'Kendi çektiğimiz görüntüler kullanılabilir mi?', a: 'Ses ve görüntü yeterliyse evet. Görüntüdeki kişilerin izni ve kullanım hakkı belli değilse kullanmayız.' },
+      { q: 'Yapay zekâyla hasta görseli üretir misiniz?', a: 'Gerçek hasta veya tedavi sonucu izlenimi veren görsel üretmeyiz. Bu, hastayı yanıltır.' },
+      { q: 'Bir içerik ne zaman güncellenmeli?', a: 'Tedavi yöntemi, hekim kadrosu veya mevzuat değiştiğinde. Tıbbi içeriği belirli aralıklarla hekime yeniden kontrol ettirmenizi öneririz.' }
     ]
   },
   {

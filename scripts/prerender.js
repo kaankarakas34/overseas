@@ -17,6 +17,7 @@ import { AD_MANAGEMENT_TR } from '../src/data/adManagementPage.mjs';
 import { INTERNATIONAL_SEO_TR } from '../src/data/internationalSeoPage.mjs';
 import { AI_AUTOMATION_TR } from '../src/data/aiAutomationPage.mjs';
 import { SOCIAL_MEDIA_TR } from '../src/data/socialMediaPage.mjs';
+import { CONTENT_PRODUCTION_TR } from '../src/data/contentProductionPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
@@ -440,15 +441,12 @@ const ROUTES = [
   },
   {
     path: '/hizmetler/icerik-produksiyon',
-    title: 'Sağlık Turizmi İçerik ve Prodüksiyon | Klinik Çekimleri',
-    description: 'Klinik içi profesyonel 4K video çekimleri, cerrahi operasyon anlatımları ve uluslararası hasta röportajları.',
-    h1: 'Sağlık Turizmi İçerik ve Prodüksiyon',
+    title: 'Sağlık Turizmi İçerik Üretimi ve Medikal Prodüksiyon | Overseas',
+    description: 'Klinik ve hastaneler için sağlık turizmi içerik üretimi: hekim videoları, klinik çekimi ve çok dilli metin. İzin ve hekim onayıyla hazırlanır.',
+    h1: 'Sağlık turizmi içerik üretimi ve medikal prodüksiyon',
     content: `
       <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a> / İçerik ve Prodüksiyon</p>
-      <section>
-        <h2>Kliniğinizin Kalitesini Gösteren Profesyonel Prodüksiyon</h2>
-        <p>Yabancı hastanın Türkiye'ye gelmeden kliniği hissetmesini sağlayan sinematik çekimler ve hekim güven videoları.</p>
-      </section>
+      ${serviceSectionsHtml(CONTENT_PRODUCTION_TR)}
       <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka Yönetimi Merkezi</a></p>
@@ -1117,94 +1115,13 @@ const ROUTES = [
     lastmod: HEALTH_GEO_PAGE.updated,
     content: healthSeoPageHtml(HEALTH_GEO_PAGE)
   },
-  {
-    path: '/saglik-turizmi-crm',
-    title: 'Sağlık Turizmi CRM Yazılımı | Çok Dilli Hasta Takip Sistemi | Overseas',
-    description: 'WhatsApp entegrasyonlu, çok dilli satış ekibi için optimize edilmiş ve teklif yönetimli özel sağlık turizmi CRM sistemi.',
-    h1: 'Sağlık Turizmi CRM Yazılımı: Kayıp Lead\'leri Sıfırlayan Sistem',
-    content: `
-      <section>
-        <h2>Doğrudan Cevap: Sağlık Turizmi CRM Nedir?</h2>
-        <p>Sağlık turizmi CRM'i; farklı ülke ve kanallardan gelen hasta adaylarının ilk mesajdan randevu, teklif, takip ve sonuç aşamasına kadar tek sistemde yönetilmesini sağlar. Amaç yalnızca kişi kaydetmek değil; yanıt süresini, takip kalitesini, satış aşamalarını ve kanal bazlı dönüşümü ölçülebilir hale getirmektir.</p>
-      </section>
-      <section style="margin-top: 24px;">
-        <h2>Satış Danışmanlarının Dönüşüm Hızını Artıran Altyapı</h2>
-        <p>WhatsApp, form ve çağrı kanallarından gelen başvuruları tek panelde toplayan ve lead skorlama sunan özel sağlık CRM'i.</p>
-      </section>
-    `
-  },
-  {
-    path: '/saglik-turizmi-otomasyon',
-    title: 'Sağlık Turizmi Otomasyonu | WhatsApp & Lead Takip Otomasyonu | Overseas',
-    description: 'Hasta lead\'lerine saniyeler içinde dönüş sağlayan WhatsApp otomasyonları, akıllı randevu hatırlatıcıları ve CRM webhook\'ları.',
-    h1: 'Sağlık Turizmi Otomasyonu: WhatsApp ve Satış Süreci Otomasyonları',
-    content: `
-      <section>
-        <h2>Lead Dönüşüm Hızını Katlayan Otomasyon Kurguları</h2>
-        <p>İlk karşılama, fotoğraf talep etme, doktor ön konsültasyon formu ve no-show önleme hatırlatıcıları.</p>
-      </section>
-    `
-  },
-  {
-    path: '/saglik-turizminde-yapay-zeka',
-    title: 'Sağlık Turizminde Yapay Zekâ | AI Call Agent & Chatbot | Overseas',
-    description: '7/24 çok dilli sesli yapay zekâ asistanları, AI hasta karşılama botları ve otomatik lead nitelik skorlaması.',
-    h1: 'Sağlık Turizminde Yapay Zekâ Çözümleri ve AI Çağrı Asistanı',
-    content: `
-      <section>
-        <h2>Gece ve Hafta Sonu Gelen Aramaları Anında Karşılayın</h2>
-        <p>İngilizce, Almanca, Fransızca ve Arapça konuşan sesli yapay zekâ asistanlarıyla lead kayıplarını sonlandırın.</p>
-      </section>
-    `
-  },
-  {
-    path: '/saglik-turizmi-web-tasarim',
-    title: 'Sağlık Turizmi Web Tasarım Ajansı | Klinik Web Siteleri | Overseas',
-    description: 'Yabancı hastalar için özel tasarlanmış, çok dilli, hızlı ve yüksek dönüşüm oranlı sağlık turizmi web siteleri ve açılış sayfaları.',
-    h1: 'Sağlık Turizmi Web Tasarım Ajansı: Dönüşüm Odaklı Klinik Siteleri',
-    content: `
-      <section>
-        <h2>Yabancı Hastayı Randevuya Dönüştüren Hızlı Web Siteleri</h2>
-        <p>Modern arayüz, E-E-A-T hekim profilleri, çok dilli dil seçici ve mobil uyumlu randevu altyapısı.</p>
-      </section>
-    `
-  },
-  {
-    path: '/saglik-turizmi-performans-pazarlama',
-    title: 'Sağlık Turizmi Performans Pazarlama | Google Ads & Meta Reklamları | Overseas',
-    description: 'İngiltere, Almanya ve Avrupa hedefli çok dilli Google Ads ve Meta reklam yönetimi. Yüksek niyetli yabancı hasta kazanımı.',
-    h1: 'Sağlık Turizmi Performans Pazarlama: Uluslararası Hasta Kazanımı',
-    content: `
-      <section>
-        <h2>Ölçülebilir CPL ve Yüksek ROI Odaklı Kampanyalar</h2>
-        <p>Search Intent, video kreatifler, çok dilli açılış sayfaları ve satış CRM entegrasyonu.</p>
-      </section>
-    `
-  },
-  {
-    path: '/saglik-turizmi-sosyal-medya-yonetimi',
-    title: 'Sağlık Turizmi Sosyal Medya Yönetimi | Uluslararası İtibar | Overseas',
-    description: 'Hekim ve klinik markaları için estetik ve cerrahi güven odaklı profesyonel sosyal medya içerik yönetimi.',
-    h1: 'Sağlık Turizmi Sosyal Medya Yönetimi: Güven ve İtibar İnşası',
-    content: `
-      <section>
-        <h2>Avrupa Hastasının Güvenini Kazanan İçerik Stratejisi</h2>
-        <p>Instagram ve TikTok için cerrahi operasyon anlatımları, hasta deneyimleri ve hekim açıklamaları.</p>
-      </section>
-    `
-  },
-  {
-    path: '/saglik-turizmi-icerik-pazarlamasi',
-    title: 'Sağlık Turizmi İçerik Pazarlaması | Medikal Prodüksiyon | Overseas',
-    description: 'Klinik içi profesyonel 4K video çekimleri, cerrahi operasyon anlatımları ve uluslararası hasta röportajları.',
-    h1: 'Sağlık Turizmi İçerik Pazarlaması ve Klinik Prodüksiyonu',
-    content: `
-      <section>
-        <h2>Kliniğinizi Dünya Standartlarında Gösteren Video Prodüksiyon</h2>
-        <p>4K klinik çekimleri, cerrah güven videoları ve çok dilli hasta röportajları.</p>
-      </section>
-    `
-  }
+  { path: '/saglik-turizmi-crm' },
+  { path: '/saglik-turizmi-otomasyon' },
+  { path: '/saglik-turizminde-yapay-zeka' },
+  { path: '/saglik-turizmi-web-tasarim' },
+  { path: '/saglik-turizmi-performans-pazarlama' },
+  { path: '/saglik-turizmi-sosyal-medya-yonetimi' },
+  { path: '/saglik-turizmi-icerik-pazarlamasi' }
 
 ];
 
@@ -1422,6 +1339,14 @@ const navFooterHtml = `
 `;
 
 let generatedCount = 0;
+
+// Kısa hizmet adresleri kendi metnini taşımaz; asıl sayfanın statik metnini gösterir.
+for (const [alias, main] of Object.entries(SERVICE_ALIASES)) {
+  const source = ROUTES.find(r => r.path === main);
+  const target = ROUTES.find(r => r.path === alias);
+  if (!source || !target) throw new Error(`Kısa adres eşleşmedi: ${alias} -> ${main}`);
+  Object.assign(target, { ...source, path: alias });
+}
 
 for (const route of ROUTES) {
   const isNoindex = NOINDEX_URLS.has(route.path);
