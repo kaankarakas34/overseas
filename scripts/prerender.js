@@ -26,6 +26,7 @@ import { SOURCED_TABLE_PATHS, sourcedTable } from '../src/data/sourcedTables.mjs
 import { PLACE_PAGES } from '../src/data/placePages.mjs';
 import { FACILITATOR_TR } from '../src/data/facilitatorPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
+import { DOCTOR_BRAND_TR } from '../src/data/doctorBrandPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
@@ -280,25 +281,12 @@ const ROUTES = [
 
   // 2. Doktor Marka Yönetimi
   {
-    path: '/doktor-marka-yonetimi',
-    title: 'Doktor Marka Yönetimi & Dijital İtibar | Overseas Marketing',
-    description: 'Doktorlar için kişisel marka konumlama, dijital PR, uluslararası hasta görünürlüğü ve özel içerik yönetimi hizmetleri.',
-    h1: 'Doktor Marka Yönetimi ve Uluslararası Dijital Otorite',
-    content: `
-      <p style="font-size: 13px; color: #64748B;"><a href="/">Ana Sayfa</a> / <a href="/hizmetler">Hizmetler</a> / <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a> / Doktor Marka Yönetimi</p>
-      <section>
-        <h2>Hekimler İçin E-E-A-T ve Dijital İtibar Mimarisi</h2>
-        <p>Uluslararası sağlık turizminde hastalar kliniğe değil, hekime güvenir. Doktor marka yönetimi; hekimin bilimsel yetkinliğini, vaka başarılarını ve cerrahi uzmanlığını hedef ülkelerdeki hastaların dilinde dijital otoriteye dönüştürür.</p>
-        <p>Kişisel web sitesi, hedef ülke odaklı dijital PR çalışmaları, Google Arama Ağı hekim aramaları ve E-E-A-T uyumlu vaka sunumları tek elden koordine edilir.</p>
-      </section>
-      <section style="margin-top: 24px; padding: 16px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px;">
-        <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
-        <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka Yönetimi Merkezi</a></p>
-        <p><strong>İlgili Çözümler:</strong> <a href="/hizmetler/sosyal-medya-yonetimi">Sosyal Medya Yönetimi</a> | <a href="/hizmetler/icerik-produksiyon">İçerik ve Prodüksiyon</a> | <a href="/doktor-reklam-ajansi">Doktor Reklam Ajansı</a></p>
-        <p><strong>Rehberler:</strong> <a href="/blog/doktor-web-sitesi-nasil-olmali">Doktor web sitesi nasıl olmalı?</a> | <a href="/blog/muayenehane-dijital-kimlik-yonetimi">Muayenehane dijital kimliği</a> | <a href="/blog/doktor-dijital-gorunurluk-analizi">Doktor görünürlük analizi</a></p>
-        <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar (16 Branş)</a> | <a href="/ulkeler">Hedef Pazarlar ve Koridorlar</a> | <a href="/blog">Hekim Bilgi Merkezi</a></p>
-      </section>
-    `
+    path: DOCTOR_BRAND_TR.path,
+    title: DOCTOR_BRAND_TR.title,
+    description: DOCTOR_BRAND_TR.description,
+    h1: DOCTOR_BRAND_TR.h1,
+    lastmod: DOCTOR_BRAND_TR.updated,
+    content: healthSeoPageHtml(DOCTOR_BRAND_TR)
   },
 
   // 2b. Doktor Reklam Ajansı

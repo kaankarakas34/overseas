@@ -1,4 +1,5 @@
 import { HEALTH_TOURISM_GUIDES, HEALTH_TOURISM_GUIDE_PATHS } from './data/healthTourismGuides.mjs';
+import { DOCTOR_BRAND_EN, DOCTOR_BRAND_TR } from './data/doctorBrandPage.mjs';
 import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { Navigate, Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
@@ -36,7 +37,6 @@ import { DOCTOR_ARTICLES } from './data/doctorArticlesData';
 
 // Dynamic Code Splitting for Subpages (Improves Core Web Vitals & Bundle Size)
 const ServiceDetailPage = lazy(() => import('./components/ServiceDetailPage').then(m => ({ default: m.ServiceDetailPage })));
-const DoctorBrandingPage = lazy(() => import('./components/DoctorBrandingPage').then(m => ({ default: m.DoctorBrandingPage })));
 const DoctorAdvertisingAgencyPage = lazy(() => import('./components/DoctorAdvertisingAgencyPage').then(m => ({ default: m.DoctorAdvertisingAgencyPage })));
 const BranchDetailPage = lazy(() => import('./components/BranchDetailPage').then(m => ({ default: m.BranchDetailPage })));
 const MarketDetailPage = lazy(() => import('./components/MarketDetailPage').then(m => ({ default: m.MarketDetailPage })));
@@ -251,30 +251,7 @@ const CityPageWrapper: React.FC<{ slug?: string; onOpenConsultation: () => void 
 // Doctor Branding Wrapper
 const DoctorBrandingPageWrapper: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
   const { isEn } = useLanguage();
-  const navigate = useNavigate();
-
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, []);
-
-  return (
-    <>
-      <SEOHead
-        title={isEn 
-          ? "Doctor Brand Management & Digital Reputation | Overseas Marketing" 
-          : "Doktor Marka Yönetimi & Dijital İtibar | Overseas Marketing"}
-        description={isEn 
-          ? "Physician personal brand positioning, digital PR, international patient visibility, and customized medical content strategy." 
-          : "Doktorlar için kişisel marka konumlama, dijital PR, uluslararası hasta görünürlüğü ve özel içerik yönetimi hizmetleri."}
-        canonicalUrl="https://www.overseas.marketing/doktor-marka-yonetimi"
-      />
-      <JsonLdSchema type="doctor-branding" />
-      <DoctorBrandingPage
-        onBackToHome={() => navigate('/')}
-        onOpenConsultation={onOpenConsultation}
-      />
-    </>
-  );
+  return <HealthTourismSeoPage guide={isEn ? DOCTOR_BRAND_EN : DOCTOR_BRAND_TR} onOpenConsultation={onOpenConsultation} />;
 };
 
 // SEO Article Page Wrapper
