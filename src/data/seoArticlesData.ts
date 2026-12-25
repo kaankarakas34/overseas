@@ -1369,7 +1369,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "heading": "Sağlık Turizmi Ekosisteminin Temel Aktörleri",
         "subheading": "Hizmet Sunucuları ve Yasal Süreç Ortakları",
         "paragraphs": [
-          "Sağlık turizmi yalnızca hastane ile hasta arasındaki bir işlem değildir; regüle edilmiş bir uluslararası süreçtir. Ekosistemin temel bileşenleri şunlardır: Akredite Sağlık Tesisleri (Hastaneler, Tıp Merkezleri, Poliklinikler), T.C. Sağlık Bakanlığı Yetkili Uluslararası Sağlık Turizmi Aracı Kuruluşları (A Grubu Seyahat Acentaları), USHAŞ (Uluslararası Sağlık Hizmetleri A.Ş.) ve dijital büyüme/iletişim ajansları."
+          "Sağlık turizmi yalnızca hastane ile hasta arasındaki bir işlem değildir; regüle edilmiş bir uluslararası süreçtir. Ekosistemin temel bileşenleri şunlardır: Akredite Sağlık Tesisleri (Hastaneler, Tıp Merkezleri, Poliklinikler), T.C. Sağlık Bakanlığı Yetkili Uluslararası Sağlık Turizmi Aracı Kuruluşları, USHAŞ (Uluslararası Sağlık Hizmetleri A.Ş.) ve dijital büyüme/iletişim ajansları."
         ],
         "table": {
           "headers": [
@@ -1386,7 +1386,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             [
               "Yetkili Aracı Kuruluşlar",
               "Ulaşım, konaklama, tercüme ve refakat",
-              "TÜRSAB A Grubu Belgesi & Sağlık Bakanlığı Yetki Belgesi"
+              "USHAŞ yetki belgesi; seyahat acentası belgesi veya yetkili acentayla sözleşme"
             ],
             [
               "USHAŞ & HealthTürkiye",
@@ -1616,25 +1616,25 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
           "rows": [
             [
               "Muayenehane / Hekim",
-              "Yetki belgesi veya yetkili aracı kurum protokolü",
+              "Kendi adına yetki belgesi; aracı kuruluşla çalışmak bunun yerine geçmez",
               "İngiltere / Avrupa (Niş branş)",
               "Doktor marka otoritesi & vaka sunumu"
             ],
             [
               "Diş / Saç Kliniği",
-              "Klinik yetki belgesi, 2 dilde hasta danışmanı",
+              "Klinik yetki belgesi, yabancı dili belgeli en az bir çalışan",
               "İngiltere / İrlanda / Almanya",
               "Hızlı WhatsApp karşılama & şeffaf fiyat"
             ],
             [
               "A Plus Hastane",
-              "JCI/TEMOS akreditasyonu, 7/24 çağrı merkezi",
+              "Yetki belgesi, TÜSKA akreditasyonu ve sağlık turizmi birimi",
               "Balkanlar / Körfez / Avrupa",
               "Kompleks cerrahi branş gücü & sigorta anlaşmaları"
             ],
             [
               "Aracı Kuruluş",
-              "TÜRSAB A grubu belge & en az 3 hastane protokolü",
+              "USHAŞ yetki belgesi, iki yabancı dilde 7/24 çağrı altyapısı",
               "Tüm hedef ülkeler",
               "B2B acente ağı ve kapsamlı refakat paketi"
             ]
@@ -3334,7 +3334,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "title": "Sağlık Turizmi Acentası Nasıl Kurulur? Adım Adım Belgeler",
     "h1": "Sağlık Turizmi Acentası Nasıl Kurulur? Adım Adım Belgeler",
     "seoTitle": "Sağlık Turizmi Acentası Nasıl Kurulur? 2026 Rehberi | Overseas",
-    "metaDesc": "Sağlık turizmi acentası nasıl kurulur? Gerekli belgeler, TÜRSAB A grubu seyahat acentesi işletme belgesi, USHAŞ aracı kuruluş başvurusu ve protokoller.",
+    "metaDesc": "Sağlık turizmi acentası nasıl kurulur? Şirket kuruluşu, seyahat acentası belgesi veya sözleşmesi, EK-1/B belgeleri ve USHAŞ başvurusu.",
     "primaryKeyword": "sağlık turizmi acentası nasıl kurulur",
     "secondaryKeywords": [
       "sağlık turizmi acentası kurmak için gerekli belgeler",
@@ -3347,13 +3347,13 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "19 Ekim 2026",
     "author": "Overseas Marketing Mevzuat Masası",
     "reviewer": "Acente Uyum Masası",
-    "quickAnswer": "Sağlık turizmi acentası kurmak için sırasıyla: 1) Şirket ana sözleşmesine seyahat acenteliği ve sağlık turizmi maddelerini ekleyerek şirket kurmak, 2) Kültür ve Turizm Bakanlığı'ndan A Grubu Seyahat Acentesi İşletme Belgesi almak, 3) En az 3 yetkili sağlık tesisi ile protokol imzalayarak USHAŞ'a başvurup Sağlık Turizmi Aracı Kuruluş Yetki Belgesi almak gerekir.",
+    "quickAnswer": "Sağlık turizmi acentası kurmak için sırasıyla: 1) Şirket ana sözleşmesine seyahat acenteliği ve sağlık turizmi maddelerini ekleyerek şirket kurmak, 2) Seyahat acentası işletme belgesi almak ya da yetkili bir seyahat acentasıyla hizmet sözleşmesi yapmak, 3) EK-1/B belgeleriyle USHAŞ'a başvurup Sağlık Turizmi Aracı Kuruluş Yetki Belgesi almak gerekir.",
     "sections": [
       {
         "heading": "Acente, Aracı Kuruluş ve Seyahat Acentesi Terimlerini Ayırmak",
         "paragraphs": [
           "Sektörde sıklıkla 'sağlık turizmi acentası' olarak ifade edilen kavramın mevzuattaki resmî karşılığı 'Uluslararası Sağlık Turizmi Aracı Kuruluşu'dur.",
-          "Sağlık turizmi acentası olmak isteyen girişimcilerin öncelikle Kültür ve Turizm Bakanlığı mevzuatına göre bir seyahat acentesi olması, ardından Sağlık Bakanlığı mevzuatına göre aracı kuruluş yetkisi alması zorunludur. Biri olmadan diğeri geçerli sayılamaz."
+          "Aracı kuruluş yetkisini USHAŞ verir. Konaklama, ulaşım ve transfer ise 1618 sayılı Kanun kapsamında yetkili seyahat acentası işidir. Aracı kuruluş kendisi seyahat acentası değilse bu hizmetleri yetkili bir acentayla yaptığı sözleşme üzerinden sunar."
         ]
       },
       {
@@ -3366,13 +3366,13 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "heading": "Kültür ve Turizm Bakanlığı ve TÜRSAB Boyutu",
         "paragraphs": [
-          "Seyahat acentesi işletme belgesi almak için TÜRSAB'a başvuru yapılır. Başvuruda; fiziki ofis şartları, mesul müdür ataması, enformasyon memuru istihdamı ve Bakanlık adına teminat mektubu sunulması zorunludur. İşletme belgesi çıkmadan USHAŞ aşamasına geçilemez."
+          "Seyahat acentesi işletme belgesi almak için TÜRSAB'a başvuru yapılır. Başvuruda; fiziki ofis şartları, mesul müdür ataması, enformasyon memuru istihdamı ve Bakanlık adına teminat mektubu sunulması zorunludur. Kendi acentanızı kurmayacaksanız bu adımın yerine yetkili bir seyahat acentasıyla hizmet alım sözleşmesi yaparsınız."
         ]
       },
       {
         "heading": "USHAŞ Sağlık Turizmi Aracı Kuruluş Yetkisi",
         "paragraphs": [
-          "TÜRSAB belgesi alındıktan sonra USHAŞ'a EK-1/B dosyası teslim edilir. Bu dosyanın en can alıcı kısmı, yetki belgeli sağlık tesisleriyle yapılan protokollerdir. Sözleşmelerde hastanın hakları, tedavi ücreti aktarımları ve komplikasyon sorumlulukları netleştirilmelidir."
+          "USHAŞ'a EK-1/B listesindeki belgeler teslim edilir: HealthTürkiye üyelik başvurusu, seyahat acentası belgesi veya sözleşmesi, sicil kayıtları, imza sirküleri, onaylı bilanço, çağrı merkezi düzeni ve personelin dil belgesi. Listede sağlık tesisiyle protokol sayısı yer almaz. Yine de çalışacağınız tesislerle hasta hakları, ücret ve sorumluluk paylaşımını yazılı sözleşmeye bağlayın."
         ]
       },
       {
@@ -4300,7 +4300,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "heading": "Sağlık Tesisi ve Aracı Kuruluş Başvuru Makamları Karşılaştırması",
         "paragraphs": [
-          "Sağlık turizmi ekosisteminde iki temel aktör bulunur: Sağlık hizmetini bizzat veren 'Sağlık Tesisleri' (hastane, tıp merkezi, poliklinik, muayenehane) ve organizasyonu yürüten 'Aracı Kuruluşlar' (A grubu seyahat acenteleri). Her iki kurumun başvurduğu resmî makam ve mevzuat yükümlülükleri tamamen farklıdır."
+          "Sağlık turizmi ekosisteminde iki temel aktör bulunur: Sağlık hizmetini bizzat veren 'Sağlık Tesisleri' (hastane, tıp merkezi, poliklinik, muayenehane) ve organizasyonu yürüten 'Aracı Kuruluşlar'. Her iki kurumun başvurduğu resmî makam ve mevzuat yükümlülükleri tamamen farklıdır."
         ],
         "table": {
           "headers": [
@@ -4322,7 +4322,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             [
               "Temel Ön Koşul",
               "Ruhsatlı sağlık tesisi + Sağlıkta Kalite Standartları (en az 85 puan)",
-              "Kültür ve Turizm Bakanlığı A Grubu Seyahat Acentesi İşletme Belgesi"
+              "Seyahat acentası işletme belgesi ya da yetkili acentayla hizmet sözleşmesi"
             ],
             [
               "Düzenlenen Belge Örneği",
@@ -4331,8 +4331,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             ],
             [
               "Yabancı Dil Şartı",
-              "Yetkili sağlık turizmi biriminde en az 2 dilde yetkin personel",
-              "7/24 kesintisiz hizmet veren çok dilli çağrı merkezi ve personel"
+              "Sağlık turizmi biriminde yabancı dili belgeli en az bir çalışan (65 puan veya B2)",
+              "En az iki yabancı dilde 7/24 çağrı karşılama ve sorumlu personelin dil belgesi"
             ],
             [
               "Portal Kaydı",
@@ -4346,15 +4346,15 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "heading": "Sağlık Tesisi İçin Yetki Belgesi Başvuru Süreci: EKİP ve EK-1/A",
         "paragraphs": [
           "Sağlık tesisleri başvurularını Entegre Kurumsal İşlem Platformu (EKİP) üzerinden dijital ortamda gerçekleştirir. Başvuru dosyasına EK-1/A belgesinde sıralanan evraklar eksiksiz yüklenir.",
-          "Sürecin ilk aşamasında sağlık tesisinin Sağlıkta Kalite Standartları (SKS) denetiminden en az 85 puan almış olması şartı aranır. Muayenehaneler için ise SKS puanı yerine yönetmelikte belirtilen asgari fiziki ve teknik kriterler esas alınır.",
-          "İl Sağlık Müdürlüğü bünyesindeki denetim komisyonu tesisi yerinde inceler. Yabancı hasta kayıt sistemi, komplikasyon ve acil durum protokolleri, tercüman istihdamı ve aydınlatılmış onam formlarının hedef dillerdeki mevcudiyeti denetlenir. Uygun bulunan dosya Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü onayıyla EK-3/A yetki belgesine bağlanır."
+          "Sürecin ilk aşamasında sağlık tesisinin Sağlıkta Kalite Standartları (SKS) denetiminden en az 85 puan almış olması şartı aranır. TÜSKA akreditasyonu veya Bakanlık sertifikası olan tesiste, bu belge geçerli olduğu sürece 85 puan şartı aranmaz. Yönetmeliğe göre hastane, tıp merkezi, tıbbi laboratuvar ve diyaliz merkezleri TÜSKA akreditasyonunu, diğer tesisler Bakanlık sertifikasını 31 Aralık 2026'ya kadar almak zorundadır (geçici madde 1). Süre uzatılırsa bu bilgi değişir; başvurmadan önce Bakanlık ve TÜSKA duyurularını kontrol edin.",
+          "İl Sağlık Müdürlüğü bünyesindeki denetim komisyonu tesisi yerinde inceler. Yönetmeliğe göre tesiste bir uluslararası sağlık turizmi birimi de bulunmalıdır; nasıl kurulacağını <a href=\"/blog/uluslararasi-hasta-departmani-nasil-kurulur\">uluslararası hasta departmanı rehberinde</a> anlattık. Uygun bulunan dosya Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü onayıyla EK-3/A yetki belgesine bağlanır."
         ]
       },
       {
         "heading": "Aracı Kuruluş İçin Başvuru: USHAŞ ve EK-1/B İnceleme Akışı",
         "paragraphs": [
-          "Sağlık turizmi aracı kuruluşu olmak isteyen şirketlerin öncelikle 1618 sayılı Kanun kapsamında Kültür ve Turizm Bakanlığı’ndan alınmış A Grubu Seyahat Acentesi İşletme Belgesi’ne sahip olması şarttır.",
-          "Başvuru doğrudan USHAŞ’a EK-1/B formu ve ekleriyle yapılır. Başvuru dosyasında; en az 3 yetkili sağlık tesisi ile akdedilmiş uluslararası sağlık turizmi protokolleri, 7/24 hizmet veren yabancı dil çağrı altyapısı, transfer ve konaklama sigorta poliçeleri ve KVKK uyumlu hasta veri saklama taahhütnamesi yer alır.",
+          "Aracı kuruluş, yetki belgesi olan bir tüzel kişi tarafından işletilir. Şirket aynı zamanda seyahat acentasıysa işletme belgesini, değilse seyahat ve konaklama için yetkili bir seyahat acentasıyla yaptığı hizmet alım sözleşmesini sunar.",
+          "Başvuru doğrudan USHAŞ’a EK-1/B formu ve ekleriyle yapılır. EK-1/B listesinde ayrıca HealthTürkiye üyelik başvurusu, ticaret sicil gazetesi ve tasdiknamesi, imza sirküleri, önceki yılın onaylı bilançosu, çağrı merkezi sözleşmesi veya kendi çağrı personelinin kayıtları ve dil yeterlilik belgeleri yer alır. Listede sağlık tesisiyle protokol sayısı bulunmaz.",
           "USHAŞ tarafından yapılan dosya ve yerinde inceleme neticesinde uygun görülen acentelere EK-3/B Aracı Kuruluş Yetki Belgesi tanzim edilir ve kuruluş HealthTürkiye portalında listelenir."
         ]
       },
@@ -4372,8 +4372,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
           "1. TÜRSAB seyahat belgesini sağlık turizmi yetki belgesi ile aynı sanmak ve USHAŞ başvurusu yapmadan hasta kabul etmeye çalışmak.",
           "2. EK-3 formunu bir başvuru evrakı sanarak Bakanlığa EK-3 doldurmaya çalışmak (EK-3 başvuru formu değil, düzenlenen belgenin örneğidir; başvuru formu EK-1'dir).",
           "3. SKS kalite puanı 85'in altındayken klinik adına başvuru yaparak harç ve zaman kaybetmek.",
-          "4. Tercüman istihdamını yalnızca sözlü beyanla sunup noter onaylı diploma veya dil yeterlilik belgesi eklememek.",
-          "5. Anlaşmalı hastane protokollerini 2025 yönetmeliğinin zorunlu tuttuğu asgari teminat maddelerini içermeden alelade sözleşmelerle hazırlamak.",
+          "4. Birim çalışanının yabancı dilini belgelememek. EK-1/A; en az 65 puan, B2 belgesi, en az doçent unvanı veya ilgili lisans diplomasını kabul eder.",
+          "5. Sağlık tesisi ile aracı kuruluş arasındaki işi yazıya dökmemek; konaklama, transfer ve ücret dökümünün kimde olduğunu belirsiz bırakmak.",
           "6. Yabancı hasta aydınlatılmış onam formlarını hedef ülke diline profesyonel hukuki çeviri yaptırmadan Google Translate ile oluşturmak.",
           "7. Belge onaylanmadan önce yurt dışına yönelik sponsorlu reklam kampanyaları başlatarak ceza riskine girmek."
         ]
@@ -4382,15 +4382,15 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "faqs": [
       {
         "q": "Sağlık turizmi yetki belgesi kimlere zorunludur?",
-        "a": "Türkiye'de yabancı uyruklu hastalara tıbbi teşhis, tedavi veya cerrahi müdahale sunan tüm ruhsatlı sağlık tesislerine (hastane, tıp merkezi, poliklinik, muayenehane) ve bu hastalara ulaşım, konaklama ve tedavi organizasyonu sağlayan seyahat acentelerine zorunludur."
+        "a": "Türkiye'de yabancı uyruklu hastalara tıbbi teşhis, tedavi veya cerrahi müdahale sunan tüm ruhsatlı sağlık tesislerine (hastane, tıp merkezi, poliklinik, muayenehane) ve bu hastalara danışmanlık, tedavi organizasyonu, konaklama ve ulaşım sağlayan aracı kuruluşlara zorunludur."
       },
       {
         "q": "Klinik yetki belgesi ile aracı kuruluş belgesi aynı mıdır?",
-        "a": "Hayır. Klinik yetki belgesi EK-3/A koduyla Sağlık Bakanlığı tarafından yalnızca tıbbi tesislere verilir. Aracı kuruluş yetki belgesi ise EK-3/B koduyla USHAŞ tarafından A grubu seyahat acentelerine verilir."
+        "a": "Hayır. Klinik yetki belgesi EK-3/A koduyla Sağlık Bakanlığı tarafından yalnızca tıbbi tesislere verilir. Aracı kuruluş yetki belgesi ise EK-3/B koduyla USHAŞ tarafından aracı kuruluşu işleten tüzel kişilere verilir."
       },
       {
         "q": "Sağlık turizmi yetki belgesi hangi durumlarda iptal edilir?",
-        "a": "Yıllık denetimlerde aranan şartların kaybedilmesi, HealthTürkiye portalına bildirim yapılmaması, 12 Kasım 2025 tanıtım mevzuatına aykırı örtülü reklam ve yanıltıcı vaatte bulunulması veya aracı kuruluşun A grubu acente ruhsatının iptal edilmesi durumunda belge iptal edilir."
+        "a": "Yönetmelik iptali birkaç durumda öngörür: askı sonrası ikinci kontrol değerlendirmesinde yine yeterli bulunmamak, uygunsuz kayıt tutmayı bir yıl içinde tekrarlamak ve son bir yılda sağlık turizmi faaliyeti göstermemek. Denetim formundaki birçok ihlalde üçüncü tespit de iptal getirir. İptalden sonra bir yıl yeni belge verilmez."
       }
     ],
     "officialSources": [
@@ -4459,7 +4459,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "2026",
     "author": "Overseas Medikal SEO Ekibi",
     "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri için Ek-1, aracı kuruluşlar için Ek-2 kriterlerine tam uyum zorunludur.",
+    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
         "heading": "Sağlık Turizmi Yetki Belgesi Alım Şartları ve Kriterleri",
@@ -4482,18 +4482,18 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             ],
             [
               "Çağrı / İletişim",
-              "7/24 kesintisiz çok dilli iletişim hattı",
-              "7/24 kesintisiz çok dilli çağrı ve kriz yönetimi"
+              "Yönetmelikte tesis için 7/24 hat şartı yok",
+              "En az iki yabancı dilde 7/24 çağrı karşılama altyapısı veya çağrı merkezi sözleşmesi"
             ],
             [
               "Mesleki İzin",
               "Ruhsatlı sağlık tesisi / muayenehane",
-              "TÜRSAB A Grubu Seyahat Acentası İşletme Belgesi"
+              "Seyahat acentası işletme belgesi ya da yetkili acentayla hizmet sözleşmesi"
             ],
             [
               "Protokol Zorunluluğu",
               "Kendi sağlık ruhsatı esastır",
-              "En az 3 yetkili sağlık tesisiyle imzalanmış protokol"
+              "EK-1/B belge listesinde protokol sayısı aranmıyor"
             ],
             [
               "Web Sitesi Şartları",
@@ -4504,7 +4504,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         },
         "callout": {
           "title": "Yasal Uyum Kuralı",
-          "text": "Aracı kuruluşların TÜRSAB A Grubu Seyahat Acentası Belgesi bulunması kanuni zorunluluktur. B veya C grubu acentalar sağlık turizmi aracı kurumu olamaz.",
+          "text": "Aracı kuruluş seyahat acentası değilse, seyahat ve konaklama işlerini mevzuattaki şartları sağlayan bir seyahat acentasıyla yaptığı sözleşmeyle yürütür (EK-1/B, madde 3).",
           "type": "warning"
         }
       }
@@ -4569,7 +4569,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "2026",
     "author": "Overseas Medikal SEO Ekibi",
     "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri için Ek-1, aracı kuruluşlar için Ek-2 kriterlerine tam uyum zorunludur.",
+    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
         "heading": "Sağlık Turizmi Yetki Belgesi Alım Şartları ve Kriterleri",
@@ -4592,18 +4592,18 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             ],
             [
               "Çağrı / İletişim",
-              "7/24 kesintisiz çok dilli iletişim hattı",
-              "7/24 kesintisiz çok dilli çağrı ve kriz yönetimi"
+              "Yönetmelikte tesis için 7/24 hat şartı yok",
+              "En az iki yabancı dilde 7/24 çağrı karşılama altyapısı veya çağrı merkezi sözleşmesi"
             ],
             [
               "Mesleki İzin",
               "Ruhsatlı sağlık tesisi / muayenehane",
-              "TÜRSAB A Grubu Seyahat Acentası İşletme Belgesi"
+              "Seyahat acentası işletme belgesi ya da yetkili acentayla hizmet sözleşmesi"
             ],
             [
               "Protokol Zorunluluğu",
               "Kendi sağlık ruhsatı esastır",
-              "En az 3 yetkili sağlık tesisiyle imzalanmış protokol"
+              "EK-1/B belge listesinde protokol sayısı aranmıyor"
             ],
             [
               "Web Sitesi Şartları",
@@ -4614,7 +4614,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         },
         "callout": {
           "title": "Yasal Uyum Kuralı",
-          "text": "Aracı kuruluşların TÜRSAB A Grubu Seyahat Acentası Belgesi bulunması kanuni zorunluluktur. B veya C grubu acentalar sağlık turizmi aracı kurumu olamaz.",
+          "text": "Aracı kuruluş seyahat acentası değilse, seyahat ve konaklama işlerini mevzuattaki şartları sağlayan bir seyahat acentasıyla yaptığı sözleşmeyle yürütür (EK-1/B, madde 3).",
           "type": "warning"
         }
       }
@@ -4679,7 +4679,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "2026",
     "author": "Overseas Medikal SEO Ekibi",
     "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri için Ek-1, aracı kuruluşlar için Ek-2 kriterlerine tam uyum zorunludur.",
+    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
         "heading": "Sağlık Turizmi Yetki Belgesi Alım Şartları ve Kriterleri",
@@ -4702,18 +4702,18 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             ],
             [
               "Çağrı / İletişim",
-              "7/24 kesintisiz çok dilli iletişim hattı",
-              "7/24 kesintisiz çok dilli çağrı ve kriz yönetimi"
+              "Yönetmelikte tesis için 7/24 hat şartı yok",
+              "En az iki yabancı dilde 7/24 çağrı karşılama altyapısı veya çağrı merkezi sözleşmesi"
             ],
             [
               "Mesleki İzin",
               "Ruhsatlı sağlık tesisi / muayenehane",
-              "TÜRSAB A Grubu Seyahat Acentası İşletme Belgesi"
+              "Seyahat acentası işletme belgesi ya da yetkili acentayla hizmet sözleşmesi"
             ],
             [
               "Protokol Zorunluluğu",
               "Kendi sağlık ruhsatı esastır",
-              "En az 3 yetkili sağlık tesisiyle imzalanmış protokol"
+              "EK-1/B belge listesinde protokol sayısı aranmıyor"
             ],
             [
               "Web Sitesi Şartları",
@@ -4724,7 +4724,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         },
         "callout": {
           "title": "Yasal Uyum Kuralı",
-          "text": "Aracı kuruluşların TÜRSAB A Grubu Seyahat Acentası Belgesi bulunması kanuni zorunluluktur. B veya C grubu acentalar sağlık turizmi aracı kurumu olamaz.",
+          "text": "Aracı kuruluş seyahat acentası değilse, seyahat ve konaklama işlerini mevzuattaki şartları sağlayan bir seyahat acentasıyla yaptığı sözleşmeyle yürütür (EK-1/B, madde 3).",
           "type": "warning"
         }
       }
@@ -4789,7 +4789,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "2026",
     "author": "Overseas Medikal SEO Ekibi",
     "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri için Ek-1, aracı kuruluşlar için Ek-2 kriterlerine tam uyum zorunludur.",
+    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
         "heading": "Sağlık Turizmi Yetki Belgesi Alım Şartları ve Kriterleri",
@@ -4812,18 +4812,18 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             ],
             [
               "Çağrı / İletişim",
-              "7/24 kesintisiz çok dilli iletişim hattı",
-              "7/24 kesintisiz çok dilli çağrı ve kriz yönetimi"
+              "Yönetmelikte tesis için 7/24 hat şartı yok",
+              "En az iki yabancı dilde 7/24 çağrı karşılama altyapısı veya çağrı merkezi sözleşmesi"
             ],
             [
               "Mesleki İzin",
               "Ruhsatlı sağlık tesisi / muayenehane",
-              "TÜRSAB A Grubu Seyahat Acentası İşletme Belgesi"
+              "Seyahat acentası işletme belgesi ya da yetkili acentayla hizmet sözleşmesi"
             ],
             [
               "Protokol Zorunluluğu",
               "Kendi sağlık ruhsatı esastır",
-              "En az 3 yetkili sağlık tesisiyle imzalanmış protokol"
+              "EK-1/B belge listesinde protokol sayısı aranmıyor"
             ],
             [
               "Web Sitesi Şartları",
@@ -4834,7 +4834,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         },
         "callout": {
           "title": "Yasal Uyum Kuralı",
-          "text": "Aracı kuruluşların TÜRSAB A Grubu Seyahat Acentası Belgesi bulunması kanuni zorunluluktur. B veya C grubu acentalar sağlık turizmi aracı kurumu olamaz.",
+          "text": "Aracı kuruluş seyahat acentası değilse, seyahat ve konaklama işlerini mevzuattaki şartları sağlayan bir seyahat acentasıyla yaptığı sözleşmeyle yürütür (EK-1/B, madde 3).",
           "type": "warning"
         }
       }
@@ -4899,7 +4899,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "2026",
     "author": "Overseas Medikal SEO Ekibi",
     "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri için Ek-1, aracı kuruluşlar için Ek-2 kriterlerine tam uyum zorunludur.",
+    "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
         "heading": "Sağlık Turizmi Yetki Belgesi Alım Şartları ve Kriterleri",
@@ -4922,18 +4922,18 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             ],
             [
               "Çağrı / İletişim",
-              "7/24 kesintisiz çok dilli iletişim hattı",
-              "7/24 kesintisiz çok dilli çağrı ve kriz yönetimi"
+              "Yönetmelikte tesis için 7/24 hat şartı yok",
+              "En az iki yabancı dilde 7/24 çağrı karşılama altyapısı veya çağrı merkezi sözleşmesi"
             ],
             [
               "Mesleki İzin",
               "Ruhsatlı sağlık tesisi / muayenehane",
-              "TÜRSAB A Grubu Seyahat Acentası İşletme Belgesi"
+              "Seyahat acentası işletme belgesi ya da yetkili acentayla hizmet sözleşmesi"
             ],
             [
               "Protokol Zorunluluğu",
               "Kendi sağlık ruhsatı esastır",
-              "En az 3 yetkili sağlık tesisiyle imzalanmış protokol"
+              "EK-1/B belge listesinde protokol sayısı aranmıyor"
             ],
             [
               "Web Sitesi Şartları",
@@ -4944,7 +4944,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         },
         "callout": {
           "title": "Yasal Uyum Kuralı",
-          "text": "Aracı kuruluşların TÜRSAB A Grubu Seyahat Acentası Belgesi bulunması kanuni zorunluluktur. B veya C grubu acentalar sağlık turizmi aracı kurumu olamaz.",
+          "text": "Aracı kuruluş seyahat acentası değilse, seyahat ve konaklama işlerini mevzuattaki şartları sağlayan bir seyahat acentasıyla yaptığı sözleşmeyle yürütür (EK-1/B, madde 3).",
           "type": "warning"
         }
       }
@@ -5126,7 +5126,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "19 Ekim 2026",
     "author": "Overseas Marketing Mevzuat Masası",
     "reviewer": "Uluslararası Sağlık Uyum Masası",
-    "quickAnswer": "Sağlık turizmi yapmak için gerekli şartlar kurum türüne göre değişir. Sağlık tesisleri için ruhsat, Sağlıkta Kalite Standartları'ndan (SKS) en az 85 puan, yabancı dili belgeli en az bir çalışanı olan uluslararası sağlık turizmi birimi ve HealthTürkiye portal üyeliği istenir. Aracı kuruluşlar için ise A grubu seyahat acentesi işletme belgesi, en az 3 yetkili sağlık tesisi ile protokol ve 7/24 çağrı merkezi şarttır.",
+    "quickAnswer": "Sağlık turizmi yapmak için gerekli şartlar kurum türüne göre değişir. Sağlık tesisleri için ruhsat, Sağlıkta Kalite Standartları'ndan (SKS) en az 85 puan, yabancı dili belgeli en az bir çalışanı olan uluslararası sağlık turizmi birimi ve HealthTürkiye portal üyeliği istenir. Aracı kuruluşlar için seyahat acentası belgesi veya yetkili acentayla sözleşme ve en az iki yabancı dilde 7/24 çağrı karşılama altyapısı istenir.",
     "sections": [
       {
         "heading": "Kurum Türüne Göre Şartları Belirleme",
@@ -5178,10 +5178,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "heading": "Aracı Kuruluşlar İçin Belge ve Standart Matrisi",
         "paragraphs": [
           "USHAŞ üzerinden yetki alacak seyahat acenteleri için zorunlu evraklar:",
-          "1. Kültür ve Turizm Bakanlığı A Grubu Seyahat Acentesi İşletme Belgesi aslı ve sureti.",
-          "2. En az 3 adet yetki belgeli sağlık tesisiyle imzalanmış ıslak imzalı/e-imzalı uluslararası sağlık turizmi protokolleri.",
+          "1. Seyahat acentası işletme belgesi; acenta değilse yetkili seyahat acentasıyla hizmet alım sözleşmesi.",
+          "2. Ticaret sicil gazetesi, ticaret sicil tasdiknamesi, imza sirküleri ve bir önceki yılın onaylı bilançosu.",
           "3. 7 gün 24 saat yabancı dilde çağrı karşılama altyapısı ve personel bordro/sözleşme kayıtları.",
-          "4. Ulaşım, transfer ve konaklama acente sigorta poliçesi teminatları.",
+          "4. HealthTürkiye portalı üyelik başvurusu ve sorumlu personelin dil belgesi.",
           "5. HealthTürkiye portalına veri aktarımı ve KVKK uyumlu bilişim altyapısı taahhütnamesi."
         ]
       },
@@ -5400,7 +5400,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "faqs": [
       {
         "q": "Bir kurs bitirme sertifikasıyla acente açılabilir mi?",
-        "a": "Hayır. Acente açmak için Kültür ve Turizm Bakanlığı A grubu işletme belgesi ve USHAŞ aracı kuruluş yetki belgesi şarttır."
+        "a": "Hayır. Aracı kuruluş olmak için USHAŞ yetki belgesi gerekir. Seyahat acentası da açacaksanız Kültür ve Turizm Bakanlığı işletme belgesi ayrıca alınır."
       },
       {
         "q": "JCI veya TÜSKA akreditasyonu yetki belgesi yerine geçer mi?",
@@ -8445,7 +8445,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "19 Ekim 2026",
     "author": "Overseas Marketing Araştırma Masası",
     "reviewer": "Acente Uyum Masası",
-    "quickAnswer": "Antalya'da faaliyet gösteren sağlık turizmi acentaları; Kültür ve Turizm Bakanlığı A grubu seyahat acentesi belgesine ve T.C. Sağlık Bakanlığı / USHAŞ Uluslararası Sağlık Turizmi Aracı Kuruluş Yetki Belgesi'ne sahip tüzel kuruluşlardır. Bir acentanın yetkili olup olmadığı HealthTürkiye ve TÜRSAB resmî sorgulama ekranlarından doğrulanabilir.",
+    "quickAnswer": "Antalya'da faaliyet gösteren sağlık turizmi acentaları; USHAŞ'ın verdiği Uluslararası Sağlık Turizmi Aracı Kuruluş Yetki Belgesi'ne sahip tüzel kişilerdir. Konaklama ve transferi ya kendi seyahat acentası belgesiyle ya da yetkili bir acentayla sunarlar. Bir acentanın yetkili olup olmadığı HealthTürkiye ve TÜRSAB resmî sorgulama ekranlarından doğrulanabilir.",
     "sections": [
       {
         "heading": "Antalya'da Acenta Araştırırken Nelere Dikkat Edilmelidir?",
@@ -8457,7 +8457,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "heading": "Resmî Yetki Doğrulaması Nasıl Yapılır?",
         "paragraphs": [
-          "1. Adım: Acentanın TÜRSAB sicil numarası üzerinden www.tursab.org.tr adresinden A Grubu Seyahat Acentesi İşletme Belgesi kontrol edilir.",
+          "1. Adım: Acentanın TÜRSAB sicil numarası üzerinden www.tursab.org.tr adresinden seyahat acentası belgesi kontrol edilir; acenta değilse hangi yetkili acentayla çalıştığı sorulur.",
           "2. Adım: HealthTürkiye portalından (healthturkiye.gov.tr) aracı kuruluş yetki belgesi numarası sorgulanır.",
           "3. Adım: Acentanın tescilli şirket unvanı ile anlaşma yapılacak sözleşmedeki unvanın birebir aynı olduğu teyit edilir."
         ]
@@ -14655,7 +14655,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "title": "Sağlık Turizmi Aracı Kuruluş Yetki Belgesi: Şartlar ve USHAŞ Başvurusu",
     "h1": "Sağlık Turizmi Aracı Kuruluş Yetki Belgesi: Şartlar ve USHAŞ Başvurusu",
     "seoTitle": "Sağlık Turizmi Aracı Kuruluş Yetki Belgesi 2026 | USHAŞ Şartları | Overseas",
-    "metaDesc": "Sağlık turizmi aracı kuruluş yetki belgesi şartları: USHAŞ başvurusu, A grubu seyahat acentesi ön koşulu, 7/24 çağrı merkezi ve HealthTürkiye yükümlülükleri.",
+    "metaDesc": "Sağlık turizmi aracı kuruluş yetki belgesi şartları: USHAŞ başvurusu, EK-1/B belge listesi, iki dilde 7/24 çağrı karşılama ve HealthTürkiye yükümlülükleri.",
     "primaryKeyword": "sağlık turizmi aracı kuruluş yetki belgesi",
     "secondaryKeywords": [
       "sağlık turizmi acente yetki belgesi",
@@ -14669,20 +14669,20 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "19 Ekim 2026",
     "author": "Overseas Marketing Mevzuat Masası",
     "reviewer": "Sağlık Hukuku Danışma Masası",
-    "quickAnswer": "Sağlık turizmi aracı kuruluş yetki belgesi; yabancı hastaların Türkiye'ye seyahat, konaklama ve sağlık kuruluşlarına yönlendirilmesi faaliyetlerini yürüten A grubu seyahat acentelerinin alması zorunlu resmî belgedir. 26 Nisan 2025 tarihli yönetmelik uyarınca başvurular doğrudan USHAŞ'a EK-1/B başvuru formu ve protokollerle yapılır.",
+    "quickAnswer": "Sağlık turizmi aracı kuruluş yetki belgesi; yabancı hastaların Türkiye'ye seyahat, konaklama ve sağlık kuruluşlarına yönlendirilmesi faaliyetlerini yürüten aracı kuruluşların alması zorunlu resmî belgedir. 26 Nisan 2025 tarihli yönetmelik uyarınca başvuru EK-1/B belgeleriyle doğrudan USHAŞ'a yapılır.",
     "sections": [
       {
         "heading": "Aracı Kuruluş Tanımı ve Sağlık Tesisiyle Temel Farkı",
         "paragraphs": [
           "Sağlık turizmi aracı kuruluşu; hastaya doğrudan tıbbi teşhis veya tedavi uygulayan bir sağlık kurumu değildir. Aracı kuruluşun görevi; yabancı hastanın Türkiye'ye gelişini, yetkili sağlık tesisleriyle eşleştirilmesini, transferini, konaklamasını ve tüm süreç boyunca koordinasyonunu üstlenmektir.",
-          "Sağlık Bakanlığı 2025 yönetmeliği uyarınca aracı kuruluşlar kesinlikle kendi bünyelerinde hekim çalıştırarak yetkisiz tıbbi muayene veya operasyon yapamaz. Tıbbi sorumluluk her zaman protokol imzalanmış yetkili sağlık tesisine aittir."
+          "Sağlık Bakanlığı 2025 yönetmeliği uyarınca aracı kuruluşlar kesinlikle kendi bünyelerinde hekim çalıştırarak yetkisiz tıbbi muayene veya operasyon yapamaz. Yönetmeliğe göre tesis ve aracı kuruluş, sundukları hizmetin türüne göre sorumludur."
         ]
       },
       {
         "heading": "USHAŞ Başvurusu ve Belge İnceleme Akışı",
         "paragraphs": [
           "Aracı kuruluş yetki belgesi başvurusu Sağlık Bakanlığı İl Müdürlüklerine değil; doğrudan Uluslararası Sağlık Hizmetleri A.Ş. (USHAŞ) merkezine yapılır.",
-          "Başvuru dosyasında EK-1/B formunun yanı sıra; A grubu seyahat acentesi işletme belgesi, ticaret sicil gazetesi, imza sirküleri, en az 3 yetkili sağlık tesisi ile yapılmış sözleşmeler ve 7/24 yabancı dil çağrı merkezi taahhütnamesi yer alır.",
+          "Başvuru dosyasında EK-1/B formunun yanı sıra; seyahat acentası işletme belgesi veya yetkili acentayla sözleşme, ticaret sicil gazetesi ve tasdiknamesi, imza sirküleri, onaylı bilanço, çağrı merkezi sözleşmesi ya da kendi çağrı personelinin kayıtları ve dil belgeleri yer alır. Sağlık tesisiyle protokol sayısı bu listede yoktur.",
           "USHAŞ dosya üzerinden ön inceleme yapar, fiziki ve teknik standartları denetler ve kriterleri karşılayan kuruluşa EK-3/B yetki belgesini tanzim eder."
         ]
       },
@@ -14690,16 +14690,16 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "heading": "2025 Yönetmeliği Kapsamında Aracı Kuruluş Hizmet Standartları",
         "paragraphs": [
           "Yönetmelik aracı kuruluşlara yüksek operasyonel standartlar getirmiştir:",
-          "1. Çağrı Merkezi: Hastaların acil durumlarında veya sorularında 7 gün 24 saat kesintisiz ana dillerinde ulaşabilecekleri bir iletişim hattı kurulması zorunludur.",
+          "1. Çağrı Merkezi: Gelen çağrıları en az iki yabancı dilde, 7 gün 24 saat karşılayacak bir altyapı kurmak ya da bunu sağlayan çağrı merkeziyle sözleşme yapmak zorunludur.",
           "2. Protokol Zorunluluğu: Aracı kuruluş yalnızca Sağlık Bakanlığı'ndan EK-3/A yetki belgesi almış tescilli hastane ve kliniklerle çalışabilir.",
-          "3. Sigorta Güvencesi: Seyahat, transfer ve operasyon sürecini kapsayan zorunlu seyahat sigortası ve komplikasyon teminatlarının hastaya sunulması gereklidir."
+          "3. Konaklama, Ulaşım ve Transfer: Bu hizmetler yetkili seyahat acentası üzerinden verilir. Ameliyathanede yapılan işlemler için komplikasyon sigortasını yaptırma yükümlülüğü ise aracı kuruluşta değil, sağlık tesisindedir."
         ]
       },
       {
         "heading": "Ulaşım ve Konaklama İçin Seyahat Acentesi Yetkisi Ayrımı",
         "paragraphs": [
-          "Türkiye'de 1618 sayılı Kanun uyarınca ticari amaçla uçak bileti satmak, otel rezervasyonu yapmak ve transfer düzenlemek yalnızca Kültür ve Turizm Bakanlığı onaylı A Grubu Seyahat Acenteleri'nin tekelindedir.",
-          "Bu nedenle sağlık turizmi yetki belgesi almak isteyen aracı kuruluşların ilk adımı bir seyahat acentesi tüzel kişiliğine sahip olmaktır. Seyahat yetkisi olmadan sadece sağlık danışmanlığı adı altında transfer satmak yasa dışıdır."
+          "Türkiye'de 1618 sayılı Kanun uyarınca ticari amaçla uçak bileti satmak, otel rezervasyonu yapmak ve transfer düzenlemek Kültür ve Turizm Bakanlığı'ndan belgeli seyahat acentalarının işidir.",
+          "Bu nedenle aracı kuruluş ya kendisi yetkili seyahat acentası olur ya da bu hizmetleri yetkili bir acenta aracılığıyla yerine getirir (madde 6/2-a). İkisi de yoksa danışmanlık adı altında transfer veya konaklama satamaz."
         ]
       },
       {
@@ -14792,13 +14792,13 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "19 Ekim 2026",
     "author": "Overseas Marketing Strateji Ekibi",
     "reviewer": "Mevzuat ve Şirket Kuruluş Masası",
-    "quickAnswer": "Sağlık turizmi şirketi kurmak için öncelikle faaliyet modeli seçilmelidir: Sağlık hizmetini bizzat sunan klinik modeli mi, yoksa organizasyon yapan aracı kuruluş (acente) modeli mi? Aracı kuruluş modelinde Limited veya Anonim şirket kurulduktan sonra sırasıyla Kültür ve Turizm Bakanlığı'ndan A grubu seyahat acentesi işletme belgesi ve USHAŞ'tan sağlık turizmi aracı kuruluş yetki belgesi alınır.",
+    "quickAnswer": "Sağlık turizmi şirketi kurmak için öncelikle faaliyet modeli seçilmelidir: Sağlık hizmetini bizzat sunan klinik modeli mi, yoksa organizasyon yapan aracı kuruluş (acente) modeli mi? Aracı kuruluş modelinde Limited veya Anonim şirket kurulduktan sonra seyahat acentası belgesi alınır veya yetkili bir acentayla sözleşme yapılır, ardından USHAŞ'tan aracı kuruluş yetki belgesi istenir.",
     "sections": [
       {
         "heading": "Şirket Türünden Önce Faaliyet Modelini Seçmek",
         "paragraphs": [
           "Sağlık turizmi sektörüne girmek isteyen yatırımcıların yaptığı ilk hata, unvanında 'sağlık turizmi' ibaresi olan bir şirket kurmanın hasta getirmeye yeteceğini sanmaktır.",
-          "Türkiye'de sağlık turizmi iki yasal model üzerinden yürür: Ya Sağlık Bakanlığı ruhsatlı bir sağlık tesisi (hastane, poliklinik, tıp merkezi) kurarsınız; ya da A Grubu Seyahat Acentesi ruhsatı alıp yetkili sağlık tesisleriyle anlaşarak aracı kuruluş yetki belgesi alırsınız. Bu iki modelin sermaye, mevzuat ve sorumluluk yapıları tamamen farklıdır."
+          "Türkiye'de sağlık turizmi iki yasal model üzerinden yürür: Ya Sağlık Bakanlığı ruhsatlı bir sağlık tesisi (hastane, poliklinik, tıp merkezi) kurarsınız; ya da USHAŞ'tan yetki belgesi alarak aracı kuruluş olursunuz. Bu iki modelin sermaye, mevzuat ve sorumluluk yapıları tamamen farklıdır."
         ]
       },
       {
@@ -14813,8 +14813,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "paragraphs": [
           "Aracı kuruluş modeli için kurulum aşamaları:",
           "Aşama 1: Ticaret Sicil Müdürlüğü'nde ana sözleşmesinde seyahat acenteliği ve sağlık turizmi aracılık faaliyetleri bulunan Ltd. Şti. veya A.Ş. kuruluşu.",
-          "Aşama 2: Kültür ve Turizm Bakanlığı ve TÜRSAB üzerinden unvan başvurusu, teminat yatırılması ve A Grubu Seyahat Acentesi İşletme Belgesi alımı.",
-          "Aşama 3: En az 3 yetkili sağlık tesisi ile protokol akdederek USHAŞ'a Uluslararası Sağlık Turizmi Yetki Belgesi müracaatı.",
+          "Aşama 2: Seyahat acentası olacaksanız unvan başvurusu, teminat ve işletme belgesi; olmayacaksanız yetkili bir seyahat acentasıyla hizmet alım sözleşmesi.",
+          "Aşama 3: EK-1/B listesindeki belgelerle USHAŞ'a Uluslararası Sağlık Turizmi Yetki Belgesi başvurusu.",
           "Aşama 4: HealthTürkiye sistemine entegrasyon ve resmi sicil kaydı."
         ]
       },
@@ -14823,7 +14823,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "paragraphs": [
           "Bir sağlık turizmi aracı şirketi kurarken bütçelenmesi gereken temel maliyet kalemleri şunlardır:",
           "1. Yasal Ruhsat Giderleri: TÜRSAB teminat mektubu, müracaat ödentileri ve USHAŞ yetki belgesi harçları.",
-          "2. Çok Dilli Operasyon Ekibi: En az 2 yabancı dilde uzman hasta koordinatörleri ve 7/24 çağrı merkezi.",
+          "2. Çok Dilli Operasyon Ekibi: Dili belgeli sorumlu personel ve en az iki yabancı dilde 7/24 çağrı karşılama.",
           "3. Teknoloji ve CRM Altyapısı: WhatsApp API entegrasyonu, veri güvenliği sunucuları ve açılış sayfaları.",
           "4. İlk Çeyrek Pazarlama Bütçesi: Google Ads ve Meta reklamları için hedef ülke test bütçesi."
         ]
@@ -14895,7 +14895,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "19 Ekim 2026",
     "author": "Overseas Marketing Mevzuat Masası",
     "reviewer": "Hukuki İnceleme Masası",
-    "quickAnswer": "Doğrudan 'TÜRSAB Sağlık Turizmi Belgesi' adında resmî bir belge YOKTUR. TÜRSAB ve Kültür ve Turizm Bakanlığı yalnızca 1618 sayılı Kanun kapsamında 'A Grubu Seyahat Acentesi İşletme Belgesi' verir. Sağlık turizmi yapma yetkisi ise münhasıran T.C. Sağlık Bakanlığı ve USHAŞ tarafından 'Uluslararası Sağlık Turizmi Yetki Belgesi' adıyla düzenlenir.",
+    "quickAnswer": "Doğrudan 'TÜRSAB Sağlık Turizmi Belgesi' adında resmî bir belge YOKTUR. TÜRSAB ve Kültür ve Turizm Bakanlığı tarafında 1618 sayılı Kanun kapsamında seyahat acentası işletme belgesi vardır. Sağlık turizmi yapma yetkisi ise münhasıran T.C. Sağlık Bakanlığı ve USHAŞ tarafından 'Uluslararası Sağlık Turizmi Yetki Belgesi' adıyla düzenlenir.",
     "sections": [
       {
         "heading": "'TÜRSAB Sağlık Turizmi Belgesi' İfadesi Neden Yanıltıcıdır?",
@@ -14934,7 +14934,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             [
               "Zorunlu Ön Koşul",
               "Teminat mektubu, ofis, mesul müdür",
-              "A Grubu Seyahat Acentesi olmak + Hastane protokolleri"
+              "Seyahat acentası belgesi veya yetkili acentayla sözleşme + EK-1/B belgeleri"
             ],
             [
               "Denetim Alanı",
@@ -15021,13 +15021,13 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "heading": "EK-1/A Sağlık Tesisi Başvuru Formu Kapsamı",
         "paragraphs": [
-          "EK-1/A başvuru evrakı Sağlık Bakanlığı EKİP sistemi üzerinden dijital olarak doldurulur. İçeriğinde; sağlık tesisinin ruhsat bilgileri, SKS kalite puanı belgesi, sağlık turizmi birim sorumlusunun ve tercümanların dil belgeleri ve komplikasyon sigorta teminatları yer alır."
+          "EK-1/A başvuru evrakı Sağlık Bakanlığı EKİP sistemi üzerinden dijital olarak doldurulur. İçeriğinde; HealthTürkiye üyelik başvurusu, başvuru dilekçesi, ruhsat veya faaliyet belgesi, birim personelinin diploma ve çalışma belgesi, en az 85 kalite puanı, birim personelinin dil belgesi ve yabancı dilde aktif internet sitesi beyanı yer alır."
         ]
       },
       {
         "heading": "EK-1/B Aracı Kuruluş Başvuru Formu Kapsamı",
         "paragraphs": [
-          "EK-1/B formu doğrudan USHAŞ’a sunulan başvuru evrakıdır. A grubu acente işletme belgesi, anlaşmalı yetkili sağlık tesislerinin listesi, 7/24 çağrı merkezi altyapı sözleşmesi ve kurumsal HealthTürkiye taahhütnameleri bu formun eklerini oluşturur."
+          "EK-1/B formu doğrudan USHAŞ’a sunulan başvuru evrakıdır. HealthTürkiye üyelik başvurusu, seyahat acentası belgesi veya sözleşmesi, ticaret sicil belgeleri, imza sirküleri, onaylı bilanço, çağrı merkezi sözleşmesi ya da personel kayıtları ve dil belgeleri listede yer alır."
         ]
       },
       {
@@ -15134,7 +15134,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
               "Yıllık döner sermaye tarifesine göre resmî müracaat bedeli"
             ],
             [
-              "A Grubu Acente İşletme Belgesi Harcı",
+              "Seyahat Acentası İşletme Belgesi Harcı (acenta olacaksanız)",
               "Kültür ve Turizm Bakanlığı",
               "Seyahat acentesi ruhsatlandırma harcı"
             ],
@@ -15699,7 +15699,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "paragraphs": [
           "1. HealthTürkiye portalında 'Yetkili Aracı Kuruluşlar' sekmesi açılır.",
           "2. Firmanın vergi levhasındaki resmî ticaret unvanı aratılır.",
-          "3. Firmanın A Grubu Seyahat Acentesi unvanı ile USHAŞ yetki belgesi sicil numarası eşleştirilir.",
+          "3. Firmanın internet sitesindeki unvanı ile USHAŞ yetki belgesindeki unvan karşılaştırılır; yönetmelik ikisinin uyumlu olmasını ister.",
           "4. Tescilli olmayan veya belgesi askıya alınmış kurumlarla kesinlikle sözleşme imzalanmamalıdır."
         ]
       },

@@ -70,8 +70,8 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
     {
       title: isEn ? "Authorized Facilitators (Agencies)" : "Yetkili Sağlık Turizmi Aracı Kuruluşları",
       desc: isEn 
-        ? "TÜRSAB Class-A licensed travel agencies holding the official Medical Tourism Facilitator Certificate for international patient packages and hospital matchmaking."
-        : "TÜRSAB A Grubu işletme belgesi ve Bakanlık Uluslararası Sağlık Turizmi Aracı Kuruluş Yetki Belgesi sahibi, anlaşmalı hastanelerle paket tur düzenleyen kurumlar.",
+        ? "Companies holding the facilitator certificate issued by USHAŞ, which organise the patient's treatment, accommodation and travel."
+        : "USHAŞ'ın verdiği aracı kuruluş yetki belgesiyle hastanın tedavi organizasyonunu, konaklamasını ve ulaşımını yürüten kurumlar.",
       icon: <Globe2 className="w-5 h-5 text-[#446CB5]" />,
       role: isEn ? "Certified Medical Tourism Facilitator" : "Bakanlık Yetkili Aracı Kuruluş",
       scope: isEn ? "Multilingual call center integration, partner hospital alignment, country ads" : "Çok dilli satış operasyonu, anlaşmalı hastane tanıtımı, hedef pazar reklamları"
