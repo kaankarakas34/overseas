@@ -220,7 +220,7 @@ export const DOCTOR_SEO_EN = {
         ['Go to the source of the mistake', 'If we find the page a wrong sentence came from, we ask that site to correct it.'],
         ['Ask the same questions again', 'Answers that stayed the same or got worse are reported too.'],
       ],
-      outro: 'A [separate article](/blog/doktor-chatgptde-nasil-gorunur) (Turkish) explains how ads in ChatGPT differ from its answers.',
+      outro: 'A [separate article](/blog/doktor-chatgptde-nasil-gorunur) explains how ads in ChatGPT differ from its answers.',
     },
     {
       id: 'mevzuat',

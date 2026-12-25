@@ -71,82 +71,27 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizminde-chatgpt-reklami-verilebilir-mi",
     "url": "/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi",
     "category": "Yapay Zekâ & Politika",
-    "title": "Sağlık Turizminde ChatGPT Reklamı Verilebilir mi? 2026 Politika Rehberi",
-    "h1": "Sağlık turizmi klinikleri ChatGPT'de reklam verebilir mi?",
-    "seoTitle": "Sağlık Turizminde ChatGPT Reklamı Verilebilir mi? 2026 | Overseas",
-    "metaDesc": "Sağlık turizminde ChatGPT reklamı verilebilir mi? OpenAI reklam politikaları, sağlık kısıtlamaları, GEO (organik yapay zekâ görünürlüğü) ve klinik stratejileri.",
-    "primaryKeyword": "sağlık turizmi ChatGPT reklam",
+    "title": "Sağlık Turizminde ChatGPT Reklamı Verilebilir mi?",
+    "h1": "Sağlık turizminde ChatGPT reklamı verilebilir mi?",
+    "seoTitle": "Sağlık Turizminde ChatGPT Reklamı Verilebilir mi?",
+    "metaDesc": "Klinikler ChatGPT’de reklam verebilir mi? OpenAI’ın sağlık kuralları, Türkiye’den hesap açma durumu ve reklam yerine yapılabilecek işler.",
+    "primaryKeyword": "sağlık turizmi ChatGPT reklamı",
     "secondaryKeywords": [
-      "chatgpt reklamı sağlık",
-      "chatgptde klinik görünürlüğü",
-      "sağlık turizmi geo",
-      "openai sağlık politikası"
+      "ChatGPT sağlık reklamı",
+      "ChatGPT klinik reklamı",
+      "ChatGPT'de reklam verilebilir mi"
     ],
-    "searchIntent": "AI Politika ve Strateji Rehberi",
+    "searchIntent": "Bilgilendirici",
     "funnel": "MOFU",
-    "readTime": "9 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "OpenAI platform politikaları uyarınca tıbbi tedaviler, reçeteli ilaçlar ve cerrahi işlemler için doğrudan sponsorlu reklam vermek katı kısıtlamalara tabidir. Ancak klinikler ve hekimler Generative Engine Optimization (GEO) stratejileriyle, ChatGPT ve benzeri yapay zekâ sistemlerinin organik bilgi tabanında güvenilir kaynak ve otorite olarak doğal biçimde yer alabilir.",
-    "sections": [
-      {
-        "heading": "OpenAI Reklam Politikaları ve Sağlık Kısıtlamaları",
-        "paragraphs": [
-          "Yapay zekâ platformlarında sağlık iletişimi en hassas alandır. OpenAI, kullanıcıların sağlık kararlarını manipüle edebilecek doğrudan ticari reklam modellerine izin vermemektedir.",
-          "Saç ekimi, diş implantı veya plastik cerrahi klinikleri için 'ChatGPT'ye para verip birinci sırada sponsorlu çıkmak' gibi bir reklam modeli söz konusu değildir."
-        ]
-      },
-      {
-        "heading": "GEO ile Sponsorlu Reklam Arasındaki Temel Fark",
-        "paragraphs": [
-          "Sponsorlu reklam bir platforma para ödeyerek banner veya metin göstermektir. GEO (Generative Engine Optimization) ise web sitenizin içeriğini, hekiminizin vaka çalışmalarını ve klinik otoritenizi yapay zekâ botlarının anlayacağı semantik biçimde optimize etmektir.",
-          "Kullanıcı ChatGPT'ye 'Antalya'da diş implantı için hangi standartlara bakmalıyım?' diye sorduğunda sistemin kliniğinizin makalesini kaynak göstermesi bir reklam değil, organik GEO başarısıdır."
-        ]
-      },
-      {
-        "heading": "Klinikler Bugün Hangi Çalışmaları Yapabilir?",
-        "paragraphs": [
-          "1. E-E-A-T Otoritesi: Hekimlerin uzmanlık alanlarını ve bilimsel makalelerini web sitesinde yapılandırılmış veriyle sunmak.",
-          "2. Şeffaf Vaka Analizleri: Tedavi süreçlerini, komplikasyon risklerini ve iyileşme sürelerini detaylı açıklamak.",
-          "3. Dijital PR ve Brand Mention: Sektörel yayınlarda klinik adının kaliteli referanslarla geçmesini sağlamak."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "ChatGPT'de kesin olarak birinci çıkmak mümkün müdür?",
-        "a": "Hayır. Yapay zekâ sistemleri dinamik prompt mantığıyla çalışır; kesin bir sıralama garantisi vermek teknik olarak yanıltıcıdır."
-      },
-      {
-        "q": "GEO için web sitesine özel bir şema kodu gerekir mi?",
-        "a": "Özel bir 'GEO şeması' yoktur; Google ve Schema.org'un standart Article, Physician ve Organization şemalarını doğru kullanmak yeterlidir."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "OpenAI Usage Policies — Health and Safety",
-        "url": "https://openai.com/policies/usage-policies"
-      },
-      {
-        "title": "Google Search Central — AI Optimization Guide",
-        "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Generative Engine Optimization (GEO) Hizmeti",
-        "url": "/hizmetler/geo-generative-engine-optimization"
-      },
-      {
-        "title": "Sağlık Turizminde Chatbot ve AI Entegrasyonu",
-        "url": "/blog/saglik-turizminde-chatbot"
-      },
-      {
-        "title": "Uluslararası SEO Hizmeti",
-        "url": "/hizmetler/uluslararasi-seo-hizmeti"
-      }
-    ]
+    "quickAnswer": "Bugün pratikte hayır. OpenAI, ABD dışında sağlık hizmeti reklamını genel olarak kabul etmiyor; tıbbi işlem reklamı ise hiçbir ülkede yayınlanmıyor. Türkiye’den reklam hesabı açabilmeniz bunu değiştirmez. Klinikler ChatGPT’nin reklam dışı yanıtlarında yer almak için çalışabilir.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "DOC26-01",
@@ -395,114 +340,28 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "doktor-chatgptde-nasil-gorunur",
     "url": "/blog/doktor-chatgptde-nasil-gorunur",
     "category": "GEO & Yapay Zekâ Aramaları",
-    "title": "Doktor ChatGPT'de Nasıl Görünür? Reklam ve Organik Kaynak Farkı",
-    "h1": "Doktor ChatGPT'de Nasıl Görünür? Reklam mı GEO mu?",
-    "seoTitle": "Doktor ChatGPT'de Nasıl Görünür? Reklam mı GEO mu? | Overseas Marketing",
-    "metaDesc": "Hekimin ChatGPT'de organik olarak anlaşılması ile sponsorlu ChatGPT reklamı arasındaki farkı ve sağlık reklamı sınırlarını öğrenin.",
-    "primaryKeyword": "doktor ChatGPT görünürlük",
+    "title": "Doktor ChatGPT’de Nasıl Görünür? | Overseas",
+    "h1": "ChatGPT beni nasıl önerir? Doktorlar için yapay zekâ görünürlüğü",
+    "seoTitle": "Doktor ChatGPT’de Nasıl Görünür? | Overseas",
+    "metaDesc": "ChatGPT beni nasıl önerir? Doktorların ChatGPT yanıtlarında doğru bilgilerle yer alması için yapılacak işler, reklam farkı ve ölçüm yöntemi.",
+    "primaryKeyword": "doktor ChatGPT'de nasıl görünür",
     "secondaryKeywords": [
-      "doktor ChatGPT'de nasıl görünür",
-      "ChatGPT doktor reklamı",
-      "hekim GEO",
-      "ChatGPT'de doktor önerilmek"
+      "ChatGPT beni nasıl önerir",
+      "ChatGPT doktorları neye göre öneriyor",
+      "doktor ChatGPT görünürlüğü",
+      "doktor GEO"
     ],
-    "searchIntent": "GEO ve Ads ayrımı",
+    "searchIntent": "Bilgilendirici",
     "funnel": "MOFU",
-    "readTime": "8 dk okuma",
-    "publishedDate": "29 Eylül 2026",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "ChatGPT reklamları organik yanıtlardan bağımsız ve etiketli olarak sunulur; reklam vererek organik yanıtta önerilmek teknik olarak mümkün değildir. Ayrıca OpenAI'ın 29 Eylül 2026 güncel uygunluk tablosunda tıbbi işlemler tüm ülkelerde izin dışıdır. Hekimlerin ChatGPT ve üretken yapay zekâ motorlarında doğru anlaşılması için tutarlı mesleki profil, bilimsel kaynak bağlantıları ve Generative Engine Optimization (GEO) ilkeleri uygulanmalıdır.",
-    "sections": [
-      {
-        "heading": "Sponsorlu reklam organik cevabı değiştirir mi?",
-        "subheading": "ChatGPT reklamları ve organik kaynak mimarisinin bağımsızlığı",
-        "paragraphs": [
-          "Bir hasta ChatGPT'ye belirli bir tedavi hakkında soru sorduğunda, hekimin amacı yalnızca adının bir yanıtta görünmesi olmamalıdır. Daha temel mesele, internetteki mesleki bilgilerinin doğru, güncel ve güvenilir kaynaklarla doğrulanabilir olmasıdır. <strong>ChatGPT'de sponsorlu reklam vermek</strong> ile bir hekim hakkında <strong>organik yanıtlarda bilgi bulunması</strong> farklı konulardır.",
-          "OpenAI, ChatGPT reklamlarının cevaplardan ayrı ve sponsorlu etiketle gösterildiğini; reklamverenlerin organik yanıtı satın alamadığını söylüyor. Dolayısıyla “ChatGPT'ye reklam verelim, model sizi en iyi doktor olarak önersin” vaadi doğru değil. Ücretli alanın gösterimi ile modelin bir web kaynağını kullanması birbirinden ayrıdır."
-        ]
-      },
-      {
-        "heading": "Doktorlar ChatGPT Ads ile tedavi reklamı verebilir mi?",
-        "subheading": "OpenAI küresel sağlık politikası ve izin verilmeyen tıbbi kategoriler",
-        "paragraphs": [
-          "29 Eylül 2026'da kontrol edilen OpenAI uygunluk tablosunda “medical procedures and experimental care” kategorisi bütün ülkelerde izin dışı; “hospitals and urgent care” ise ABD dışındaki ülkelerde izin dışı görünüyor. Bir işletmenin Ads Manager hesabı açabilmesi, tıbbi prosedür reklamının onaylandığı anlamına gelmez. Diş implantı, saç ekimi veya cerrahi tedavi için ChatGPT reklamı vaat eden tekliflere güncel politika üzerinden yaklaşılmalıdır. Politikaların ileride değişmesi mümkündür; bu nedenle yayımlanan sayfada son kontrol tarihi bulunmalıdır."
-        ],
-        "callout": {
-          "title": "OpenAI Resmî Politika Notu (29 Eylül 2026 Kontrolü)",
-          "text": "'Medical procedures and experimental care' kategorisi ChatGPT reklamlarında küresel olarak izin dışıdır. Saç ekimi, plastik cerrahi veya diş implantı gibi tıbbi tedaviler için doğrudan ChatGPT Ads verilemez.",
-          "type": "warning"
-        }
-      },
-      {
-        "heading": "Organik görünürlük için ne yapılabilir?",
-        "subheading": "GEO stratejisi: Yapılandırılmış veri, akademik kaynak ve tutarlı hekim künyesi",
-        "paragraphs": [
-          "Öncelikle hekimin gerçek adı, tescilli uzmanlığı, çalıştığı kurum ve hasta kabul bilgileri farklı kaynaklarda tutarlı olmalı. Kurumun yetkisi ve hekim profili açıkça birbirine bağlanmalı. Hastanın sık sorduğu sorular, yalnız satış odaklı bir landing page'de değil, dengeli ve kaynaklı bilgilendirme sayfalarında yanıtlanmalı. Sağlık içeriğini yetkili meslek mensubu gözden geçirmeli ve güncelleme tarihi görünür olmalı.",
-          "Yurt dışı sağlık turizmi hedefleniyorsa İngilizce ve Almanca sayfalarda çeviri doğruluğu ve yerel bağlam ayrıca kontrol edilir. Aynı Türkçe metni otomatik çevirip yüzlerce sayfaya dağıtmak hekim kimliğini güçlendirmez. Hekimin gerçekte sunmadığı bir hizmeti veya sahip olmadığı bir yetkiyi yabancı dilde eklemek de uygun değildir."
-        ]
-      },
-      {
-        "heading": "GEO çalışması nasıl ölçülür?",
-        "subheading": "Sorgu testleri, kaynak referans takibi ve semantik görünürlük",
-        "paragraphs": [
-          "Farklı ülkelerden hastaların sorabileceği örnek sorular listelenir; belirlenen aralıklarda cevaplarda hangi kaynakların yer aldığı, kurum/hekim bilgilerinin doğru aktarılıp aktarılmadığı ve rakiplerin hangi kanıtlardan beslendiği incelenir. Sonuçlar örneklem ve tarihle birlikte raporlanır. Bir defa kaynak gösterilmek kalıcı sıralama değildir; model yanıtları sorguya, bağlama ve zamana göre değişebilir.",
-          "<strong>Sonuç:</strong> Doktorlar için ChatGPT stratejisinin ilk işi, platformun reklam panelini açmak değil, mesleki kimliği ve yetkili kurum bağını doğru sunmak ve görünürlüğü ölçmektir. Sponsorlu sağlık reklamının uygunluğu ayrıca ve güncel politika ile değerlendirilir."
-        ],
-        "bulletPoints": [
-          "Yapay zekâ modellerinin tarayabileceği açık, kaynaklı ve tarafsız tıbbi rehberler yayınlayın.",
-          "Hekim ve klinik künyesini Schema.org standartlarıyla yapılandırın.",
-          "ChatGPT Ads vaatlerine karşı OpenAI'ın güncel sağlık politikalarını referans alın.",
-          "GEO performansını çok dilli hasta sorguları üzerinden periyodik olarak test edin."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "ChatGPT'de doktor olarak reklam vermek mümkün mü?",
-        "a": "29 Eylül 2026 itibarıyla OpenAI politikalarına göre cerrahi, diş ve medikal prosedürlerin reklamları tüm ülkelerde yasaktır; hastane ve acil servis reklamları ise yalnızca ABD içinde kısıtlı onaylara tabidir."
-      },
-      {
-        "q": "Generative Engine Optimization (GEO) doktorlar için ne sağlar?",
-        "a": "GEO, hekimin uzmanlık alanındaki doğrulanmış bilimsel içeriklerinin ChatGPT, Perplexity ve Google Gemini gibi yapay zekâ sistemleri tarafından bulunabilmesini kolaylaştırır. Yanıtta yer almayı veya kaynak gösterilmeyi garanti etmez."
-      },
-      {
-        "q": "ChatGPT'de hekim tavsiyesi satın alınabilir mi?",
-        "a": "Hayır. Yapay zekâ cevapları bağımsız dil modelleri tarafından üretilir; organik cevaplar ücret karşılığında satın alınamaz veya manipüle edilemez."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "OpenAI Sağlık Reklamı Uygunluk Tablosu",
-        "url": "https://help.openai.com/en/articles/20001534-troubleshooting-common-onboarding-and-policy-issues"
-      },
-      {
-        "title": "OpenAI — Reklamların Cevaplardan Bağımsızlığı",
-        "url": "https://help.openai.com/en/articles/20001047-ads-in-chatgpt"
-      },
-      {
-        "title": "Sağlık Bakanlığı — 2025 Yönetmeliği",
-        "url": "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Doktor Marka Yönetimi",
-        "url": "/doktor-marka-yonetimi"
-      },
-      {
-        "title": "GEO Hizmeti",
-        "url": "/hizmetler/geo-generative-engine-optimization"
-      },
-      {
-        "title": "Doktorlar Yurt Dışına Reklam Verebilir mi?",
-        "url": "/blog/doktor-yurt-disina-reklam-verebilir-mi"
-      },
-      {
-        "title": "Sağlık Turizminde ChatGPT Reklamı Verilebilir mi?",
-        "url": "/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi"
-      }
-    ]
+    "quickAnswer": "Adınız, uzmanlığınız ve çalıştığınız kurum her yerde aynı yazmalı, siteniz ChatGPT’nin arama tarayıcısına açık olmalı ve hastaların sorularını kaynaklı biçimde cevaplamalısınız. Bunlar görünme ihtimalini artırabilir; OpenAI yerleşimi garanti etmez.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K001",

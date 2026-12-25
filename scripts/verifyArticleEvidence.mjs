@@ -48,8 +48,8 @@ try {
     await home.close();
   }
   for (const [url, date] of [
-    ['/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi', '2026-10-19'],
-    ['/blog/doktor-chatgptde-nasil-gorunur', '2026-09-29'],
+    ['/blog/saglik-turizmi-pazarlamasi-nasil-yapilir', '2026-10-19'],
+    ['/blog/yurt-disindan-hasta-nasil-bulunur', '2026-10-09'],
     ['/saglik-turizmi/nedir', undefined],
   ]) {
     assert.equal((await page.goto(base.origin + url + '/')).status(), 200);
