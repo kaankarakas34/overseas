@@ -31,6 +31,7 @@ import { DOCTOR_AD_TR } from '../src/data/doctorAdAgencyPage.mjs';
 import { DOCTOR_SEO_TR } from '../src/data/doctorSeoGeoPage.mjs';
 import { DOCTOR_LINKEDIN_TR } from '../src/data/doctorLinkedinPage.mjs';
 import { DOCTOR_PR_TR } from '../src/data/doctorPrPage.mjs';
+import { DOCTOR_PENALTY_TR, DOCTOR_REGULATION_TR } from '../src/data/doctorLawGuides.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
@@ -303,7 +304,7 @@ const ROUTES = [
     content: healthSeoPageHtml(DOCTOR_AD_TR)
   },
 
-  ...[DOCTOR_SEO_TR, DOCTOR_LINKEDIN_TR, DOCTOR_PR_TR].map(page => ({
+  ...[DOCTOR_SEO_TR, DOCTOR_LINKEDIN_TR, DOCTOR_PR_TR, DOCTOR_REGULATION_TR, DOCTOR_PENALTY_TR].map(page => ({
     path: page.path,
     title: page.title,
     description: page.description,

@@ -34,7 +34,7 @@ export const DOCTOR_PR_TR = {
           ['İlişki', 'Varsa açıkça yazılır', 'Gizlenir'],
         ],
       },
-      outro: 'Para ödenen sağlık yazısının üstüne “reklam” yazmak hekim için sorunu çözmez, çünkü reklamın kendisi yasaktır. Sınırlar [doktor reklam yasağı](/doktor-reklam-yasagi) sayfasında.',
+      outro: 'Para ödenen sağlık yazısının üstüne “reklam” yazmak hekim için sorunu çözmez, çünkü reklamın kendisi yasaktır. Sınırlar [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026) sayfasında.',
     },
     {
       id: 'konular',
@@ -144,7 +144,7 @@ export const DOCTOR_PR_EN = {
           ['Ties', 'Stated openly, if any', 'Hidden'],
         ],
       },
-      outro: 'Labelling a paid health article as “advertising” does not solve the problem for a doctor, because the advertising itself is banned. See the [doctor advertising ban](/doktor-reklam-yasagi) (Turkish).',
+      outro: 'Labelling a paid health article as “advertising” does not solve the problem for a doctor, because the advertising itself is banned. See the [doctor advertising ban](/blog/doktor-reklam-yasagi-2026).',
     },
     {
       id: 'konular',

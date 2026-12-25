@@ -1,5 +1,5 @@
 // Hekimlere yönelik üç rehberin (CNT-14: D19, D20, D22) tek kaynağı; healthTourismGuides.mjs listesi üzerinden yayınlanır.
-// Konu ayrımı: hizmet /doktor-marka-yonetimi, yasağın genel anlatımı /doktor-reklam-yasagi, hekim kaydının birbirine bağlanması /blog/doktor-entity-seo-nedir,
+// Konu ayrımı: hizmet /doktor-marka-yonetimi, yasağın genel anlatımı /blog/doktor-reklam-yasagi-2026, hekim kaydının birbirine bağlanması /blog/doktor-entity-seo-nedir,
 // yapay zekâ ölçüm yöntemi /blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir sayfasındadır.
 // Dayanak: 12.11.2025 tarihli ve 33075 sayılı Resmî Gazete'deki yönetmelik (madde 4, 5, 7, 8) ve Google Yardım; 25.12.2026'da okundu.
 
@@ -13,7 +13,7 @@ const PRACTICE = '/blog/muayenehane-dijital-kimlik-yonetimi';
 const AUDIT = '/blog/doktor-dijital-gorunurluk-analizi';
 const ENTITY = '/blog/doktor-entity-seo-nedir';
 const AI = '/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir';
-const BAN = '/doktor-reklam-yasagi';
+const BAN = '/blog/doktor-reklam-yasagi-2026';
 const SOCIAL = '/blog/doktor-sosyal-medya-kurallari';
 const PHOTO = '/blog/doktor-oncesi-sonrasi-fotograf';
 const REVIEWS = '/blog/doktor-hasta-yorumu-paylasabilir-mi';
@@ -193,7 +193,7 @@ const SITE_GUIDE = {
             ['Patient images during surgery', 'Not allowed'],
           ],
         },
-        outro: `See [before and after photos](${PHOTO}) for all the image conditions and the [doctor advertising ban](${BAN}) for the general limits (the second in Turkish). Your legal adviser should also read the text before it goes live.`,
+        outro: `See [before and after photos](${PHOTO}) for all the image conditions and the [doctor advertising ban](${BAN}) for the general limits. Your legal adviser should also read the text before it goes live.`,
       },
       {
         id: 'tedavi-sayfasi',
@@ -374,7 +374,7 @@ const PRACTICE_GUIDE = {
             ['Announcing the opening in plain words', 'Prize draws, gifts or free consultations'],
           ],
         },
-        outro: `The table is based on article 5 of the regulation of 12 November 2025. Our page on the [doctor advertising ban](${BAN}) (Turkish) covers the consequences of a breach.`,
+        outro: `The table is based on article 5 of the regulation of 12 November 2025. Our page on the [doctor advertising ban](${BAN}) covers the consequences of a breach.`,
       },
       {
         id: 'acilis-ayi',
@@ -415,7 +415,7 @@ const PRACTICE_GUIDE = {
           ['Use your own photos', 'The entrance, the waiting area and the doctor. Do not show patients.'],
           ['Reply to reviews without personal details', 'Do not even confirm that the person is your patient. Never offer gifts or discounts for a review.'],
         ],
-        outro: `Our article on [patient reviews](${REVIEWS}) (Turkish) explains the limits on sharing them on your site or account.`,
+        outro: `Our article on [patient reviews](${REVIEWS}) explains the limits on sharing them on your site or account.`,
       },
       {
         id: 'otuz-gun',

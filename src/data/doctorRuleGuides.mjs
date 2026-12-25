@@ -1,5 +1,5 @@
 // Hekim reklam kurallarını tek tek cevaplayan beş rehberin (CNT-12: D11–D15) tek kaynağı; healthTourismGuides.mjs listesi üzerinden yayınlanır.
-// Konu ayrımı: yasağın genel anlatımı /doktor-reklam-yasagi, ceza /doktor-reklam-cezasi, tesis kampanyasının kurulumu Google Ads ve Instagram rehberlerindedir.
+// Konu ayrımı: yasağın genel anlatımı /blog/doktor-reklam-yasagi-2026, ceza /doktor-reklam-cezasi, tesis kampanyasının kurulumu Google Ads ve Instagram rehberlerindedir.
 // Dayanak: 33075 sayılı Resmî Gazete (12.11.2025, madde 4–8) ve Google Ads Yardım; 25.12.2026'da okundu.
 // Meta sayfaları otomatik okumaya kapalı olduğundan Meta hakkında yalnız sitedeki Instagram rehberinde daha önce doğrulanan iki kural kullanıldı.
 
@@ -18,7 +18,7 @@ const PHOTO = '/blog/doktor-oncesi-sonrasi-fotograf';
 const REVIEW = '/blog/doktor-hasta-yorumu-paylasabilir-mi';
 const FREE = '/blog/reklam-vermeden-doktor-googleda-nasil-gorunur';
 const PRACTICE = '/blog/muayenehane-dijital-kimlik-yonetimi';
-const BAN = '/doktor-reklam-yasagi';
+const BAN = '/blog/doktor-reklam-yasagi-2026';
 const FINE = '/doktor-reklam-cezasi';
 const G_GUIDE = '/blog/saglik-turizmi-icin-google-ads-nasil-yapilir';
 const I_GUIDE = '/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir';
@@ -182,7 +182,7 @@ export const DOCTOR_RULE_GUIDES = [
         ['Can an authorised facility mention a discount?', 'The regulation allows discounts, campaigns and competitive prices in promotion aimed abroad. Check the target country’s rules separately.'],
       ],
       sources: [RULE_EN, ['Google Ads: healthcare and medicines policy', G_HEALTH], ['Google Ads: location options', G_LOCATION]],
-      related: { title: 'Related pages', text: NOTE_EN + ' See also the [doctor advertising ban](' + BAN + ') and [penalties](' + FINE + ') (both Turkish).' },
+      related: { title: 'Related pages', text: NOTE_EN + ' See also the [doctor advertising ban](' + BAN + ') and [penalties](' + FINE + ').' },
       cta: { title: 'Does your ad follow the rules?', text: 'Tell us what kind of facility you have, whether it is authorised and which country you target. We will sort out what is possible.', button: 'Request a Consultation' },
     },
   },
@@ -321,7 +321,7 @@ export const DOCTOR_RULE_GUIDES = [
         ['Can a clinic’s account feature a doctor?', 'It can state the doctor’s specialty and title. It cannot use claims of superiority such as “best” or “leading”.'],
       ],
       sources: [RULE_EN, ['Meta: personal attributes policy', M_PERSONAL], ['Meta: health and wellness policy', M_HEALTH]],
-      related: { title: 'Related pages', text: NOTE_EN + ' For thank-you posts, see [patient reviews](' + REVIEW + ') (Turkish). For help with your account, see [YouTube and Instagram content](/doktorlar-icin-youtube-instagram-icerik-pazarlamasi).' },
+      related: { title: 'Related pages', text: NOTE_EN + ' For thank-you posts, see [patient reviews](' + REVIEW + '). For help with your account, see [YouTube and Instagram content](/doktorlar-icin-youtube-instagram-icerik-pazarlamasi).' },
       cta: { title: 'Let us look at your Instagram account', text: 'Send us the account and tell us where you work. We will discuss which posts carry a risk and what to write instead.', button: 'Request a Consultation' },
     },
   },
@@ -644,7 +644,7 @@ export const DOCTOR_RULE_GUIDES = [
           title: 'Paylaşmadan önce hangi adımlar tamamlanmalı?',
           steps: [
             ['Hastaya anlatın', 'İzin vermezse tedavisinin ve ücretinin değişmeyeceğini söylemek zorunludur.'],
-            ['Ek-1 formunu alın', 'Yazılı veya elektronik olabilir. Çocuk veya kısıtlı hastada veli ya da vasi imzalar.'],
+            ['Ek-1 formunu alın', 'Yazılı veya elektronik olabilir. Formdaki onay, kimliğin gizli tutulması şartıyla verilir. Çocuk veya kısıtlı hastada veli ya da vasi imzalar.'],
             ['Aynı şartlarda çekin', 'Işık, açı, mesafe ve arka plan iki karede aynı olur. Yanıltıcı makyaj kullanılmaz.'],
             ['Düzeltme yapmayın', 'Filtre, rötuş ve yapay zekâ ile değişiklik yok.'],
             ['Bilgileri yazın', 'İşlem tarihi, iki çekimin tarihi ve görselin size ait gerçek hastaya mı ait yoksa alıntı mı olduğu.'],
@@ -694,7 +694,7 @@ export const DOCTOR_RULE_GUIDES = [
         },
       ],
       faq: [
-        ['Hastanın yüzünü kapatmak yeterli mi?', 'Hayır. Hasta görseli olduğu sürece rıza ve diğer kurallar aranır. Kişi dövme, iz veya sesten de tanınabilir.'],
+        ['Hastanın yüzünü kapatmak yeterli mi?', 'Hayır. Kimliği gizlemek zaten formun şartıdır, tek başına yetmez. Hasta görseli olduğu sürece rıza ve diğer kurallar aranır. Kişi dövme, iz veya sesten de tanınabilir.'],
         ['Başka hekimin görselini kullanabilir miyim?', 'Alıntı olduğunu ve kaynağını yazmak zorunludur. Kendi işleminiz gibi gösteremezsiniz; görsel sahibinin izni de gerekir.'],
         ['Yapay zekâ ile örnek sonuç görseli üretebilir miyim?', 'Gerçek hasta sonucu gibi sunmayın. Yanıltıcı görsel yasaktır.'],
         ['Hasta görseli paylaşırsa ben de paylaşabilir miyim?', 'Hastanın kendi paylaşımı size izin vermez. Yeniden paylaşırsanız bütün kurallar sizin için geçerli olur.'],
@@ -720,7 +720,7 @@ export const DOCTOR_RULE_GUIDES = [
           title: 'Which steps come before publishing?',
           steps: [
             ['Explain it to the patient', 'You must tell them that refusing will not change their treatment or its price.'],
-            ['Get the Annex 1 form', 'It can be on paper or electronic. For a child or a person under guardianship, the parent or guardian signs.'],
+            ['Get the Annex 1 form', 'It can be on paper or electronic. The consent on it depends on keeping the patient’s identity confidential. For a child or a person under guardianship, the parent or guardian signs.'],
             ['Use the same conditions', 'Light, angle, distance and background match in both photos. No misleading make-up.'],
             ['Do not edit', 'No filters, retouching or changes made with AI.'],
             ['State the details', 'The date of the procedure, the dates of both photos, and whether the image shows your own real patient or is quoted.'],
@@ -770,13 +770,13 @@ export const DOCTOR_RULE_GUIDES = [
         },
       ],
       faq: [
-        ['Is hiding the patient’s face enough?', 'No. As long as the image shows a patient, consent and the other rules apply. A tattoo, scar or voice can also identify someone.'],
+        ['Is hiding the patient’s face enough?', 'No. The form already requires confidentiality, and that alone is not enough. As long as the image shows a patient, consent and the other rules apply. A tattoo, scar or voice can also identify someone.'],
         ['Can I use another doctor’s image?', 'You must state that it is quoted and name the source. You cannot present it as your own work, and you need permission from its owner.'],
         ['Can I create example results with AI?', 'Do not present them as real patient results. Misleading images are banned.'],
         ['If the patient posts the photo, can I share it?', 'The patient’s own post does not give you permission. If you share it, all the rules apply to you.'],
       ],
       sources: [RULE_EN],
-      related: { title: 'Related pages', text: NOTE_EN + ' For reviews and thanks, see [patient reviews](' + REVIEW + ') (Turkish). For other posts, see [social media rules for doctors](' + SOCIAL + ').' },
+      related: { title: 'Related pages', text: NOTE_EN + ' For reviews and thanks, see [patient reviews](' + REVIEW + '). For other posts, see [social media rules for doctors](' + SOCIAL + ').' },
       cta: { title: 'Does your image archive follow the rules?', text: 'Send us your account and tell us where you work, but no patient photos. We will discuss how to check it.', button: 'Request a Consultation' },
     },
   },

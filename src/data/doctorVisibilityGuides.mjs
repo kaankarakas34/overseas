@@ -292,7 +292,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
         ['Ne zaman sonuç görülür?', 'Yanlış unvan ve adres düzeltmeleri hızlı fark edilir. Bir konuyla hatırlanmak düzenli çalışma ister ve kesin süresi yoktur.'],
       ],
       sources: [RULE_TR],
-      related: { title: 'İlgili sayfalar', text: 'Yasağın tamamı [doktor reklam yasağı](/doktor-reklam-yasagi) sayfasında. Bu çalışmayı birlikte yürütmek isterseniz kapsam [doktor marka yönetimi](/doktor-marka-yonetimi) sayfasında.' },
+      related: { title: 'İlgili sayfalar', text: 'Yasağın tamamı [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026) sayfasında. Bu çalışmayı birlikte yürütmek isterseniz kapsam [doktor marka yönetimi](/doktor-marka-yonetimi) sayfasında.' },
       cta: { title: 'Tek cümlenizi birlikte yazalım', text: 'Uzmanlığınızı ve bilinmek istediğiniz konuyu yazın. Hangi kanaldan başlanacağını konuşalım.', button: 'Ön Görüşme Al' },
     },
     en: {
@@ -357,7 +357,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
             'Speaking on topics outside your specialty',
             'Accounts opened in the agency’s name; you may lose them all when you part ways',
           ],
-          outro: 'Separate articles cover patient images and reviews: [before and after photos](/blog/doktor-oncesi-sonrasi-fotograf) and [patient reviews](/blog/doktor-hasta-yorumu-paylasabilir-mi) (the second in Turkish).',
+          outro: 'Separate articles cover patient images and reviews: [before and after photos](/blog/doktor-oncesi-sonrasi-fotograf) and [patient reviews](/blog/doktor-hasta-yorumu-paylasabilir-mi).',
         },
         {
           id: 'olcum',
@@ -378,7 +378,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
         ['When will I see results?', 'Corrections to a wrong title or address are noticed quickly. Being remembered for a topic takes regular work, and there is no fixed time for it.'],
       ],
       sources: [RULE_EN],
-      related: { title: 'Related pages', text: 'The full ban is explained on our [doctor advertising ban](/doktor-reklam-yasagi) page (Turkish). If you would like to work on this together, see [doctor brand management](/doktor-marka-yonetimi).' },
+      related: { title: 'Related pages', text: 'The full ban is explained on our [doctor advertising ban](/blog/doktor-reklam-yasagi-2026) page. If you would like to work on this together, see [doctor brand management](/doktor-marka-yonetimi).' },
       cta: { title: 'Let us write your sentence together', text: 'Tell us your specialty and what you want to be known for. We will discuss which channel to begin with.', button: 'Request a Consultation' },
     },
   },

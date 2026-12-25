@@ -78,7 +78,7 @@ export const DOCTOR_LINKEDIN_TR = {
         'İlaç veya cihaz firmasıyla ilişkiniz varsa önce hukuk danışmanınıza sorulur. LinkedIn de karşılığında çıkar sağlanan paylaşımın açıkça belirtilmesini ister.',
         'Sağlık otoritelerinin rehberine aykırı yanlış bilgi LinkedIn kurallarına da aykırıdır.',
       ],
-      outro: 'Ayrıntı: [doktor reklam yasağı](/doktor-reklam-yasagi).',
+      outro: 'Ayrıntı: [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026).',
     },
     {
       id: 'calisma',
@@ -197,7 +197,7 @@ export const DOCTOR_LINKEDIN_EN = {
         'If you have ties to a drug or device company, ask your legal adviser first. LinkedIn also requires posts made in return for a benefit to be clearly disclosed.',
         'False information that contradicts health authorities’ guidance breaks LinkedIn’s own rules as well.',
       ],
-      outro: 'Details: [doctor advertising ban](/doktor-reklam-yasagi) (Turkish).',
+      outro: 'Details: [doctor advertising ban](/blog/doktor-reklam-yasagi-2026).',
     },
     {
       id: 'calisma',

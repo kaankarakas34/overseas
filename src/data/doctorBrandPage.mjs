@@ -1,6 +1,6 @@
 // /doktor-marka-yonetimi hizmet sayfasının (D01) iki dildeki tek kaynağı: React sayfası ve scripts/prerender.js.
 // Bu sayfa hizmetin kapsamını ve çalışma biçimini anlatır. Site içeriği, muayenehane kurulumu ve görünürlük kontrolü doctorGuides.mjs rehberlerinde,
-// yasağın ayrıntısı /doktor-reklam-yasagi sayfasındadır.
+// yasağın ayrıntısı /blog/doktor-reklam-yasagi-2026 sayfasındadır.
 // Dayanak: 12.11.2025 tarihli ve 33075 sayılı Resmî Gazete'deki yönetmelik (madde 4, 5, 7, 8); 25.12.2026'da okundu.
 
 const RULE = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
@@ -68,7 +68,7 @@ export const DOCTOR_BRAND_TR = {
           ['Öncesi ve sonrası fotoğraf', 'Yazılı onam, tarih ve uyarı metni gibi şartlara bağlıdır', 'Şartlar tamamsa paylaşım, değilse çizim veya anlatım'],
         ],
       },
-      outro: 'Sağlık bilgisini yalnız yetkili hekim verebilir. Bu yüzden metni biz düzenleriz, tıbbi içeriği siz verir ve yayından önce onaylarsınız. Ayrıntılar [doktor reklam yasağı](/doktor-reklam-yasagi) sayfasında; son hukuki değerlendirme avukatınıza aittir.',
+      outro: 'Sağlık bilgisini yalnız yetkili hekim verebilir. Bu yüzden metni biz düzenleriz, tıbbi içeriği siz verir ve yayından önce onaylarsınız. Ayrıntılar [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026) sayfasında; son hukuki değerlendirme avukatınıza aittir.',
     },
     {
       id: 'web-seo-geo',
@@ -212,7 +212,7 @@ export const DOCTOR_BRAND_EN = {
           ['Before and after photos', 'Subject to conditions such as written consent, dates and a warning text', 'Publish if every condition is met; otherwise use a drawing or explanation'],
         ],
       },
-      outro: 'Only a qualified doctor may give health information. We edit the text; you provide the medical content and approve it before publication. See the [doctor advertising ban](/doktor-reklam-yasagi) (Turkish) for details. The final legal view belongs to your lawyer.',
+      outro: 'Only a qualified doctor may give health information. We edit the text; you provide the medical content and approve it before publication. See the [doctor advertising ban](/blog/doktor-reklam-yasagi-2026) for details. The final legal view belongs to your lawyer.',
     },
     {
       id: 'web-seo-geo',
@@ -248,7 +248,7 @@ export const DOCTOR_BRAND_EN = {
         'Our draft replies to reviews never mention a patient’s identity, diagnosis or treatment.',
         'For the press, we suggest topics based on your expertise instead of paid praise.',
       ],
-      outro: 'To look for yourself first, follow the steps in our [visibility check](/blog/doktor-dijital-gorunurluk-analizi). For the press side, see [PR for doctors](/doktor-pr-medya-tanitimi) (Turkish).',
+      outro: 'To look for yourself first, follow the steps in our [visibility check](/blog/doktor-dijital-gorunurluk-analizi). For the press side, see [PR for doctors](/doktor-pr-medya-tanitimi).',
     },
     {
       id: 'klinik',

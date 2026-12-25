@@ -1,6 +1,6 @@
 // /doktor-reklam-ajansi sayfasının (D18) iki dildeki tek kaynağı: React sayfası ve scripts/prerender.js.
 // Bu sayfa “ajans hekim için ne yapabilir, ne yapamaz ve nasıl seçilir?” sorusunu cevaplar. Hizmetin ayrıntısı /doktor-marka-yonetimi,
-// yasak ve ceza ayrıntısı /doktor-reklam-yasagi ile /doktor-reklam-cezasi sayfalarındadır.
+// yasak ve ceza ayrıntısı /blog/doktor-reklam-yasagi-2026 ile /doktor-reklam-cezasi sayfalarındadır.
 // Dayanak: 12.11.2025 tarihli ve 33075 sayılı Resmî Gazete'deki yönetmelik (madde 4, 5, 7, 8); 25.12.2026'da okundu.
 
 const RULE = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
@@ -36,7 +36,7 @@ export const DOCTOR_AD_TR = {
           ['Anlatım', 'Riskleri de söyleyen açık bilgi', '“En iyi”, “garantili”, “ağrısız” gibi vaatler'],
         ],
       },
-      outro: 'Sağlık tesislerine açılıştan sonraki ilk bir ay için ayrı bir sponsorlu tanıtım izni vardır; ayrıntısı [muayenehane rehberinde](/blog/muayenehane-dijital-kimlik-yonetimi). Kuralların tamamı için [doktor reklam yasağı](/doktor-reklam-yasagi), ihlalin sonucu için [doktor reklam cezası](/doktor-reklam-cezasi) sayfasına bakın.',
+      outro: 'Sağlık tesislerine açılıştan sonraki ilk bir ay için ayrı bir sponsorlu tanıtım izni vardır; ayrıntısı [muayenehane rehberinde](/blog/muayenehane-dijital-kimlik-yonetimi). Kuralların tamamı için [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026), ihlalin sonucu için [doktor reklam cezası](/doktor-reklam-cezasi) sayfasına bakın.',
     },
     {
       id: 'hekim-tesis',
@@ -157,7 +157,7 @@ export const DOCTOR_AD_EN = {
           ['Wording', 'Clear information that also states the risks', 'Promises such as “best”, “guaranteed” or “painless”'],
         ],
       },
-      outro: 'Health facilities have a separate permission for sponsored promotion in the first month after opening; see our [practice guide](/blog/muayenehane-dijital-kimlik-yonetimi). Full details are on the [advertising ban](/doktor-reklam-yasagi) and [penalties](/doktor-reklam-cezasi) pages (Turkish).',
+      outro: 'Health facilities have a separate permission for sponsored promotion in the first month after opening; see our [practice guide](/blog/muayenehane-dijital-kimlik-yonetimi). Full details are on the [advertising ban](/blog/doktor-reklam-yasagi-2026) and [penalties](/doktor-reklam-cezasi) pages.',
     },
     {
       id: 'hekim-tesis',

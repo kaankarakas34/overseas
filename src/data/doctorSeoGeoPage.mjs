@@ -103,7 +103,7 @@ export const DOCTOR_SEO_TR = {
         'Başka hekimin adı anahtar kelime olarak kullanılmaz.',
         'Hasta teşekkürü arama sonucunu süslemek için eklenmez.',
       ],
-      outro: 'Sınırların tamamı [doktor reklam yasağı](/doktor-reklam-yasagi) sayfasında. Tereddütlü metni yayından önce avukatınıza gösterin.',
+      outro: 'Sınırların tamamı [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026) sayfasında. Tereddütlü metni yayından önce avukatınıza gösterin.',
     },
     {
       id: 'calisma',
@@ -232,7 +232,7 @@ export const DOCTOR_SEO_EN = {
         'Another doctor’s name is not used as a keyword.',
         'Patient thank-you messages are not added to dress up search results.',
       ],
-      outro: 'All the limits are on our [doctor advertising ban](/doktor-reklam-yasagi) page (Turkish). If you are unsure about a text, show it to your lawyer before publishing.',
+      outro: 'All the limits are on our [doctor advertising ban](/blog/doktor-reklam-yasagi-2026) page. If you are unsure about a text, show it to your lawyer before publishing.',
     },
     {
       id: 'calisma',

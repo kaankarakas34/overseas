@@ -11,7 +11,7 @@ const articles = ['seoArticlesData', 'doctorArticlesData'].flatMap(name =>
 let checked = 0;
 for (const article of articles) {
   // These paths have a dedicated static page before the guide collection is loaded.
-  if (['/saglik-turizmi-reklami-nasil-verilir', '/doktorlar-icin-seo-ve-geo', '/doktorlar-icin-linkedin-pazarlamasi', '/doktor-pr-medya-tanitimi', '/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur', ...HEALTH_TOURISM_GUIDE_PATHS].includes(article.url)) continue;
+  if (['/saglik-turizmi-reklami-nasil-verilir', '/doktorlar-icin-seo-ve-geo', '/doktorlar-icin-linkedin-pazarlamasi', '/doktor-pr-medya-tanitimi', '/doktor-reklam-yonetmeligi', '/doktor-reklam-cezasi', '/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur', ...HEALTH_TOURISM_GUIDE_PATHS].includes(article.url)) continue;
   const html = fs.readFileSync('dist' + article.url + '/index.html', 'utf8');
   const schemas = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)]
     .map(match => JSON.parse(match[1])).filter(schema => schema['@type'] === 'Article');
@@ -48,8 +48,8 @@ try {
     await home.close();
   }
   for (const [url, date] of [
-    ['/blog/saglik-turizmi-reklam-mevzuati-2026', '2026-10-19'],
-    ['/blog/doktor-hasta-yorumu-paylasabilir-mi', '2026-09-29'],
+    ['/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi', '2026-10-19'],
+    ['/blog/doktor-chatgptde-nasil-gorunur', '2026-09-29'],
     ['/saglik-turizmi/nedir', undefined],
   ]) {
     assert.equal((await page.goto(base.origin + url + '/')).status(), 200);
