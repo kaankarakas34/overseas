@@ -6767,115 +6767,26 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "url": "/saglik-turizmi-web-sitesi",
     "category": "Ajans, reklam, SEO ve web",
     "title": "Sağlık Turizmi Web Sitesi Nasıl Olmalı?",
-    "h1": "Sağlık Turizmi Web Sitesi Nasıl Olmalı?",
-    "seoTitle": "Sağlık Turizmi Web Sitesi Nasıl Olmalı? | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi Web Sitesi Nasıl Olmalı?. sağlık turizmi web sitesi hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
-    "primaryKeyword": "sağlık turizmi web sitesi",
+    "h1": "Sağlık turizmi web sitesi nasıl olmalı?",
+    "seoTitle": "Sağlık Turizmi Web Sitesi Nasıl Olmalı?",
+    "metaDesc": "Sağlık turizmi web sitesinde hangi sayfalar olmalı, yönetmelik neyi ister, hasta neye bakarak güvenir ve site yenilenirken neler korunur?",
+    "primaryKeyword": "sağlık turizmi web sitesi nasıl olmalı",
     "secondaryKeywords": [
-      "sağlık turizmi ajansı",
-      "sağlık turizmi reklam",
-      "sağlık turizmi fiyat listesi"
+      "klinik web sitesi",
+      "sağlık turizmi web tasarım",
+      "uluslararası hasta güveni"
     ],
-    "searchIntent": "Ticari",
-    "funnel": "BOFU",
-    "readTime": "6-8 dk okuma",
-    "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Sağlık Turizmi Web Sitesi Nasıl Olmalı?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi web sitesi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi Web Sitesi Nasıl Olmalı? Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "Sağlık Turizmi Web Sitesi Nasıl Olmalı?, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle sağlık turizmi web sitesi alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "sağlık turizmi web sitesi kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "Sağlık Turizmi Web Sitesi Nasıl Olmalı? sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi Web Sitesi Nasıl Olmalı? konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi web sitesi ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye ana sayfa",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Ajansı Ne İş Yapar?",
-        "url": "/saglik-turizmi-ajansi"
-      },
-      {
-        "title": "Sağlık Turizmi Reklamı Nasıl Verilir?",
-        "url": "/saglik-turizmi-reklami-nasil-verilir"
-      },
-      {
-        "title": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi",
-        "url": "/saglik-turizmi/seo-geo-stratejisi"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Sağlık turizmi web sitesi yurt dışına dönük ayrı bir site olmalı; hedef dilde tedaviyi, hekimi, süreci ve iletişimi anlatmalıdır. Yetki belgesi ve HealthTürkiye logosu görünmelidir. Her önemli tedavinin kendi sayfası olur. Tıbbi metni hekim onaylar. Site yayına çıkınca iş bitmez; bilgiler düzenli yenilenir.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K052",
@@ -7114,116 +7025,27 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizmi-cok-dilli-web-sitesi",
     "url": "/saglik-turizmi/cok-dilli-web-sitesi",
     "category": "Ajans, reklam, SEO ve web",
-    "title": "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı",
-    "h1": "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı",
-    "seoTitle": "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı. sağlık turizmi web sitesi hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
-    "primaryKeyword": "sağlık turizmi web sitesi",
+    "title": "Çok Dilli Sağlık Turizmi Web Sitesi Nasıl Kurulur?",
+    "h1": "Çok dilli sağlık turizmi web sitesi nasıl planlanır?",
+    "seoTitle": "Çok Dilli Sağlık Turizmi Web Sitesi Nasıl Kurulur?",
+    "metaDesc": "Çok dilli sağlık turizmi web sitesi planı: hangi dille başlanır, adres yapısı nasıl seçilir, çeviriyi kim onaylar, hreflang nasıl eklenir?",
+    "primaryKeyword": "çok dilli web sitesi",
     "secondaryKeywords": [
-      "almanya da sağlık turizmi",
-      "amerika sağlık turizmi",
-      "hollanda sağlık turizmi"
+      "çok dilli sağlık turizmi web sitesi",
+      "hreflang",
+      "yerelleştirme"
     ],
-    "searchIntent": "Ticari",
-    "funnel": "BOFU",
-    "readTime": "6-8 dk okuma",
-    "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi web sitesi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle sağlık turizmi web sitesi alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "sağlık turizmi web sitesi kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi İçin Çok Dilli Web Sitesi İçerik Planı konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi web sitesi ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye ana sayfa",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Ajansı Ne İş Yapar?",
-        "url": "/saglik-turizmi-ajansi"
-      },
-      {
-        "title": "Sağlık Turizmi Reklamı Nasıl Verilir?",
-        "url": "/saglik-turizmi-reklami-nasil-verilir"
-      },
-      {
-        "title": "Sağlık Turizmi Web Sitesi Nasıl Olmalı?",
-        "url": "/saglik-turizmi-web-sitesi"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Önce ekibinizin yazışabildiği tek dille başlayın. Her dile ayrı adres verin; alt klasör çoğu klinik için en kolay yoldur. Önce en önemli tedavi sayfalarını çevirin ve tıbbi metni o dili bilen bir sağlık uzmanına okutun. Dil sürümlerini hreflang ile birbirine bağlayın, ziyaretçiyi otomatik yönlendirmeyin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K055",
@@ -11976,125 +11798,27 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizmi-landing-page-nasil-olmali",
     "url": "/blog/saglik-turizmi-landing-page-nasil-olmali",
     "category": "Dönüşüm Optimizasyonu (CRO)",
-    "title": "Sağlık Turizmi Landing Page Nasıl Olmalı? Yüksek Dönüşümlü Sayfa Mimarisi",
-    "h1": "Sağlık Turizmi Landing Page Nasıl Olmalı? Yüksek Dönüşümlü Sayfa Mimarisi",
-    "seoTitle": "Sağlık Turizmi Landing Page Rehberi 2026 | Overseas Marketing",
-    "metaDesc": "Yabancı hastayı randevuya dönüştüren açılış sayfası mimarisi: H1 başlığı, güven rozetleri, hekim profili, paket detayları, hız ve CRO kontrol listesi.",
-    "primaryKeyword": "sağlık turizmi landing page",
+    "title": "Sağlık Turizmi Landing Page Nasıl Olmalı?",
+    "h1": "Sağlık turizmi landing page nasıl olmalı?",
+    "seoTitle": "Sağlık Turizmi Landing Page Nasıl Olmalı?",
+    "metaDesc": "Klinik landing page kontrol listesi: ilk ekran, hekim ve yetki bilgisi, form alanları, sayfa hızı, A/B testi ve başvurunun CRM ile ölçülmesi.",
+    "primaryKeyword": "sağlık turizmi landing page nasıl olmalı",
     "secondaryKeywords": [
-      "sağlık turizmi açılış sayfası",
-      "sağlık turizmi web sitesi tasarımı",
-      "sağlık turizmi cro",
-      "dönüşüm odaklı klinik sitesi",
-      "sağlık turizmi whatsapp cta"
+      "klinik landing page",
+      "landing page dönüşüm oranı",
+      "crm form entegrasyonu"
     ],
-    "searchIntent": "Ticari ve Tasarımsal (Commercial + CRO)",
-    "funnel": "BOFU",
-    "readTime": "12 dk okuma",
-    "publishedDate": "5 Ekim 2026",
-    "author": "Overseas CRO & Tasarım Masası",
-    "reviewer": "Medikal Büyüme Direktörlüğü",
-    "quickAnswer": "Sağlık turizmi landing page'i; klasik bir kurumsal web sitesi gibi karmaşık menüler içermeyen, tek bir tedaviye ve tek bir hedefe odaklanan, 2 saniyenin altında açılan, hekimin uluslararası akreditasyonlarını ve vaka kanıtlarını sunan, şeffaf paket içeriği ve tek tıkla WhatsApp temas butonu barındıran yüksek dönüşümlü satış sayfasıdır.",
-    "sections": [
-      {
-        "heading": "Klasik web sitesi ile dönüşüm odaklı landing page farkı",
-        "subheading": "Kullanıcıyı kaybetmek ile randevuya yönlendirmek arasındaki ayrım",
-        "paragraphs": [
-          "Birçok klinik Google reklamlarını ana sayfalarına (homepage) yönlendirir. Ana sayfada vizyon, misyon, onlarca farklı branş, blog yazıları ve karmaşık menüler vardır. Yabancı hasta aradığı spesifik tedavi bilgisini 3 saniyede bulamazsa sekmeyi kapatır (yüksek hemen çıkma oranı).",
-          "Landing page ise yalnızca reklamda vaat edilen konuyu işler. Dikkat dağıtıcı harici linkler kaldırılmıştır ve her bölüm hastayı tek bir eyleme hazırlar: Ücretsiz ön konsültasyon talep etmek."
-        ],
-        "table": {
-          "headers": [
-            "Özellik",
-            "Klasik Kurumsal Web Sitesi",
-            "Dönüşüm Odaklı Landing Page"
-          ],
-          "rows": [
-            [
-              "Odak Noktası",
-              "Tüm klinik hizmetleri ve kurumsal tanıtım",
-              "Tek bir tedavi (örn. Yalnızca All-on-4 İmplant)"
-            ],
-            [
-              "Navigasyon / Menü",
-              "Geniş menüler, harici sosyal linkler, blog",
-              "Menüsüz veya tek sayfa içi kaydırma bağlantıları"
-            ],
-            [
-              "Açılış Hızı",
-              "Ağır görseller sebebiyle 4-6 saniye",
-              "Mobil için optimize edilmiş < 2 saniye"
-            ],
-            [
-              "Dönüşüm Oranı (CR)",
-              "Ortalama %1.0 - %2.5",
-              "Ortalama %6.0 - %12.0"
-            ],
-            [
-              "Hedeflenen Eylem",
-              "Genel bilgi edinme ve dolaşma",
-              "Fotoğraf/röntgen gönderme ve WhatsApp teması"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Mükemmel bir sağlık turizmi açılış sayfasının 8 zorunlu bileşeni",
-        "subheading": "Yabancı hastanın güven bariyerini yıkan sayfa anatomisi",
-        "paragraphs": [
-          "1. <strong>Net Hero Alanı ve Güçlü H1:</strong> Tedaviyi, hedef avantajı ve ana faydayı ilk ekranda anlatan başlık.",
-          "2. <strong>Hekim Kimliği ve Akreditasyonlar:</strong> Hekimin fotoğrafı, uzmanlık alanı, uluslararası üyelikleri (örn. ISAPS, ITI, AACD) ve vaka tecrübesi.",
-          "3. <strong>Sağlık Bakanlığı & HealthTürkiye Rozetleri:</strong> Resmî yetki belgesi numarası ve lisans güvencesi.",
-          "4. <strong>Şeffaf 'Her Şey Dahil' Paket Kapsamı:</strong> Tedavi, 5 yıldızlı otel, VIP havaalanı transferi, ilaçlar ve tercüman hizmetlerinin net dökümü.",
-          "5. <strong>Bağımsız Sosyal Kanıt:</strong> Google Reviews, Trustpilot veya video hasta geri bildirimleri.",
-          "6. <strong>Tedavi Süreci Yol Haritası:</strong> Gün gün (1. Gün varış, 2. Gün operasyon, 3. Gün kontrol) hastayı nelerin beklediği.",
-          "7. <strong>İkna Edici SSS (FAQ) Bölümü:</strong> 'Uçak bileti dahil mi?', 'Refakatçi getirebilir miyim?', 'İyileşme ne kadar sürer?' sorularının yanıtları.",
-          "8. <strong>Sabit Mobil WhatsApp & Form Butonu:</strong> Kullanıcı sayfayı kaydırırken ekranın altında her an erişilebilir kalan CTA."
-        ]
-      },
-      {
-        "heading": "Hız ve mobil deneyim: 1 saniyelik gecikmenin faturası",
-        "subheading": "Google PageSpeed Insights skoru ve dönüşüm korelasyonu",
-        "paragraphs": [
-          "Yabancı sağlık turizmi aramalarının %82'si akıllı telefonlardan yapılmaktadır. 3 saniyeden uzun sürede açılan sayfalarda kullanıcıların %53'ü sayfayı terk eder.",
-          "Overseas Marketing landing page mimarileri; WebP/AVIF yeni nesil görsel formatları, modern CDN dağıtımı ve temiz kod altyapısıyla mobilde 90+ PageSpeed puanı ve 1.8 saniyenin altında yükleme hızı sunar."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Landing page üzerinde fiyat yazılmalı mıdır?",
-        "a": "Tam rakam verilemiyorsa bile 'Paketlerimiz €2.500'den başlamaktadır' şeklinde taban fiyat aralığı verilmesi bütçesiz lead'leri eler ve güveni artırır."
-      },
-      {
-        "q": "Açılış sayfasında kaç adet form alanı olmalıdır?",
-        "a": "Ad-Soyad, Telefon (Ülke kodu seçiciyle) ve isteğe bağlı tedavi notu/röntgen yükleme alanı yeterlidir. 6'dan fazla soru sormak form tamamlama oranını %40 düşürür."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      },
-      {
-        "title": "Sağlık Bakanlığı Uluslararası Sağlık Turizmi Yetki Kriterleri",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Dönüşüm Odaklı Web Sitesi & Landing Page Hizmeti",
-        "url": "/hizmetler/web-sitesi-landing-page"
-      },
-      {
-        "title": "Sağlık Turizmi İçin Google Ads Nasıl Yapılır?",
-        "url": "/blog/saglik-turizmi-icin-google-ads-nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?",
-        "url": "/blog/saglik-turizminde-lead-kalitesi"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "7 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Sağlık turizmi landing page tek tedaviyi, tek dilde ve tek iletişim yoluyla anlatır. İlk ekranda reklamdaki konu, kurumun adı ve başvuru yolu görünür. Devamında süreç, hekim, riskler ve yetki bilgisi gelir. Form yalnız geri dönmek için gereken bilgiyi ister. Başarı, uygun başvuruyla ölçülür.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K095",
@@ -14805,7 +14529,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "19 Ekim 2026",
     "author": "Overseas Marketing Web Tasarım Ekibi",
     "reviewer": "Teknik SEO Masası",
-    "quickAnswer": "Antalya sağlık turizmi web sitesi; yurt dışındaki hastaların kliniğe güven duymasını, tedavi aşamalarını ana dilinde incelemesini ve kolayca randevu talep etmesini sağlayan yüksek performanslı dijital varlıktır. Başarılı bir sitede 2 saniyenin altında açılış hızı, mobil öncelikli tasarım, HealthTürkiye yetki tescili ve KVKK uyumlu şifreli formlar bulunmalıdır.",
+    "quickAnswer": "Antalya sağlık turizmi web sitesi; yurt dışındaki hastaların kliniğe güven duymasını, tedavi aşamalarını ana dilinde incelemesini ve kolayca randevu talep etmesini sağlayan yüksek performanslı dijital varlıktır. Başarılı bir sitede ana içeriğin 2,5 saniye içinde görünmesi, mobil öncelikli tasarım, HealthTürkiye yetki tescili ve KVKK uyumlu şifreli formlar bulunmalıdır.",
     "sections": [
       {
         "heading": "Klinik Web Sitesinin Amacı ve Kapsamı",
