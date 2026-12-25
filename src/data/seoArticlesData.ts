@@ -15646,5 +15646,32 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "faqs": [],
     "officialSources": [],
     "internalLinks": []
+  },
+  {
+    "id": "B13-HASTANE-SEO-GEO",
+    "slug": "hastane-seo-geo-stratejisi",
+    "url": "/blog/hastane-seo-geo-stratejisi",
+    "category": "Hastane & Klinik Yönetimi",
+    "title": "Hastane SEO ve GEO Stratejisi",
+    "h1": "Hastaneler için SEO ve GEO stratejisi nasıl kurulur?",
+    "seoTitle": "Hastane SEO ve GEO Stratejisi: Site Yapısından Ölçüme",
+    "metaDesc": "Hastane SEO ve GEO için branş, tedavi ve hekim sayfaları, yabancı dil düzeni, Google İşletme Profili, yapay zekâ ölçümü ve 90 günlük çalışma sırası.",
+    "primaryKeyword": "hastane SEO ve GEO",
+    "secondaryKeywords": [
+      "hastane SEO",
+      "hastane GEO",
+      "hastane yapay zekâ görünürlüğü"
+    ],
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "8 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Hastane SEO çalışması düzenle başlar: her tedavi için tek ana sayfa, her hekim için güncel profil, her dil için ayrı adres. Yapay zekâ yanıtlarında doğru yer almak da aynı temele dayanır.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   }
 ];

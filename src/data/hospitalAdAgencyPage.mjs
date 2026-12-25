@@ -35,7 +35,7 @@ export const HOSPITAL_AD_PAGE = {
       title: 'Hastane SEO, GEO, reklam ve raporlama',
       items: [
         ['Hastane SEO', 'Branş, tedavi ve hekim sayfalarını birbirine bağlı bir yapıya oturturuz. Tekrar eden ve sahipsiz kalan sayfaları ayıklarız.'],
-        ['Hastane GEO', 'Hastane adı, branş ve hekim bilgisinin her yerde aynı olmasını sağlarız. Yapay zekâ yanıtlarında kurumun nasıl anlatıldığını ölçeriz. Yöntemi [sağlık turizmi GEO](/saglik-turizmi-geo) sayfasında açıkladık.'],
+        ['Hastane GEO', 'Hastane adı, branş ve hekim bilgisinin her yerde aynı olmasını sağlarız. Yapay zekâ yanıtlarında kurumun nasıl anlatıldığını ölçeriz. Yöntemi [sağlık turizmi GEO](/saglik-turizmi-geo) sayfasında açıkladık. Kendi ekibinizle başlamak için [hastane SEO ve GEO](/blog/hastane-seo-geo-stratejisi) rehberine bakabilirsiniz.'],
         ['Kurumsal web sitesi', 'Branşlar, birimler ve diller büyüdükçe dağılmayan bir yapı kurarız. Ayrıntısı [web sitesi tasarımı](/hizmetler/web-sitesi-landing-page) sayfasındadır.'],
         ['Sosyal medya', 'Branşların paylaşım isteklerini tek takvimde toplar, hasta görseli kurallarını yayından önce kontrol ederiz. Bkz. [sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi).'],
         ['Yurt dışı reklamı', 'Yetki belgeli hastane için ülke, dil ve branş seçerek kampanya kurarız. Hizmetin tamamı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasındadır.'],
