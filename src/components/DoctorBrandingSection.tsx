@@ -59,7 +59,7 @@ export const DoctorBrandingSection: React.FC<DoctorBrandingSectionProps> = ({
             <div className="rounded-3xl overflow-hidden border border-[#DDE2E8] shadow-lg bg-white group transition-all duration-300 hover:shadow-xl">
               <div className="relative">
                 <img 
-                  src="/images/doctor_brand_hero.jpg" 
+                  src="/brand/desktop/02-doctor-brand-desktop.webp" 
                   alt={isEn ? "Doctor Brand Management & Global Authority" : "Doktor Marka Yönetimi Dijital Profil ve Güven Sistemi"}
                   className="w-full h-auto object-cover max-h-[380px] transition-transform duration-500 group-hover:scale-102" 
                 />
