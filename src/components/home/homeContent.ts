@@ -107,7 +107,7 @@ export const cases = {
       sector: 'Tüp bebek ve kadın sağlığı',
       market: 'Türkiye ve Avrupa',
       summary: 'Hekim odaklı güven inşası, çok dilli içerik stratejisi ve Avrupa’daki çiftler için online danışmanlık akışı.',
-      image: '/images/doctor_brand_hero.jpg',
+      image: '/images/patient_consultation_journey.webp',
     },
   ],
 };

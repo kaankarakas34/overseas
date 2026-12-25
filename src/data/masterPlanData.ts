@@ -715,7 +715,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       { label: 'IVF Organik Liderliği', value: '1. Sıra', note: 'Tüp bebek ana aramaları' },
       { label: 'Güven & Tavsiye Skoru', value: '%96', note: 'Doğrulanmış hasta deneyimi' }
     ],
-    image: '/images/doctor_brand_hero.jpg',
+    image: '/images/patient_consultation_journey.webp',
     approach: 'Tüp bebek tedavisindeki yüksek duygusal hassasiyete uygun hekim odaklı güven inşası ve Avrupa\'daki çiftler için şeffaf online danışmanlık köprüsü kuruldu.',
     problemStatement: 'Almanya ve Benelüks ülkelerinde bekleme sürelerinden ve katı kanunlardan bunalan çiftlerin Türkiye\'deki tedavi süreçleri ve hekim yetkinliği konusundaki bilgi eksikliği.',
     intervention: '"Umut Veren Bilim" içerik serisi hazırlandı; genetik taramalı tüp bebek ve ileri yaş annelik rehberleri yayımlandı; hekimle doğrudan online video konsültasyon randevu akışı entegre edildi.',
