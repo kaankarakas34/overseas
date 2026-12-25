@@ -55,7 +55,7 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
 const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE, geoAgency: GEO_AGENCY_PAGE, guide: AGENCY_GUIDE_PAGE, adGuide: AD_HOWTO_PAGE, digital: DIGITAL_MARKETING_PAGE, patientUnit: PATIENT_DEPARTMENT_GUIDE, patientUnitEn: PATIENT_DEPARTMENT_GUIDE_EN };
 
 /** Kendi metni olan hizmet sayfaları ve ajans seçimi rehberi aynı düzeni kullanır; rehber Service yerine Article olarak işaretlenir. */
-export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation }: { topic?: keyof typeof PAGES; guide?: unknown; onOpenConsultation: () => void }) {
+export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation, children }: { topic?: keyof typeof PAGES; guide?: unknown; onOpenConsultation: () => void; /** Sondaki çağrı kutusunun yerine geçer. */ children?: React.ReactNode }) {
   const page = guide ? guide as typeof PATIENT_DEPARTMENT_GUIDE : PAGES[topic];
   const lang = 'lang' in page && page.lang === 'en' ? 'en' : 'tr';
   const contents = lang === 'en' ? 'Contents' : 'İçindekiler';
@@ -183,6 +183,7 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation 
           </div>
         </div>
 
+        {children ?? (
         <section className="mt-20 rounded-3xl bg-[var(--om-navy)] p-8 sm:p-14">
           <h2 className="max-w-[640px] text-[28px] font-semibold leading-[1.15] text-white sm:text-[38px] text-balance">{page.cta.title}</h2>
           <p className="mt-4 max-w-[560px] text-[17px] leading-[1.65] text-white/80">{page.cta.text}</p>
@@ -190,6 +191,7 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation 
             {page.cta.button} <ArrowRight size={18} aria-hidden="true" />
           </button>
         </section>
+        )}
       </div>
     </div>
   );

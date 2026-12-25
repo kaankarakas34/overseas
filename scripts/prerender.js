@@ -27,6 +27,7 @@ import { PLACE_PAGES } from '../src/data/placePages.mjs';
 import { FACILITATOR_TR } from '../src/data/facilitatorPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { DOCTOR_BRAND_TR } from '../src/data/doctorBrandPage.mjs';
+import { DOCTOR_AD_TR } from '../src/data/doctorAdAgencyPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
@@ -291,28 +292,12 @@ const ROUTES = [
 
   // 2b. Doktor Reklam Ajansı
   {
-    path: '/doktor-reklam-ajansi',
-    title: 'Doktor Reklam Ajansı | SEO, GEO, YouTube, LinkedIn ve PR | Overseas Marketing',
-    description: 'Hekimler için organik arama, yapay zekâ görünürlüğü, video, LinkedIn ve basın iletişimi. Tanıtım yönetmeliğinin sınırları gözetilir, son onay hekimdedir.',
-    lastmod: '2026-12-23',
-    h1: 'Doktor Reklam Ajansı: Mevzuata Uygun Dijital Görünürlük ve Uzmanlık İletişimi',
-    content: `
-      <section>
-        <h2>Hekim Tanıtımı Hangi Sınırlar İçinde Yapılır?</h2>
-        <p>Türkiye’de 12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete’de yayımlanan yönetmelik uyarınca sağlık hizmetlerinde açık veya örtülü reklam kesinlikle yasaktır. Hekim için yapılabilen iş tanıtım ve bilgilendirmedir: tescilli uzmanlık, unvan, çalışma yeri ve sağlık bilgisi. Overseas Marketing bu sınırlar içinde organik arama, yapay zekâ görünürlüğü, video, LinkedIn ve basın iletişimi yürütür.</p>
-        <p>Tıbbi bilgiyi hekim, yayını kurumun sorumlusu onaylar. Sıralama, haber çıkması, alıntılanma veya ceza almama garantisi verilmez.</p>
-      </section>
-      <section style="margin-top: 30px;">
-        <h2>Doktorlar İçin Temel Hizmetlerimiz</h2>
-        <ul style="line-height: 1.8;">
-          <li><a href="/doktorlar-icin-seo-ve-geo"><strong>Doktor SEO ve GEO Hizmeti:</strong></a> Google ve yapay zekâ yanıtlarında hekim bilgilerinin doğruluğunu ve kaynak bağlantılarını izleme.</li>
-          <li><a href="/doktorlar-icin-youtube-instagram-icerik-pazarlamasi"><strong>YouTube ve Instagram İçerik Yönetimi:</strong></a> Deontolojiye uygun hasta bilgilendirme serileri ve mit kırma formatları.</li>
-          <li><a href="/doktorlar-icin-linkedin-pazarlamasi"><strong>LinkedIn Düşünce Liderliği:</strong></a> Akademi, meslektaşlar ve sağlık yöneticileri nezdinde hekim kişisel marka yönetimi.</li>
-          <li><a href="/doktor-pr-medya-tanitimi"><strong>Doktor Medya PR ve Basın Danışmanlığı:</strong></a> Basına uzman görüşü hazırlama; yayın kararı yayın kuruluşunundur.</li>
-          <li><a href="/saglik-turizmi-reklami-nasil-verilir"><strong>Uluslararası Sağlık Turizmi Tanıtımı:</strong></a> Yetki belgesi şartıyla çok dilli yurt dışı reklam kurulumu.</li>
-        </ul>
-      </section>
-    `
+    path: DOCTOR_AD_TR.path,
+    title: DOCTOR_AD_TR.title,
+    description: DOCTOR_AD_TR.description,
+    h1: DOCTOR_AD_TR.h1,
+    lastmod: DOCTOR_AD_TR.updated,
+    content: healthSeoPageHtml(DOCTOR_AD_TR)
   },
 
   // 2c. Sağlık Turizmi Reklamı Nasıl Verilir?

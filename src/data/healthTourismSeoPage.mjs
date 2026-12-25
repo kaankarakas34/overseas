@@ -138,6 +138,6 @@ export function healthSeoPageHtml(page = HEALTH_SEO_PAGE) {
     `<section id="sorular"><h2>${escapeHtml(page.faqTitle)}</h2>${pairs(page.faq)}</section>`,
     page.sources && `<section><h2>${escapeHtml(page.sourcesTitle)}</h2><ul>${page.sources.map(([label, url]) => `<li><a href="${escapeHtml(url)}" rel="noopener">${escapeHtml(label)}</a></li>`).join('')}</ul></section>`,
     `<section><h2>${escapeHtml(page.related.title)}</h2><p>${rich(page.related.text)}</p></section>`,
-    `<section><h2>${escapeHtml(page.cta.title)}</h2><p>${escapeHtml(page.cta.text)}</p></section>`,
+    page.cta.title && `<section><h2>${escapeHtml(page.cta.title)}</h2><p>${escapeHtml(page.cta.text)}</p></section>`,
   ].filter(Boolean).join('\n');
 }

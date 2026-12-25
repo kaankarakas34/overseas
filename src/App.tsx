@@ -416,13 +416,13 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route
               path="/doktor-reklam-ajansi"
               element={
-                <DoctorAdvertisingAgencyPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />
+                <DoctorAdvertisingAgencyPage />
               }
             />
             <Route
               path="/doktor-reklam-ajansi/"
               element={
-                <DoctorAdvertisingAgencyPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />
+                <DoctorAdvertisingAgencyPage />
               }
             />
 
