@@ -94,7 +94,7 @@ export const HOSPITAL_AD_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Yurt dışından hasta kabul etmek için gereken belgeyi [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) rehberinde okuyabilirsiniz.',
+    text: 'Yurt dışından hasta kabul etmek için gereken belgeyi [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) rehberinde, birimin nasıl kurulacağını [uluslararası hasta departmanı](/blog/uluslararasi-hasta-departmani-nasil-kurulur) rehberinde okuyabilirsiniz.',
   },
   cta: {
     title: 'Pilot branşı birlikte seçelim',

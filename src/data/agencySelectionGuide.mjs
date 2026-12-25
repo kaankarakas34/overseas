@@ -141,7 +141,7 @@ export const guideArticleSchema = page => ({
   '@type': 'Article',
   headline: page.h1,
   description: page.description,
-  inLanguage: 'tr',
+  inLanguage: page.lang ?? 'tr',
   dateModified: page.updated,
   mainEntityOfPage: `https://www.overseas.marketing${page.path}`,
   author: { '@type': 'Organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
@@ -152,8 +152,8 @@ export const guideBreadcrumbSchema = page => ({
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    ['Ana Sayfa', 'https://www.overseas.marketing/'],
-    ['Bilgi Merkezi', 'https://www.overseas.marketing/blog'],
+    [page.lang === 'en' ? 'Home' : 'Ana Sayfa', 'https://www.overseas.marketing/'],
+    [page.lang === 'en' ? 'Knowledge Center' : 'Bilgi Merkezi', 'https://www.overseas.marketing/blog'],
     [page.h1, `https://www.overseas.marketing${page.path}`],
   ].map(([name, item], index) => ({ '@type': 'ListItem', position: index + 1, name, item })),
 });

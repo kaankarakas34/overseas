@@ -1590,7 +1590,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "subheading": "Muayenehane, Klinik ve Hastaneler İçin Yol Haritası",
         "paragraphs": [
           "Sağlık turizmine giriş yaparken en sık yapılan hata doğrudan reklama bütçe ayırmaktır. Oysa operasyonel hazırlık ve mevzuat gereksinimleri tamamlanmadan gelen yabancı hasta adayları dönüştürülemez.",
-          "İlk adım yasal yetkilendirmedir: Muayenehane veya poliklinikler en az iki dilde B2/C1 personeli istihdam etmeli, uluslararası hasta birimini tescil ettirmeli ve Sağlık Bakanlığı yetki belgesini almalıdır."
+          "İlk adım yasal yetkilendirmedir: Sağlık tesisi, en az bir çalışanının yabancı dili belgeli olan <a href=\"/blog/uluslararasi-hasta-departmani-nasil-kurulur\">bir uluslararası sağlık turizmi birimi</a> kurmalı ve Sağlık Bakanlığı yetki belgesini almalıdır."
         ],
         "bulletPoints": [
           "Adım 1: Sağlık Bakanlığı Uluslararası Sağlık Turizmi Yetki Belgesi Başvurusu.",
@@ -4477,8 +4477,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
           "rows": [
             [
               "Yabancı Dil Personeli",
-              "En az 2 yabancı dilde B2/C1 yeterlilik belgesi",
-              "En az 2 dilde B2/C1 düzeyinde istihdam"
+              "Birimde en az bir personelin belgeli yabancı dili (en az 65 puan veya B2)",
+              "Sorumlu personelin ve kendi çağrı merkezi çalışanlarının belgeli yabancı dili (en az 65 puan veya B2)"
             ],
             [
               "Çağrı / İletişim",
@@ -4587,8 +4587,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
           "rows": [
             [
               "Yabancı Dil Personeli",
-              "En az 2 yabancı dilde B2/C1 yeterlilik belgesi",
-              "En az 2 dilde B2/C1 düzeyinde istihdam"
+              "Birimde en az bir personelin belgeli yabancı dili (en az 65 puan veya B2)",
+              "Sorumlu personelin ve kendi çağrı merkezi çalışanlarının belgeli yabancı dili (en az 65 puan veya B2)"
             ],
             [
               "Çağrı / İletişim",
@@ -4697,8 +4697,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
           "rows": [
             [
               "Yabancı Dil Personeli",
-              "En az 2 yabancı dilde B2/C1 yeterlilik belgesi",
-              "En az 2 dilde B2/C1 düzeyinde istihdam"
+              "Birimde en az bir personelin belgeli yabancı dili (en az 65 puan veya B2)",
+              "Sorumlu personelin ve kendi çağrı merkezi çalışanlarının belgeli yabancı dili (en az 65 puan veya B2)"
             ],
             [
               "Çağrı / İletişim",
@@ -4807,8 +4807,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
           "rows": [
             [
               "Yabancı Dil Personeli",
-              "En az 2 yabancı dilde B2/C1 yeterlilik belgesi",
-              "En az 2 dilde B2/C1 düzeyinde istihdam"
+              "Birimde en az bir personelin belgeli yabancı dili (en az 65 puan veya B2)",
+              "Sorumlu personelin ve kendi çağrı merkezi çalışanlarının belgeli yabancı dili (en az 65 puan veya B2)"
             ],
             [
               "Çağrı / İletişim",
@@ -4917,8 +4917,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
           "rows": [
             [
               "Yabancı Dil Personeli",
-              "En az 2 yabancı dilde B2/C1 yeterlilik belgesi",
-              "En az 2 dilde B2/C1 düzeyinde istihdam"
+              "Birimde en az bir personelin belgeli yabancı dili (en az 65 puan veya B2)",
+              "Sorumlu personelin ve kendi çağrı merkezi çalışanlarının belgeli yabancı dili (en az 65 puan veya B2)"
             ],
             [
               "Çağrı / İletişim",
@@ -5126,7 +5126,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "19 Ekim 2026",
     "author": "Overseas Marketing Mevzuat Masası",
     "reviewer": "Uluslararası Sağlık Uyum Masası",
-    "quickAnswer": "Sağlık turizmi yapmak için gerekli şartlar kurum türüne göre değişir. Sağlık tesisleri için ruhsat, Sağlıkta Kalite Standartları'ndan (SKS) en az 85 puan, en az iki yabancı dilde yetkin personel ve aydınlatılmış onam formları zorunludur. Aracı kuruluşlar için ise A grubu seyahat acentesi işletme belgesi, en az 3 yetkili sağlık tesisi ile protokol ve 7/24 çağrı merkezi şarttır.",
+    "quickAnswer": "Sağlık turizmi yapmak için gerekli şartlar kurum türüne göre değişir. Sağlık tesisleri için ruhsat, Sağlıkta Kalite Standartları'ndan (SKS) en az 85 puan, yabancı dili belgeli en az bir çalışanı olan uluslararası sağlık turizmi birimi ve HealthTürkiye portal üyeliği istenir. Aracı kuruluşlar için ise A grubu seyahat acentesi işletme belgesi, en az 3 yetkili sağlık tesisi ile protokol ve 7/24 çağrı merkezi şarttır.",
     "sections": [
       {
         "heading": "Kurum Türüne Göre Şartları Belirleme",
@@ -5158,8 +5158,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
             ],
             [
               "Yabancı Dil Yeterlilik Belgeleri",
-              "Sağlık turizmi birim sorumlusu ve personelin en az 2 dilde B2/C1 düzeyinde dil belgesi",
-              "Yönetmelik md. 8"
+              "Uluslararası sağlık turizmi biriminde en az bir çalışanın en az 65 puan veya B2 düzeyinde dil belgesi",
+              "Yönetmelik md. 7 ve EK-1/A"
             ],
             [
               "Çok Dilli Hasta Onam Formları",
@@ -15847,5 +15847,32 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/blog/antalya-saglik-turizmi-web-sitesi"
       }
     ]
+  },
+  {
+    "id": "B21-HASTA-BIRIMI",
+    "slug": "uluslararasi-hasta-departmani-nasil-kurulur",
+    "url": "/blog/uluslararasi-hasta-departmani-nasil-kurulur",
+    "category": "Hastane & Klinik Yönetimi",
+    "title": "Uluslararası Hasta Departmanı Nasıl Kurulur?",
+    "h1": "Hastanede uluslararası hasta departmanı nasıl kurulur?",
+    "seoTitle": "Uluslararası Hasta Departmanı Nasıl Kurulur? | Overseas",
+    "metaDesc": "Hastanede uluslararası hasta departmanı kurmak için yönetmelik şartları, dil belgesi, ekip rolleri, hasta koordinatörünün görevleri ve ölçülecek süreler.",
+    "primaryKeyword": "uluslararası hasta departmanı",
+    "secondaryKeywords": [
+      "uluslararası sağlık turizmi birimi",
+      "hasta koordinatörü görevleri",
+      "çok dilli hasta iletişimi"
+    ],
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "8 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Yetki belgesi alan her sağlık tesisinde uluslararası sağlık turizmi birimi kurulması zorunludur. Çalışanlardan en az biri belgeli yabancı dil bilmeli, her hastaya bir sorumlu personel atanmalıdır.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   }
 ];

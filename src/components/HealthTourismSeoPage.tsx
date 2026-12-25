@@ -11,6 +11,7 @@ import { CLINIC_AD_PAGE } from '../data/clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from '../data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../data/healthTourismGeoPage.mjs';
 import { HEALTH_SEO_PAGE, plainText, splitLinks } from '../data/healthTourismSeoPage.mjs';
+import { PATIENT_DEPARTMENT_GUIDE, PATIENT_DEPARTMENT_GUIDE_EN } from '../data/patientDepartmentGuide.mjs';
 import type { ServiceItem } from '../data/masterPlanData';
 import { JsonLdSchema } from './JsonLdSchema';
 import { SEOHead } from './SEOHead';
@@ -51,11 +52,13 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
   );
 }
 
-const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE, geoAgency: GEO_AGENCY_PAGE, guide: AGENCY_GUIDE_PAGE, adGuide: AD_HOWTO_PAGE, digital: DIGITAL_MARKETING_PAGE };
+const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE, geoAgency: GEO_AGENCY_PAGE, guide: AGENCY_GUIDE_PAGE, adGuide: AD_HOWTO_PAGE, digital: DIGITAL_MARKETING_PAGE, patientUnit: PATIENT_DEPARTMENT_GUIDE, patientUnitEn: PATIENT_DEPARTMENT_GUIDE_EN };
 
 /** Kendi metni olan hizmet sayfaları ve ajans seçimi rehberi aynı düzeni kullanır; rehber Service yerine Article olarak işaretlenir. */
 export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { topic?: keyof typeof PAGES; onOpenConsultation: () => void }) {
   const page = PAGES[topic];
+  const lang = 'lang' in page && page.lang === 'en' ? 'en' : 'tr';
+  const contents = lang === 'en' ? 'Contents' : 'İçindekiler';
   const sources = 'sources' in page ? page.sources : [];
   const url = `https://www.overseas.marketing${page.path}`;
   const service = {
@@ -67,9 +70,9 @@ export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { to
   } as unknown as ServiceItem;
 
   return (
-    <div className="om-page  pb-20 pt-32 sm:pt-40" lang="tr">
+    <div className="om-page  pb-20 pt-32 sm:pt-40" lang={lang}>
       <ArcticBackdrop />
-      <SEOHead title={page.title} description={page.description} canonicalUrl={url} contentLanguage="tr" hasEnAlternate={'hasEnglish' in page} />
+      <SEOHead title={page.title} description={page.description} canonicalUrl={url} contentLanguage={lang} hasEnAlternate={'hasEnglish' in page} />
       {'guide' in page ? (
         <Helmet>
           <script type="application/ld+json">{JSON.stringify(guideArticleSchema(page))}</script>
@@ -94,8 +97,8 @@ export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { to
         </section>
 
         <div className="mt-16 grid gap-12 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-16">
-          <nav aria-label="İçindekiler" className="lg:sticky lg:top-32 lg:self-start">
-            <p className="text-[15px] font-semibold text-[var(--om-navy)]">İçindekiler</p>
+          <nav aria-label={contents} className="lg:sticky lg:top-32 lg:self-start">
+            <p className="text-[15px] font-semibold text-[var(--om-navy)]">{contents}</p>
             <ul className="mt-3 space-y-1">
               {[...page.sections, { id: 'sorular', title: page.faqTitle }].map(({ id, title }) => (
                 <li key={id}><a href={`#${id}`} className="om-focus block py-1.5 text-[15px] leading-snug text-[var(--om-muted)] hover:text-[var(--om-blue)]">{title}</a></li>

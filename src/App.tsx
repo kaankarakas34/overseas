@@ -126,6 +126,11 @@ const ServicePageWrapper: React.FC<{ serviceIdProp?: string; onOpenConsultation:
 
 // Türkçe sayfaların kendi içeriği vardır; İngilizce sürüm yazılana kadar İngilizce ziyaretçi ilgili genel hizmeti görür.
 const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', ad: 'performans-pazarlama', geoAgency: 'geo-generative-engine-optimization', digital: 'saglik-turizmi-dijital-pazarlama' };
+const PatientUnitGuideRoute: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
+  const { isEn } = useLanguage();
+  return <HealthTourismSeoPage topic={isEn ? 'patientUnitEn' : 'patientUnit'} onOpenConsultation={onOpenConsultation} />;
+};
+
 const HealthTourismSeoRoute: React.FC<{ topic?: keyof typeof EN_SERVICE; onOpenConsultation: () => void }> = ({ topic = 'seo', onOpenConsultation }) => {
   const { isEn } = useLanguage();
   return isEn
@@ -487,6 +492,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             {/* Branch Routes */}
             {/* Kendi metni olan sayfalar; İngilizce sürümleri yok, her iki dilde Türkçe metin gösterilir. */}
             <Route path="/hastane-reklam-ajansi" element={<HealthTourismSeoPage topic="hospital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/blog/uluslararasi-hasta-departmani-nasil-kurulur" element={<PatientUnitGuideRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-ajansi" element={<HealthTourismSeoPage topic="guide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-reklami-nasil-verilir" element={<HealthTourismSeoPage topic="adGuide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/klinik-reklam-ajansi" element={<HealthTourismSeoPage topic="clinic" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
@@ -517,7 +523,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             ))}
 
             {/* SEO Content Master Architecture Routes (BOFU/MOFU) */}
-            {SEO_ARTICLES.filter((art) => art.url !== '/saglik-turizmi-ajansi').map((art) => (
+            {SEO_ARTICLES.filter((art) => !['/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur'].includes(art.url)).map((art) => (
               <Route
                 key={art.id}
                 path={art.url}

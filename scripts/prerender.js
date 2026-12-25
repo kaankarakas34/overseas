@@ -6,6 +6,7 @@ import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaa
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
 import { AD_HOWTO_PAGE } from '../src/data/adHowToGuide.mjs';
+import { PATIENT_DEPARTMENT_GUIDE } from '../src/data/patientDepartmentGuide.mjs';
 import { AGENCY_GUIDE_PAGE, guideArticleSchema, guideBreadcrumbSchema } from '../src/data/agencySelectionGuide.mjs';
 import { DIGITAL_MARKETING_PAGE } from '../src/data/digitalMarketingPage.mjs';
 import { GEO_AGENCY_PAGE } from '../src/data/geoAgencyPage.mjs';
@@ -1084,6 +1085,15 @@ const ROUTES = [
     `
   },
   {
+    path: PATIENT_DEPARTMENT_GUIDE.path,
+    title: PATIENT_DEPARTMENT_GUIDE.title,
+    description: PATIENT_DEPARTMENT_GUIDE.description,
+    h1: PATIENT_DEPARTMENT_GUIDE.h1,
+    lastmod: PATIENT_DEPARTMENT_GUIDE.updated,
+    schemas: [guideArticleSchema(PATIENT_DEPARTMENT_GUIDE), guideBreadcrumbSchema(PATIENT_DEPARTMENT_GUIDE)],
+    content: healthSeoPageHtml(PATIENT_DEPARTMENT_GUIDE)
+  },
+  {
     path: AGENCY_GUIDE_PAGE.path,
     title: AGENCY_GUIDE_PAGE.title,
     description: AGENCY_GUIDE_PAGE.description,
@@ -1131,7 +1141,7 @@ const seoArticlesJsonPath = path.resolve(__dirname, '../src/data/seoArticlesData
 if (fs.existsSync(seoArticlesJsonPath)) {
   const seoArticles = JSON.parse(fs.readFileSync(seoArticlesJsonPath, 'utf-8'));
   for (const art of seoArticles) {
-    if (art.url === AGENCY_GUIDE_PAGE.path) continue;
+    if ([AGENCY_GUIDE_PAGE.path, PATIENT_DEPARTMENT_GUIDE.path].includes(art.url)) continue;
     let sectionsHtml = '';
     if (art.sections && art.sections.length > 0) {
       for (const sec of art.sections) {
