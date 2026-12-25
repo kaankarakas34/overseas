@@ -46,7 +46,7 @@ export const GOOGLE_ADS_TR = {
       id: 'arama-niyeti',
       kicker: 'Anahtar kelime',
       title: 'Hangi aramalara reklam verilir?',
-      text: ['Aynı tedaviyi arayan iki kişi aynı şeyi istemeyebilir. Kampanyayı kelime sayısına göre değil, kişinin ne istediğine göre ayırırız. Örnekler hedef ülkenin dilinde yeniden araştırılır.'],
+      text: ['Aynı tedaviyi arayan iki kişi aynı şeyi istemeyebilir. Kampanyayı kelime sayısına göre değil, kişinin ne istediğine göre ayırırız. Örnekler hedef ülkenin dilinde yeniden araştırılır. Kendi listenizi hazırlamak için [anahtar kelime ve negatif kelime rehberine](/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi) bakabilirsiniz.'],
       table: {
         head: ['Arama', 'Kişi ne istiyor?', 'Ne yaparız?'],
         rows: [
@@ -118,7 +118,7 @@ export const GOOGLE_ADS_EN = {
       id: 'arama-niyeti',
       kicker: 'Keywords',
       title: 'Which searches should trigger your ads?',
-      text: ['Two people searching for the same treatment may want different things. We separate campaigns by what the person wants, not by the number of keywords. The examples are researched again in the target language.'],
+      text: ['Two people searching for the same treatment may want different things. We separate campaigns by what the person wants, not by the number of keywords. The examples are researched again in the target language. To build your own list, see our [keyword and negative keyword guide](/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi).'],
       table: {
         head: ['Search', 'What does the person want?', 'What do we do?'],
         rows: [

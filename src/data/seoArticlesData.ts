@@ -11922,140 +11922,27 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizmi-icin-google-ads-nasil-yapilir",
     "url": "/blog/saglik-turizmi-icin-google-ads-nasil-yapilir",
     "category": "Performans Pazarlama",
-    "title": "Sağlık Turizmi İçin Google Ads Nasıl Yapılır? 2026 Kampanya Mimarisi",
-    "h1": "Sağlık Turizmi İçin Google Ads Nasıl Yapılır? 2026 Kampanya Mimarisi",
-    "seoTitle": "Sağlık Turizmi Google Ads Rehberi 2026 | Overseas Marketing",
-    "metaDesc": "Sağlık turizmi için Google Ads kurulumu: Yüksek niyetli anahtar kelimeler, negatif eşleme stratejisi, ülke hedefleme, sağlık reklam politikaları ve offline dönüşüm takibi.",
-    "primaryKeyword": "sağlık turizmi google ads",
+    "title": "Sağlık Turizmi İçin Google Ads Nasıl Yapılır?",
+    "h1": "Sağlık turizmi için Google Ads nasıl yapılır?",
+    "seoTitle": "Sağlık Turizmi İçin Google Ads Nasıl Yapılır?",
+    "metaDesc": "Klinikler için Google Ads kurulumu: ülke, dil ve tedaviye göre kampanya yapısı, konum ayarı, Search ve Performance Max farkı, ölçüm ve ilk dört hafta.",
+    "primaryKeyword": "sağlık turizmi için google ads",
     "secondaryKeywords": [
-      "sağlık turizmi arama ağı reklamları",
-      "google ads sağlık reklam politikaları",
-      "sağlık turizmi negatif kelimeler",
-      "yurt dışı google ads yönetimi",
-      "sağlık turizmi dönüşüm takibi"
+      "google ads nasıl yapılır",
+      "sağlık turizmi google reklamları",
+      "search ve performance max"
     ],
-    "searchIntent": "Ticari ve Teknik (Commercial + How-to)",
-    "funnel": "BOFU",
-    "readTime": "13 dk okuma",
-    "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Google Ads Masası",
-    "reviewer": "Medikal Performans Direktörlüğü",
-    "quickAnswer": "Sağlık turizmi için Google Ads; hedef ülkede tedavi arayışındaki hastaların yüksek niyetli arama terimlerini (Search Intent) yakalayan, geniş eşleme yerine sıralı ve tam eşleme kullanan, agresif negatif anahtar kelime listeleriyle bütçeyi koruyan ve Google Sağlık Reklamveren Doğrulaması yapılmış hesaplar üzerinden yürütülür. Başarı offline conversion tracking (ameliyat olan hastanın Google Ads'e geri bildirilmesi) ile sağlanır.",
-    "sections": [
-      {
-        "heading": "Sağlık turizminde Google Ads neden en yüksek niyetli kanaldır?",
-        "subheading": "Pasif gezinme yerine aktif acı noktası ve çözüm arayışı",
-        "paragraphs": [
-          "Sosyal medya reklamlarında kullanıcı içerik tüketirken karşısına reklam çıkarılır (talep yaratma). Google Search Ads'te ise kullanıcı bizzat kendi ihtiyacını yazar: 'all on 4 dental implants turkey cost', 'best rhinoplasty surgeon istanbul' gibi aramalar yapar.",
-          "Bu nedenle Google Ads'ten gelen hasta adaylarının satın alma ve tedaviye karar verme süresi sosyal medyaya göre 3 kat daha hızlıdır. Ancak tıklama başı maliyetler (CPC) yüksek olduğu için hatalı kurulumlar birkaç gün içinde binlerce Euro bütçeyi yok edebilir."
-        ]
-      },
-      {
-        "heading": "Google sağlık reklam politikaları ve kısıtlamaları",
-        "subheading": "Hesap askıya alınmalarını önleyen kurallar ve doğrulama süreçleri",
-        "paragraphs": [
-          "Google Ads, sağlık ve medikal konularda dünyanın en katı reklam politikalarına sahiptir. Dikkat edilmesi gereken temel kurallar şunlardır:",
-          "• <strong>Reçeteli İlaç İsimleri:</strong> Botoks (Botox), Ozempic, antibiyotik gibi ticari ilaç isimlerini reklam metninde veya açılış sayfasında geçirmek reklamın anında reddedilmesine yol açar.",
-          "• <strong>Sağlık Reklamveren Doğrulaması:</strong> Kliniğin ve işletmenin resmî belgeleriyle Google Business Verification sürecinin tamamlanmış olması şarttır.",
-          "• <strong>Abartılı Tedavi İddiaları:</strong> '%100 garantili saç ekimi' veya 'ağrısız kesin tedavi' gibi spekülatif vaatler politika ihlalidir."
-        ]
-      },
-      {
-        "heading": "Kampanya yapısı ve eşleme türü stratejisi",
-        "subheading": "Geniş eşleme tuzağından kurtulup tam kontrole geçmek",
-        "paragraphs": [
-          "Yeni başlayanların en büyük hatası Google'ın önerdiği 'Geniş Eşleme' (Broad Match) seçeneğini körü körüne açmaktır. Bu durumda 'diş hekimliği maaşları' veya 'bedava diş çekimi' aramalarına dahi reklam bütçesi harcanır.",
-          "Sağlıklı bir sağlık turizmi hesabında kampanyalar ülke bazlı ayrılmalı, arama terimleri <strong>Sıralı Eşleme (Phrase Match)</strong> ve <strong>Tam Eşleme (Exact Match)</strong> ağırlıklı kurulmalıdır."
-        ],
-        "table": {
-          "headers": [
-            "Kampanya Türü",
-            "Örnek Anahtar Kelime",
-            "Eşleme Türü",
-            "Hedeflenen Niyet"
-          ],
-          "rows": [
-            [
-              "Tedavi Spesifik",
-              "\"dental implants abroad\"",
-              "Sıralı Eşleme",
-              "Yurt dışında tedavi arayan sıcak kitle"
-            ],
-            [
-              "Şehir & Lokasyon",
-              "[rhinoplasty istanbul price]",
-              "Tam Eşleme",
-              "İstanbul'da burun estetiği fiyatı arayan karar verici"
-            ],
-            [
-              "Rakip & Karşılaştırma",
-              "\"turkey vs hungary dental\"",
-              "Sıralı Eşleme",
-              "Ülke kıyaslaması yapan araştırma aşaması"
-            ],
-            [
-              "Marka Koruma",
-              "[klinik ismi] turkey",
-              "Tam Eşleme",
-              "Kliniği arayan hastayı rakiplere kaptırmama"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Negatif anahtar kelime mimarisi: Bütçe cankurtaranı",
-        "subheading": "Binlerce Euro bütçeyi koruyan filtreleme listeleri",
-        "paragraphs": [
-          "Hesap açılır açılmaz eklenmesi gereken zorunlu negatif kelime kategorileri şunlardır:",
-          "• <strong>Kariyer & Eğitim:</strong> jobs, vacancies, salary, degree, university, course, internship.",
-          "• <strong>Maliyet Düşürücüler:</strong> free, cheap, nhs, charity, discount voucher, complaints.",
-          "• <strong>Akademik:</strong> pdf, ppt, thesis, research paper, medical journal.",
-          "• <strong>Alakasız Ülkeler:</strong> Reklam verdiğiniz ülke dışındaki bölgeler (örn. UK hedefliyorsanız 'in india', 'in mexico' negatiflenmelidir)."
-        ]
-      },
-      {
-        "heading": "Çevrim dışı dönüşüm takibi (Offline Conversion Tracking)",
-        "subheading": "Google algoritmasını tıklamaya değil, gerçek ameliyata göre eğitmek",
-        "paragraphs": [
-          "Akıllı teklif stratejileri (tCPA, Maximize Conversions) form sayısına göre optimize edilirse, algoritma en kolay form dolduran (ancak parası olmayan) kitleyi bulmaya çalışır.",
-          "Overseas Marketing altyapısında; kliniğe gelip ameliyat olan hastaların Google Click ID (GCLID) verileri CRM'den Google Ads'e çevrim dışı dönüşüm olarak geri yüklenir. Böylece algoritma 'ucuz form dolduranları' değil, 'ameliyat masasına yatan gerçek hastaları' bulacak şekilde kendini eğitir."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık turizmi Google Ads için minimum bütçe ne olmalıdır?",
-        "a": "İngiltere veya Almanya gibi rekabetçi pazarlarda anlamlı veri toplamak ve algoritmayı eğitmek için branş başına aylık minimum 2.500 € - 3.500 € reklam bütçesi tavsiye edilir."
-      },
-      {
-        "q": "Performans Maksimum (PMax) kampanyaları sağlık turizminde kullanılır mı?",
-        "a": "Yeterli negatif kelime kontrolü ve hasta hedefleme hassasiyeti sunmadığı için başlangıçta önerilmez. Temel arama ağı (Search) oturduktan sonra remarketing amacıyla sınırlı kullanılabilir."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Google Ads Sağlık ve İlaç Politikaları",
-        "url": "https://support.google.com/adspolicy/answer/176031"
-      },
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Performans Pazarlama",
-        "url": "/hizmetler/performans-pazarlama"
-      },
-      {
-        "title": "Sağlık Turizmi Landing Page Nasıl Olmalı?",
-        "url": "/blog/saglik-turizmi-landing-page-nasil-olmali"
-      },
-      {
-        "title": "Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?",
-        "url": "/blog/saglik-turizminde-lead-kalitesi"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "7 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Tek ülke, tek dil ve tek tedaviyle bir arama ağı kampanyası açın. Konumda yalnız o ülkede bulunan kişileri seçin, reklamı ve açılan sayfayı o dilde hazırlayın. Bütçe açmadan önce form, telefon ve WhatsApp ölçümünü deneyin. İlk haftalarda arama terimlerini okuyup ilgisiz olanları çıkarın.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K093",
@@ -12686,138 +12573,28 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "id": "K096",
     "slug": "saglik-turizmi-reklam-butcesi-nasil-belirlenir",
     "url": "/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir",
-    "category": "Finans & Bütçe",
-    "title": "Sağlık Turizmi Reklam Bütçesi Nasıl Belirlenir? 2026 Matematiksel Model",
-    "h1": "Sağlık Turizmi Reklam Bütçesi Nasıl Belirlenir? 2026 Matematiksel Model",
-    "seoTitle": "Sağlık Turizmi Reklam Bütçesi Belirleme Rehberi | Overseas Marketing",
-    "metaDesc": "Sağlık turizmi reklam bütçesi hesaplama formülü: Hedef hasta sayısı x Hedef CAC yaklaşımı, test bütçesi, ölçekleme kuralları ve branş bazlı simülasyon.",
+    "category": "Performans Pazarlama",
+    "title": "Sağlık Turizmi Reklam Bütçesi Nasıl Belirlenir?",
+    "h1": "Sağlık turizmi reklam bütçesi nasıl belirlenir?",
+    "seoTitle": "Sağlık Turizmi Reklam Bütçesi Nasıl Belirlenir?",
+    "metaDesc": "Sağlık turizmi reklam bütçesi hesaplama: hasta hedefinden başvuru sayısına, günlük Google Ads tutarına ve üst sınıra adım adım, örnek sayılarla.",
     "primaryKeyword": "sağlık turizmi reklam bütçesi",
     "secondaryKeywords": [
-      "sağlık turizmi reklam bütçesi hesaplama",
-      "sağlık turizmi pazarlama harcaması",
-      "klinik reklam bütçesi ne kadar olmalı",
-      "sağlık turizmi test bütçesi",
-      "sağlık turizmi bütçe planlama"
+      "reklam bütçesi hesaplama",
+      "google ads bütçesi",
+      "sağlık turizmi reklam maliyeti"
     ],
-    "searchIntent": "Ticari ve Finansal (Commercial + Strategy)",
-    "funnel": "BOFU",
-    "readTime": "11 dk okuma",
-    "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Finans & Strateji Masası",
-    "reviewer": "Medikal Büyüme Direktörlüğü",
-    "quickAnswer": "Sağlık turizmi reklam bütçesi rastgele bir rakam belirlenerek değil, tersine mühendislik formülüyle hesaplanır: Gerekli Reklam Bütçesi = Hedeflenen Hasta Sayısı × Hedef CAC (Hasta Başı Edinme Maliyeti). İlk ay için öğrenme ve test bütçesi ayrılmalı, kârlılık doğrulandıktan sonra bütçe kademeli olarak (haftalık %15-20 artışlarla) ölçeklenmelidir.",
-    "sections": [
-      {
-        "heading": "Neden 'Aylık ne kadar harcamalıyız?' sorusu yanlıştır?",
-        "subheading": "Bütçeyi harcama değil, ciro yatırımı olarak kurgulamak",
-        "paragraphs": [
-          "Klinik sahipleri genellikle 'Bizim ayda 1.000 Euro bütçemiz var, ne yapabiliriz?' diye sorar. Oysa doğru soru şudur: 'Biz ayda kliniğimize kaç yabancı hasta almak istiyoruz ve ameliyathane kapasitemiz nedir?'.",
-          "Hedeflenen hasta sayısı ile ayrılan bütçe arasında matematiksel bir uyum olmalıdır. Ayda 20 yabancı saç ekimi hastası hedefleyen bir kliniğin 500 Euro bütçe ayırması gerçek dışıdır; çünkü sektör ortalamalarında 20 hasta için gereken CAC bütçesi yaklaşık 6.000 - 8.000 Euro civarındadır."
-        ]
-      },
-      {
-        "heading": "Tersine mühendislik ile bütçe hesaplama formülü",
-        "subheading": "Adım adım bütçe planlama matematiği",
-        "paragraphs": [
-          "<strong>1. Adım: Hedef Hasta Sayısını Belirleyin:</strong> Örn. Ayda 10 yabancı implant hastası.",
-          "<strong>2. Adım: Branş Bazlı Ortalama CAC'ı Alın:</strong> Avrupa pazarı için hasta başı kabul edilebilir CAC = 600 €.",
-          "<strong>3. Adım: Çarpın:</strong> 10 Hasta × 600 € = 6.000 € aylık performans reklam bütçesi gereklidir.",
-          "<strong>4. Adım: Beklenen Ciro ve Kâr Kontrolü:</strong> 10 hasta ortalama 5.000 € paket alırsa toplam ciro = 50.000 €. 6.000 € reklam harcaması toplam cironun yalnızca %12'sidir ve son derece kârlıdır."
-        ]
-      },
-      {
-        "heading": "Örnek bütçe simülasyon tablosu (Avrupa Pazarı)",
-        "subheading": "Farklı klinik hedeflerine göre aylık bütçe projeksiyonu",
-        "paragraphs": [
-          "Aşağıdaki simülasyon, İngiltere ve Almanya pazarlarına yönelik ortalama sektör verileriyle hazırlanmıştır:"
-        ],
-        "table": {
-          "headers": [
-            "Hedef Branş",
-            "Aylık Hedef Hasta",
-            "Tahmini Paket Fiyatı",
-            "Önerilen Aylık Reklam Bütçesi",
-            "Tahmini Brüt Ciro"
-          ],
-          "rows": [
-            [
-              "Saç Ekimi",
-              "15 Hasta",
-              "€2.500",
-              "€4.500 - €5.500",
-              "€37.500"
-            ],
-            [
-              "Diş (İmplant / Gülüş)",
-              "8 Hasta",
-              "€5.500",
-              "€4.800 - €6.000",
-              "€44.000"
-            ],
-            [
-              "Rinoplasti / Meme",
-              "6 Hasta",
-              "€4.000",
-              "€3.600 - €4.800",
-              "€24.000"
-            ],
-            [
-              "Bariatrik (Tüp Mide)",
-              "8 Hasta",
-              "€3.500",
-              "€4.000 - €5.000",
-              "€28.000"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Test bütçesi ve ölçekleme (Scaling) kuralları",
-        "subheading": "Algoritmayı bozmadan bütçeyi güvenle büyütmek",
-        "paragraphs": [
-          "Yeni başlarken ilk 30 gün 'Öğrenme ve Test Aşaması' olarak kabul edilmelidir. Bu dönemde minimum viable bütçe ile hedef ülke ve kreatifler test edilir.",
-          "Kampanyalar kârlı sonuç vermeye başladığında bütçe aniden 3 katına çıkarılmamalıdır (bu durum Meta ve Google algoritmalarını sıfırlar). Bütçe her 4-5 günde bir %15-20 oranında artırılarak sağlıklı bir ölçekleme sağlanmalıdır."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Test aşaması için minimum ne kadar bütçe gerekir?",
-        "a": "Hedeflenen tek bir ülke ve tek branş için ilk ay en az 2.000 € - 2.500 € test bütçesi ayrılması istatistiksel doğrulama için şarttır."
-      },
-      {
-        "q": "Reklam bütçesine devlet teşviki var mıdır?",
-        "a": "Evet. T.C. Ticaret Bakanlığı Uluslararası Sağlık Turizmi Destekleri kapsamında yetkili sağlık kuruluşlarının yurt dışı reklam ve tanıtım harcamalarının %60'a varan kısmı belirli limitler dahilinde geri ödenmektedir."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Ticaret Bakanlığı Sağlık Hizmetleri İhracatı Destekleri",
-        "url": "https://ticaret.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık turizmi Google Ads kampanya yönetimi",
-        "url": "/saglik-turizmi-google-ads"
-      },
-      {
-        "title": "Sağlık Turizminde Hasta Kazanma Maliyeti",
-        "url": "/blog/saglik-turizminde-hasta-kazanma-maliyeti"
-      },
-      {
-        "title": "Sağlık Turizmi İçin Google Ads Nasıl Yapılır?",
-        "url": "/blog/saglik-turizmi-icin-google-ads-nasil-yapilir"
-      },
-      {
-        "title": "Overseas Marketing Teklif ve Bütçe Simülasyonu",
-        "url": "/teklif-al"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Önce ayda kaç yeni yabancı hastayı karşılayabileceğinizi yazın. Kendi kayıtlarınızdan, bir hasta için kaç başvuru gerektiğini bulun. Gereken başvuru sayısını başvuru başına reklam maliyetinizle çarpın. Çıkan tutar bir hasta için ödeyebileceğiniz üst sınırı aşıyorsa bütçeyi değil, önce hedefi veya süreci değiştirin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K097",
@@ -14002,8 +13779,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Performans Ekibi",
-    "reviewer": "Performans Pazarlama Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizminde performans pazarlama; bütçenin her kuruşunun ölçülebilir hasta kabulü, net gelir ve kârlılık hedefleriyle yönetilmesidir. Başarı göstergesi yalnızca form sayısı veya tıklama başı maliyet değil; formun MQL ve SQL aşamalarından geçerek gerçek hasta kabulüne dönüştüğü Tam Müşteri Edinme Maliyeti'dir (CAC = Toplam Pazarlama ve Satış Giderleri / Kabul Edilen Hasta Sayısı).",
     "sections": [
       {
@@ -14027,51 +13804,52 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "heading": "CPL, MQL, SQL ve Gerçek CAC: Matematiksel Formüller",
         "paragraphs": [
-          "Sağlık turizmi kliniğinde pazarlama bütçesini doğru yönetmek için şu formüller uygulanır:"
+          "Sağlık turizmi kliniğinde pazarlama bütçesini doğru yönetmek için şu formüller uygulanır:",
+          "Oranları başka kurumların ortalamasıyla değil, kendi önceki dönemlerinizle karşılaştırın. Başvuru tanımı, ülke ve tedavi farklıysa hazır oranlar yanıltır."
         ],
         "table": {
           "headers": [
             "Metrik Adı",
             "Açılımı",
             "Formülü",
-            "Sektörel Benchmark Örneği"
+            "Hangi soruya cevap verir?"
           ],
           "rows": [
             [
               "CPL",
               "Cost Per Lead (Form Başı Maliyet)",
               "Toplam Medya Harcaması / Alınan Form Sayısı",
-              "İngiltere Dental: £25 - £45"
+              "Reklam ilgi çekiyor mu?"
             ],
             [
               "MQL Oranı",
               "Marketing Qualified Lead",
               "(İlgili Ülke ve Branş Kriterine Uyan Formlar) / Toplam Form",
-              "%60 - %75"
+              "Doğru kişilere ulaşıyor muyuz?"
             ],
             [
               "SQL Oranı",
               "Sales Qualified Lead",
               "(Röntgen / Fotoğraf Gönderen ve Fiyat İsteyen) / MQL",
-              "%30 - %45"
+              "İletişim ve bilgilendirme işliyor mu?"
             ],
             [
               "Hasta Kabul Oranı",
               "Treatment Acceptance Rate",
               "Depozito / Bilet Alan Hasta / SQL",
-              "%15 - %25"
+              "Teklif ve takip işliyor mu?"
             ],
             [
               "Medya CAC",
               "Media Customer Acquisition Cost",
               "Medya Harcaması / Tedaviye Gelen Hasta",
-              "İngiltere Saç Ekimi: £250 - £400"
+              "Reklam harcaması kaç hasta getirdi?"
             ],
             [
               "Tam CAC",
               "Total Blended CAC",
               "(Medya + Acente Komisyonu + Koordinatör + CRM) / Hasta",
-              "İngiltere Dental All-on-4: £600 - £950"
+              "Bir hasta kazanmak toplam ne tuttu?"
             ]
           ]
         }
@@ -14088,7 +13866,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "heading": "Ülke ve Branş Bazında Kampanya Mimarisi ve Negatif Kelime Yönetimi",
         "paragraphs": [
           "Performans pazarlamada bütçenin boşa gitmesini önleyen en kritik unsur negatif anahtar kelime listeleridir.",
-          "Örneğin İngiltere diş kampanyasında 'free dental treatment', 'NHS dental charges', 'dental nurse jobs', 'cheap dental abroad bad reviews' gibi arama terimleri ilk günden negatif listeye eklenmelidir.",
+          "Örneğin İngiltere diş kampanyasında 'dental nurse jobs' gibi iş aramaları ilk günden negatif listeye eklenebilir. 'Free' veya 'cheap' gibi kelimelerde önce gelen başvuruların uygun olup olmadığına bakılır. Ayrıntılar <a href=\"/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi\">anahtar kelime ve negatif kelime rehberindedir</a>.",
           "Kampanya mimarisinde tek bir genel kampanya yerine; 'UK Dental All-on-4 Exact', 'UK Implants Intent', 'DE Haartransplantation DHI' gibi branş ve ülke bazlı dar hedefli reklam grupları kurulur."
         ]
       },
@@ -14115,7 +13893,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       },
       {
         "q": "Performans pazarlama sonuçları ne kadar sürede alınır?",
-        "a": "Google Ads ve Meta kampanyalarında ilk lead akışı 48-72 saat içinde başlar. Ancak algoritmanın öğrenme sürecini tamamlaması ve satış hunisinin ilk hasta kabullerini üretmesi ortalama 3-6 haftalık bir kohort dönemi gerektirir."
+        "a": "İlk tıklamalar ve başvurular reklam onaylandıktan sonra gelebilir; kesin bir süre söylenemez. Hangi başvurunun hastaya dönüştüğü, tedavinin karar süresi dolunca anlaşılır. Bu yüzden ilk haftalarda hasta sayısına değil, uygun başvuruya bakın."
       }
     ],
     "officialSources": [
@@ -15405,6 +15183,33 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "author": "Overseas Marketing",
     "reviewer": "",
     "quickAnswer": "Hastane SEO çalışması düzenle başlar: her tedavi için tek ana sayfa, her hekim için güncel profil, her dil için ayrı adres. Yapay zekâ yanıtlarında doğru yer almak da aynı temele dayanır.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
+  },
+  {
+    "id": "P03-ADS-KELIME",
+    "slug": "saglik-turizmi-google-ads-anahtar-kelime-secimi",
+    "url": "/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi",
+    "category": "Performans Pazarlama",
+    "title": "Sağlık Turizmi Google Ads Anahtar Kelime Seçimi",
+    "h1": "Sağlık turizmi Google Ads anahtar kelime seçimi ve negatif kelimeler",
+    "seoTitle": "Sağlık Turizmi Google Ads Anahtar Kelime Seçimi",
+    "metaDesc": "Sağlık turizmi Google Ads kelimeleri nasıl seçilir? Hedef dilde kelime bulma, eşleme türleri, negatif kelime listesi ve arama terimleri raporunu okuma.",
+    "primaryKeyword": "sağlık turizmi google ads anahtar kelime",
+    "secondaryKeywords": [
+      "negatif anahtar kelime",
+      "arama terimleri raporu",
+      "anahtar kelime eşleme türleri"
+    ],
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "7 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Tedaviyi ve Türkiye’yi birlikte anlatan aramalarla başlayın. Kelimeleri Türkçeden çevirmeyin; hedef dilde insanların nasıl aradığına bakın. Tam ve sıralı eşlemeyle dar bir grup kurun. İş, eğitim ve ücretsiz tedavi arayanları negatif listeye alın, sonra listeyi arama terimleri raporuyla düzeltin.",
     "sections": [],
     "faqs": [],
     "officialSources": [],

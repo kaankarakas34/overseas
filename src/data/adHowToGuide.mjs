@@ -76,7 +76,7 @@ export const AD_HOWTO_PAGE = {
           ['Negatif', 'jobs, salary, course', 'Bu kelimeyi içeren aramalarda reklamı göstermez', 'İlk günden itibaren'],
         ],
       },
-      outro: 'İlk hafta arama terimleri raporuna sık bakın ve ilgisiz kelimeleri negatif listeye ekleyin. Listeyi körlemesine kopyalamayın: “cost” kelimesini dışlarsanız karar aşamasındaki kişiyi de kaybedebilirsiniz. Adım adım kurulum için [sağlık turizmi için Google Ads](/blog/saglik-turizmi-icin-google-ads-nasil-yapilir) yazısına bakın.',
+      outro: 'İlk hafta arama terimleri raporuna sık bakın ve ilgisiz kelimeleri negatif listeye ekleyin. Listeyi körlemesine kopyalamayın: “cost” kelimesini dışlarsanız karar aşamasındaki kişiyi de kaybedebilirsiniz. Ayrıntılar [anahtar kelime ve negatif kelime rehberindedir](/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi). Adım adım kurulum için [sağlık turizmi için Google Ads](/blog/saglik-turizmi-icin-google-ads-nasil-yapilir) yazısına bakın.',
     },
     {
       id: 'meta-ads',
