@@ -49,6 +49,7 @@
     { "source": "/bilgi-merkezi/sozluk", "destination": "/sozluk", "permanent": true },
     { "source": "/yazarlar/kaan-karakas", "destination": "/ekip/kaan-karakas", "permanent": true },
     { "source": "/rinoplasti-reklam-ajansi", "destination": "/plastik-cerrahi-reklam-ajansi", "permanent": true },
+    { "source": "/almanya-saglik-turizmi", "destination": "/blog/almanyadan-turkiyeye-hasta-nasil-getirilir", "permanent": true },
     { "source": "/tup-mide-reklam-ajansi", "destination": "/obezite-cerrahisi-reklam-ajansi", "permanent": true },
     { "source": "/blog/saglik-turizmi-crm-secimi", "destination": "/hizmetler/saglik-turizmi-crm-yazilimi", "permanent": true },
     { "source": "/blog/saglik-turizmi-geo-nedir", "destination": "/blog/geo-ile-seo-arasindaki-fark", "permanent": true },
