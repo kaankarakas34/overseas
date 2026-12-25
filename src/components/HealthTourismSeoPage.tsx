@@ -55,8 +55,8 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
 const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE, geoAgency: GEO_AGENCY_PAGE, guide: AGENCY_GUIDE_PAGE, adGuide: AD_HOWTO_PAGE, digital: DIGITAL_MARKETING_PAGE, patientUnit: PATIENT_DEPARTMENT_GUIDE, patientUnitEn: PATIENT_DEPARTMENT_GUIDE_EN };
 
 /** Kendi metni olan hizmet sayfaları ve ajans seçimi rehberi aynı düzeni kullanır; rehber Service yerine Article olarak işaretlenir. */
-export function HealthTourismSeoPage({ topic = 'seo', onOpenConsultation }: { topic?: keyof typeof PAGES; onOpenConsultation: () => void }) {
-  const page = PAGES[topic];
+export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation }: { topic?: keyof typeof PAGES; guide?: unknown; onOpenConsultation: () => void }) {
+  const page = guide ? guide as typeof PATIENT_DEPARTMENT_GUIDE : PAGES[topic];
   const lang = 'lang' in page && page.lang === 'en' ? 'en' : 'tr';
   const contents = lang === 'en' ? 'Contents' : 'İçindekiler';
   const sources = 'sources' in page ? page.sources : [];

@@ -1,3 +1,4 @@
+import { HEALTH_TOURISM_GUIDES, HEALTH_TOURISM_GUIDE_PATHS } from './data/healthTourismGuides.mjs';
 import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { Navigate, Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
@@ -129,6 +130,11 @@ const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engin
 const PatientUnitGuideRoute: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
   const { isEn } = useLanguage();
   return <HealthTourismSeoPage topic={isEn ? 'patientUnitEn' : 'patientUnit'} onOpenConsultation={onOpenConsultation} />;
+};
+
+const HealthTourismGuideRoute: React.FC<{ guide: typeof HEALTH_TOURISM_GUIDES[number]; onOpenConsultation: () => void }> = ({ guide, onOpenConsultation }) => {
+  const { isEn } = useLanguage();
+  return <HealthTourismSeoPage key={guide.path} guide={isEn ? guide.en : guide.tr} onOpenConsultation={onOpenConsultation} />;
 };
 
 const HealthTourismSeoRoute: React.FC<{ topic?: keyof typeof EN_SERVICE; onOpenConsultation: () => void }> = ({ topic = 'seo', onOpenConsultation }) => {
@@ -522,8 +528,12 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
               />
             ))}
 
+            {HEALTH_TOURISM_GUIDES.map((guide) => (
+              <Route key={guide.path} path={guide.path} element={<HealthTourismGuideRoute guide={guide} onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            ))}
+
             {/* SEO Content Master Architecture Routes (BOFU/MOFU) */}
-            {SEO_ARTICLES.filter((art) => !['/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur'].includes(art.url)).map((art) => (
+            {SEO_ARTICLES.filter((art) => !['/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur', ...HEALTH_TOURISM_GUIDE_PATHS].includes(art.url)).map((art) => (
               <Route
                 key={art.id}
                 path={art.url}

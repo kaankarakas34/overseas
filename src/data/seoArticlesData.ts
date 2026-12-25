@@ -1451,10 +1451,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizmi-nasil-yapilir",
     "url": "/saglik-turizmi/nasil-yapilir",
     "category": "Temel kavramlar ve sektör",
-    "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
-    "h1": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
-    "seoTitle": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç. sağlık turizmi nasıl yapılır hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
+    "title": "Sağlık turizmi nasıl yapılır?",
+    "h1": "Sağlık turizmi nasıl yapılır?",
+    "seoTitle": "Sağlık Turizmi Nasıl Yapılır? İzinden Hasta Kabulüne",
+    "metaDesc": "Klinik ve hastaneler için sağlık turizmi adımları: yetki belgesi süreleri, sağlık turizmi birimi, hasta başvuru akışı, belgeler ve reklamın sırası.",
     "primaryKeyword": "sağlık turizmi nasıl yapılır",
     "secondaryKeywords": [
       "sağlık turizmi yapmak",
@@ -1467,100 +1467,11 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "2026",
     "author": "Overseas Medikal SEO Ekibi",
     "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi nasıl yapılır konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle sağlık turizmi nasıl yapılır alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "sağlık turizmi nasıl yapılır kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi nasıl yapılır ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye ana sayfa",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",
-        "url": "/saglik-turizmi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
-      },
-      {
-        "title": "A’dan Z’ye Sağlık Turizmi Rehberi",
-        "url": "/saglik-turizmi/a-dan-zye-rehber"
-      }
-    ]
+    "quickAnswer": "Önce yetki belgesi alınır. Ardından kurumda bir uluslararası sağlık turizmi birimi kurulur ve HealthTürkiye portalı kullanılmaya başlanır. Her başvurunun aynı yoldan geçtiği yazılı bir akış hazırlanır, reklam en son açılır. Belgesiz hasta kabul etmek faaliyetin durdurulmasına ve para cezasına yol açar.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K003",
@@ -3430,10 +3341,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizmi-acentalari",
     "url": "/saglik-turizmi/acentalari",
     "category": "İşletmecilik, acenta ve danışmanlık",
-    "title": "Sağlık Turizmi Acentaları Nasıl Çalışır?",
-    "h1": "Sağlık Turizmi Acentaları Nasıl Çalışır?",
-    "seoTitle": "Sağlık Turizmi Acentaları Nasıl Çalışır? | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi Acentaları Nasıl Çalışır?. sağlık turizmi acentaları hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
+    "title": "Sağlık turizmi acentaları nasıl çalışır?",
+    "h1": "Sağlık turizmi acentaları nasıl çalışır?",
+    "seoTitle": "Sağlık Turizmi Acentaları Nasıl Çalışır? | Overseas",
+    "metaDesc": "Sağlık turizmi acentası hastayı nasıl karşılar, hangi işi kendisi yapar, hangisini devreder? Çağrı, personel, ücret dökümü ve denetim kuralları.",
     "primaryKeyword": "sağlık turizmi acentaları",
     "secondaryKeywords": [
       "sağlık turizmi acenteleri",
@@ -3446,100 +3357,11 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "2026",
     "author": "Overseas Medikal SEO Ekibi",
     "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Sağlık Turizmi Acentaları Nasıl Çalışır?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi acentaları konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi Acentaları Nasıl Çalışır? Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "Sağlık Turizmi Acentaları Nasıl Çalışır?, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle sağlık turizmi acentaları alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "sağlık turizmi acentaları kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "Sağlık Turizmi Acentaları Nasıl Çalışır? sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi Acentaları Nasıl Çalışır? konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi acentaları ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye yetkili acentalar",
-        "url": "https://healthturkiye.gov.tr/tr/agency"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
-        "url": "/saglik-turizmi-isletmeciligi"
-      }
-    ]
+    "quickAnswer": "Halk arasında “sağlık turizmi acentası” denen işletmenin mevzuattaki adı aracı kuruluştur ve belgesini USHAŞ verir. Hastaya danışmanlık yapar, sağlık tesisiyle randevuyu düzenler, konaklama ve ulaşımı sağlar. Muayene ve tedavi yapmaz. Konaklama, ulaşım ve transferi yetkili bir seyahat acentası üzerinden yürütür; kendisi yetkili seyahat acentasıysa bunu bizzat yapabilir.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K020",
@@ -3786,10 +3608,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizmi-araci-kurumlar",
     "url": "/saglik-turizmi/araci-kurumlar",
     "category": "İşletmecilik, acenta ve danışmanlık",
-    "title": "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar?",
-    "h1": "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar?",
-    "seoTitle": "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar? | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar?. sağlık turizmi aracı kurumlar hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
+    "title": "Sağlık turizmi aracı kurumlar ne iş yapar, hastaneyle nasıl çalışır?",
+    "h1": "Sağlık turizmi aracı kurumlar ne iş yapar, hastaneyle nasıl çalışır?",
+    "seoTitle": "Sağlık Turizmi Aracı Kurumlar ve Hastane İş Birliği",
+    "metaDesc": "Sağlık turizmi aracı kurumlar ne iş yapar, hastane ve klinikle nasıl çalışır? Görev paylaşımı, sözleşme maddeleri, sorumluluk ve yetki kontrolü.",
     "primaryKeyword": "sağlık turizmi aracı kurumlar",
     "secondaryKeywords": [
       "sağlık turizmi danışmanlık",
@@ -3802,100 +3624,11 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "publishedDate": "2026",
     "author": "Overseas Medikal SEO Ekibi",
     "reviewer": "Sağlık Turizmi Mevzuat Masası",
-    "quickAnswer": "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi aracı kurumlar konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar? Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar?, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle sağlık turizmi aracı kurumlar alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "sağlık turizmi aracı kurumlar kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar? sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi Aracı Kurumlar Ne İş Yapar? konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi aracı kurumlar ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye yetkili acentalar",
-        "url": "https://healthturkiye.gov.tr/tr/agency"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
-        "url": "/saglik-turizmi-isletmeciligi"
-      }
-    ]
+    "quickAnswer": "Aracı kurum, uluslararası hastaya ve yakınlarına danışmanlık yapar; sağlık tesisi organizasyonunu, konaklamayı, ulaşımı ve transferi yürütür. Tedaviyi sağlık tesisi verir. Hastane, aracı kuruluşun yapması gereken işlerde yetki belgesi olmayan kişi veya şirketten hizmet alamaz. Aracıyla çalışmak zorunda da değildir; doğrudan başvuran hastayı kabul edebilir.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K023",
@@ -12867,6 +12600,41 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         ]
       },
       {
+        "heading": "Resmî değerlendirmede hangi sayılara bakılır?",
+        "paragraphs": [
+          "Yetki belgeli sağlık tesisleri ve aracı kuruluşlar yılda en az bir kez USHAŞ tarafından değerlendirilir. 2025 yönetmeliğinin EK-2 listesi başvuru ekibini doğrudan ilgilendiren üç ölçüt içerir. Bu sayılar kendi panonuzda da yer almalıdır.",
+          "48 saat resmî sınırdır, hedef değildir. İç hedefinizi daha kısa tutun ve otomatik mesajı yanıt saymayın. Birimin tamamı için <a href=\"/blog/uluslararasi-hasta-departmani-nasil-kurulur\">uluslararası hasta departmanı rehberine</a> bakabilirsiniz."
+        ],
+        "table": {
+          "headers": [
+            "Ölçüt",
+            "Yeterli",
+            "Kısmen yeterli",
+            "Yetersiz"
+          ],
+          "rows": [
+            [
+              "2 iş günü (48 saat) içinde yanıtlanan talep",
+              "%90 üstü",
+              "%80–90",
+              "%80 altı"
+            ],
+            [
+              "1 aydan az randevu bekleyen hasta",
+              "%90’ın üstünde",
+              "%80 ile %90 arası",
+              "%80’in altında"
+            ],
+            [
+              "Hasta şikâyeti oranı",
+              "%3 altı",
+              "%3–5",
+              "%5 üstü"
+            ]
+          ]
+        }
+      },
+      {
         "heading": "Takip akışını baskı oluşturmadan kurun",
         "paragraphs": [
           "İlk mesaj, başvurunun alındığını ve sürecin nasıl ilerleyeceğini açıklamalıdır. Ardından uygun danışman kişinin sorduğu soruya cevap verir ve gerekiyorsa görüşme planlar. Aynı kişiye farklı ekiplerin tekrar tekrar genel mesaj göndermesi önlenmelidir.",
@@ -13005,6 +12773,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "title": "Google Ads — Customer data policies",
         "url": "https://support.google.com/adspolicy/answer/7475709?hl=en"
+      },
+      {
+        "title": "Resmî Gazete 32882, yönetmelik ekleri (EK-2)",
+        "url": "https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2-1.pdf"
       }
     ],
     "internalLinks": [
