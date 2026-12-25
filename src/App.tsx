@@ -1,6 +1,8 @@
 import { HEALTH_TOURISM_GUIDES, HEALTH_TOURISM_GUIDE_PATHS } from './data/healthTourismGuides.mjs';
 import { DOCTOR_BRAND_EN, DOCTOR_BRAND_TR } from './data/doctorBrandPage.mjs';
 import { DOCTOR_SEO_EN, DOCTOR_SEO_TR } from './data/doctorSeoGeoPage.mjs';
+import { DOCTOR_LINKEDIN_EN, DOCTOR_LINKEDIN_TR } from './data/doctorLinkedinPage.mjs';
+import { DOCTOR_PR_EN, DOCTOR_PR_TR } from './data/doctorPrPage.mjs';
 import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { Navigate, Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
@@ -250,9 +252,16 @@ const CityPageWrapper: React.FC<{ slug?: string; onOpenConsultation: () => void 
 };
 
 // Doctor Branding Wrapper
-const DoctorSeoGeoRoute: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
+// Hekim hizmet sayfaları: [Türkçe, İngilizce]
+const DOCTOR_SERVICE_PAGES = [
+  [DOCTOR_SEO_TR, DOCTOR_SEO_EN],
+  [DOCTOR_LINKEDIN_TR, DOCTOR_LINKEDIN_EN],
+  [DOCTOR_PR_TR, DOCTOR_PR_EN],
+];
+
+const DoctorServiceRoute: React.FC<{ tr: unknown; en: unknown; onOpenConsultation: () => void }> = ({ tr, en, onOpenConsultation }) => {
   const { isEn } = useLanguage();
-  return <HealthTourismSeoPage guide={isEn ? DOCTOR_SEO_EN : DOCTOR_SEO_TR} onOpenConsultation={onOpenConsultation} />;
+  return <HealthTourismSeoPage guide={isEn ? en : tr} onOpenConsultation={onOpenConsultation} />;
 };
 
 const DoctorBrandingPageWrapper: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
@@ -527,8 +536,10 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             ))}
 
             {/* Doctor Advertising Hub & Spoke Guides */}
-            <Route path={DOCTOR_SEO_TR.path} element={<DoctorSeoGeoRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            {DOCTOR_ARTICLES.filter((art) => !['/saglik-turizmi-reklami-nasil-verilir', DOCTOR_SEO_TR.path].includes(art.url)).map((art) => (
+            {DOCTOR_SERVICE_PAGES.map(([tr, en]) => (
+              <Route key={tr.path} path={tr.path} element={<DoctorServiceRoute tr={tr} en={en} onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            ))}
+            {DOCTOR_ARTICLES.filter((art) => !['/saglik-turizmi-reklami-nasil-verilir', ...DOCTOR_SERVICE_PAGES.map(([tr]) => tr.path)].includes(art.url)).map((art) => (
               <Route
                 key={art.id}
                 path={art.url}

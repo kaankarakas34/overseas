@@ -579,105 +579,28 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "reklam-vermeden-doktor-googleda-nasil-gorunur",
     "url": "/blog/reklam-vermeden-doktor-googleda-nasil-gorunur",
     "category": "Medikal SEO & Organik Görünürlük",
-    "title": "Reklam Vermeden Doktor Google'da Nasıl Görünür?",
-    "h1": "Reklam Vermeden Doktor Google'da Nasıl Görünür? 2026 Rehberi",
-    "seoTitle": "Reklam Vermeden Doktor Google'da Nasıl Görünür? | Overseas Marketing",
-    "metaDesc": "Hekimler için organik arama, doğru mesleki bilgiler, web sitesi ve bilgilendirici içerik üzerinden sürdürülebilir görünürlük planı.",
-    "primaryKeyword": "reklam vermeden doktor tanıtımı",
+    "title": "Doktor Google’da Nasıl Görünür? Reklamsız Yol | Overseas",
+    "h1": "Reklam vermeden doktor Google’da nasıl görünür?",
+    "seoTitle": "Doktor Google’da Nasıl Görünür? Reklamsız Yol | Overseas",
+    "metaDesc": "Doktor Google’da neden çıkmıyor, reklam vermeden nasıl görünür? Sorunu beş dakikada bulan kontrol, ücretsiz Google kaydı ve yapılacakların sırası.",
+    "primaryKeyword": "doktor Google'da nasıl görünür",
     "secondaryKeywords": [
-      "doktor Google'da nasıl görünür",
-      "doktor SEO",
-      "hekim web sitesi SEO",
-      "doktor organik arama"
+      "Google doktor kaydı",
+      "doktor Google'da neden çıkmıyor",
+      "Google doktor profili",
+      "doktor internet görünürlüğü"
     ],
-    "searchIntent": "Organik görünürlük",
+    "searchIntent": "Bilgilendirici",
     "funnel": "MOFU",
-    "readTime": "8 dk okuma",
-    "publishedDate": "29 Eylül 2026",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Doktorlar reklam bütçesi harcamadan; tescilli uzmanlık ve akademik unvanlarını doğru göstererek, kullanıcıların tedavi ve semptom sorularına kanıta dayalı bilgilendirici makalelerle yanıt vererek, Google profil kayıtlarını güncel tutarak ve teknik SEO altyapısını güçlendirerek Google arama sonuçlarında organik olarak üst sıralarda yer alabilir.",
-    "sections": [
-      {
-        "heading": "İlk adım: Hekim kimliğini ve mesleki profili netleştirin",
-        "subheading": "Farklı mecralarda tutarlı unvan, adres ve kabul bilgileri",
-        "paragraphs": [
-          "Doktor reklam yasağı nedeniyle Google görünürlüğü yalnız ücretli reklamlardan ibaretmiş gibi düşünülmemeli. Bir hekimin adının arama motorunda bulunması, mesleki bilgilerinin doğru gösterilmesi ve sağlık sorularına nitelikli içeriklerle yanıt vermesi ayrı bir organik çalışmadır. Buradaki amaç arama sonucunu “satın almak” değil, doğrulanabilir bilgiyi erişilebilir kılmaktır.",
-          "Ad ve soyadı, tescilli uzmanlık alanı, akademik unvan, hasta kabul yeri, çalışma günleri ve kuruma bağlılık farklı sayfalarda birbiriyle çelişmemeli. Doktorun kendi sitesi, çalıştığı kurumun hekim profili ve ücretsiz platform kayıtları tutarlı olmalıdır. Hekimin sahip olmadığı bir uzmanlığı ima etmek veya bir sertifikayı tescilli uzmanlık gibi göstermek görünürlük hedefiyle savunulamaz.",
-          "Bu aşamada “her yere kayıt açalım” yaklaşımı yerine, gerçekten yönetilebilen hesapları seçin. Yönetmelik, arama motoru ve sosyal medya kaydının ücretli ve öne çıkmaya yönelik olmadan yapılabileceğini, arama sonuçlarında kullanılan bilgilerin de tanıtım ilkelerine uygun olmasını düzenler."
-        ]
-      },
-      {
-        "heading": "Web sitesindeki sayfalar neyi anlatmalı?",
-        "subheading": "Hizmet değil, hastalık ve süreç bilgilendirmesi mimarisi",
-        "paragraphs": [
-          "Hekim profili; gerçek mesleki geçmişi, unvanı, yayınları ve hasta kabul bilgilerini açıklayabilir. Hizmet alanındaki bilgilendirme sayfaları ise “kimler için değerlendirilir, olası yararlar ve riskler nedir, hangi sorular sorulmalı?” gibi dengeli sorulara yanıt vermelidir. İçerik, hastaya kişisel tanı koymamalı veya sonucu garanti etmemelidir.",
-          "Her yazıda yazar/mesleki inceleyen, tarih, kaynak ve ilgili kurum bilgisi görünür olmalı. Eski bilgiyi yeni tarih atarak taze göstermeyin; gerçekten güncellendiğinde neyin değiştiğini not edin. Birinci el klinik bilgi kullanılıyorsa hasta mahremiyetini koruyun."
-        ]
-      },
-      {
-        "heading": "Teknik SEO burada nasıl yardımcı olur?",
-        "subheading": "Hız, mobil uyumluluk, iç bağlantı kurgusu ve indeksleme",
-        "paragraphs": [
-          "Hızlı ve mobil uyumlu sayfa, mantıklı başlık yapısı, indekslenebilir URL, düzgün iç bağlantılar ve aynı içeriğin birden fazla adreste tekrar etmemesi temel altyapıdır. Her uzmanlık başlığı için yüzlerce birbirinin aynı şehir sayfası üretmek yerine, hekimin gerçekten yetkili olduğu alanlarda kapsamlı ve anlaşılır sayfalar hazırlayın. Google'da kaçıncı sıraya çıkılacağı garanti edilemez; ölçülmesi gereken şey ilgili aramalarda gösterim, tıklama ve doğru sayfanın bulunmasıdır."
-        ]
-      },
-      {
-        "heading": "ChatGPT ve diğer yapay zekâ aramaları için katkısı",
-        "subheading": "Generative Engine Optimization (GEO) ve güvenilir kaynak referansı",
-        "paragraphs": [
-          "Tutarlı hekim kimliği, erişilebilir kaynaklar ve iyi açıklanmış kurum ilişkisi, yapay zekâ destekli aramalarda bilgilerin anlaşılmasına da yardımcı olabilir. Bunun belirli bir modelin hekimi önereceği anlamına geldiği söylenemez. Ayrı bir GEO değerlendirmesinde İngilizce ve Almanca gibi hedef dillerde örnek sorgularla kaynak gösterimi ölçülebilir."
-        ],
-        "bulletPoints": [
-          "Tescilli uzmanlık ve akademik unvanları tüm dizinlerde eşitleyin.",
-          "Tedavi süreçlerini, riskleri ve hazırlık aşamalarını tarafsız dille anlatın.",
-          "Sayfalarda yayın tarihi, editör ve bilimsel kaynak referanslarını açık tutun.",
-          "Yapılandırılmış veri (Schema.org Physician/MedicalWebPage) işaretlemelerini kurun."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "SEO çalışmaları doktor reklam yasağına girer mi?",
-        "a": "Hayır. Doğrulanabilir mesleki bilgilerin, koruyucu sağlık rehberlerinin ve hekim künyesinin arama motorlarında indekslenmesi tanıtım ve bilgilendirme kapsamındadır; ticari reklam niteliği taşımaz."
-      },
-      {
-        "q": "Bir doktor web sitesinde nelere yer veremez?",
-        "a": "Fiyat, indirim, promosyon, 'en iyi cerrah' gibi üstünlük iddiaları, kesin tedavi garantisi ve izinsiz hasta verilerine web sitesinde yer verilemez."
-      },
-      {
-        "q": "Organik SEO ile Google'da ilk sıraya çıkmak garanti midir?",
-        "a": "Hiçbir profesyonel ajans arama motorlarında kesin sıra garantisi veremez. Başarı; kullanıcı sorgularına verilen doğru ve kaynaklı yanıtların niteliği ve teknik uyum ile ölçülür."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Bakanlığı — 2025 Yönetmeliği, md. 5",
-        "url": "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html"
-      },
-      {
-        "title": "Google Arama Kalite İlkeleri (E-E-A-T)",
-        "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Doktor Reklam Yasağı 2026",
-        "url": "/blog/doktor-reklam-yasagi-2026"
-      },
-      {
-        "title": "Doktor Marka Yönetimi",
-        "url": "/doktor-marka-yonetimi"
-      },
-      {
-        "title": "GEO Hizmeti",
-        "url": "/hizmetler/geo-generative-engine-optimization"
-      },
-      {
-        "title": "Doktor ChatGPT'de Nasıl Görünür?",
-        "url": "/blog/doktor-chatgptde-nasil-gorunur"
-      }
-    ]
+    "quickAnswer": "Doktor, Google’da iki ücretsiz yerde görünür: haritadaki işletme profilinde ve normal arama sonuçlarında. Bunun için doğru bilgilerle doğrulanmış bir profil, Google’ın girebildiği bir hekim sayfası ve hastaların sorularını cevaplayan kaynaklı yazılar gerekir. Sıra satın alınamaz ve garanti edilemez.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "DOC26-05",
@@ -1117,103 +1040,27 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "doktor-kisisel-marka-reklam-yasagi",
     "url": "/blog/doktor-kisisel-marka-reklam-yasagi",
     "category": "Doktor Marka Yönetimi",
-    "title": "Reklam Yasağı İçinde Doktor Kişisel Markası Nasıl Kurulur?",
-    "h1": "Doktor Kişisel Markası: Reklam Yasağı İçinde Görünürlük",
-    "seoTitle": "Doktor Kişisel Markası: Reklam Yasağı İçinde Görünürlük | Overseas Marketing",
-    "metaDesc": "Hekimin mesleki kimliği, web sitesi, bilimsel içerik, dijital itibar ve uluslararası görünürlüğü reklam iddiası kurmadan nasıl planlanır?",
-    "primaryKeyword": "doktor marka yönetimi",
+    "title": "Doktor Kişisel Markası Nasıl Oluşturulur? | Overseas",
+    "h1": "Doktor kişisel markası nasıl oluşturulur?",
+    "seoTitle": "Doktor Kişisel Markası Nasıl Oluşturulur? | Overseas",
+    "metaDesc": "Doktor kişisel markası reklam yasağı içinde nasıl kurulur? Tek cümlelik tanım, konu seçimi, doğru kanal, haftalık düzen ve kaçınılacak hatalar.",
+    "primaryKeyword": "doktor kişisel markası nasıl oluşturulur",
     "secondaryKeywords": [
       "doktor kişisel marka",
-      "doktor dijital itibar",
-      "hekim SEO ajansı",
-      "doktor itibar yönetimi"
+      "doktor dijital marka yönetimi",
+      "hekim itibar yönetimi"
     ],
-    "searchIntent": "Hizmet talebi",
-    "funnel": "BOFU",
-    "readTime": "8 dk okuma",
-    "publishedDate": "29 Eylül 2026",
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Doktor kişisel marka yönetimi; yasak reklamların yerine alternatif aramak değil, tescilli uzmanlık, doğrulanabilir akademik geçmiş, bilimsel içerik üretimi ve kurumsal ilişkilerin şeffaf biçimde dijital ortama aktarılmasıdır. Satın alınmış övgüler veya garanti vaatleri yerine; hastaların sorularını yanıtlayan kaliteli içerik mimarisi ve teknik SEO ile kalıcı itibar inşa edilir.",
-    "sections": [
-      {
-        "heading": "Başlangıç noktası: Gerçek mesleki profil ve E-E-A-T",
-        "subheading": "Tescilli uzmanlık, akademik yayınlar ve doğrulanabilir bilgi",
-        "paragraphs": [
-          "Bir doktorun dijital dünyada tanınması yalnız reklam vermesiyle mümkün değildir. Mesleki kimliğinin anlaşılması, doğru ve erişilebilir bilgi sunması, gerçek uzmanlık alanında bilimsel katkılarının görünmesi daha uzun vadeli bir itibar oluşturur. Doktor marka yönetimi, “yasak reklamın yerine başka bir reklam kanalı” olarak değil, <strong>doğrulanabilir mesleki bilginin tutarlı sunumu</strong> olarak kurulmalıdır.",
-          "Hekimin tescilli uzmanlık alanı, akademik unvanları, çalıştığı kurum, hasta kabul bilgileri, yayınları ve üyelikleri bir ana profil üzerinden kontrol edilir. Farklı platformlarda farklı unvanlar, güncel olmayan çalışma adresleri veya kanıtlanamayan “uluslararası uzman” gibi ifadeler güven kaybettirir. Profildeki her iddianın belgeyle desteklenmesi önemlidir.",
-          "Örneğin bir cerrahın “hangi durumlarda cerrahi seçenek değerlendirilebilir?” sorusunu açıklayan uzmanlık içeriği, “en iyi cerrah benim” iddiasından daha değerlidir. İçerik üretimi hekimle birlikte yapılmalı; ajans tıbbi kanaat icat etmemeli veya belirli bir sonucun herkeste oluşacağını söylememelidir."
-        ]
-      },
-      {
-        "heading": "Web sitesi ve içerik mimarisi nasıl olmalı?",
-        "subheading": "Hasta karar yolculuğuna uygun bilgi mimarisi",
-        "paragraphs": [
-          "Hekim profili, çalışma yeri, uzmanlık alanına ilişkin tarafsız bilgilendirme, sık sorulan sorular ve iletişim bilgileri temel yapıdır. Yazıların tarihi, kaynağı ve mesleki incelemesi görünür olmalıdır. İşlem sayfalarında yalnız olumlu sonuçlardan söz etmek yerine kapsam, değerlendirme gerekliliği ve olası sınırlardan bahsedilmelidir. Hekimin yetkisi dışındaki branşları trafik için eklemeyin.",
-          "Hastanın araması genellikle “en iyi doktor” gibi bir ifadeyle bitmez. İnsanlar süreç, uygunluk, iyileşme, risk ve ikinci görüş soruları sorar. Marka çalışmasının değeri, bu sorulara anlaşılır, dikkatli ve doğru yanıt veren bir bilgi yapısı kurmaktır. Bu içerik arama motorları tarafından bulunabilir; ancak organik sıralama sözü verilemez."
-        ]
-      },
-      {
-        "heading": "Basın, sosyal medya ve yapay zekâ görünürlüğü",
-        "subheading": "Doğrulanabilir bilimsel itibar ve yapay zekâda anlaşılabilirlik",
-        "paragraphs": [
-          "Bilimsel yayınlar, gerçek konferans katılımı, doğrulanabilir röportajlar ve uzmanlık açıklamaları hekim profilini destekleyebilir. Bir haber sitesine ücret karşılığı övgü yazısı yerleştirip bunu bağımsız gazetecilik gibi sunmak doğru bir yöntem değildir. Sosyal içeriklerde sağlık tanıtım sınırları, hasta görselleri ve yorumlar ayrıca incelenir.",
-          "ChatGPT gibi sistemlerde hekim hakkında görünen bilgilerin doğruluğu ve kaynakları da ölçülebilir. Ancak hiçbir ajans modelin belirli hekimi tavsiye edeceğini garanti edemez; sponsorlu ChatGPT reklamı ile organik kaynak görünürlüğü farklı mekanizmalardır."
-        ]
-      },
-      {
-        "heading": "Başarıyı neyle ölçeriz?",
-        "subheading": "Metrikler: Takipçi sayısı değil, doğru hasta ve itibar kalitesi",
-        "paragraphs": [
-          "Hekim adıyla yapılan aramalarda güncel profilin bulunması, ilgili bilgilendirme sayfalarının görünürlüğü, yanlış bilgilerin düzeltilmesi, doğru kaynak bağlantıları ve gelen başvuruların niteliği izlenebilir. Sağlık turizmi varsa dil ve ülkeye göre ayrı ölçüm yapılır. Tek başına takipçi sayısı veya görüntülenme sayısı mesleki itibarın yeterli ölçüsü değildir.",
-          "<strong>Sonuç:</strong> Hekim kişisel markası, satın alınmış övgü ve tedavi garantisi değil; doğrulanabilir uzmanlık, açık kurum ilişkisi ve tutarlı bilgi üretimidir. Overseas Marketing'in <a href=\"/doktor-marka-yonetimi\">doktor marka yönetimi</a> hizmeti bu kapsamda somut bir denetim, içerik ve ölçüm planı sunmalıdır."
-        ],
-        "bulletPoints": [
-          "Doğrulanabilir akademik ve mesleki künyeyi tek merkezden yönetin.",
-          "Tıbbi bilgi içeren tüm sayfaları hekim incelemesi ve güncelleme tarihiyle yayınlayın.",
-          "Yapay zekâ ve arama motorlarında hekimin otoritesini E-E-A-T sinyalleriyle güçlendirin.",
-          "Hukuki risk taşıyan yanıltıcı övgü ve reklam kurgularından uzak durun."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Doktor marka yönetimi ile reklam ajansı hizmeti arasındaki fark nedir?",
-        "a": "Reklam ajansı genellikle hızlı ve doğrudan talep yaratıcı ücretli kampanyalara odaklanır; doktor marka yönetimi ise mevzuat sınırlarında kalarak hekimin bilimsel otoritesini, dijital itibarını ve organik bulunabilirliğini inşa eder."
-      },
-      {
-        "q": "Doktor hakkında basında çıkan haberler mevzuata aykırı olabilir mi?",
-        "a": "Evet. Haber görüntüsü altında ücret karşılığı yayınlanan, üstünlük iddiaları ve talep yaratıcı ifadeler içeren örtülü reklamlar Bakanlık ve Reklam Kurulu tarafından cezalandırılmaktadır."
-      },
-      {
-        "q": "Kişisel marka çalışması ne kadar sürede sonuç verir?",
-        "a": "Kalıcı dijital itibar ve organik SEO görünürlüğü sabır gerektiren bir süreçtir; düzenli içerik üretimi ve teknik optimizasyon ile genellikle 3 ila 6 ay içinde güçlü bir otorite oluşur."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Bakanlığı — 2025 Yönetmeliği",
-        "url": "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Doktor Reklam Yasağı 2026",
-        "url": "/blog/doktor-reklam-yasagi-2026"
-      },
-      {
-        "title": "Reklam Vermeden Doktor Google'da Nasıl Görünür?",
-        "url": "/blog/reklam-vermeden-doktor-googleda-nasil-gorunur"
-      },
-      {
-        "title": "Doktor Marka Yönetimi Hizmet Sayfası",
-        "url": "/doktor-marka-yonetimi"
-      },
-      {
-        "title": "GEO Hizmeti",
-        "url": "/hizmetler/geo-generative-engine-optimization"
-      }
-    ]
+    "quickAnswer": "Önce hangi konuda bilinmek istediğinizi tek cümleyle yazın. Sonra tescilli uzmanlığınızı ve geçmişinizi tek bir hekim sayfasında toplayın. Bir ana kanal seçip hastaların veya meslektaşların gerçek sorularını düzenli cevaplayın. Övgü, fiyat, hasta teşekkürü ve ücretli öne çıkarma kullanmayın.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "DOC26-10",
