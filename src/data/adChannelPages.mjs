@@ -195,14 +195,14 @@ export const META_ADS_TR = {
       alt: 'Diş hekimi muayenehanede hastaya tablet üzerinden tedavi planını anlatıyor',
       text: [
         'Kişiyi değil, hizmeti anlatın. “Saçlarınız mı dökülüyor?” sorusu kişinin sağlık durumuna gönderme yapar. “Saç ekimi süreci İstanbul’da nasıl ilerliyor?” ise süreci anlatır. Onayı yine Meta verir; hiçbir ajans bunu garanti edemez.',
-        'Bedeninden utandıran veya kesin sonuç vadeden metin kullanmayız. Yönetmelik tanıtımda ücret, indirim ve kampanya bilgisini de yasaklar; fiyat sorusunu ekibiniz görüşmede yanıtlar.',
+        'Bedeninden utandıran veya kesin sonuç vadeden metin kullanmayız. Yönetmelik genel tanıtımda fiyatı yasaklar, yetkili kurumların yurt dışına dönük tanıtımında ise fiyat ve indirim duyurusuna izin verir. Fiyat yazılacaksa neyi kapsadığını da yazarız.',
       ],
     },
     {
       id: 'form-mu-whatsapp-mi',
       kicker: 'Başvuru',
       title: 'Form mu, WhatsApp mı, web sitesi mi?',
-      text: ['Sağlık turizmi lead reklamları hızlı başvuru getirir, ama kolay doldurulan form daha az düşünülmüş olabilir. Seçimi ekibin yanıt düzenine göre yaparız.'],
+      text: ['Sağlık turizmi lead reklamları hızlı başvuru getirir, ama kolay doldurulan form daha az düşünülmüş olabilir. Seçimi ekibin yanıt düzenine göre yaparız. Ayrıntılı karşılaştırma [lead formu mu, WhatsApp mı](/blog/saglik-turizmi-reklam-lead-formu-ve-whatsapp) rehberindedir.'],
       table: {
         head: ['Yol', 'Ne zaman uygundur?', 'Zayıf yanı'],
         rows: [
@@ -266,14 +266,14 @@ export const META_ADS_EN = {
       image: 'dental_case_visual',
       text: [
         'Describe the service, not the person. “Are you losing your hair?” refers to someone’s health. “How does a hair transplant in Istanbul work?” explains the process. Meta still makes the decision, and no agency can guarantee approval.',
-        'We do not use text that shames people or promises certain results. The Turkish regulation also bans prices, discounts and campaigns in promotion, so your team answers price questions in conversation.',
+        'We do not use text that shames people or promises certain results. The Turkish regulation bans prices in general promotion, but allows price and discount announcements in promotion aimed abroad by authorised organisations. If a price is shown, we also state what it covers.',
       ],
     },
     {
       id: 'form-mu-whatsapp-mi',
       kicker: 'Inquiries',
       title: 'Form, WhatsApp or website?',
-      text: ['Lead ads bring quick inquiries, but a form that is easy to fill in may also be less considered. We choose according to how your team replies.'],
+      text: ['Lead ads bring quick inquiries, but a form that is easy to fill in may also be less considered. We choose according to how your team replies. See our [lead form or WhatsApp](/blog/saglik-turizmi-reklam-lead-formu-ve-whatsapp) guide for a detailed comparison.'],
       table: {
         head: ['Route', 'When does it suit?', 'Weak point'],
         rows: [
@@ -331,7 +331,7 @@ export const LANDING_PAGE_TR = {
       kicker: 'Kurallar',
       title: 'Landing page’e fiyat ve hasta görseli konur mu?',
       text: [
-        'Yönetmelik, sağlık tanıtımında ücret, indirim ve kampanya bilgisini yasaklar. Bu yüzden sayfaya fiyat yazmak yerine fiyatı nelerin değiştirdiğini anlatır, teklifi görüşmeye bırakırız.',
+        'Yönetmelik genel sağlık tanıtımında fiyatı yasaklar. Yetkili kurumların yurt dışına dönük tanıtımında ise fiyat, indirim ve kampanya duyurusuna izin verir. Fiyat yazılacaksa neyi kapsadığını ve nelerin değiştirdiğini de açıklarız; kesin plan hekim değerlendirmesinden sonra belli olur.',
         'Hasta görseli ve yorumu yalnız yetki belgeli sağlık tesisinin yurt dışına dönük sitesinde, belgelenmiş açık rızayla kullanılır. Yetki belgesi ve HealthTürkiye logosu da bu sitede bulunmalıdır.',
       ],
       sources: [['Resmî Gazete 33075, madde 5, 7 ve 8', REG]],
@@ -395,7 +395,7 @@ export const LANDING_PAGE_EN = {
       kicker: 'Rules',
       title: 'Can the page show prices and patient images?',
       text: [
-        'The Turkish regulation bans prices, discounts and campaigns in health promotion. Instead of a price, we explain what affects it and leave the quote to a conversation.',
+        'The Turkish regulation bans prices in general health promotion, but allows price, discount and campaign announcements in promotion aimed abroad by authorised organisations. If a price is shown, we explain what it covers and what can change it; the final plan depends on the medical assessment.',
         'Patient images and reviews may appear only on the website for abroad of an authorised health facility, with documented explicit consent. The authorisation certificate and HealthTürkiye logo must also be on that site.',
       ],
       sources: [['Official Gazette 33075, articles 5, 7 and 8 (in Turkish)', REG]],

@@ -99,7 +99,7 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       },
       {
         "q": "Yurt dışına fiyatlı reklam verilebilir mi?",
-        "a": "Tedavi fiyatları değişkenlik gösterdiğinden yanıltıcı sabit fiyat veya kampanya/indirim vaatleri yurt dışı tanıtımlarında da yasaktır."
+        "a": "Evet, belirli şartlarla. Yönetmeliğin 8. maddesi, yetki belgeli sağlık tesisi ve aracı kuruluşun yurt dışına dönük tanıtımında indirim, kampanya ve rekabetçi fiyat duyurusu yapmasına izin verir. Tanıtım Türkiye'yi hedeflememeli, Türkçe olmamalı ve yanıltıcı bilgi içermemelidir."
       }
     ],
     "officialSources": [
@@ -11949,96 +11949,27 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizmi-icin-instagram-reklamlari-nasil-verilir",
     "url": "/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir",
     "category": "Performans Pazarlama",
-    "title": "Sağlık Turizmi İçin Instagram Reklamları Nasıl Verilir? Meta Ads Rehberi",
-    "h1": "Sağlık Turizmi İçin Instagram Reklamları Nasıl Verilir? Meta Ads Rehberi",
-    "seoTitle": "Sağlık Turizmi Instagram Reklamları 2026 | Overseas Marketing",
-    "metaDesc": "Meta ve Instagram sağlık turizmi reklamları: Reels vaka videoları, hekim güveni, instant form yerine landing page ve WhatsApp hunisi, politika uyumu rehberi.",
+    "title": "Sağlık Turizmi Instagram Reklamları Nasıl Verilir?",
+    "h1": "Sağlık turizmi Instagram ve Meta reklamları nasıl verilir?",
+    "seoTitle": "Sağlık Turizmi Instagram Reklamları Nasıl Verilir?",
+    "metaDesc": "Klinikler için Instagram ve Meta reklamı rehberi: yetki, ülke ve kitle ayarı, hekim videosu, reddedilen metinler, deneme sırası ve başvuru ölçümü.",
     "primaryKeyword": "sağlık turizmi instagram reklamları",
     "secondaryKeywords": [
       "sağlık turizmi meta ads",
-      "klinik instagram reklamı verme",
-      "sağlık turizmi reels reklamları",
-      "sağlık turizmi lead ads tuzağı",
-      "doktor instagram tanıtımı"
+      "facebook reklamları",
+      "klinik instagram reklamı verme"
     ],
-    "searchIntent": "Ticari ve Taktiksel (Commercial + Practical)",
-    "funnel": "BOFU",
-    "readTime": "12 dk okuma",
-    "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Sosyal Medya & Kreatif Masası",
-    "reviewer": "Medikal Büyüme Kurulu",
-    "quickAnswer": "Sağlık turizmi için Instagram reklamları; statik görseller yerine hekimin vaka analizini ve hasta yolculuğunu anlatan 4K Reels video kreatifleriyle, doğrudan WhatsApp veya yüksek dönüşümlü mobil açılış sayfalarına trafik yönlendirerek kurgulanır. Meta'nın anlık formları (Instant Forms) yüksek oranda kalitesiz lead ürettiği için, ön eleme soruları ve web dönüşüm hunileri tercih edilmelidir.",
-    "sections": [
-      {
-        "heading": "Instagram sağlık turizminde neden görsel güvenin merkezidir?",
-        "subheading": "Estetik, diş ve saç ekiminde sonucun somut kanıtı",
-        "paragraphs": [
-          "Hastalar tıbbi bir ameliyat için ülke değiştirmeden önce kliniğin atmosferini, hekimin el becerisini, personelin ilgisini ve hastane hijyenini görmek ister. Instagram, bu duygusal ve görsel güveni inşa etmek için dünyadaki en etkili platformdur.",
-          "Ancak yalnızca estetik fotoğraflar paylaşmak yetmez; algoritmanın doğru yabancı hasta adaylarını bulabilmesi için Meta Business Manager üzerinden hedef ülke, dil ve ilgi alanı mimarisinin profesyonelce kurulması gerekir."
-        ]
-      },
-      {
-        "heading": "Meta sağlık ve kişisel görünüm politikaları",
-        "subheading": "Reklam hesabının kapatılmasını önleyen kritik sınırlar",
-        "paragraphs": [
-          "Meta (Facebook & Instagram), estetik ve sağlık reklamlarında oldukça hassastır:",
-          "• <strong>Agresif Before/After Yasakları:</strong> Yan yana konulmuş aşırı dramatik ve şok edici öncesi/sonrası fotoğrafları Meta algoritması tarafından otomatik olarak engellenir veya hesap kısıtlamasına yol açar.",
-          "• <strong>Vücut Kusuru Vurgusu:</strong> 'Karnınızdaki yağlardan bıktınız mı?' veya 'Kel kalmaktan korkuyor musunuz?' gibi kullanıcıyı aşağılayıcı veya olumsuz hissettiren metinler yasaktır.",
-          "• <strong>Çözüm:</strong> Operasyon sürecini, hekimin konsültasyon anını, hastanın Türkiye'ye inişinden taburcu oluşuna kadar olan deneyimini anlatan 'Hasta Yolculuğu' (Patient Journey) belgesel formatı kullanılmalıdır."
-        ]
-      },
-      {
-        "heading": "Meta Instant Form tuzağı: Neden form yerine Web / WhatsApp hunisi?",
-        "subheading": "Binlerce boş telefon numarası toplamak yerine gerçek hastaya odaklanmak",
-        "paragraphs": [
-          "Meta Lead Ads (Potansiyel Müşteri Formları) en ucuz lead toplama yoludur. Ancak Instagram kullanıcının profildeki eski numarasını otomatik doldurduğu için çoğu kişi formu gönderdiğini dahi fark etmez. Sonuç: 'Ben form doldurmadım', 'Fiyat ne kadar?', 'Yanlışlıkla bastım' diyen yüzlerce kalitesiz başvuru.",
-          "Bunun yerine reklam doğrudan hızlı açılan mobil açılış sayfasına yönlendirilmeli; kullanıcıya 'Kaç greft saç düşünüyorsunuz?', 'Hangi diş bölgeniz eksik?' gibi 2-3 ön eleme sorusu sorulmalı veya doğrudan WhatsApp üzerinden hekim asistanıyla yazışmaya başlatılmalıdır."
-        ]
-      },
-      {
-        "heading": "Yüksek dönüşüm sağlayan 3 kreatif formatı",
-        "subheading": "Avrupa pazarında test edilmiş en başarılı reklam türleri",
-        "paragraphs": [
-          "1. <strong>Hekim Açıklamalı Vaka İncelemesi:</strong> Hekimin elinde röntgen veya modelle karmaşık bir vakayı nasıl çözdüğünü ana dilinde veya kaliteli İngilizce altyazıyla anlattığı videolar.",
-          "2. <strong>Yabancı Hasta Deneyimi (UGC / Vaka Röportajı):</strong> İngiltere veya Almanya'dan gelmiş gerçek bir hastanın klinikteki tecrübesini kendi aksanıyla anlattığı samimi röportajlar.",
-          "3. <strong>Klinik Turu ve Teknoloji Vitrini:</strong> Ameliyathane hijyeni, 3D tomografi cihazları ve sterilizasyon standartlarını gösteren kurumsal güven videoları."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Instagram reklamlarında hedef kitle nasıl seçilmelidir?",
-        "a": "Artık aşırı daraltılmış ilgi alanları yerine; Meta Advantage+ kitle hedeflemesiyle hedef ülke (örn. UK) ve dil filtresi (English) seçilmeli, algoritmanın en iyi kreatif üzerinden doğru hastaları bulmasına izin verilmelidir."
-      },
-      {
-        "q": "WhatsApp mesaj reklamları sağlık turizminde verimli midir?",
-        "a": "Evet, doğrudan WhatsApp'a yönlendiren reklamlar (Click-to-WhatsApp) ilk temas hızını çok artırır. Ancak nöbetçi koordinatörün 90 saniye içinde yanıt vermesi şarttır."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Meta Advertising Standards — Health and Personal Appearance",
-        "url": "https://www.facebook.com/policies/ads/"
-      },
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Performans Pazarlama",
-        "url": "/hizmetler/performans-pazarlama"
-      },
-      {
-        "title": "Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?",
-        "url": "/blog/saglik-turizminde-lead-kalitesi"
-      },
-      {
-        "title": "Sağlık Turizmi Landing Page Nasıl Olmalı?",
-        "url": "/blog/saglik-turizmi-landing-page-nasil-olmali"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "7 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Sağlık turizmi yetki belgesi olan kurum, yurt dışına dönük ayrı bir hesap üzerinden, Türkçe dışındaki bir dilde reklam verebilir. Tek ülke seçin, Türkiye’yi hedeflemeyin ve otomatik hedef kitleyi kapatın. Hekimin bir soruyu yanıtladığı kısa videoyla başlayın. Sonucu form sayısıyla değil, ulaşılan uygun kişiyle ölçün.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K094",
@@ -15210,6 +15141,33 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "author": "Overseas Marketing",
     "reviewer": "",
     "quickAnswer": "Tedaviyi ve Türkiye’yi birlikte anlatan aramalarla başlayın. Kelimeleri Türkçeden çevirmeyin; hedef dilde insanların nasıl aradığına bakın. Tam ve sıralı eşlemeyle dar bir grup kurun. İş, eğitim ve ücretsiz tedavi arayanları negatif listeye alın, sonra listeyi arama terimleri raporuyla düzeltin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
+  },
+  {
+    "id": "P06-META-FORM",
+    "slug": "saglik-turizmi-reklam-lead-formu-ve-whatsapp",
+    "url": "/blog/saglik-turizmi-reklam-lead-formu-ve-whatsapp",
+    "category": "Performans Pazarlama",
+    "title": "Sağlık Turizmi Lead Formu mu, WhatsApp mı?",
+    "h1": "Sağlık turizmi reklamlarında lead formu mu WhatsApp mı?",
+    "seoTitle": "Sağlık Turizmi Lead Formu mu, WhatsApp mı?",
+    "metaDesc": "Meta lead formu, WhatsApp ve açılış sayfası hangi kliniğe uyar? Form soruları, telefon doğrulama, kişisel veri sınırı, CRM kaydı ve örnek hesap.",
+    "primaryKeyword": "sağlık turizmi lead formu",
+    "secondaryKeywords": [
+      "sağlık turizmi whatsapp reklamları",
+      "meta lead reklamları",
+      "whatsapp crm"
+    ],
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "7 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Ekibiniz başvuruyu aynı gün arayabiliyorsa Meta lead formu, hedef dilde anında yazışabiliyorsa WhatsApp uygundur. Tedavi uzun açıklama istiyorsa açılış sayfasını seçin. Hangisini seçerseniz seçin, ilk temasta tıbbi bilgi istemeyin ve her başvuruyu kaynağıyla birlikte CRM’e kaydedin.",
     "sections": [],
     "faqs": [],
     "officialSources": [],
