@@ -38,16 +38,16 @@ export const DoctorBrandingSection: React.FC<DoctorBrandingSectionProps> = ({
 
           <h2 className="font-['Inter_Tight'] text-3xl sm:text-4xl font-extrabold text-[#222222] tracking-tight leading-tight">
             {isEn ? (
-              <>Doctor Brand Management: <span className="text-[#446CB5]">Patients Buy the Doctor First</span></>
+              <>Doctor Brand Management: <span className="text-[#446CB5]">Patients Look Up the Doctor First</span></>
             ) : (
-              <>Doktor Marka Yönetimi: <span className="text-[#446CB5]">Hasta Önce Doktoru Satın Alır</span></>
+              <>Doktor Marka Yönetimi: <span className="text-[#446CB5]">Hasta Önce Doktoru Araştırır</span></>
             )}
           </h2>
 
           <p className="text-base sm:text-lg text-[#595F69] leading-relaxed">
             {isEn
-              ? 'Great ads get your clinic noticed. But clinical trust is built by the surgeon. Before booking flights, prospective foreign patients scrutinize the doctor’s credentials, clinical philosophy, patient reviews, and AI/Google digital authority.'
-              : 'Sağlık turizminde iyi bir reklam hastanın sizi fark etmesini sağlar. Ancak hastanın size güvenmesini sağlayan şey reklamın kendisi değildir. Profilinize giren hasta kim olduğunuzu, tecrübenizi, hasta yorumlarınızı ve yapay zeka & Google görünürlüğünüzü araştırır.'}
+              ? 'Before choosing a clinic abroad, patients want to know who will treat them. We help them find the doctor’s real specialty, training and workplace, stated the same way on every channel and within Turkish health promotion rules.'
+              : 'Yurt dışında klinik seçen hasta, kendisini kimin tedavi edeceğini bilmek ister. Hekimin gerçek uzmanlığını, eğitimini ve çalıştığı yeri her kanalda aynı biçimde ve mevzuata uygun göstermesine yardımcı oluruz.'}
           </p>
         </div>
 
@@ -60,17 +60,17 @@ export const DoctorBrandingSection: React.FC<DoctorBrandingSectionProps> = ({
               <div className="relative">
                 <img 
                   src="/brand/desktop/02-doctor-brand-desktop.webp" 
-                  alt={isEn ? "Doctor Brand Management & Global Authority" : "Doktor Marka Yönetimi Dijital Profil ve Güven Sistemi"}
+                  alt={isEn ? "Doctor being filmed for an informative video, with two physician profiles on phone screens" : "Bilgilendirme videosu çekilen hekim ve telefon ekranlarında iki hekim profili"}
                   className="w-full h-auto object-cover max-h-[380px] transition-transform duration-500 group-hover:scale-102" 
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#16202E]/80 via-transparent to-transparent flex items-end p-6">
                   <div className="text-white space-y-1">
                     <div className="flex items-center gap-2 text-xs font-semibold text-[#60A5FA]">
                       <ShieldCheck className="w-4 h-4 text-[#60A5FA]" />
-                      <span>{isEn ? 'Personal Digital Identity & Authority' : 'Kişisel Dijital Kimlik & İtibar'}</span>
+                      <span>{isEn ? 'Professional Digital Identity' : 'Mesleki Dijital Kimlik'}</span>
                     </div>
                     <p className="font-['Inter_Tight'] font-bold text-lg text-white">
-                      {isEn ? 'We Transform Surgeon Expertise Into a World-Class Brand' : 'Doktorunuzun Uzmanlığını Güçlü Bir Markaya Dönüştürüyoruz'}
+                      {isEn ? 'Your Expertise, Explained Clearly' : 'Uzmanlığınız, Anlaşılır Biçimde'}
                     </p>
                   </div>
                 </div>
@@ -82,55 +82,55 @@ export const DoctorBrandingSection: React.FC<DoctorBrandingSectionProps> = ({
           <div className="lg:col-span-6 space-y-6">
             <div className="space-y-4">
               <h3 className="font-['Inter_Tight'] text-xl font-bold text-[#222222]">
-                {isEn ? 'Why Doctor Brand Management Is Essential' : 'Neden Doktor Marka Yönetimi Şart?'}
+                {isEn ? 'What Does It Cover?' : 'Neleri Kapsar?'}
               </h3>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="p-4 rounded-2xl bg-white border border-[#DDE2E8] space-y-2 shadow-xs hover:border-[#446CB5]/40 transition-colors">
                   <div className="flex items-center gap-2 text-sm font-bold text-[#222222]">
                     <Sparkles className="w-4 h-4 text-[#446CB5]" />
-                    <span>{isEn ? 'High-Trust Profile' : 'Güven Odaklı Profil'}</span>
+                    <span>{isEn ? 'Verified Doctor Profile' : 'Doğrulanmış Hekim Bilgisi'}</span>
                   </div>
                   <p className="text-xs text-[#595F69] leading-relaxed">
                     {isEn
-                      ? 'Structuring your Instagram and digital presence to remove patient skepticism and accelerate booking decisions.'
-                      : 'Instagram & Google profillerinizi uluslararası hastanın kararını kolaylaştıracak içerik yapısına kavuşturuyoruz.'}
+                      ? 'One approved text for your title, specialty, training and workplace, used on every channel.'
+                      : 'Unvan, uzmanlık, eğitim ve kurum bilginiz için bütün kanallarda kullanılan tek onaylı metin.'}
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-[#DDE2E8] space-y-2 shadow-xs hover:border-[#446CB5]/40 transition-colors">
                   <div className="flex items-center gap-2 text-sm font-bold text-[#222222]">
                     <Search className="w-4 h-4 text-[#446CB5]" />
-                    <span>{isEn ? 'SEO & GEO Authority' : 'SEO & GEO Görünürlüğü'}</span>
+                    <span>{isEn ? 'Google and AI Visibility' : 'Google ve Yapay Zekâ Görünürlüğü'}</span>
                   </div>
                   <p className="text-xs text-[#595F69] leading-relaxed">
                     {isEn
-                      ? 'Amplifying medical expertise signals so Google, ChatGPT, and Gemini cite and recommend the surgeon.'
-                      : 'Google aramalarında ve ChatGPT / Gemini yapay zeka sorgularında doktorunuzun dijital uzmanlık sinyallerini öne çıkarıyoruz.'}
+                      ? 'We check what Google, ChatGPT and Gemini say about you and trace mistakes to their source. No tool’s answer can be guaranteed.'
+                      : 'Google, ChatGPT ve Gemini’nin sizi nasıl anlattığını kontrol eder, yanlışın kaynağını ararız. Hiçbir aracın yanıtı garanti edilemez.'}
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-[#DDE2E8] space-y-2 shadow-xs hover:border-[#446CB5]/40 transition-colors">
                   <div className="flex items-center gap-2 text-sm font-bold text-[#222222]">
                     <TrendingUp className="w-4 h-4 text-[#446CB5]" />
-                    <span>{isEn ? 'Higher Ad Conversions' : 'Yüksek Reklam Dönüşümü'}</span>
+                    <span>{isEn ? 'Informative Content' : 'Bilgilendirici İçerik'}</span>
                   </div>
                   <p className="text-xs text-[#595F69] leading-relaxed">
                     {isEn
-                      ? 'Patients connect having already bought into the doctor, relieving coordinators of initial trust-building friction.'
-                      : 'Hasta doktoru önceden tanıyarak iletişime geçer, satış ekibinin sıfırdan güven inşa etme yükü hafifler.'}
+                      ? 'You answer the questions patients ask most. We plan and edit; nothing is published without your approval.'
+                      : 'Hastaların en çok sorduğu soruları siz cevaplarsınız. Biz planlar ve düzenleriz; onayınız olmadan yayımlamayız.'}
                   </p>
                 </div>
 
                 <div className="p-4 rounded-2xl bg-white border border-[#DDE2E8] space-y-2 shadow-xs hover:border-[#446CB5]/40 transition-colors">
                   <div className="flex items-center gap-2 text-sm font-bold text-[#222222]">
                     <MessageSquareHeart className="w-4 h-4 text-[#446CB5]" />
-                    <span>{isEn ? 'Patient Advocacy & Reviews' : 'Hasta Deneyimi & İtibar'}</span>
+                    <span>{isEn ? 'Online Reputation' : 'Dijital İtibar'}</span>
                   </div>
                   <p className="text-xs text-[#595F69] leading-relaxed">
                     {isEn
-                      ? 'Positioning verified patient testimonials and transformation stories transparently and impactfully.'
-                      : 'Gerçek hasta yorumlarını, video deneyimlerini ve başarı hikayelerini şeffaf ve etki odaklı şekilde konumlandırıyoruz.'}
+                      ? 'We find wrong listings and watch new reviews. We do not use patient testimonials to advertise doctors.'
+                      : 'Yanlış kayıtları bulur, yeni yorumları izleriz. Hasta teşekkürünü hekim reklamı olarak kullanmayız.'}
                   </p>
                 </div>
               </div>
