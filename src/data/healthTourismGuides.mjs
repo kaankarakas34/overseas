@@ -10,6 +10,7 @@ import { WEB_GUIDES } from './webGuides.mjs';
 import { SEO_GUIDES } from './seoGuides.mjs';
 import { GEO_GUIDES } from './geoGuides.mjs';
 import { CRM_GUIDES } from './crmGuides.mjs';
+import { DOCTOR_GUIDES } from './doctorGuides.mjs';
 import { META_ADS_GUIDES } from './metaAdsGuides.mjs';
 import { HOSPITAL_SEO_GUIDE } from './hospitalSeoGuide.mjs';
 
@@ -537,7 +538,7 @@ const FACILITATORS = {
   },
 };
 
-export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...CRM_GUIDES, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
+export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
   path,
   tr: { path, ...turkish },
   en: { path, ...english },

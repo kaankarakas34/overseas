@@ -295,6 +295,7 @@ const ROUTES = [
         <h3>Bağlı Hizmet Merkezi ve İlgili Çözümler</h3>
         <p><strong>Üst Hizmet Merkezi:</strong> <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka Yönetimi Merkezi</a></p>
         <p><strong>İlgili Çözümler:</strong> <a href="/hizmetler/sosyal-medya-yonetimi">Sosyal Medya Yönetimi</a> | <a href="/hizmetler/icerik-produksiyon">İçerik ve Prodüksiyon</a> | <a href="/doktor-reklam-ajansi">Doktor Reklam Ajansı</a></p>
+        <p><strong>Rehberler:</strong> <a href="/blog/doktor-web-sitesi-nasil-olmali">Doktor web sitesi nasıl olmalı?</a> | <a href="/blog/muayenehane-dijital-kimlik-yonetimi">Muayenehane dijital kimliği</a> | <a href="/blog/doktor-dijital-gorunurluk-analizi">Doktor görünürlük analizi</a></p>
         <p><strong>Entegre Ekosistem:</strong> <a href="/sektorler">Klinik Branşlar (16 Branş)</a> | <a href="/ulkeler">Hedef Pazarlar ve Koridorlar</a> | <a href="/blog">Hekim Bilgi Merkezi</a></p>
       </section>
     `
