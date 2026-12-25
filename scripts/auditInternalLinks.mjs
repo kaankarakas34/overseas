@@ -13,7 +13,7 @@ const tracked = [["/hizmetler/saglik-turizmi-google-ads","/saglik-turizmi-google
   ["/hizmetler/klinik-web-tasarim","/saglik-turizmi-web-tasarim"],
   ["/hizmetler/saglik-turizmi-landing-page","/saglik-turizmi-landing-page"],
   ["/blog/saglik-turizmi-landing-page-rehberi","/blog/saglik-turizmi-landing-page-nasil-olmali"],
-  ["/blog/saglik-turizmi-seo-ve-geo-entegrasyonu","/saglik-turizmi/seo-geo-stratejisi"],
+  ["/blog/saglik-turizmi-seo-ve-geo-entegrasyonu","/blog/geo-ile-seo-arasindaki-fark"],
   ["/blog/saglik-turizmi-geo-nedir","/blog/geo-ile-seo-arasindaki-fark"],
   ["/blog/saglik-turizmi-crm-secimi","/blog/saglik-turizminde-lead-kalitesi"],
   ["/blog/saglik-turizmi-sosyal-medya-yonetimi","/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir"],

@@ -110,7 +110,7 @@ export const HEALTH_GEO_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Arama ile yapay zekâ görünürlüğünün tek planda nasıl birleştiğini [sağlık turizmi SEO ve GEO stratejisi](/saglik-turizmi/seo-geo-stratejisi) rehberinde okuyabilirsiniz.',
+    text: 'Kendi sorularınızı nasıl seçip kaydedeceğinizi [yapay zekâ görünürlük analizi](/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir) rehberinde okuyabilirsiniz.',
   },
   cta: {
     title: 'Yapay zekâ kliniğiniz hakkında ne söylüyor, birlikte bakalım',

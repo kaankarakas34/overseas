@@ -308,5 +308,5 @@ export const DICTIONARY_TERMS = [
 export const dictionaryGuides = [
   {url: '/blog/saglik-turizmi-pazarlamasi-nasil-yapilir', title: 'Sağlık turizmi pazarlama rehberi'},
   {url: '/blog/saglik-turizminde-hasta-kazanma-maliyeti', title: 'Hasta kazanma maliyetini hesaplama'},
-  {url: '/saglik-turizmi/seo-geo-stratejisi', title: 'Sağlık turizminde SEO ve GEO stratejisi'},
+  {url: '/blog/geo-ile-seo-arasindaki-fark', title: 'GEO ile SEO arasındaki fark'},
 ];

@@ -369,7 +369,7 @@ const ROUTES = [
         <p><strong>Tamamlayıcı Çözümler:</strong> <a href="/hizmetler/geo-generative-engine-optimization">GEO (Yapay Zekâ Görünürlüğü)</a> | <a href="/hizmetler/web-sitesi-landing-page">Web Sitesi & Landing Page</a> | <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a></p>
         <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar Merkezi</a> (<a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Hedef Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>, <a href="/fransa-saglik-turizmi-reklamlari">Fransa</a>)</p>
-        <p><strong>İlgili Rehber:</strong> <a href="/saglik-turizmi/seo-geo-stratejisi">Sağlık Turizmi İçin SEO ve GEO Stratejisi</a></p>
+        <p><strong>İlgili Rehber:</strong> <a href="/blog/geo-ile-seo-arasindaki-fark">GEO ile SEO arasındaki fark</a></p>
       </section>
     `
   },

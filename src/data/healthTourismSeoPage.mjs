@@ -89,7 +89,7 @@ export const HEALTH_SEO_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Arama ile yapay zekâ görünürlüğünün birlikte nasıl planlandığını [sağlık turizmi SEO ve GEO stratejisi](/saglik-turizmi/seo-geo-stratejisi) rehberinde okuyabilirsiniz. Çok branşlı kurumlar için [hastane SEO ve GEO](/blog/hastane-seo-geo-stratejisi) rehberini hazırladık.',
+    text: 'Arama ile yapay zekâ görünürlüğünün nerede ayrıldığını ve hangisinden başlanacağını [GEO ile SEO arasındaki fark](/blog/geo-ile-seo-arasindaki-fark) yazısında okuyabilirsiniz. Çok branşlı kurumlar için [hastane SEO ve GEO](/blog/hastane-seo-geo-stratejisi) rehberini hazırladık.',
   },
   cta: {
     title: 'Sitenizin hangi aramalarda göründüğüne birlikte bakalım',

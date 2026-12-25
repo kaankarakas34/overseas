@@ -6756,8 +6756,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/saglik-turizmi-web-sitesi"
       },
       {
-        "title": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi",
-        "url": "/saglik-turizmi/seo-geo-stratejisi"
+        "title": "GEO ile SEO Arasındaki Fark Nedir?",
+        "url": "/blog/geo-ile-seo-arasindaki-fark"
       }
     ]
   },
@@ -6787,122 +6787,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "faqs": [],
     "officialSources": [],
     "internalLinks": []
-  },
-  {
-    "id": "K052",
-    "slug": "saglik-turizmi-seo-geo-stratejisi",
-    "url": "/saglik-turizmi/seo-geo-stratejisi",
-    "category": "Ajans, reklam, SEO ve web",
-    "title": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi",
-    "h1": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi",
-    "seoTitle": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi. sağlık turizmi ajansı hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
-    "primaryKeyword": "sağlık turizmi ajansı",
-    "secondaryKeywords": [
-      "sağlık turizmi web sitesi",
-      "sağlık turizmi reklam",
-      "sağlık turizmi firmaları"
-    ],
-    "searchIntent": "Ticari",
-    "funnel": "BOFU",
-    "readTime": "6-8 dk okuma",
-    "publishedDate": "2026",
-    "author": "Overseas Marketing",
-    "reviewer": "",
-    "quickAnswer": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi ajansı konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle sağlık turizmi ajansı alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "sağlık turizmi ajansı kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi ajansı ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye ana sayfa",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Ajansı Ne İş Yapar?",
-        "url": "/saglik-turizmi-ajansi"
-      },
-      {
-        "title": "Sağlık Turizmi Reklamı Nasıl Verilir?",
-        "url": "/saglik-turizmi-reklami-nasil-verilir"
-      },
-      {
-        "title": "Sağlık Turizmi Web Sitesi Nasıl Olmalı?",
-        "url": "/saglik-turizmi-web-sitesi"
-      }
-    ]
   },
   {
     "id": "K053",
