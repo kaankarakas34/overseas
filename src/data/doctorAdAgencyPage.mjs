@@ -174,7 +174,7 @@ export const DOCTOR_AD_EN = {
           ['Required details', 'Date of last update and editor’s contact on the site', 'Authorisation certificate and HealthTürkiye logo'],
         ],
       },
-      outro: 'If you have the certificate, continue with [how to advertise health tourism](/saglik-turizmi-reklami-nasil-verilir). If you are a doctor thinking of advertising abroad, read [this article](/blog/doktor-yurt-disina-reklam-verebilir-mi) (Turkish) first.',
+      outro: 'If you have the certificate, continue with [how to advertise health tourism](/saglik-turizmi-reklami-nasil-verilir). If you are a doctor thinking of advertising abroad, read [this article](/blog/doktor-yurt-disina-reklam-verebilir-mi) first.',
     },
     {
       id: 'hizmetler',

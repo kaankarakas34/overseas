@@ -176,7 +176,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
               ['Keywords', 'Limited', 'No words such as “best” or “cheap”'],
             ],
           },
-          outro: 'Advertising abroad has its own rules: [can a doctor advertise abroad](/blog/doktor-yurt-disina-reklam-verebilir-mi) (Turkish).',
+          outro: 'Advertising abroad has its own rules: [can a doctor advertise abroad](/blog/doktor-yurt-disina-reklam-verebilir-mi).',
         },
         {
           id: 'takip',
@@ -357,7 +357,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
             'Speaking on topics outside your specialty',
             'Accounts opened in the agency’s name; you may lose them all when you part ways',
           ],
-          outro: 'Separate articles cover patient images and reviews: [before and after photos](/blog/doktor-oncesi-sonrasi-fotograf) and [patient reviews](/blog/doktor-hasta-yorumu-paylasabilir-mi) (both Turkish).',
+          outro: 'Separate articles cover patient images and reviews: [before and after photos](/blog/doktor-oncesi-sonrasi-fotograf) and [patient reviews](/blog/doktor-hasta-yorumu-paylasabilir-mi) (the second in Turkish).',
         },
         {
           id: 'olcum',

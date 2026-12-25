@@ -49,7 +49,7 @@ try {
   }
   for (const [url, date] of [
     ['/blog/saglik-turizmi-reklam-mevzuati-2026', '2026-10-19'],
-    ['/blog/doktor-google-ads-verebilir-mi', '2026-09-29'],
+    ['/blog/doktor-hasta-yorumu-paylasabilir-mi', '2026-09-29'],
     ['/saglik-turizmi/nedir', undefined],
   ]) {
     assert.equal((await page.goto(base.origin + url + '/')).status(), 200);

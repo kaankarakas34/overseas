@@ -262,7 +262,7 @@ export const DOCTOR_BRAND_EN = {
           ['If the doctor leaves', 'Keeps their own website and account', 'Updates its page'],
         ],
       },
-      outro: 'In medical tourism, both should show the same facts. Work aimed at foreign patients runs through the authorised facility’s channels; the rules are in our article on [advertising abroad](/blog/doktor-yurt-disina-reklam-verebilir-mi) (Turkish).',
+      outro: 'In medical tourism, both should show the same facts. Work aimed at foreign patients runs through the authorised facility’s channels; the rules are in our article on [advertising abroad](/blog/doktor-yurt-disina-reklam-verebilir-mi).',
     },
     {
       id: 'olcum',

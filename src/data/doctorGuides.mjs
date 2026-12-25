@@ -193,7 +193,7 @@ const SITE_GUIDE = {
             ['Patient images during surgery', 'Not allowed'],
           ],
         },
-        outro: `See [before and after photos](${PHOTO}) for all the image conditions and the [doctor advertising ban](${BAN}) for the general limits (both in Turkish). Your legal adviser should also read the text before it goes live.`,
+        outro: `See [before and after photos](${PHOTO}) for all the image conditions and the [doctor advertising ban](${BAN}) for the general limits (the second in Turkish). Your legal adviser should also read the text before it goes live.`,
       },
       {
         id: 'tedavi-sayfasi',
@@ -227,7 +227,7 @@ const SITE_GUIDE = {
           'That site shows the authorisation certificate and the HealthTürkiye logo.',
           'The facility’s foreign-language site can present the doctor with their real specialty and workplace.',
         ],
-        outro: `We cover [doctors advertising abroad](${ABROAD}) in a separate article (Turkish) and language structure on the [multilingual website](${MULTI}) page.`,
+        outro: `We cover [doctors advertising abroad](${ABROAD}) in a separate article and language structure on the [multilingual website](${MULTI}) page.`,
       },
     ],
     faq: [
@@ -429,7 +429,7 @@ const PRACTICE_GUIDE = {
             ['Days 22–30', 'One social account and four informative posts', 'Each post has been checked against the rules'],
           ],
         },
-        outro: `See the [social media rules for doctors](${SOCIAL}) (Turkish) when choosing topics. Open only as many channels as you can keep up to date.`,
+        outro: `See the [social media rules for doctors](${SOCIAL}) when choosing topics. Open only as many channels as you can keep up to date.`,
       },
       {
         id: 'olcum',
