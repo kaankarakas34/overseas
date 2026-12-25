@@ -1,9 +1,10 @@
 // Üç bilgi rehberinin tek kaynağı (TR ve EN): /saglik-turizmi/nasil-yapilir, /saglik-turizmi/acentalari, /saglik-turizmi/araci-kurumlar.
-// Alttaki liste ayrıca hospitalSeoGuide.mjs içindeki hastane SEO ve GEO rehberini yayınlar.
+// Alttaki liste ayrıca hospitalSeoGuide.mjs içindeki hastane SEO ve GEO rehberini, germanyGuides.mjs içindeki dört Almanya yazısını yayınlar.
 // Konu ayrımı: nasil-yapilir sağlık tesisinin yolunu, acentalari aracı kuruluşun günlük işini, araci-kurumlar hastane ile aracı kuruluş iş birliğini anlatır.
 // Mevzuat cümlelerinin dayanağı: 26.04.2025 tarihli ve 32882 sayılı Resmî Gazete ile ekleri; reklam cümleleri 12.11.2025 tarihli ve 33075 sayılı Resmî Gazete, madde 8.
 // Madde numarası verilmeyen öneriler Overseas'ın çalışma önerisidir.
 
+import { GERMANY_GUIDES } from './germanyGuides.mjs';
 import { HOSPITAL_SEO_GUIDE } from './hospitalSeoGuide.mjs';
 
 const REGULATION = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm';
@@ -530,7 +531,7 @@ const FACILITATORS = {
   },
 };
 
-export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE].map(({ path, tr: turkish, en: english }) => ({
+export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES].map(({ path, tr: turkish, en: english }) => ({
   path,
   tr: { path, ...turkish },
   en: { path, ...english },

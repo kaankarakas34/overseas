@@ -13189,252 +13189,108 @@
     "id": "K101",
     "slug": "almanyadan-turkiyeye-hasta-nasil-getirilir",
     "url": "/blog/almanyadan-turkiyeye-hasta-nasil-getirilir",
-    "category": "Pazar Rehberleri (DACH)",
-    "title": "Almanya’dan Türkiye’ye Hasta Nasıl Getirilir? DACH Sağlık Turizmi Rehberi",
-    "h1": "Almanya’dan Türkiye’ye Hasta Nasıl Getirilir? DACH Sağlık Turizmi Rehberi",
-    "seoTitle": "Almanya'dan Hasta Getirme Rehberi 2026 | Overseas Marketing",
-    "metaDesc": "Almanya, Avusturya ve İsviçre'den (DACH) hasta getirme: Alman hasta psikolojisi, TÜV/JCI kalite sertifikaları, Almanca çağrı merkezi ve yasal süreçler.",
-    "primaryKeyword": "almanyadan türkiyeye hasta getirme",
+    "category": "Pazar Rehberleri",
+    "title": "Almanya’dan Sağlık Turizmi Hastası Nasıl Bulunur?",
+    "h1": "Almanya’dan Türkiye’ye hasta nasıl getirilir?",
+    "seoTitle": "Almanya’dan Sağlık Turizmi Hastası Nasıl Bulunur?",
+    "metaDesc": "Almanya’dan hasta bulmak isteyen klinikler için: Alman tüketici kurumlarının öğütleri, diş tedavisi, sigorta sorusu, dönüş sonrası takip ve ilk adımlar.",
+    "primaryKeyword": "almanya'dan hasta bulma",
     "secondaryKeywords": [
       "almanya sağlık turizmi",
       "alman hasta bulma",
-      "dach bölgesi medikal turizm",
-      "almanya sağlık reklamları",
-      "almanca hasta koordinatörü"
+      "almanya sağlık turizmi pazarlama"
     ],
-    "searchIntent": "Ticari ve Stratejik (Commercial + DACH Strategy)",
-    "funnel": "BOFU",
-    "readTime": "13 dk okuma",
-    "publishedDate": "5 Ekim 2026",
-    "author": "Overseas DACH Masası",
-    "reviewer": "Medikal Pazar Direktörlüğü",
-    "quickAnswer": "Almanya'dan Türkiye'ye hasta getirmek; Alman hastaların yüksek hijyen, kanıtlanmış akreditasyon (JCI, ISO, TÜV) ve sözleşme sadakati beklentisini karşılayan, kusursuz Almanca dilinde (Native German) hasta iletişimi sunan ve hem Alman vatandaşlarını hem de Türk kökenli gurbetçileri ayrı stratejilerle hedefleyen bir modelle mümkündür.",
-    "sections": [
-      {
-        "heading": "Almanya ve DACH pazarı: Yüksek kârlılık ve titiz hasta profili",
-        "subheading": "Avrupa'nın en büyük ekonomisinde sağlık turizmi dinamikleri",
-        "paragraphs": [
-          "Almanya, Avusturya ve İsviçre'yi kapsayan DACH bölgesi, hasta başına düşen gelir (Revenue per Patient) bakımından en yüksek pazarlardan biridir. Alman hastalar İngilizlere kıyasla daha sorgulayıcıdır; ameliyathane havalandırma standartlarından kullanılan cerrahi malzemenin menşeine kadar her detayı yazılı olarak bilmek isterler.",
-          "Ancak bir Alman hasta kliniğinize güvenip tedavi olduğunda, çevresindeki herkese sizi tavsiye eder ve mükemmel bir referral kaynağına dönüşür."
-        ]
-      },
-      {
-        "heading": "İki farklı hedef kitle: Alman vatandaşları vs Gurbetçi Türkler",
-        "subheading": "Aynı ülkede iki tamamen farklı pazarlama stratejisi",
-        "paragraphs": [
-          "• <strong>Yerel Almanlar (Bio-Deutsche):</strong> Almanca web siteleri, medikal sertifikalar, hukuki garanti metinleri ve rasyonel fayda dili gerekir.",
-          "• <strong>Gurbetçi Türkler:</strong> Türkçe reklamlar, vatan ziyaretiyle birleştirilen tedavi paketleri, akraba tavsiyesi ve sıcak duygusal bağ odaklı iletişim etkilidir."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Almanca bilmeyen bir ekiple Almanya pazarına girilebilir mi?",
-        "a": "Kesinlikle hayır. Almanca bilmeyen veya çatpat konuşan satış ekipleri Alman hastaları anında kaybeder. Ekipte en az bir anadili Almanca olan koordinatör bulunmalıdır."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      },
-      {
-        "title": "Sağlık Bakanlığı Uluslararası Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Almanya Sağlık Turizmi Google Ads Rehberi",
-        "url": "/blog/almanya-saglik-turizmi-google-ads-rehberi"
-      },
-      {
-        "title": "Almanya’da Türkçe ve Almanca Sağlık Reklamı",
-        "url": "/blog/almanyada-turkce-ve-almanca-saglik-reklami"
-      },
-      {
-        "title": "Almanya Sağlık Turizmi SEO Stratejisi",
-        "url": "/blog/almanya-saglik-turizmi-seo-stratejisi"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "8 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Önce Almanca karşılayabileceğiniz tek bir tedavi seçin. Hekimi, yazılı maliyeti, riskleri ve dönüşteki takibi Almanca anlatan bir sayfa hazırlayın. Soruları yanıtlayacak kişi belli olmadan reklama başlamayın. Sigortanın ne ödediği konusunda söz vermeyin; hastayı kendi sigortasına yönlendirin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K102",
     "slug": "almanya-saglik-turizmi-google-ads-rehberi",
     "url": "/blog/almanya-saglik-turizmi-google-ads-rehberi",
-    "category": "Pazar Rehberleri (DACH)",
-    "title": "Almanya Sağlık Turizmi Google Ads Rehberi: DACH PPC Yönetimi",
-    "h1": "Almanya Sağlık Turizmi Google Ads Rehberi: DACH PPC Yönetimi",
-    "seoTitle": "Almanya Google Ads Sağlık Turizmi Rehberi | Overseas Marketing",
-    "metaDesc": "Almanya sağlık turizmi Google Ads kampanyaları: Almanca anahtar kelimeler (Zahnimplantate Türkei, Haartransplantation Istanbul), CPC optimizasyonu ve regülasyonlar.",
+    "category": "Pazar Rehberleri",
+    "title": "Almanya Sağlık Turizmi Google Ads Rehberi",
+    "h1": "Almanya sağlık turizmi Google Ads rehberi",
+    "seoTitle": "Almanya Sağlık Turizmi Google Ads Rehberi",
+    "metaDesc": "Almanya’ya Google reklamı verecek klinikler için konum ayarı, Almanca kelime grupları, Alman sağlık reklamı sınırları, açılış sayfası ve başvuru ölçümü.",
     "primaryKeyword": "almanya sağlık turizmi google ads",
     "secondaryKeywords": [
-      "almanya google ads klinik reklamı",
-      "dach google ads yönetimi",
-      "almanca sağlık turizmi kelimeleri",
-      "google ads almanya cpc"
+      "almanya hedefli google ads",
+      "almanca google ads",
+      "almanya sağlık reklamları"
     ],
-    "searchIntent": "Ticari ve Taktiksel (Commercial + PPC)",
-    "funnel": "BOFU",
-    "readTime": "11 dk okuma",
-    "publishedDate": "5 Ekim 2026",
-    "author": "Overseas DACH Masası",
-    "reviewer": "Medikal Performans Direktörlüğü",
-    "quickAnswer": "Almanya sağlık turizmi Google Ads yönetimi; kusursuz Almanca gramerle yazılmış reklam metinleri, 'Zahnbehandlung Türkei Kosten', 'Haartransplantation Istanbul Erfahrung' gibi güven ve maliyet odaklı aramaları hedefleyen ve Alman Reklam Hukuku (HWG) sınırlarına dikkat eden profesyonel bir kampanya mimarisidir.",
-    "sections": [
-      {
-        "heading": "Almanya'da en çok aranan medikal terimler ve arama niyetleri",
-        "subheading": "Alman hastanın klavyeye yazdığı gerçek sorgular",
-        "paragraphs": [
-          "Alman hastalar karar vermeden önce derinlemesine araştırma yapar. En popüler anahtar kelime öbekleri şunlardır:",
-          "• <strong>Diş:</strong> [zahnimplantate türkei kosten], [zahnklinik istanbul erfahrungen], [zahnkronen türkei preisvergleich].",
-          "• <strong>Saç Ekimi:</strong> [haartransplantation türkei bester arzt], [dhi methode istanbul kosten].",
-          "• <strong>Göz / Lazer:</strong> [augenlasern istanbul erfahrungsberichte], [trifokallinsen türkei]."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Almanya'da Google Ads tıklama maliyetleri (CPC) nasıldır?",
-        "a": "Almanya'da medikal arama ağı CPC'leri ortalama 1.50 € ile 4.00 € arasında değişir ve İngiltere'ye kıyasla genellikle daha kararlıdır."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Heilmittelwerbegesetz (HWG) Almanya Sağlık Reklam Kanunu",
-        "url": "https://www.gesetze-im-internet.de/heilmwerbg/"
-      },
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Almanya’dan Türkiye’ye Hasta Nasıl Getirilir?",
-        "url": "/blog/almanyadan-turkiyeye-hasta-nasil-getirilir"
-      },
-      {
-        "title": "Sağlık Turizmi İçin Google Ads Nasıl Yapılır?",
-        "url": "/blog/saglik-turizmi-icin-google-ads-nasil-yapilir"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "7 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Almanya hedefli Google Ads kampanyasında konum olarak Almanya’yı seçin ve yalnız orada bulunan kişileri hedefleyin. Kelimeler, reklam ve açılış sayfası Almanca olsun. Metni hem Türkiye’deki tanıtım yönetmeliğine hem Alman sağlık reklamı yasasına göre kontrol ettirin. Başarıyı tıklamayla değil, hekimin incelediği başvuruyla ölçün.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K103",
     "slug": "almanyada-turkce-ve-almanca-saglik-reklami",
     "url": "/blog/almanyada-turkce-ve-almanca-saglik-reklami",
-    "category": "Pazar Rehberleri (DACH)",
-    "title": "Almanya’da Türkçe ve Almanca Sağlık Reklamı: İkili Kampanya Stratejisi",
-    "h1": "Almanya’da Türkçe ve Almanca Sağlık Reklamı: İkili Kampanya Stratejisi",
-    "seoTitle": "Almanya'da Türkçe ve Almanca Sağlık Reklamı | Overseas Marketing",
-    "metaDesc": "Almanya pazarında çift dilli reklam mimarisi: Gurbetçi Türkler için Türkçe duygusal kurgular ile Alman vatandaşları için Almanca rasyonel kampanyaların ayrımı.",
-    "primaryKeyword": "almanyada türkçe ve almanca sağlık reklamı",
+    "category": "Pazar Rehberleri",
+    "title": "Almanya’da Sağlık Reklamı: Türkçe mi, Almanca mı?",
+    "h1": "Almanya’da sağlık reklamı Türkçe mi, Almanca mı olmalı?",
+    "seoTitle": "Almanya’da Sağlık Reklamı: Türkçe mi, Almanca mı?",
+    "metaDesc": "Almanya’daki Türklere Türkçe sağlık reklamı verilebilir mi? Yönetmeliğin dil şartı, Almanca reklam, Türkçe hasta karşılama ve kayıt düzeni.",
+    "primaryKeyword": "almanya'da türkçe sağlık reklamı",
     "secondaryKeywords": [
-      "almanya gurbetçi sağlık reklamları",
-      "almanya türkçe google ads",
-      "almanca klinik reklamı",
+      "almanca sağlık reklamı",
       "almanya sağlık turizmi hedef kitle"
     ],
-    "searchIntent": "Ticari ve Stratejik (Commercial + Targeting)",
-    "funnel": "BOFU",
-    "readTime": "11 dk okuma",
-    "publishedDate": "5 Ekim 2026",
-    "author": "Overseas DACH Masası",
-    "reviewer": "Medikal Büyüme Kurulu",
-    "quickAnswer": "Almanya'da başarı sağlamak; gurbetçi Türklere yönelik Türkçe kampanyalar ile yerel Alman vatandaşlarına yönelik Almanca kampanyaları tek sepete koymamak, dil ve kültür bazlı iki ayrı reklam hesabı ve açılış sayfası mimarisi kurmakla mümkündür.",
-    "sections": [
-      {
-        "heading": "Neden iki kampanya birbirine karıştırılmamalıdır?",
-        "subheading": "Aynı coğrafyada iki tamamen farklı karar mekanizması",
-        "paragraphs": [
-          "Almanya'da 3.5 milyonu aşkın Türk kökenli nüfus yaşamaktadır. Bu kitle Türkçe dilinde arama yapar, Türkiye'deki hekimlere güvenir ve yıllık memleket tatillerinde tedavisini planlar.",
-          "Yerel Alman ise Almanca arama yapar, Alman Krankenkasse (sigorta) sisteminin ödeme kapsamını sorgular ve akreditasyon belgelerini inceler. İkisini tek bir reklamda birleştirmek her iki kitlenin de kaçmasına yol açar."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Gurbetçi kampanyaları yaz aylarında mı yoğunlaştırılmalıdır?",
-        "a": "Evet, gurbetçi Türkler tedavi için genellikle yıllık izin ve yaz tatili dönemlerini (Haziran - Eylül) tercih eder; kampanyalar Nisan-Mayıs aylarında başlatılmalıdır."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Almanya’dan Türkiye’ye Hasta Nasıl Getirilir?",
-        "url": "/blog/almanyadan-turkiyeye-hasta-nasil-getirilir"
-      },
-      {
-        "title": "Almanya Sağlık Turizmi SEO Stratejisi",
-        "url": "/blog/almanya-saglik-turizmi-seo-stratejisi"
-      }
-    ]
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Ücretli reklam Almanca olmalı. Sağlık turizmi tanıtımını düzenleyen yönetmelik, yurt dışına yönelik sponsorlu tanıtıma “Türkçe hariç diğer resmî dillerde” izin veriyor. Almanya’daki Türklere ulaşmak yine mümkündür: reklam ve sayfa Almanca olur, başvuran kişi isterse Türkçe karşılanır.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K104",
     "slug": "almanya-saglik-turizmi-seo-stratejisi",
     "url": "/blog/almanya-saglik-turizmi-seo-stratejisi",
-    "category": "Pazar Rehberleri (DACH)",
-    "title": "Almanya Sağlık Turizmi SEO Stratejisi: Google.de Sıralama Rehberi",
-    "h1": "Almanya Sağlık Turizmi SEO Stratejisi: Google.de Sıralama Rehberi",
-    "seoTitle": "Almanya Sağlık Turizmi SEO Stratejisi | Overseas Marketing",
-    "metaDesc": "Google.de'de üst sıralara çıkma: Hreflang de-DE etiketleri, Almanca tıbbi terminoloji, E-E-A-T hekim otoritesi ve Alman backlink mimarisi.",
-    "primaryKeyword": "almanya sağlık turizmi seo stratejisi",
+    "category": "Pazar Rehberleri",
+    "title": "Almanya Sağlık Turizmi SEO: Almanca Sayfa Rehberi",
+    "h1": "Almanya sağlık turizmi SEO ve Almanca sayfa stratejisi",
+    "seoTitle": "Almanya Sağlık Turizmi SEO: Almanca Sayfa Rehberi",
+    "metaDesc": "Almanya sağlık turizmi SEO için site adresi ve hreflang seçimi, Almanca sayfada bulunması gerekenler, çeviri kontrolü, GEO ve ölçüm adımları.",
+    "primaryKeyword": "almanya sağlık turizmi seo",
     "secondaryKeywords": [
-      "google.de medikal seo",
-      "almanca sağlık seo ajansı",
-      "almanya klinik web sitesi optimizasyonu",
-      "hreflang de almanya sağlık turizmi"
+      "almanca seo",
+      "almanya geo",
+      "alman hastalara yönelik seo"
     ],
-    "searchIntent": "Ticari ve Teknik (Commercial + SEO)",
+    "searchIntent": "Bilgilendirici",
     "funnel": "MOFU",
-    "readTime": "12 dk okuma",
-    "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Uluslararası SEO Masası",
-    "reviewer": "Medikal SEO Direktörlüğü",
-    "quickAnswer": "Almanya sağlık turizmi SEO stratejisi; google.de algoritması için de-DE hreflang yapılandırması, yapay çeviri yerine anadili Almanca olan medikal yazarlarca üretilmiş içerikler, hekimin akademik yayınları (E-E-A-T) ve Alman sağlık forumları ile haber sitelerinden edinilen yerel dijital PR bağlantılarını içerir.",
-    "sections": [
-      {
-        "heading": "Google.de'de sıralama almanın teknik ve içerik kuralları",
-        "subheading": "Yapay zekâ çevirilerinin neden Almanya'da sıralanamayacağı gerçeği",
-        "paragraphs": [
-          "Google Çeviri veya ham yapay zekâ çıktısıyla Almancaya çevrilmiş sayfalar Alman kullanıcılara güven vermez ve Google'ın 'Helpful Content' filtrelerine takılır. Almanca tıbbi terminoloji (Fachbegriffe) son derece zengindir.",
-          "Başarılı bir SEO mimarisinde teknik hreflang etiketleri hatasız kurulmalı, sunucu yanıt süreleri DACH bölgesinde 200 ms altında olmalı ve sayfalar Impressum ve Datenschutz (GDPR) gibi Alman hukuki gerekliliklerini taşımalıdır."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Almanca SEO için .de uzantılı alan adı şart mıdır?",
-        "a": "Şart değildir; .com altında /de/ alt dizini (subfolder) ve doğru hreflang='de-DE' etiketlemesi ile Google.de üzerinde güçlü sıralamalar elde edilebilir."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Google Search Central — Managing multi-regional and multilingual sites",
-        "url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
-      },
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Uluslararası Sağlık Turizmi SEO Hizmeti",
-        "url": "/hizmetler/uluslararasi-seo-hizmeti"
-      },
-      {
-        "title": "Almanya’dan Türkiye’ye Hasta Nasıl Getirilir?",
-        "url": "/blog/almanyadan-turkiyeye-hasta-nasil-getirilir"
-      }
-    ]
+    "readTime": "7 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Bir tedavi seçin ve Almanca için sabit bir adres açın. Sayfayı Almanca yazan bir sağlık editörü hazırlasın, tedaviyi yapan hekim onaylasın. Türkçe ve Almanca sürümleri hreflang ile karşılıklı bağlayın. Almanya’dan gelen aramaları Search Console’da ayrı izleyin ve ikinci tedaviye bu veriye göre geçin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K105",
