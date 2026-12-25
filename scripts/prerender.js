@@ -28,6 +28,7 @@ import { FACILITATOR_TR } from '../src/data/facilitatorPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { DOCTOR_BRAND_TR } from '../src/data/doctorBrandPage.mjs';
 import { DOCTOR_AD_TR } from '../src/data/doctorAdAgencyPage.mjs';
+import { DOCTOR_SEO_TR } from '../src/data/doctorSeoGeoPage.mjs';
 import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
@@ -298,6 +299,15 @@ const ROUTES = [
     h1: DOCTOR_AD_TR.h1,
     lastmod: DOCTOR_AD_TR.updated,
     content: healthSeoPageHtml(DOCTOR_AD_TR)
+  },
+
+  {
+    path: DOCTOR_SEO_TR.path,
+    title: DOCTOR_SEO_TR.title,
+    description: DOCTOR_SEO_TR.description,
+    h1: DOCTOR_SEO_TR.h1,
+    lastmod: DOCTOR_SEO_TR.updated,
+    content: healthSeoPageHtml(DOCTOR_SEO_TR)
   },
 
   // 2c. Sağlık Turizmi Reklamı Nasıl Verilir?

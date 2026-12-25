@@ -1,5 +1,6 @@
 import { HEALTH_TOURISM_GUIDES, HEALTH_TOURISM_GUIDE_PATHS } from './data/healthTourismGuides.mjs';
 import { DOCTOR_BRAND_EN, DOCTOR_BRAND_TR } from './data/doctorBrandPage.mjs';
+import { DOCTOR_SEO_EN, DOCTOR_SEO_TR } from './data/doctorSeoGeoPage.mjs';
 import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { Navigate, Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
@@ -249,6 +250,11 @@ const CityPageWrapper: React.FC<{ slug?: string; onOpenConsultation: () => void 
 };
 
 // Doctor Branding Wrapper
+const DoctorSeoGeoRoute: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
+  const { isEn } = useLanguage();
+  return <HealthTourismSeoPage guide={isEn ? DOCTOR_SEO_EN : DOCTOR_SEO_TR} onOpenConsultation={onOpenConsultation} />;
+};
+
 const DoctorBrandingPageWrapper: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
   const { isEn } = useLanguage();
   return <HealthTourismSeoPage guide={isEn ? DOCTOR_BRAND_EN : DOCTOR_BRAND_TR} onOpenConsultation={onOpenConsultation} />;
@@ -521,7 +527,8 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             ))}
 
             {/* Doctor Advertising Hub & Spoke Guides */}
-            {DOCTOR_ARTICLES.filter((art) => art.url !== '/saglik-turizmi-reklami-nasil-verilir').map((art) => (
+            <Route path={DOCTOR_SEO_TR.path} element={<DoctorSeoGeoRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            {DOCTOR_ARTICLES.filter((art) => !['/saglik-turizmi-reklami-nasil-verilir', DOCTOR_SEO_TR.path].includes(art.url)).map((art) => (
               <Route
                 key={art.id}
                 path={art.url}
