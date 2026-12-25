@@ -17,8 +17,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "MOFU",
     readTime: "7 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas Hukuki ve Medikal İçerik Kurulu",
-    reviewer: "Sağlık Mevzuatı Danışma Masası",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Türkiye’de 12 Kasım 2025 tarihli Resmî Gazete’de yayımlanan yönetmelik uyarınca sağlık hizmet sunumunda açık veya örtülü reklam yapılması ve yaptırılması kesin olarak yasaktır. Ancak hekimler; tescilli ana ve yan dal uzmanlıklarını, akademik unvanlarını, çalışma yeri ve saatlerini ile uzmanlık alanlarına ilişkin sağlığı koruyucu ve geliştirici genel bilgileri mevzuat sınırları içinde paylaşabilir.",
     sections: [
       {
@@ -113,8 +113,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "MOFU",
     readTime: "8 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas Hukuki ve Medikal İçerik Kurulu",
-    reviewer: "Sağlık Hukuku Masası",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete'de yayımlanan yönetmelik; hekimlerin, kliniklerin ve sağlık tesislerinin tüm dijital tanıtım ve bilgilendirme faaliyetlerini düzenleyen temel mevzuattır. Madde 5 temel ilkeleri, Madde 6 hasta mahremiyeti ve KVKK şartlarını, Madde 7 görsel paylaşımları, Madde 8 ise uluslararası sağlık turizmi istisnalarını belirler.",
     sections: [
       {
@@ -187,8 +187,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "TOFU",
     readTime: "5 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas İçerik Ekibi",
-    reviewer: "Sağlık Mevzuatı Masası",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Evet, Türkiye’de sağlık hizmet sunumunda açık veya örtülü reklam yapılması ve yaptırılması kanunen ve yönetmelikle yasaktır. Ancak bu, doktorun dijital dünyada bulunamayacağı anlamına gelmez. Hekimler; tescilli uzmanlıklarını, akademik unvanlarını ve uzmanlık alanlarıyla ilgili sağlığı koruyucu bilimsel bilgileri mevzuatın çizdiği çerçevede paylaşabilir.",
     sections: [
       {
@@ -244,8 +244,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "BOFU",
     readTime: "9 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas Büyüme Stratejistleri",
-    reviewer: "Sağlık Mevzuatı Masası",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Doktor reklamı; yasağı delmeye çalışarak değil, mevzuatın izin verdiği organik SEO, GEO (yapay zekâ görünürlüğü), YouTube eğitici video serileri, LinkedIn düşünce liderliği ve saygın basın kuruluşlarında editoryal PR görüşleri sunularak yapılır. Bu sistem hekimi reklamsız olarak Google'da ve AI arama motorlarında bir numaralı güvenilir uzman haline getirir.",
     sections: [
       {
@@ -296,8 +296,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "MOFU",
     readTime: "8 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas Mevzuat ve Hukuk Masası",
-    reviewer: "Sağlık Hukuku Danışmanı",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Doktor reklam cezası tek bir sabit para cezası değildir. İhlalin niteliğine göre 1219 sayılı Kanun kapsamında hekimlere disiplin ve idari para cezaları, 3359 sayılı Temel Kanun ve Ek-2 İdari Yaptırım Formu uyarınca klinik ve hastanelere idari para ve faaliyet durdurma cezaları, KVKK kapsamında ise özel nitelikli sağlık verisi ihlalinden ötürü milyonlarca liralık yaptırımlar uygulanabilir.",
     sections: [
       {
@@ -363,8 +363,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "BOFU",
     readTime: "12 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas Uluslararası Sağlık Turizmi Departmanı",
-    reviewer: "Sağlık Turizmi Performans ve Mevzuat Kurulu",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Sağlık turizmi reklamı, uluslararası sağlık turizmi yetkisi olan sağlık tesisi veya aracı kuruluş tarafından, Türkçe dışındaki bir dilde ve Türkiye hedeflenmeden verilir.",
     sections: [
       {
@@ -537,8 +537,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "BOFU",
     readTime: "9 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas SEO & AI Araştırma Ekibi",
-    reviewer: "Medikal Arama Algoritmaları Masası",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Doktor SEO ve GEO (Generative Engine Optimization); hekimin uzmanlık alanına ilişkin bilimsel bilgilerin Google algoritmaları, ChatGPT, Perplexity ve Gemini gibi yapay zekâ cevap motorları tarafından güvenilir kaynak olarak taranmasını, anlaşılmasını ve kullanıcılara birincil referans olarak önerilmesini sağlayan etik arama optimizasyonudur.",
     sections: [
       {
@@ -582,8 +582,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "BOFU",
     readTime: "8 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas Medya ve Prodüksiyon Masası",
-    reviewer: "Sağlık İletişimi Uzmanı",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Doktorlar için YouTube derinlemesine arama ömrü ve bilimsel güven inşa ederken, Instagram doğru yapılandırıldığında geniş kitlelerde hekim bilinirliği sağlar. Ayda bir kez yapılacak 4 saatlik çekimle 2-4 ana YouTube videosu, 15+ dikey kısa video (Reels/Shorts) ve carousel kartları üretilerek tüm kanallar deontoloji kurallarına uygun biçimde beslenir.",
     sections: [
       {
@@ -628,8 +628,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "BOFU",
     readTime: "7 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas B2B İletişim Masası",
-    reviewer: "Akademik İletişim Danışmanı",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Doktorlar için LinkedIn doğrudan hasta çekme mecrası değil; meslektaşlar, hastane yöneticileri, sağlık gazetecileri ve akademi nezdinde hekimin düşünce liderliğini inşa eden en prestijli platformdur. Düzenli paylaşılan vaka analizleri, kongre notları ve sağlık politikası değerlendirmeleri hekime ulusal medya röportajları ve kurumsal ortaklıklar kazandırır.",
     sections: [
       {
@@ -674,8 +674,8 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     funnel: "BOFU",
     readTime: "8 dk okuma",
     publishedDate: "18 Eylül 2026",
-    author: "Overseas Basın ve Halkla İlişkiler Masası",
-    reviewer: "Medya İlişkileri Masası",
+    author: "Overseas Marketing",
+    reviewer: "",
     quickAnswer: "Doktor PR çalışması; ücret ödeyerek haber sitelerinde övgü dolu reklam metinleri bastırmak değildir. Gerçek sağlık PR’ı; toplum sağlığını ilgilendiren güncel bir riske, yeni bir araştırmaya veya mevsimsel bir tehlikeye ilişkin hekimin tarafsız uzman görüşünü AA, TRT, NTV gibi saygın ulusal mecralara editoryal değer olarak sunmaktır.",
     sections: [
       {

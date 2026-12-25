@@ -1,0 +1,1106 @@
+// Yapay zekâ görünürlüğü rehberlerinin tek kaynağı (CNT-04 ve CNT-32); healthTourismGuides.mjs listesi üzerinden yayınlanır.
+// Her sayfanın tek niyeti vardır. Hizmet, bot tablosu ve teslim listesi /hizmetler/geo-generative-engine-optimization ve /saglik-turizmi-geo sayfalarındadır.
+// Kurallar: görünürlük garantisi yok, gizli algoritma puanı iddiası yok. Dayanak: OpenAI, Google, Perplexity ve Microsoft belgeleri (25.12.2026'da okundu).
+
+const S = {
+  gptSearch: ['OpenAI: ChatGPT araması (İngilizce)', 'OpenAI: ChatGPT search', 'https://help.openai.com/en/articles/9237897-chatgpt-search'],
+  gptBots: ['OpenAI: tarayıcılar (İngilizce)', 'OpenAI: crawlers', 'https://developers.openai.com/api/docs/bots'],
+  google: ['Google: aramadaki üretken yapay zekâ özellikleri (İngilizce)', 'Google: generative AI features in Search', 'https://developers.google.com/search/docs/appearance/ai-features'],
+  gscAi: ['Google Search Console: üretken yapay zekâ raporu (İngilizce)', 'Google Search Console: generative AI performance report', 'https://support.google.com/webmasters/answer/16984139'],
+  extended: ['Google: Google-Extended (İngilizce)', 'Google: Google-Extended', 'https://developers.google.com/crawling/docs/google-extended'],
+  gemini: ['Google: Gemini yanıtındaki kaynaklar (İngilizce)', 'Google: sources in Gemini responses', 'https://support.google.com/gemini/answer/14143489'],
+  perplexity: ['Perplexity: tarayıcılar (İngilizce)', 'Perplexity: crawlers', 'https://docs.perplexity.ai/guides/bots'],
+  bing: ['Microsoft: Bing Webmaster Tools yapay zekâ raporu (İngilizce)', 'Microsoft: AI Performance in Bing Webmaster Tools', 'https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview'],
+  org: ['Google: kurum yapılandırılmış verisi (İngilizce)', 'Google: organization structured data', 'https://developers.google.com/search/docs/appearance/structured-data/organization'],
+  sd: ['Google: yapılandırılmış veri kuralları (İngilizce)', 'Google: structured data guidelines', 'https://developers.google.com/search/docs/appearance/structured-data/sd-policies'],
+  panel: ['Google: bilgi panelini düzeltme (İngilizce)', 'Google: updating a knowledge panel', 'https://support.google.com/knowledgepanel/answer/7534842'],
+  profile: ['Google İşletme Profili: hekim ve kurum kuralları (İngilizce)', 'Google Business Profile: rules for practitioners and organisations', 'https://support.google.com/business/answer/3038177'],
+  local: ['Google: yerel sıralama (İngilizce)', 'Google: local ranking', 'https://support.google.com/business/answer/7091'],
+};
+
+const HOW_CLINIC = '/blog/chatgptde-klinik-nasil-gorunur';
+const HOW_ANSWER = '/blog/chatgpt-klinik-onerilerini-nasil-olusturur';
+const GPT_SEO = '/blog/chatgpt-seo-nedir';
+const GEO_SEO = '/blog/geo-ile-seo-arasindaki-fark';
+const OVERVIEWS = '/blog/google-ai-overviews-saglik-turizmini-nasil-degistiriyor';
+const PPLX = '/blog/perplexityde-klinik-nasil-gorunur';
+const GEMINI = '/blog/geminide-klinik-nasil-gorunur';
+const DOCTOR = '/blog/doktor-entity-seo-nedir';
+const CLINIC = '/blog/klinik-entity-seo-nedir';
+const SCHEMA = '/blog/schema-markup-ai-gorunurlugunu-etkiler-mi';
+const SOURCES = '/blog/ai-sistemleri-klinik-bilgilerini-nereden-alir';
+const UNKNOWN = '/blog/chatgpt-markami-neden-tanimiyor';
+const BRAND = '/blog/saglik-markalari-icin-brand-mention-stratejisi';
+const AUDIT = '/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir';
+const GEO = '/hizmetler/geo-generative-engine-optimization';
+const HEALTH_GEO = '/saglik-turizmi-geo';
+const DOCTOR_GEO = '/doktorlar-icin-seo-ve-geo';
+const ADS = '/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi';
+
+const guide = (path, src, tr, en) => ({
+  path,
+  tr: {
+    guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-25', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar',
+    ...tr, sources: src.map((k) => [S[k][0], S[k][2]]), cta: { ...tr.cta, button: 'Ön Görüşme Al' },
+  },
+  en: {
+    guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-25', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources',
+    ...en, sources: src.map((k) => [S[k][1], S[k][2]]), cta: { ...en.cta, button: 'Request a Consultation' },
+  },
+});
+
+export const GEO_GUIDES = [
+  guide(HOW_CLINIC, ['gptSearch', 'gptBots'], {
+    serviceName: 'ChatGPT’de klinik görünürlüğü',
+    title: 'ChatGPT’de Klinik Nasıl Görünür? 6 Adımlık Rehber',
+    description: 'Kliniğinizin ChatGPT yanıtlarında doğru yer alması için altı adım: tarayıcı izni, kurum bilgisi, hasta soruları, hekim onayı ve düzenli kontrol.',
+    h1: 'ChatGPT’de klinik nasıl görünür?',
+    lede: 'ChatGPT’de yer satın alınmaz ve kimse sıra garantisi veremez. Kliniğiniz için yapabileceğiniz işler ise bellidir.',
+    answer: { title: 'Kısa cevap', text: 'Kliniğinizin ChatGPT aramasında çıkabilmesi için önce OAI-SearchBot sitenize girebilmelidir. Sonra klinik adı, adres, hekim ve tedavi bilgisi her yerde aynı olmalı, hastanın sorusu sayfada açıkça cevaplanmalıdır. OpenAI, bunlar tamam olsa da yerleşimin garanti olmadığını söyler.' },
+    sections: [
+      { id: 'adimlar', title: 'Klinik için altı adım', steps: [
+        ['Tarayıcı iznini kontrol edin', 'robots.txt dosyasında ve güvenlik duvarında OAI-SearchBot engellenmesin.'],
+        ['Kurum bilgisini eşitleyin', 'Ad, adres, telefon ve yetki bilgisi sitede, haritada ve sosyal hesaplarda aynı olsun.'],
+        ['Hekim sayfalarını tamamlayın', 'Her hekimin uzmanlığı, eğitimi ve çalıştığı kurum açıkça yazsın.'],
+        ['Hasta sorularını cevaplayın', 'Kaç gün kalacağım, fiyata ne dahil, dönünce kim takip edecek? Cevabı bölümün ilk cümlesinde verin.'],
+        ['Tıbbi metni onaylatın', 'İçeriği kliniğin hekimi okusun; tarihi ve kaynağı yazın.'],
+        ['Aynı soruları düzenli sorun', 'Yanıtı, tarihi ve gösterilen kaynağı kaydedin.'],
+      ] },
+      { id: 'sayfalar', title: 'Hangi soruyu hangi sayfa cevaplar?', table: { head: ['Hastanın sorusu', 'Cevabın yeri', 'Sık görülen eksik'], rows: [
+        ['İstanbul’da Almanca konuşan diş kliniği var mı?', 'Klinik ve iletişim sayfası', 'Konuşulan diller yazmıyor'],
+        ['Saç ekimi için kaç gün kalırım?', 'Tedavi sayfası', 'Süre yalnız görselin içinde'],
+        ['Tüp bebekte kimlerle görüşeceğim?', 'Ekip sayfası', 'Yalnız kurucu hekim var'],
+        ['Göz ameliyatından sonra kontrol nasıl olur?', 'Takip sayfası', 'Dönüş sonrası anlatılmıyor'],
+      ] }, outro: 'Bu bilgiler hastanın işine de yarar. Yalnız yapay zekâ için yazılmış ayrı bir metne ihtiyacınız yoktur.' },
+      { id: 'yapilmayacak', title: 'Nelerden uzak durmalısınız?', bullets: [
+        '“ChatGPT’de birinci sıra” satan tekliflerden',
+        'Uydurma hasta yorumu, ödül ve başarı oranından',
+        'Aynı metnin ülke adı değiştirilmiş onlarca kopyasından',
+        'Hastanın adını veya sağlık bilgisini yapay zekâ araçlarına yazmaktan',
+      ] },
+      { id: 'kontrol', title: 'Sonucu nasıl izlersiniz?', intro: 'Her ay aynı on soruyu yeni bir sohbette sorun. Kliniğin geçip geçmediğini, bilginin doğru olup olmadığını ve hangi sayfanın kaynak gösterildiğini yazın.', outro: `Ölçüm tablosunu [yapay zekâ görünürlük analizi](${AUDIT}) rehberinde bulabilirsiniz.` },
+    ],
+    faq: [
+      ['Kliniğimi ChatGPT’ye kaydedebilir miyim?', 'Organik yanıtlarda çıkmayı sağlayan bir klinik kayıt formu bilmiyoruz. ChatGPT bilgiyi web aramasından ve iş ortaklarının verilerinden alabilir. Kendi siteniz ve işletme kayıtlarınız bu yüzden önemlidir.'],
+      ['Reklam verirsek yanıtta önerilir miyiz?', 'Hayır. Reklam ile organik yanıt ayrıdır. Sağlık reklamlarına ayrıca kısıt uygulanır.'],
+      ['Ne kadar sürede görünürüz?', 'Süre verilemez. OpenAI, robots.txt değişikliğinin arama sistemine yaklaşık 24 saatte yansıyabileceğini söyler. Bu yalnız erişim içindir, görünme sözü değildir.'],
+    ],
+    related: { title: 'Daha fazlası', text: `Yanıtın nasıl oluştuğunu [ChatGPT klinik önerileri](${HOW_ANSWER}) yazısında, reklam kurallarını [ChatGPT reklam uygunluğu](${ADS}) yazısında anlattık. Çalışmayı bizim yapmamızı isterseniz [sağlık turizmi GEO](${HEALTH_GEO}) sayfasına bakın.` },
+    cta: { title: 'Kliniğinizi birlikte arayalım', text: 'Hastanızın en çok sorduğu üç soruyu getirin; yanıtlara birlikte bakalım.' },
+  }, {
+    serviceName: 'Clinic visibility in ChatGPT',
+    title: 'How Can a Clinic Appear in ChatGPT? 6 Steps',
+    description: 'Six steps to help your clinic appear correctly in ChatGPT answers: crawler access, clinic details, patient questions, a doctor’s approval and regular checks.',
+    h1: 'How can a clinic appear in ChatGPT?',
+    lede: 'You cannot buy a place in ChatGPT’s answers, and nobody can guarantee a position. What your clinic can do, though, is clear.',
+    answer: { title: 'Short answer', text: 'To be eligible for ChatGPT search, your site must first be open to OAI-SearchBot. Your clinic’s name, address, doctors and treatments should then be the same everywhere, and your pages should answer patients’ questions clearly. Even then, OpenAI says placement is not guaranteed.' },
+    sections: [
+      { id: 'adimlar', title: 'Six steps for clinics', steps: [
+        ['Check crawler access', 'Make sure robots.txt and your firewall do not block OAI-SearchBot.'],
+        ['Match your details', 'Use the same name, address, phone and authorisation details on your site, maps and social accounts.'],
+        ['Complete the doctor pages', 'State each doctor’s specialty, education and workplace.'],
+        ['Answer patients’ questions', 'How long do I stay, what is included, who follows up? Answer in the first sentence.'],
+        ['Have medical text approved', 'Ask your doctor to read it, and add the date and sources.'],
+        ['Ask the same questions regularly', 'Record the answer, the date and the source shown.'],
+      ] },
+      { id: 'sayfalar', title: 'Which page answers which question?', table: { head: ['Patient’s question', 'Where to answer', 'Common gap'], rows: [
+        ['Is there a German-speaking dental clinic in Istanbul?', 'Clinic and contact page', 'Languages are not listed'],
+        ['How many days do I stay for a hair transplant?', 'Treatment page', 'The duration is only in an image'],
+        ['Who will I meet during IVF?', 'Team page', 'Only the founder is shown'],
+        ['How do check-ups work after eye surgery?', 'Follow-up page', 'Nothing about the time after returning home'],
+      ] }, outro: 'This information helps patients too. You do not need separate text written only for AI.' },
+      { id: 'yapilmayacak', title: 'What should you avoid?', bullets: [
+        'Offers that sell “first place in ChatGPT”',
+        'Invented reviews, awards and success rates',
+        'Dozens of copies of one text with a different country name',
+        'Typing patients’ names or health information into AI tools',
+      ] },
+      { id: 'kontrol', title: 'How do you follow the results?', intro: 'Ask the same ten questions in a new chat each month. Note whether the clinic appears, whether the information is correct and which page is cited.', outro: `You will find a table for this in our [AI visibility analysis guide](${AUDIT}).` },
+    ],
+    faq: [
+      ['Can I register my clinic with ChatGPT?', 'We know of no clinic registration form that places you in organic answers. ChatGPT can use web search and partners’ data, which is why your own site and business listings matter.'],
+      ['Will ads make ChatGPT recommend us?', 'No. Ads and organic answers are separate. Restrictions also apply to health advertising.'],
+      ['How soon will we appear?', 'Nobody can say. OpenAI notes that a robots.txt change can take about 24 hours to reach its search system. That concerns access only and is no promise of visibility.'],
+    ],
+    related: { title: 'Read more', text: `See [how ChatGPT forms clinic suggestions](${HOW_ANSWER}) and [whether health ads are allowed in ChatGPT](${ADS}). If you would like us to do the work, visit [GEO for medical tourism](${HEALTH_GEO}).` },
+    cta: { title: 'Let us look up your clinic together', text: 'Bring the three questions your patients ask most, and we will read the answers together.' },
+  }),
+
+  guide(HOW_ANSWER, ['gptSearch', 'google'], {
+    serviceName: 'ChatGPT klinik önerileri',
+    title: 'ChatGPT Klinik Önerilerini Nasıl Oluşturur?',
+    description: 'ChatGPT klinikleri nasıl öneriyor? Web araması, kaynak seçimi, konum ve hafızanın etkisi, yanıtların neden değiştiği ve neyi bilemeyeceğimiz.',
+    h1: 'ChatGPT klinik önerilerini nasıl oluşturur?',
+    lede: 'İki kişi aynı soruyu sorup farklı klinik adları alabilir. Bu bir hata olmayabilir; yanıt her seferinde yeniden kurulur.',
+    answer: { title: 'Kısa cevap', text: 'ChatGPT bir klinik sorusunda web araması yapabilir, soruyu birkaç aramaya bölebilir ve bulduğu sayfalardan yanıt yazar. OpenAI, sonuçların birden çok etkene göre sıralandığını söyler ama tam listeyi ve ağırlıkları açıklamaz. Yanıt eksik veya yanlış olabilir; hasta kaynağı açıp kontrol etmelidir.' },
+    sections: [
+      { id: 'asamalar', title: 'Bir klinik sorusunda neler olur?', steps: [
+        ['Soru yorumlanır', 'Tedavi, şehir, dil ve beklenti sorudan anlaşılır.'],
+        ['Arama yapılabilir', 'Güncel bilgi gerekiyorsa soru, bir veya birkaç arama cümlesine çevrilir.'],
+        ['Kaynaklar seçilir', 'OpenAI, sayfanın soruya yakınlığını ve bilginin güncelliğini örnek olarak sayar.'],
+        ['Yanıt yazılır', 'Bilgi özetlenir; kaynak bağlantısı eklenebilir.'],
+      ] },
+      { id: 'degisim', title: 'Yanıt neden değişir?', table: { head: ['Neden', 'Örnek', 'Ölçüme etkisi'], rows: [
+        ['Sorunun yazılışı', '“İyi klinik” ile “Almanca konuşan klinik”', 'Soruları kelimesi kelimesine kaydedin'],
+        ['Konum', 'İzin varsa yakındaki yerler', 'Kontrolü aynı şehirden yapın'],
+        ['Hafıza ve önceki sohbet', 'Kişinin daha önce yazdıkları', 'Yeni ve hafızasız sohbet kullanın'],
+        ['Güncel sayfalar', 'Değişen fiyat veya hekim', 'Tarihi mutlaka yazın'],
+      ] } },
+      { id: 'bilinmeyen', title: 'Neyi bilmiyoruz?', bullets: [
+        'Hangi etkenin kaç puan verdiği açıklanmış değil.',
+        'Yorum sayısı veya yıldız ortalaması için yayımlanmış bir eşik bilmiyoruz.',
+        'Tek bir teknik işin öneriyi getireceğini gösteren resmî bir belge yok.',
+      ], outro: 'Bu konularda kesin sayı veren bir teklif görürseniz kaynağını isteyin.' },
+      { id: 'yonetici', title: 'Klinik yöneticisi bundan ne çıkarmalı?', intro: 'Yanıtı yönetemezsiniz, yanıtın dayandığı bilgiyi düzeltebilirsiniz. Önce kendi sitenizdeki eksik ve çelişen bilgiyi, sonra yanlış bilgi veren diğer kaynakları ele alın.', outro: `Uygulama sırası [ChatGPT’de klinik nasıl görünür](${HOW_CLINIC}) yazısındadır.` },
+    ],
+    faq: [
+      ['ChatGPT bir kliniği tıbbi olarak değerlendirir mi?', 'Hayır. Yanıt, hekim muayenesi veya resmî bir kalite denetimi değildir. Hasta yetki belgesini ve hekim bilgisini ayrıca kontrol etmelidir.'],
+      ['Google’da ilk sırada olmak ChatGPT’de de çıkmayı sağlar mı?', 'Kesin değildir. Taranabilir ve açık bir sayfa iki tarafta da işe yarar, ama sonuçlar aynı olmak zorunda değildir.'],
+      ['Rakibim çıkıyor, ben neden çıkmıyorum?', 'Tek yanıttan sonuç çıkarmayın. Aynı soruyu birkaç gün sorun, rakip için gösterilen kaynağı açın ve o soruyu sizin sitenizin cevaplayıp cevaplamadığına bakın.'],
+    ],
+    related: { title: 'İlgili konular', text: `Bilginin geldiği yerleri [yapay zekânın kaynakları](${SOURCES}) yazısında topladık. Düzenli takip için [GEO danışmanlığı](${GEO}) sayfasını inceleyebilirsiniz.` },
+    cta: { title: 'Yanlış bir yanıt mı gördünüz?', text: 'Soruyu ve yanıtın ekran görüntüsünü getirin; bilginin nereden geldiğini birlikte arayalım.' },
+  }, {
+    serviceName: 'Clinic suggestions in ChatGPT',
+    title: 'How Does ChatGPT Suggest Clinics?',
+    description: 'How ChatGPT suggests clinics: web search, choosing sources, the effect of location and memory, why answers change, and what nobody outside can know.',
+    h1: 'How does ChatGPT form its clinic suggestions?',
+    lede: 'Two people can ask the same question and get different clinic names. That is not always an error; each answer is built anew.',
+    answer: { title: 'Short answer', text: 'For a question about clinics, ChatGPT may search the web, split the question into several searches and write an answer from the pages it finds. OpenAI says results are ranked by multiple factors but does not publish the full list or weights. Answers can be incomplete or wrong, so patients should open and check the source.' },
+    sections: [
+      { id: 'asamalar', title: 'What happens when someone asks?', steps: [
+        ['The question is interpreted', 'Treatment, city, language and expectations are read from it.'],
+        ['A search may follow', 'If current information is needed, the question becomes one or more search phrases.'],
+        ['Sources are chosen', 'OpenAI names closeness to the question and how recent the information is as examples.'],
+        ['The answer is written', 'Information is summarised, and links may be added.'],
+      ] },
+      { id: 'degisim', title: 'Why do answers change?', table: { head: ['Reason', 'Example', 'Effect on measurement'], rows: [
+        ['Wording', '“Good clinic” or “German-speaking clinic”', 'Record questions word for word'],
+        ['Location', 'Nearby places, if allowed', 'Check from the same city'],
+        ['Memory and earlier chats', 'What the person wrote before', 'Use a new chat without memory'],
+        ['Updated pages', 'A changed price or doctor', 'Always note the date'],
+      ] } },
+      { id: 'bilinmeyen', title: 'What do we not know?', bullets: [
+        'How much each factor counts has not been published.',
+        'We know of no published threshold for review numbers or star ratings.',
+        'No official document shows that one technical task brings a recommendation.',
+      ], outro: 'If an offer gives exact numbers on these points, ask for the source.' },
+      { id: 'yonetici', title: 'What should clinic managers take from this?', intro: 'You cannot control the answer, but you can correct the information behind it. Start with gaps and contradictions on your own site, then look at other sources with wrong details.', outro: `The practical order is in [how a clinic can appear in ChatGPT](${HOW_CLINIC}).` },
+    ],
+    faq: [
+      ['Does ChatGPT assess clinics medically?', 'No. An answer is not a medical examination or an official quality check. Patients should verify authorisation and doctor details themselves.'],
+      ['Does ranking first on Google mean appearing in ChatGPT?', 'Not necessarily. A clear page that can be crawled helps in both, but the results do not have to match.'],
+      ['Why does my competitor appear and not me?', 'Do not judge from one answer. Ask again over several days, open the source shown for the competitor and check whether your own site answers that question.'],
+    ],
+    related: { title: 'Related topics', text: `We listed where information comes from in [where AI gets clinic information](${SOURCES}). For regular tracking, see our [GEO consulting](${GEO}).` },
+    cta: { title: 'Have you seen a wrong answer?', text: 'Bring the question and a screenshot. We will look for the source of the information together.' },
+  }),
+
+  guide(GPT_SEO, ['gptSearch', 'gptBots', 'google'], {
+    serviceName: 'ChatGPT SEO',
+    title: 'ChatGPT SEO Nedir? Kapsamı ve Sınırları',
+    description: 'ChatGPT SEO nedir, neleri kapsar ve neleri kapsamaz? Tarayıcı izni, içerik, marka bilgisi, ölçüm ve gerçek dışı vaatleri ayırt etme yolları.',
+    h1: 'ChatGPT SEO nedir?',
+    lede: 'Aynı adla iki ayrı iş satılıyor: ChatGPT’de görünmek ve ChatGPT ile SEO metni yazmak. Bu yazı ilkini anlatıyor.',
+    answer: { title: 'Kısa cevap', text: 'ChatGPT SEO, bir sitenin ChatGPT aramasında bulunabilmesi ve yanıtta doğru anlatılması için yapılan çalışmadır. Resmî bir ürün veya kayıt sistemi değildir. Tarayıcı erişimi, açık cevap veren sayfalar, tutarlı marka bilgisi ve düzenli ölçümden oluşur. Geniş adıyla GEO’nun ChatGPT’ye bakan parçasıdır.' },
+    sections: [
+      { id: 'iki-anlam', title: 'İki ayrı iş, tek ad', table: { head: ['', 'ChatGPT’de görünmek', 'ChatGPT ile SEO yapmak'], rows: [
+        ['Amaç', 'Yanıtta doğru yer almak', 'Araştırma ve metin taslağını hızlandırmak'],
+        ['Yapılan iş', 'Erişim, içerik, marka bilgisi, ölçüm', 'Konu listesi, taslak, kontrol'],
+        ['Başlıca risk', 'Garanti vaadi', 'Kontrol edilmeden yayınlanan yanlış bilgi'],
+      ] } },
+      { id: 'kapsam', title: 'ChatGPT SEO çalışması neleri kapsar?', bullets: [
+        'OAI-SearchBot’un siteye girebilmesi',
+        'Ana metnin sayfada açıkça bulunması',
+        'Her önemli sorunun tek bir sayfada cevaplanması',
+        'Marka, kişi ve hizmet bilgisinin aynı olması',
+        'Aynı soruların düzenli olarak yeniden sorulması',
+      ], outro: 'OAI-SearchBot ile GPTBot ayrı ayarlardır. İçeriğinizin model eğitiminde kullanılmasını istemiyorsanız GPTBot’u kapatıp aramayı açık bırakabilirsiniz.' },
+      { id: 'vaatler', title: 'Hangi vaatlere dikkat etmelisiniz?', table: { head: ['Vaat', 'Gerçek durum'], rows: [
+        ['ChatGPT’de birinci sıra', 'OpenAI yerleşimi garanti etmez'],
+        ['Markanızı modele öğretiriz', 'Bir ajans hangi içeriğin eğitime gireceğini belirleyemez'],
+        ['Özel ChatGPT şeması', 'Google kendi yapay zekâ özellikleri için özel şema istemediğini yazar; ChatGPT için de böyle bir şart bilmiyoruz'],
+        ['llms.txt ile görünürlük', 'Google kullanmadığını söyler; tek başına etkisini gösteren kanıt bilmiyoruz'],
+      ] } },
+      { id: 'baslangic', title: 'Nereden başlanır?', intro: 'Üç müşteri sorusu seçin ve ChatGPT’de sorun. Sonra o soruların cevabını kendi sitenizde arayın. Cevap yoksa veya görselin içindeyse ilk iş budur.', outro: `Klasik arama ile ilişkisini [GEO ile SEO arasındaki fark](${GEO_SEO}) yazısında karşılaştırdık.` },
+    ],
+    faq: [
+      ['ChatGPT SEO için ayrı bir site gerekir mi?', 'Hayır. Aynı sayfa hem insan hem arama motoru hem de yapay zekâ için açık olmalıdır.'],
+      ['GPTBot’u engellersek ChatGPT aramasından çıkar mıyız?', 'OpenAI iki ayarın birbirinden bağımsız olduğunu yazar. Arama için belirleyici olan OAI-SearchBot iznidir.'],
+      ['Küçük bir klinik de yapabilir mi?', 'Evet. Doğru iletişim bilgisi, tam hekim sayfası ve beş iyi cevap iyi bir başlangıçtır.'],
+    ],
+    related: { title: 'Sıradaki adım', text: `Klinikler için adımlar [ChatGPT’de klinik nasıl görünür](${HOW_CLINIC}) yazısında, hizmetin kapsamı [GEO ajansı](${GEO}) sayfasındadır.` },
+    cta: { title: 'Aldığınız teklifi birlikte okuyalım', text: 'ChatGPT SEO teklifinizi getirin; hangi maddenin gerçek bir iş olduğunu konuşalım.' },
+  }, {
+    serviceName: 'ChatGPT SEO',
+    title: 'What Is ChatGPT SEO? Scope and Limits',
+    description: 'What ChatGPT SEO is, what it covers and what it does not: crawler access, content, brand details, measurement, and how to spot unrealistic promises.',
+    h1: 'What is ChatGPT SEO?',
+    lede: 'Two different services share this name: appearing in ChatGPT, and using ChatGPT to write SEO text. This guide is about the first.',
+    answer: { title: 'Short answer', text: 'ChatGPT SEO is the work that helps a site be found in ChatGPT search and described correctly in answers. It is not an official product or registration system. It combines crawler access, pages with clear answers, consistent brand details and regular measurement. It is the ChatGPT part of a wider field called GEO.' },
+    sections: [
+      { id: 'iki-anlam', title: 'One name, two services', table: { head: ['', 'Appearing in ChatGPT', 'Using ChatGPT for SEO'], rows: [
+        ['Goal', 'Be described correctly in answers', 'Speed up research and drafts'],
+        ['Work', 'Access, content, brand details, measurement', 'Topic lists, drafts, checks'],
+        ['Main risk', 'Promises of guaranteed results', 'Wrong information published without checking'],
+      ] } },
+      { id: 'kapsam', title: 'What does ChatGPT SEO cover?', bullets: [
+        'Letting OAI-SearchBot reach the site',
+        'Keeping the main text readable on the page',
+        'Answering each important question on one page',
+        'Using the same brand, people and service details',
+        'Asking the same questions again at regular intervals',
+      ], outro: 'OAI-SearchBot and GPTBot are separate settings. If you do not want your content used to train models, you can block GPTBot and leave search open.' },
+      { id: 'vaatler', title: 'Which promises deserve caution?', table: { head: ['Promise', 'Reality'], rows: [
+        ['First place in ChatGPT', 'OpenAI does not guarantee placement'],
+        ['We will teach the model your brand', 'An agency cannot decide what goes into training'],
+        ['Special ChatGPT schema', 'Google says its AI features need no special schema; we know of no such requirement for ChatGPT either'],
+        ['Visibility through llms.txt', 'Google says it does not use it; we know of no proof that it works alone'],
+      ] } },
+      { id: 'baslangic', title: 'Where do you start?', intro: 'Choose three customer questions and ask ChatGPT. Then look for the answers on your own site. If they are missing or only in an image, begin there.', outro: `We compare this work with traditional search in [GEO and SEO: the difference](${GEO_SEO}).` },
+    ],
+    faq: [
+      ['Do we need a separate site for ChatGPT SEO?', 'No. The same page should be clear to people, search engines and AI tools.'],
+      ['Does blocking GPTBot remove us from ChatGPT search?', 'OpenAI says the two settings are independent. Access for OAI-SearchBot is what matters for search.'],
+      ['Can a small clinic do this?', 'Yes. Correct contact details, complete doctor pages and five good answers are a sound start.'],
+    ],
+    related: { title: 'Next step', text: `Steps for clinics are in [how a clinic can appear in ChatGPT](${HOW_CLINIC}). The scope of our service is on the [GEO agency](${GEO}) page.` },
+    cta: { title: 'Let us read your offer together', text: 'Bring the ChatGPT SEO offer you received, and we will discuss which items are real work.' },
+  }),
+
+  guide(GEO_SEO, ['google', 'gptSearch'], {
+    serviceName: 'GEO ve SEO farkı',
+    title: 'GEO ile SEO Arasındaki Fark Nedir?',
+    description: 'GEO ile SEO arasındaki fark: hedef, içerik, ölçüm ve bütçe karşılaştırması. Hangisinden başlanır, hangi işler ortaktır ve kimin hangisine ihtiyacı var?',
+    h1: 'GEO ile SEO arasındaki fark nedir?',
+    lede: 'SEO sayfanızın aramada bulunmasını, GEO yapay zekâ yanıtında doğru anlatılmanızı hedefler. İşin büyük bölümü ortaktır.',
+    answer: { title: 'Kısa cevap', text: 'SEO, sayfanızın arama sonuçlarında bulunup tıklanması için yapılır. GEO, ChatGPT, Gemini veya Google’ın yapay zekâ yanıtlarında markanızın doğru geçmesi ve kaynak gösterilmesi için yapılır. Google, kendi yapay zekâ özelliklerinde de temel SEO kurallarının geçerli olduğunu söyler. Bu yüzden önce SEO temeli kurulur.' },
+    sections: [
+      { id: 'tablo', title: 'SEO ve GEO karşılaştırması', table: { head: ['Konu', 'SEO', 'GEO'], rows: [
+        ['Görünen yer', 'Arama sonucu listesi', 'Yazılı yapay zekâ yanıtı'],
+        ['Soru biçimi', '“diş implantı İstanbul”', '“Tek dişim eksik, Almanya’dan gelsem kaç gün kalırım?”'],
+        ['Başarı', 'Gösterim, tıklama, başvuru', 'Anılma, doğruluk, kaynak bağlantısı, başvuru'],
+        ['Veri', 'Search Console', 'Soru kaydı ve platform raporları'],
+        ['Belirsizlik', 'Sıra değişebilir', 'Aynı soruda yanıt da değişebilir'],
+      ] } },
+      { id: 'ortak', title: 'Hangi işler ikisine de yarar?', bullets: [
+        'Sayfanın açılması ve taranabilmesi',
+        'Soruya kısa ve doğrudan cevap',
+        'Gerçek yazar, tarih ve kaynak',
+        'Doğru kurum ve iletişim bilgisi',
+        'Başka yerde bulunmayan özgün bilgi',
+      ] },
+      { id: 'hangisi', title: 'Hangisinden başlamalısınız?', table: { head: ['Durumunuz', 'İlk iş'], rows: [
+        ['Site yeni, sayfalar dizinde değil', 'SEO temeli'],
+        ['Google’dan ziyaret var, yapay zekâ yanlış anlatıyor', 'Bilgi düzeltme ve GEO ölçümü'],
+        ['Marka biliniyor, sorular cevapsız', 'Cevap veren sayfalar'],
+        ['Bütçe tek işe yetiyor', 'İkisine de yarayan içerik ve erişim işleri'],
+      ] } },
+      { id: 'yanlis', title: 'Sık duyulan üç yanlış', bullets: [
+        '“SEO bitti.” Google’ın yapay zekâ yanıtları kendi arama dizinindeki sayfalardan yararlanır.',
+        '“GEO için özel kod gerekir.” Google özel bir şema veya yapay zekâ dosyası istemez.',
+        '“Yapay zekâ için çok sayıda sayfa açmak gerekir.” Google, her soru varyantı için üretilen kopya içeriği spam sayabilir.',
+      ] },
+    ],
+    faq: [
+      ['GEO, SEO’nun yerini alır mı?', 'Hayır. SEO temeli olmayan bir sayfa Google’ın yapay zekâ yanıtlarına da giremez.'],
+      ['İki ayrı ajans gerekir mi?', 'Şart değil. İki iş aynı sayfaları değiştirdiği için tek planla yürütmek çelişkiyi azaltır.'],
+      ['GEO ile AEO aynı şey mi?', 'Çok yakındır. AEO doğrudan cevap sonuçları, GEO ise üretken yapay zekâ yanıtları için kullanılır. Günlük iş büyük ölçüde aynıdır.'],
+    ],
+    related: { title: 'Uygulamaya geçin', text: `Yapay zekâ tarafı için [GEO hizmeti](${GEO}), arama tarafı için [sağlık turizmi SEO](/saglik-turizmi-seo) sayfasına bakın.` },
+    cta: { title: 'Önce hangisi, birlikte bakalım', text: 'Site adresinizi yazın; dizin durumuna ve yapay zekâ yanıtlarına göre ilk işi önerelim.' },
+  }, {
+    serviceName: 'GEO and SEO compared',
+    title: 'GEO vs SEO: What Is the Difference?',
+    description: 'GEO vs SEO compared by goal, content, measurement and budget. See which to start with, which tasks are shared and which approach your business needs.',
+    h1: 'What is the difference between GEO and SEO?',
+    lede: 'SEO helps people find your page in search; GEO helps AI answers describe you correctly. Most of the work is shared.',
+    answer: { title: 'Short answer', text: 'SEO helps your page appear in search results and earn clicks. GEO helps your brand be mentioned correctly and cited in answers from ChatGPT, Gemini or Google’s AI features. Google says the basics of SEO also apply to its own AI features, so the SEO foundation comes first.' },
+    sections: [
+      { id: 'tablo', title: 'SEO and GEO side by side', table: { head: ['Topic', 'SEO', 'GEO'], rows: [
+        ['Where you appear', 'List of search results', 'Written AI answer'],
+        ['Type of question', '“dental implant Istanbul”', '“I am missing one tooth. How long would I stay if I came from Germany?”'],
+        ['Success', 'Impressions, clicks, inquiries', 'Mentions, accuracy, source links, inquiries'],
+        ['Data', 'Search Console', 'Question records and platform reports'],
+        ['Uncertainty', 'Positions can change', 'Answers to the same question can change too'],
+      ] } },
+      { id: 'ortak', title: 'Which tasks help both?', bullets: [
+        'A page that opens and can be crawled',
+        'A short, direct answer to the question',
+        'A real author, date and sources',
+        'Correct company and contact details',
+        'Original information not found elsewhere',
+      ] },
+      { id: 'hangisi', title: 'Which should you start with?', table: { head: ['Your situation', 'First task'], rows: [
+        ['New site, pages not indexed', 'SEO foundation'],
+        ['Visits from Google, but AI gets you wrong', 'Correct the information and measure GEO'],
+        ['Known brand, unanswered questions', 'Pages that answer them'],
+        ['Budget for one task only', 'Content and access work that helps both'],
+      ] } },
+      { id: 'yanlis', title: 'Three common myths', bullets: [
+        '“SEO is dead.” Google’s AI answers draw on pages in its own search index.',
+        '“GEO needs special code.” Google asks for no special schema or AI file.',
+        '“AI needs many pages.” Google may treat copies made for every version of a question as spam.',
+      ] },
+    ],
+    faq: [
+      ['Will GEO replace SEO?', 'No. A page without an SEO foundation cannot appear in Google’s AI answers either.'],
+      ['Do we need two agencies?', 'Not necessarily. Both tasks change the same pages, so one plan reduces contradictions.'],
+      ['Are GEO and AEO the same?', 'They are very close. AEO refers to direct answer results and GEO to generative AI answers. The daily work is largely the same.'],
+    ],
+    related: { title: 'Put it into practice', text: `For the AI side, see our [GEO service](${GEO}); for search, see [SEO for medical tourism](/saglik-turizmi-seo).` },
+    cta: { title: 'Let us decide what comes first', text: 'Send us your site address. We will suggest a first task based on indexing and AI answers.' },
+  }),
+
+  guide(OVERVIEWS, ['google', 'gscAi'], {
+    serviceName: 'Google AI Overviews ve sağlık turizmi',
+    title: 'Google AI Overviews ve Sağlık Turizmi Rehberi',
+    description: 'Google AI Overviews sağlık turizmini nasıl etkiliyor? Yer alma şartları, içerik hazırlığı ve Search Console’daki yapay zekâ raporunun okunması.',
+    h1: 'Google AI Overviews sağlık turizmini nasıl değiştiriyor?',
+    lede: 'Hasta bazı soruların cevabını artık arama sayfasının üstünde okuyor. Klinik sitesi için iş, cevabın ötesinde bir neden sunmaktır.',
+    answer: { title: 'Kısa cevap', text: 'AI Overviews, Google’ın arama sonuçlarında gösterdiği yapay zekâ özetidir. Yer almak için sayfanın dizinde olması, arama sonucunda metin parçasıyla gösterilebilmesi ve sitenin Search Console’da üretken yapay zekâ özelliklerine dahil olması gerekir. Özel kayıt veya şema yoktur; şartları sağlamak görünmeyi garanti etmez.' },
+    sections: [
+      { id: 'etki', title: 'Hangi aramalar daha çok etkilenebilir?', intro: 'Aşağıdaki ayrım bizim değerlendirmemizdir; kendi verinizle doğrulayın.', table: { head: ['Arama', 'Özet yeterli mi?', 'Sayfanızın sunacağı şey'], rows: [
+        ['Saç ekimi nedir?', 'Çoğu kişi için olabilir', 'Kısa tanım yeter; bu sayfaya çok yatırım yapmayın'],
+        ['İstanbul’da kaç gün kalmalıyım?', 'Kısmen', 'Gün gün program ve kontrol tarihi'],
+        ['Hangi hekim yapacak?', 'Hayır', 'Hekim profili ve kurum bilgisi'],
+        ['Bana uygun mu?', 'Hayır', 'Ön değerlendirme ve hekim görüşmesi'],
+      ] } },
+      { id: 'icerik', title: 'AI Overviews için içerik nasıl hazırlanır?', steps: [
+        ['Gerçek soruyla başlayın', 'Hasta koordinatörünün en çok duyduğu soruyu başlık yapın.'],
+        ['Cevabı öne alın', 'İlk iki cümle tek başına anlaşılmalı.'],
+        ['Kendi bilginizi ekleyin', 'Kliniğin takip düzeni, süre ve kapsam gibi başka yerde olmayan bilgiyi yazın.'],
+        ['Kaynak ve onay gösterin', 'Tıbbi bilgide hekim onayı, tarih ve kaynak bulunsun.'],
+      ], outro: 'Google, bir sorunun her yazılışı için ayrı sayfa üretmenin spam kurallarına aykırı olabileceğini yazar.' },
+      { id: 'rapor', title: 'Search Console raporu nasıl okunur?', intro: 'Üretken yapay zekâ performans raporu, AI Overviews ve AI Mode için tıklama ve gösterimi verir.', table: { head: ['Gördüğünüz', 'Anlamı', 'Yapılacak'], rows: [
+        ['Gösterim var, tıklama az', 'Bağlantı gösteriliyor, kişi gelmiyor', 'Sayfada özetin veremediği bilgi var mı?'],
+        ['Tek sayfa öne çıkıyor', 'Google o konuda sizi kullanıyor', 'O sayfayı güncel tutun'],
+        ['Rapor görünmüyor', 'Gösterim az veya site hariç tutulmuş olabilir', 'Dahil etme ayarını kontrol edin'],
+      ] }, outro: 'Rapor Gemini uygulamasını içermez.' },
+    ],
+    faq: [
+      ['AI Overviews’a kayıt olabilir miyim?', 'Ayrı bir kayıt yok. Search Console’daki üretken yapay zekâ ayarında sitenizin hariç tutulmadığını kontrol edin.'],
+      ['Sağlık aramalarında özet her zaman çıkar mı?', 'Hayır. Aramaya, ülkeye ve zamana göre değişir. Hedef ülkenizde kendi sorularınızla kontrol edin.'],
+      ['AI Overviews trafiğimizi düşürür mü?', 'Genel bir oran size uymayabilir. Bilgi sayfaları ile başvuru sayfalarını ayırıp tıklamayı ve başvuruyu önceki dönemle karşılaştırın.'],
+    ],
+    related: { title: 'Google’ın diğer yüzü', text: `Gemini uygulaması ayrı bir üründür; [Gemini’de klinik görünürlüğü](${GEMINI}) yazısına bakın. Arama temelini kurmak için [sağlık turizmi SEO](/saglik-turizmi-seo) sayfası hazır.` },
+    cta: { title: 'Raporunuzu birlikte açalım', text: 'Search Console erişiminiz varsa yapay zekâ raporundaki ilk on sayfayı birlikte okuyalım.' },
+  }, {
+    serviceName: 'Google AI Overviews and medical tourism',
+    title: 'Google AI Overviews and Medical Tourism',
+    description: 'How Google AI Overviews affect medical tourism: requirements for appearing, preparing useful content and reading the AI report in Search Console.',
+    h1: 'How are Google AI Overviews changing medical tourism?',
+    lede: 'Patients now read some answers at the top of the search page. A clinic’s site must offer a reason to go beyond the summary.',
+    answer: { title: 'Short answer', text: 'AI Overviews are AI summaries in Google’s search results. To be eligible, a page must be indexed and able to appear with a snippet, and the site must be included in generative AI features in Search Console. There is no special registration or schema, and meeting the conditions does not guarantee that you appear.' },
+    sections: [
+      { id: 'etki', title: 'Which searches may change most?', intro: 'The distinction below is our own assessment. Check it with your data.', table: { head: ['Search', 'Is the summary enough?', 'What your page can add'], rows: [
+        ['What is a hair transplant?', 'Perhaps, for most people', 'A short definition; do not overinvest here'],
+        ['How long should I stay in Istanbul?', 'Partly', 'A day-by-day schedule and check-up dates'],
+        ['Which doctor will treat me?', 'No', 'Doctor profile and clinic details'],
+        ['Is it right for me?', 'No', 'A first assessment and talk with a doctor'],
+      ] } },
+      { id: 'icerik', title: 'How do you prepare content for AI Overviews?', steps: [
+        ['Start with a real question', 'Use the question your patient coordinator hears most as the heading.'],
+        ['Put the answer first', 'The first two sentences should make sense alone.'],
+        ['Add your own knowledge', 'Describe follow-up, duration and scope that others do not publish.'],
+        ['Show sources and approval', 'Medical information needs a doctor’s approval, a date and sources.'],
+      ], outro: 'Google says that making a separate page for every version of a question may break its spam rules.' },
+      { id: 'rapor', title: 'How do you read the Search Console report?', intro: 'The generative AI performance report gives clicks and impressions for AI Overviews and AI Mode.', table: { head: ['What you see', 'What it means', 'What to do'], rows: [
+        ['Impressions but few clicks', 'Your link is shown, but people do not visit', 'Does the page offer more than the summary?'],
+        ['One page stands out', 'Google uses you for that topic', 'Keep that page up to date'],
+        ['No report', 'Few impressions, or the site is excluded', 'Check the inclusion setting'],
+      ] }, outro: 'The report does not include the Gemini app.' },
+    ],
+    faq: [
+      ['Can I register for AI Overviews?', 'There is no separate registration. Check that your site is not excluded in the generative AI setting of Search Console.'],
+      ['Do summaries always appear for health searches?', 'No. It depends on the search, country and time. Check with your own questions in your target country.'],
+      ['Will AI Overviews reduce our traffic?', 'A general rate may not apply to you. Separate information pages from inquiry pages and compare clicks and inquiries with an earlier period.'],
+    ],
+    related: { title: 'Google’s other product', text: `The Gemini app is a separate product; see [clinic visibility in Gemini](${GEMINI}). To build the search foundation, visit [SEO for medical tourism](/saglik-turizmi-seo).` },
+    cta: { title: 'Let us open your report together', text: 'If you have Search Console access, we can read the first ten pages of the AI report together.' },
+  }),
+
+  guide(PPLX, ['perplexity'], {
+    serviceName: 'Perplexity’de klinik görünürlüğü',
+    title: 'Perplexity’de Klinik Nasıl Görünür?',
+    description: 'Perplexity’de klinik görünürlüğü: PerplexityBot izni, kaynak gösterilen sayfalar, alıntılanabilir cevap yazımı ve on soruluk kaynak kontrolü.',
+    h1: 'Perplexity’de klinik nasıl görünür?',
+    lede: 'Perplexity yanıtın yanında kaynak listeler. Bu yüzden ilk soru “Adımız geçiyor mu?” değil, “Hangi sayfa kaynak olmuş?” olmalıdır.',
+    answer: { title: 'Kısa cevap', text: 'Perplexity, sitelerin arama sonuçlarında çıkabilmesi için robots.txt dosyasında PerplexityBot’a izin verilmesini ve yayımladığı IP adreslerinin engellenmemesini önerir. Sonrası sayfanın işidir: soruya açık cevap veren, tarihi ve kaynağı belli bir sayfa hazırlayın. İzin vermek kaynak gösterilmeyi garanti etmez.' },
+    sections: [
+      { id: 'erisim', title: 'İki Perplexity tarayıcısı ne yapar?', table: { head: ['Tarayıcı', 'Görevi', 'Kontrol'], rows: [
+        ['PerplexityBot', 'Siteleri Perplexity arama sonuçlarında göstermek; model eğitimi için kullanılmaz', 'robots.txt ve güvenlik duvarı'],
+        ['Perplexity-User', 'Kişi soru sorduğunda sayfayı açabilmek', 'Sunucu kayıtları ve güvenlik duvarı'],
+      ] }, outro: 'Site açılıyor diye tarayıcının da girebildiğini varsaymayın. Güvenlik hizmetleri botları ayrı bir kuralla durdurabilir.' },
+      { id: 'kaynak', title: 'Kaynak olabilecek bir sayfa nasıl yazılır?', bullets: [
+        'Başlıkta tek bir soru olsun.',
+        'Cevabı ilk paragrafta, sayı ve koşuluyla verin.',
+        'Resmî bilgi için doğrudan ilgili belgeye bağlantı verin.',
+        'Yazım ve güncelleme tarihini gösterin.',
+        'Karşılaştırmayı görsel yerine gerçek tabloyla yazın.',
+      ] },
+      { id: 'denetim', title: 'On soruluk kaynak kontrolü', steps: [
+        ['Soruları seçin', 'Beşinde klinik adı geçsin, beşinde geçmesin.'],
+        ['Kaynakları açın', 'Her yanıttaki adresleri türüne göre yazın: klinik, portal, haber, resmî kurum.'],
+        ['Bilgiyi karşılaştırın', 'Yanıttaki cümle kaynakta gerçekten var mı?'],
+        ['Boşluğu bulun', 'Rakip veya portal hangi soruyu sizden iyi cevaplıyor?'],
+        ['Bir sayfayı düzeltin', 'Bir ay sonra aynı on soruyu yeniden sorun.'],
+      ] },
+    ],
+    faq: [
+      ['Perplexity’de hangi kaynaklar öne çıkar?', 'Perplexity ayrıntılı bir puan listesi yayımlamıyor. Kendi sorularınızda çıkan kaynak türlerini kaydetmek, genel listelerden daha yararlıdır.'],
+      ['Forumlarda kliniğimizi övmeli miyiz?', 'Hayır. Kimliğini gizleyen övgü yanıltıcıdır ve güveni zedeler. Bir soruyu cevaplıyorsanız klinik adına yazdığınızı belirtin.'],
+      ['PerplexityBot’u açmak içeriğimizi eğitime verir mi?', 'Perplexity, bu tarayıcının temel model eğitimi için içerik toplamadığını yazar.'],
+    ],
+    related: { title: 'Diğer araçlar', text: `Aynı soruları ChatGPT ve Copilot’ta da sormak için [yapay zekâ görünürlük analizi](${AUDIT}) tablosunu kullanın. Destek için [sağlık turizmi GEO](${HEALTH_GEO}) sayfasına bakabilirsiniz.` },
+    cta: { title: 'Kaynak listenizi çıkaralım', text: 'On hasta sorusu seçelim ve Perplexity’nin hangi sitelere dayandığına birlikte bakalım.' },
+  }, {
+    serviceName: 'Clinic visibility in Perplexity',
+    title: 'How Can a Clinic Appear in Perplexity?',
+    description: 'Clinic visibility in Perplexity: access for PerplexityBot, pages that can be cited, writing clear answers and a ten-question check of the sources shown.',
+    h1: 'How can a clinic appear in Perplexity?',
+    lede: 'Perplexity lists sources beside its answers. So the first question is not “Are we mentioned?” but “Which page was the source?”',
+    answer: { title: 'Short answer', text: 'To appear in its search results, Perplexity recommends allowing PerplexityBot in robots.txt and not blocking its published IP addresses. The rest depends on the page: answer the question clearly and show the date and sources. Allowing access does not guarantee a citation.' },
+    sections: [
+      { id: 'erisim', title: 'What do the two Perplexity crawlers do?', table: { head: ['Crawler', 'Job', 'Where to check'], rows: [
+        ['PerplexityBot', 'Shows sites in Perplexity search results; not used to train models', 'robots.txt and firewall'],
+        ['Perplexity-User', 'Can open a page when someone asks a question', 'Server logs and firewall'],
+      ] }, outro: 'Your site may open for people while bots are blocked. Security services can stop them with a separate rule.' },
+      { id: 'kaynak', title: 'How do you write a page that can be cited?', bullets: [
+        'Use one question as the title.',
+        'Answer in the first paragraph, with the figure and its conditions.',
+        'Link directly to the official document for official information.',
+        'Show when the page was written and updated.',
+        'Write comparisons as a real table, not an image.',
+      ] },
+      { id: 'denetim', title: 'A ten-question source check', steps: [
+        ['Choose the questions', 'Name the clinic in five and leave it out of the other five.'],
+        ['Open the sources', 'Note each address by type: clinic, portal, news or official body.'],
+        ['Compare the information', 'Does the source really say what the answer says?'],
+        ['Find the gap', 'Which question does a competitor or portal answer better?'],
+        ['Improve one page', 'Ask the same ten questions again after a month.'],
+      ] },
+    ],
+    faq: [
+      ['Which sources does Perplexity prefer?', 'It does not publish a detailed scoring list. Recording the types of source shown for your own questions is more useful than general lists.'],
+      ['Should we praise our clinic in forums?', 'No. Praise from a hidden identity is misleading and damages trust. If you answer a question, say that you write for the clinic.'],
+      ['Does allowing PerplexityBot give our content away for training?', 'Perplexity says this crawler does not collect content to train foundation models.'],
+    ],
+    related: { title: 'Other tools', text: `Use the table in our [AI visibility analysis guide](${AUDIT}) to ask the same questions in ChatGPT and Copilot. For help, see [GEO for medical tourism](${HEALTH_GEO}).` },
+    cta: { title: 'Let us list your sources', text: 'We will choose ten patient questions and see which sites Perplexity relies on.' },
+  }),
+
+  guide(GEMINI, ['gemini', 'extended', 'local', 'gscAi'], {
+    serviceName: 'Gemini’de klinik görünürlüğü',
+    title: 'Google Gemini’de Klinik Nasıl Görünür?',
+    description: 'Gemini’de klinik görünürlüğü: AI Overviews’dan farkı, Google-Extended ayarı, İşletme Profili bilgileri ve yanlış bilgiyi bulma kontrol listesi.',
+    h1: 'Google Gemini’de klinik nasıl görünür?',
+    lede: 'Gemini uygulaması ile Google aramasındaki yapay zekâ özeti aynı ürün değildir. Kontrolü ayrı yapmanız gerekir.',
+    answer: { title: 'Kısa cevap', text: 'Gemini’de doğru yer almak için sitenizdeki klinik bilgisini, hekim sayfalarını ve Google İşletme Profili kaydını güncel tutun. Gemini her yanıtta kaynak göstermez. Search Console’daki yapay zekâ raporu da Gemini uygulamasını içermez. Bu yüzden yanıtları elle, tarihiyle birlikte kontrol etmelisiniz.' },
+    sections: [
+      { id: 'fark', title: 'Gemini ile AI Overviews farkı', table: { head: ['', 'Gemini uygulaması', 'AI Overviews'], rows: [
+        ['Nerede?', 'Ayrı uygulama ve site', 'Google arama sayfası'],
+        ['Kaynak', 'Bazı yanıtlarda gösterilir', 'Destekleyen sayfalara bağlantı verilir'],
+        ['Search Console verisi', 'Yok', 'Üretken yapay zekâ raporunda'],
+        ['İlgili ayar', 'Google-Extended', 'Googlebot ve Search Console ayarı'],
+      ] }, outro: `Arama tarafını [AI Overviews rehberinde](${OVERVIEWS}) anlattık.` },
+      { id: 'extended', title: 'Google-Extended ayarı ne işe yarar?', intro: 'Google-Extended ayrı bir tarayıcı değil, robots.txt içinde kullanılan bir izin adıdır. İçeriğinizin Gemini tarafında kullanımına ilişkin tercihinizi bildirir. Google Arama’daki yerinizi değiştirmez.', outro: 'Bu izni kapatmak bilinçli bir seçim olabilir. Yazılımcınız siteye hazır bir “botları engelle” listesi eklediyse kapandığını bilmiyor olabilirsiniz; dosyayı kontrol edin.' },
+      { id: 'profil', title: 'Google İşletme Profili neden önemli?', intro: 'Google, yerel sonuçlarda alaka, mesafe ve bilinirliğe bakar; daha iyi bir sıra için ödeme yapılamaz. Profilin Gemini yanıtını ne ölçüde etkilediğini gösteren bir oran yayımlanmış değildir. Yine de bu kayıt hastanın gördüğü resmî bilgidir.', bullets: [
+        'Klinik adı tabeladaki gibi yazılsın; ada tedavi veya şehir eklenmesin.',
+        'Adres, telefon, çalışma saati ve site adresi doğru olsun.',
+        'Kategori gerçek hizmete uysun.',
+        'Yorum karşılığında indirim veya hediye verilmesin.',
+      ] },
+      { id: 'kontrol', title: 'Bilgi kontrol listesi', table: { head: ['Sorulacak soru', 'Karşılaştırılacak kayıt'], rows: [
+        ['Bu klinik nerede?', 'İşletme Profili ve iletişim sayfası'],
+        ['Hangi tedavileri yapıyor?', 'Ruhsat, yetki ve tedavi sayfaları'],
+        ['Hekimleri kim?', 'Güncel hekim listesi'],
+        ['Hangi dilleri konuşuyorlar?', 'Hasta koordinasyon ekibi'],
+      ] }, outro: 'Yanlış bir bilgi görürseniz önce kendi sitenizde eski bir sayfa kalıp kalmadığına bakın.' },
+    ],
+    faq: [
+      ['Gemini’ye işletme bilgisi yüklenir mi?', 'Klinikleri yanıtlara ekleyen ayrı bir form bilmiyoruz. Google tarafında yönetebileceğiniz kayıt, İşletme Profili’dir.'],
+      ['Google-Extended’i kapatırsak Google’dan çıkar mıyız?', 'Hayır. Google bu ayarın Arama’da yer almayı ve sıralamayı etkilemediğini belirtir.'],
+      ['Gemini kaynak göstermiyorsa ne yapabiliriz?', 'Yanıtı doğru veya yanlış olarak kaydedin ve kendi kayıtlarınızla karşılaştırın. Kaynağı tahmin edip rapora kesin bilgi gibi yazmayın.'],
+    ],
+    related: { title: 'Kaydı düzeltin', text: `Klinik adını ve şubeleri düzene koymak için [klinik entity SEO](${CLINIC}) yazısını, düzenli ölçüm için [GEO hizmetini](${GEO}) inceleyin.` },
+    cta: { title: 'Google kayıtlarınıza bakalım', text: 'Klinik adını yazın; profil, site ve Gemini yanıtı arasındaki farkları birlikte bulalım.' },
+  }, {
+    serviceName: 'Clinic visibility in Gemini',
+    title: 'How Can a Clinic Appear in Google Gemini?',
+    description: 'Clinic visibility in Gemini: how it differs from AI Overviews, the Google-Extended setting, Business Profile details and a checklist for wrong information.',
+    h1: 'How can a clinic appear in Google Gemini?',
+    lede: 'The Gemini app and the AI summary in Google Search are different products, so you need to check them separately.',
+    answer: { title: 'Short answer', text: 'To be described correctly in Gemini, keep your clinic details, doctor pages and Google Business Profile up to date. Gemini does not show sources for every answer, and the AI report in Search Console does not include the Gemini app. You therefore need to check answers by hand and note the date.' },
+    sections: [
+      { id: 'fark', title: 'How does Gemini differ from AI Overviews?', table: { head: ['', 'Gemini app', 'AI Overviews'], rows: [
+        ['Where?', 'Separate app and site', 'Google search page'],
+        ['Sources', 'Shown for some answers', 'Links to supporting pages'],
+        ['Search Console data', 'None', 'In the generative AI report'],
+        ['Related setting', 'Google-Extended', 'Googlebot and a Search Console setting'],
+      ] }, outro: `The search side is covered in our [AI Overviews guide](${OVERVIEWS}).` },
+      { id: 'extended', title: 'What does Google-Extended do?', intro: 'Google-Extended is not a separate crawler but a permission name used in robots.txt. It states your preference about the use of your content for Gemini. It does not change your place in Google Search.', outro: 'Turning it off can be a deliberate choice. If your developer added a ready-made list that blocks bots, it may be off without your knowledge, so check the file.' },
+      { id: 'profil', title: 'Why does the Google Business Profile matter?', intro: 'For local results, Google looks at relevance, distance and prominence, and you cannot pay for a better position. No published figure shows how far the profile affects Gemini. It is still the official record that patients see.', bullets: [
+        'Write the clinic’s name as on its sign, without adding treatments or cities.',
+        'Keep the address, phone, opening hours and site address correct.',
+        'Choose a category that matches the real service.',
+        'Do not offer discounts or gifts for reviews.',
+      ] },
+      { id: 'kontrol', title: 'Information checklist', table: { head: ['Question to ask', 'Record to compare'], rows: [
+        ['Where is this clinic?', 'Business Profile and contact page'],
+        ['Which treatments does it offer?', 'Licence, authorisation and treatment pages'],
+        ['Who are its doctors?', 'Current list of doctors'],
+        ['Which languages do they speak?', 'Patient coordination team'],
+      ] }, outro: 'If something is wrong, first check whether an old page is still live on your own site.' },
+    ],
+    faq: [
+      ['Can we upload business details to Gemini?', 'We know of no separate form that adds clinics to answers. On Google’s side, the record you can manage is the Business Profile.'],
+      ['Does blocking Google-Extended remove us from Google?', 'No. Google says this setting does not affect inclusion or ranking in Search.'],
+      ['What if Gemini shows no source?', 'Record whether the answer is right or wrong and compare it with your own records. Do not present a guessed source as a fact in your report.'],
+    ],
+    related: { title: 'Correct your records', text: `See [entity SEO for clinics](${CLINIC}) to organise names and branches, and our [GEO service](${GEO}) for regular measurement.` },
+    cta: { title: 'Let us look at your Google records', text: 'Tell us your clinic’s name. We will find the differences between the profile, your site and Gemini’s answer.' },
+  }),
+
+  guide(DOCTOR, ['profile', 'panel', 'google'], {
+    serviceName: 'Doktor entity SEO',
+    title: 'Doktor Entity SEO Nedir? Hekim Dijital Kimliği',
+    description: 'Doktor entity SEO nedir? Hekimin adı, uzmanlığı, kurumu ve yayınlarının doğru eşleşmesi, profil sayfası, isim benzerliği ve Google İşletme Profili.',
+    h1: 'Doktor entity SEO nedir?',
+    lede: 'Aynı ad ve soyadla çalışan iki hekim varsa arama motoru hangisinin siz olduğunuzu nasıl anlar? Entity SEO bu soruyla ilgilenir.',
+    answer: { title: 'Kısa cevap', text: 'Doktor entity SEO, bir hekimin adı, uzmanlığı, çalıştığı kurum ve yayınlarının internette aynı kişiye bağlanmasını sağlayan düzenleme işidir. Merkezinde tek ve güncel bir hekim profili bulunur. Diğer kayıtlar bu profille aynı bilgiyi verir. Bir unvan veya ün kazandırmaz; karışıklığı azaltır.' },
+    sections: [
+      { id: 'profil', title: 'Hekim profil sayfasında ne olmalı?', table: { head: ['Bilgi', 'Nasıl yazılır?', 'Dayanak'], rows: [
+        ['Ad ve unvan', 'Resmî belgedeki gibi, her yerde aynı', 'Diploma ve uzmanlık belgesi'],
+        ['Uzmanlık', 'Tescilli uzmanlık adı', 'Uzmanlık belgesi'],
+        ['Kurum', 'Bugün çalıştığı yer ve bağlantısı', 'Kurumun hekim listesi'],
+        ['Eğitim', 'Kurum ve yıl', 'Belge'],
+        ['Yayın', 'Makalenin kendi adresi', 'DOI veya dergi sayfası'],
+        ['Dil', 'Hastayla gerçekten konuşabildiği diller', 'Hekimin beyanı'],
+      ] } },
+      { id: 'adimlar', title: 'Nereden başlanır?', steps: [
+        ['Kayıtları listeleyin', 'Adınızı aratın; eski klinik, dizin ve sosyal hesapları yazın.'],
+        ['Ana profili seçin', 'Tek bir sayfa asıl kaynak olsun.'],
+        ['Yanlışları düzeltin', 'Eski kurum ve hatalı uzmanlık için sayfa sahibinden düzeltme isteyin.'],
+        ['Kayıtları bağlayın', 'Ana profilden resmî hesaplara, hesaplardan ana profile bağlantı verin.'],
+      ] },
+      { id: 'google', title: 'Hekim için ayrı Google İşletme Profili açılır mı?', intro: 'Google, halka açık çalışan ve o adreste doğrudan ulaşılabilen hekimin kendi profilini açabileceğini yazar. Aynı yerde birkaç hekim varsa kurumun ayrı bir profili olur. Hekim profilinde kurum adı kullanılmaz ve her uzmanlık için ayrı profil açılmaz.', outro: 'Bir klinikte hizmet veren tek hekim sizseniz Google çoğu durumda tek ortak profil önerir.' },
+      { id: 'yasal', title: 'Tanıtım sınırına dikkat', intro: 'Profil, reklam metni gibi yazılmamalıdır. “En iyi”, “garantili sonuç” ve hasta yorumu gibi ifadeler sağlık tanıtımı kurallarıyla çelişebilir.', outro: 'Kuralların özeti için [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026) yazısına, son karar için kendi hukuk danışmanınıza başvurun.' },
+    ],
+    faq: [
+      ['Hekimin bilgi paneli nasıl açılır?', 'Google bu panelleri otomatik oluşturur; sipariş edilemez. Panel çıktıysa kimliğinizi doğrulayıp düzeltme önerebilirsiniz.'],
+      ['Klinik değiştirince eski bilgiler ne olur?', 'Ana profili aynı gün güncelleyin, eski kurumdan sayfayı düzeltmesini isteyin ve harita kaydını kontrol edin.'],
+      ['Uzman olmadığım bir alanı yazabilir miyim?', 'Hayır. Uzmanlık belgesi olmayan bir alan uzmanlık gibi gösterilmemelidir.'],
+    ],
+    related: { title: 'Sonraki adım', text: `Yapay zekâ yanıtındaki adınız için [doktor ChatGPT’de nasıl görünür](/blog/doktor-chatgptde-nasil-gorunur) yazısına, destek için [doktorlar için SEO ve GEO](${DOCTOR_GEO}) sayfasına bakın.` },
+    cta: { title: 'Adınızı birlikte aratalım', text: 'Eski ve çelişen kayıtları bulup hangisinin önce düzeltileceğini seçelim.' },
+  }, {
+    serviceName: 'Entity SEO for doctors',
+    title: 'Entity SEO for Doctors: A Clear Digital Identity',
+    description: 'What entity SEO for doctors means: matching name, specialty, workplace and publications, a strong profile page, shared names and Google Business Profile.',
+    h1: 'What is entity SEO for doctors?',
+    lede: 'If two doctors share a name, how does a search engine know which one is you? Entity SEO deals with this question.',
+    answer: { title: 'Short answer', text: 'Entity SEO for doctors makes sure that a doctor’s name, specialty, workplace and publications are connected to the same person online. At its centre is one current profile, and other records give the same information. It does not create a title or fame; it reduces confusion.' },
+    sections: [
+      { id: 'profil', title: 'What belongs on a doctor’s profile page?', table: { head: ['Information', 'How to write it', 'Evidence'], rows: [
+        ['Name and title', 'As on official documents, the same everywhere', 'Diploma and specialty certificate'],
+        ['Specialty', 'The registered name', 'Specialty certificate'],
+        ['Workplace', 'Current place, with a link', 'The clinic’s list of doctors'],
+        ['Education', 'Institution and year', 'Certificate'],
+        ['Publications', 'The article’s own address', 'DOI or journal page'],
+        ['Languages', 'Those the doctor can really use with patients', 'The doctor’s statement'],
+      ] } },
+      { id: 'adimlar', title: 'Where do you start?', steps: [
+        ['List your records', 'Search your name and note old clinics, directories and social accounts.'],
+        ['Choose the main profile', 'One page should be the main source.'],
+        ['Correct mistakes', 'Ask page owners to correct old workplaces and wrong specialties.'],
+        ['Connect the records', 'Link the main profile to official accounts, and the accounts back to it.'],
+      ] },
+      { id: 'google', title: 'Can a doctor have a separate Google Business Profile?', intro: 'Google says that doctors who work with the public and can be reached directly at the address may have their own profile. If several doctors work there, the organisation has a separate one. The doctor’s profile should not include the organisation’s name, and there should not be one profile per specialty.', outro: 'If you are the only doctor at a branded clinic, Google usually recommends one shared profile.' },
+      { id: 'yasal', title: 'Mind the limits on promotion', intro: 'A profile should not read like an advert. Phrases such as “the best” or “guaranteed results”, and patient testimonials, may conflict with health promotion rules.', outro: 'See our [guide to the advertising ban for doctors](/blog/doktor-reklam-yasagi-2026) for an overview, and ask your own legal adviser for the final decision.' },
+    ],
+    faq: [
+      ['How does a doctor get a knowledge panel?', 'Google creates panels automatically and you cannot order one. If a panel appears, you can verify your identity and suggest corrections.'],
+      ['What happens to old details when I change clinics?', 'Update your main profile the same day, ask the former clinic to correct its page and check the map record.'],
+      ['Can I list a field in which I am not a specialist?', 'No. A field without a specialty certificate should not be presented as your specialty.'],
+    ],
+    related: { title: 'Next step', text: `For your name in AI answers, read [how doctors appear in ChatGPT](/blog/doktor-chatgptde-nasil-gorunur). For help, see [SEO and GEO for doctors](${DOCTOR_GEO}).` },
+    cta: { title: 'Let us search your name together', text: 'We will find old and conflicting records and choose what to correct first.' },
+  }),
+
+  guide(CLINIC, ['org', 'profile', 'panel'], {
+    serviceName: 'Klinik entity SEO',
+    title: 'Klinik Entity SEO Nedir? Kurum Kimliği Rehberi',
+    description: 'Klinik entity SEO nedir? Ad, şube, yetki ve hekim bilgisini eşleştirme, Organization verisi, isim değişikliği ve bilgi panelindeki hatayı düzeltme.',
+    h1: 'Klinik entity SEO nedir?',
+    lede: 'Tabelada bir ad, belgede başka bir ad, sitede üçüncü bir ad varsa hasta da arama motoru da tereddüt eder.',
+    answer: { title: 'Kısa cevap', text: 'Klinik entity SEO, bir sağlık kurumunun adı, şubeleri, hekimleri ve yetki bilgisinin internette tek bir kuruma ait olduğunun açıkça anlaşılmasını sağlar. İşin temeli bir bilgi kaydıdır: doğru ad, adres ve belge tek yerde tutulur, bütün sayfalar ve profiller ona göre düzeltilir.' },
+    sections: [
+      { id: 'kayit', title: 'Kurum bilgi kaydında ne bulunur?', table: { head: ['Bilgi', 'Kontrol sorusu'], rows: [
+        ['Resmî ad ve kullanılan ad', 'İkisinin ilişkisi sitede açık mı?'],
+        ['Şubeler', 'Her şubenin ayrı sayfası, adresi ve telefonu var mı?'],
+        ['Yetki belgesi', 'Belgedeki kurum adı ile sitedeki ad uyuşuyor mu?'],
+        ['Hekimler', 'Ayrılan hekim listeden çıktı mı?'],
+        ['Tedaviler', 'Yalnız gerçekten sunulan hizmetler mi yazıyor?'],
+        ['Resmî hesaplar', 'Eski veya sahte hesap var mı?'],
+      ] } },
+      { id: 'veri', title: 'Organization verisi nasıl kullanılır?', intro: 'Google, kurum bilgisinin ana sayfada veya hakkımızda sayfasında yapılandırılmış veriyle verilmesinin kurumu diğerlerinden ayırmaya yardım edebileceğini yazar.', bullets: [
+        'Ad, logo, site adresi, telefon ve adres sayfada görünen bilgiyle aynı olsun.',
+        'sameAs alanına yalnız resmî hesapları koyun.',
+        'Aracı kuruluş veya ajansı klinik türüyle işaretlemeyin.',
+        'Yorum puanı uydurmayın; sayfada görünmeyen bilgiyi eklemeyin.',
+      ], outro: `Bu verinin sınırlarını [schema ve yapay zekâ](${SCHEMA}) yazısında anlattık.` },
+      { id: 'degisim', title: 'Ad veya adres değişirse ne yapılır?', steps: [
+        ['Tek duyuru sayfası yayınlayın', 'Eski ve yeni adı, tarihiyle birlikte yazın.'],
+        ['Siteyi güncelleyin', 'Alt bilgi, iletişim, PDF ve dil sayfalarını unutmayın.'],
+        ['Profilleri değiştirin', 'Harita, sosyal hesap ve sağlık portallarını listedeki sırayla düzeltin.'],
+        ['Bir ay sonra arayın', 'Eski adla ve yeni adla ne çıktığını kaydedin.'],
+      ] },
+      { id: 'panel', title: 'Google bilgi paneli yanlışsa', intro: 'Bilgi paneli otomatik oluşur. Kurumun yetkilisi kimliğini doğruladıktan sonra düzeltme önerebilir; Google bazı bilgileri doğrudan düzeltebilir, ama paneli elle oluşturmaz veya silmez.' },
+    ],
+    faq: [
+      ['Wikipedia sayfası açmak gerekir mi?', 'Hayır. Tanıtım amacıyla açılan sayfa silinebilir. Önce kendi kayıtlarınızı düzeltin.'],
+      ['Her tedavi için ayrı marka adı kullanmak zararlı mı?', 'Karışıklığı artırabilir. Kullanıyorsanız hangi kuruma ait olduğunu her sitede açıkça yazın.'],
+      ['Entity SEO tek başına hasta getirir mi?', 'Hayır. Kurumun doğru tanınmasına yardım eder. Talep, içerik, reklam ve hızlı cevap ayrı işlerdir.'],
+    ],
+    related: { title: 'Hekimler ve hastaneler', text: `Hekim tarafı [doktor entity SEO](${DOCTOR}) yazısında. Yapay zekâ yanıtlarını da kapsayan çalışma için [sağlık turizmi GEO](${HEALTH_GEO}) sayfasına bakın.` },
+    cta: { title: 'Kurum kaydınızı çıkaralım', text: 'Site, harita ve belge adını yan yana koyalım; çelişen satırları birlikte işaretleyelim.' },
+  }, {
+    serviceName: 'Entity SEO for clinics',
+    title: 'Entity SEO for Clinics: One Clear Identity',
+    description: 'What entity SEO for clinics means: matching names, branches, authorisation and doctors, Organization data, name changes and correcting a knowledge panel.',
+    h1: 'What is entity SEO for clinics?',
+    lede: 'If the sign, the certificate and the website show three different names, both patients and search engines will hesitate.',
+    answer: { title: 'Short answer', text: 'Entity SEO for clinics makes it clear online that a name, its branches, doctors and authorisation belong to one organisation. It starts with an information record: the correct name, address and documents are kept in one place, and every page and profile is corrected to match.' },
+    sections: [
+      { id: 'kayit', title: 'What goes into the information record?', table: { head: ['Information', 'Question to check'], rows: [
+        ['Legal name and name in use', 'Does the site explain how they relate?'],
+        ['Branches', 'Does each have its own page, address and phone?'],
+        ['Authorisation', 'Does the name on the certificate match the site?'],
+        ['Doctors', 'Have those who left been removed?'],
+        ['Treatments', 'Are only services you really offer listed?'],
+        ['Official accounts', 'Are there old or fake accounts?'],
+      ] } },
+      { id: 'veri', title: 'How do you use Organization data?', intro: 'Google says that adding structured data about the organisation to the homepage or about page can help tell it apart from others.', bullets: [
+        'The name, logo, site address, phone and address should match what visitors see.',
+        'Use the sameAs field only for official accounts.',
+        'Do not mark an intermediary or agency as a clinic.',
+        'Do not invent ratings or add information that is not visible on the page.',
+      ], outro: `We explain the limits of this data in [schema and AI visibility](${SCHEMA}).` },
+      { id: 'degisim', title: 'What if the name or address changes?', steps: [
+        ['Publish one announcement', 'Give the old and new names with the date.'],
+        ['Update the site', 'Remember the footer, contact page, PDFs and language pages.'],
+        ['Change the profiles', 'Correct maps, social accounts and health portals in order.'],
+        ['Search after a month', 'Record what appears for the old and the new name.'],
+      ] },
+      { id: 'panel', title: 'If the Google knowledge panel is wrong', intro: 'Knowledge panels are created automatically. After verifying their identity, an official representative can suggest corrections. Google can correct some details directly, but it does not create or delete panels by hand.' },
+    ],
+    faq: [
+      ['Do we need a Wikipedia page?', 'No. Pages made for promotion may be deleted. Correct your own records first.'],
+      ['Is it harmful to use a different brand name for each treatment?', 'It can add confusion. If you do, state clearly on each site which organisation it belongs to.'],
+      ['Does entity SEO bring patients by itself?', 'No. It helps the organisation be recognised correctly. Demand, content, ads and quick replies are separate tasks.'],
+    ],
+    related: { title: 'Doctors and hospitals', text: `The doctor’s side is in [entity SEO for doctors](${DOCTOR}). For work that also covers AI answers, see [GEO for medical tourism](${HEALTH_GEO}).` },
+    cta: { title: 'Let us build your record', text: 'We will compare the names on your site, map and certificate and mark the lines that conflict.' },
+  }),
+
+  guide(SCHEMA, ['google', 'sd', 'org'], {
+    serviceName: 'Schema ve yapay zekâ görünürlüğü',
+    title: 'Schema Markup Yapay Zekâ Görünürlüğünü Etkiler mi?',
+    description: 'Schema markup yapay zekâ görünürlüğü sağlar mı? Google’ın resmî açıklaması, klinik sitesinde kullanılacak türler, sık hatalar ve test adımları.',
+    h1: 'Schema markup yapay zekâ görünürlüğünü etkiler mi?',
+    lede: '“Şema ekleyin, yapay zekâ sizi önersin” sözü kolay satılır. Google’ın kendi belgesi ise bunu söylemiyor.',
+    answer: { title: 'Kısa cevap', text: 'Google, üretken yapay zekâ özelliklerinde yer almak için yapılandırılmış verinin şart olmadığını ve özel bir şema bulunmadığını yazar. Schema yine de yararlıdır: zengin sonuçlara uygunluk sağlar ve kurum bilgisini açıkça bildirir. Görünürlük garantisi vermez; metindeki eksik bilgiyi de tamamlamaz.' },
+    sections: [
+      { id: 'ne-yapar', title: 'Schema ne yapar, ne yapmaz?', table: { head: ['Yapar', 'Yapmaz'], rows: [
+        ['Sayfanın türünü ve kurumu açıkça bildirir', 'Yapay zekâ yanıtında yer sağlamaz'],
+        ['Zengin sonuca uygunluk verir', 'Zengin sonucun çıkacağını garanti etmez'],
+        ['Yazar, tarih ve logo bilgisini düzenler', 'Olmayan yazarı veya incelemeyi gerçek yapmaz'],
+      ] } },
+      { id: 'turler', title: 'Klinik sitesinde hangi türler kullanılabilir?', table: { head: ['Sayfa', 'Tür', 'Dikkat'], rows: [
+        ['Ana sayfa', 'Organization veya gerçek kurum türü', 'Ad ve adres görünen metinle aynı olsun'],
+        ['Rehber yazısı', 'Article', 'Gerçek yazar ve tarih'],
+        ['Hekim sayfası', 'Person veya Physician', 'Yalnız belgeli uzmanlık'],
+        ['Sayfa yolu', 'BreadcrumbList', 'Menüdeki sırayla aynı'],
+      ] }, outro: 'Bir türün schema.org’da bulunması, Google’ın onun için özel bir sonuç gösterdiği anlamına gelmez.' },
+      { id: 'hatalar', title: 'Sık yapılan hatalar', bullets: [
+        'Sayfada görünmeyen soru ve cevabı koda yazmak',
+        'Uydurma yıldız puanı eklemek',
+        'Bütün sayfalara aynı kodu kopyalamak',
+        'Ajansı veya aracı kuruluşu klinik olarak işaretlemek',
+        'Hekim ayrıldıktan sonra eski veriyi bırakmak',
+      ], outro: 'Google, yanıltıcı veya sayfada görünmeyen verinin kurallarına aykırı olduğunu söyler.' },
+      { id: 'test', title: 'Nasıl test edilir?', steps: [
+        ['Zengin Sonuç Testi’ni açın', 'Google’ın desteklediği türleri ve hataları gösterir.'],
+        ['Kodla sayfayı karşılaştırın', 'Koddaki her bilgi sayfada da okunuyor mu?'],
+        ['Search Console’a bakın', 'Hatalı sayfa sayısını izleyin.'],
+        ['Metne dönün', 'Hastanın sorusu sayfada cevaplanmıyorsa önce onu yazın.'],
+      ] },
+    ],
+    faq: [
+      ['Yapay zekâ için llms.txt gerekli mi?', 'Google bu dosyayı kullanmadığını yazar. Diğer araçlarda tek başına görünürlük sağladığını gösteren bir kanıt bilmiyoruz.'],
+      ['Schema eklemezsek yapay zekâ sayfamızı okuyamaz mı?', 'Okuyabilir. Önemli olan metnin açık olması ve tarayıcının sayfaya girebilmesidir.'],
+      ['Hangi iş önce gelir?', 'Tarayıcı erişimi, doğru ve cevap veren metin, sonra schema.'],
+    ],
+    related: { title: 'Kurum bilgisini düzenleyin', text: `Koda yazılacak bilgiyi önce [klinik entity SEO](${CLINIC}) yazısındaki kayıtla netleştirin. Hangi botun ne yaptığını [GEO hizmeti](${GEO}) sayfasındaki tabloda bulabilirsiniz.` },
+    cta: { title: 'Kodunuzu kontrol edelim', text: 'Site adresinizi yazın; görünen bilgi ile koddaki bilginin uyuşup uyuşmadığına bakalım.' },
+  }, {
+    serviceName: 'Schema and AI visibility',
+    title: 'Does Schema Markup Affect AI Visibility?',
+    description: 'Does schema markup improve AI visibility? What Google officially says, which types suit a clinic’s site, common mistakes and simple steps for testing.',
+    h1: 'Does schema markup affect AI visibility?',
+    lede: '“Add schema and AI will recommend you” is easy to sell. Google’s own documentation says something else.',
+    answer: { title: 'Short answer', text: 'Google says that structured data is not required for its generative AI features and that no special schema exists for them. Schema is still useful: it makes pages eligible for rich results and states company details clearly. It does not guarantee visibility or replace information missing from your text.' },
+    sections: [
+      { id: 'ne-yapar', title: 'What does schema do, and not do?', table: { head: ['It does', 'It does not'], rows: [
+        ['State the type of page and organisation', 'Secure a place in AI answers'],
+        ['Make a page eligible for rich results', 'Guarantee that a rich result appears'],
+        ['Organise author, date and logo details', 'Make an invented author or review real'],
+      ] } },
+      { id: 'turler', title: 'Which types suit a clinic’s site?', table: { head: ['Page', 'Type', 'Take care'], rows: [
+        ['Homepage', 'Organization or the real type of organisation', 'Name and address match the visible text'],
+        ['Guide', 'Article', 'Real author and date'],
+        ['Doctor page', 'Person or Physician', 'Only documented specialties'],
+        ['Page path', 'BreadcrumbList', 'Same order as the menu'],
+      ] }, outro: 'A type may exist on schema.org without Google showing a special result for it.' },
+      { id: 'hatalar', title: 'Common mistakes', bullets: [
+        'Adding questions and answers to the code that are not on the page',
+        'Inventing star ratings',
+        'Copying the same code to every page',
+        'Marking an agency or intermediary as a clinic',
+        'Leaving old data after a doctor has left',
+      ], outro: 'Google says data that is misleading or not visible on the page breaks its guidelines.' },
+      { id: 'test', title: 'How do you test it?', steps: [
+        ['Open the Rich Results Test', 'It shows the types Google supports, and any errors.'],
+        ['Compare the code with the page', 'Can visitors read everything in the code?'],
+        ['Look at Search Console', 'Watch the number of pages with errors.'],
+        ['Return to the text', 'If the page does not answer the patient’s question, write that first.'],
+      ] },
+    ],
+    faq: [
+      ['Do we need llms.txt for AI?', 'Google says it does not use this file. For other tools, we know of no proof that it brings visibility by itself.'],
+      ['Can AI read our page without schema?', 'Yes. What matters is clear text and a page the crawler can reach.'],
+      ['Which task comes first?', 'Crawler access, then correct text that answers questions, then schema.'],
+    ],
+    related: { title: 'Organise your company details', text: `First settle the information with the record in [entity SEO for clinics](${CLINIC}). The table on our [GEO service](${GEO}) page shows what each bot does.` },
+    cta: { title: 'Let us check your code', text: 'Send us your site address. We will see whether the code matches what visitors read.' },
+  }),
+
+  guide(SOURCES, ['gptSearch', 'google', 'perplexity', 'gemini'], {
+    serviceName: 'Yapay zekânın bilgi kaynakları',
+    title: 'Yapay Zekâ Klinik Bilgilerini Nereden Alır?',
+    description: 'Yapay zekâ klinik ve doktor bilgilerini nereden alır? Eğitim verisi, web araması, işletme kayıtları ve sohbet; yanlış bilginin kaynağını bulma yolu.',
+    h1: 'Yapay zekâ klinik ve doktor bilgilerini nereden alır?',
+    lede: 'Yapay zekâ kapanmış şubenizi hâlâ açık gösteriyorsa önce bilginin nereden gelebileceğini anlamak gerekir.',
+    answer: { title: 'Kısa cevap', text: 'Yanıttaki bilgi dört yerden gelebilir: modelin eğitim verisi, o anda yapılan web araması, işletme ve harita gibi ortak veri kaynakları ve kişinin kendi sohbeti. Kaynak bağlantısı varsa bilgiyi izleyebilirsiniz. Bağlantı yoksa kesin kaynak bilinemez; bu durumda kendi kayıtlarınızı doğrulamakla başlayın.' },
+    sections: [
+      { id: 'katmanlar', title: 'Dört bilgi kaynağı', table: { head: ['Kaynak', 'Özelliği', 'Sizin yapabileceğiniz'], rows: [
+        ['Eğitim verisi', 'Eski olabilir ve kaynağı görünmez', 'Güncel bilgiyi açık biçimde yayınlamak'],
+        ['Web araması', 'Güncel sayfalar, çoğu zaman bağlantıyla', 'Sayfayı düzeltmek ve taranabilir tutmak'],
+        ['İşletme ve harita verisi', 'Adres, telefon, saat', 'Kayıtları güncellemek'],
+        ['Kişinin sohbeti ve hafızası', 'Her kişide farklı', 'Ölçümde yeni ve hafızasız sohbet kullanmak'],
+      ] }, outro: 'Araçlar hangi katmanı ne oranda kullandığını açıklamaz. Bu tablo, kontrol sırası için bir yol haritasıdır.' },
+      { id: 'yanlis', title: 'Yanlış bilginin kaynağı nasıl bulunur?', steps: [
+        ['Cümleyi kaydedin', 'Aracı, tarihi, soruyu ve yanlış cümleyi yazın.'],
+        ['Bağlantıyı açın', 'Kaynak gösterildiyse bilgi orada var mı?'],
+        ['Aynı cümleyi aratın', 'Eski site, PDF, dizin ve haberleri kontrol edin.'],
+        ['Önce kendi sayfanızı düzeltin', 'Eski sayfayı güncelleyin veya doğru sayfaya yönlendirin.'],
+        ['Diğer siteye yazın', 'Yanlış cümleyi ve resmî kaynağı kısa bir mesajla gönderin.'],
+        ['Yeniden sorun', 'Birkaç hafta sonra aynı soruyla kontrol edin.'],
+      ] },
+      { id: 'doktor', title: 'Doktor bilgisinde en sık nereler unutulur?', bullets: [
+        'Eski kliniğin hekim listesi',
+        'Kongre programı ve özgeçmiş PDF’leri',
+        'Randevu ve sağlık portalları',
+        'Yabancı dildeki eski sayfalar',
+        'Kullanılmayan sosyal hesaplar',
+      ] },
+      { id: 'sinir', title: 'Neyi değiştiremezsiniz?', intro: 'Bir modelin geçmiş eğitim verisini sizin adınıza düzelten bir ajans yoktur. Başka bir sitenin sahibini de değişikliğe zorlayamazsınız. Doğru bilginin bulunmasını kolaylaştırabilir, düzeltme isteyebilir ve sonucu izleyebilirsiniz.', outro: 'Yanlış bilgi hastaya veya kuruma ciddi zarar veriyorsa hukuk danışmanınızla görüşün.' },
+    ],
+    faq: [
+      ['Yapay zekâ hasta yorumlarını okur mu?', 'Herkese açık sayfalardaki yorumlar aramada bulunabilir. Hangi yorumun ne kadar etkilediği bilinmez. Sahte yorum yazdırmak çözüm değildir.'],
+      ['Sitemizdeki PDF’ler de kaynak olur mu?', 'Olabilir. Eski fiyat listesi ve broşürleri kaldırın veya güncelleyin.'],
+      ['Bilgi düzeldikten sonra yanıt ne zaman değişir?', 'Belli bir süre yok. Web aramasıyla gelen bilgi daha çabuk yenilenebilir; eğitim verisinden gelen bilgi daha uzun kalabilir.'],
+    ],
+    related: { title: 'Hiç tanımıyorsa', text: `Yanlış değil de eksik bilgi varsa [ChatGPT markamı neden tanımıyor](${UNKNOWN}) yazısına bakın. Kaynak takibini bizim yapmamızı isterseniz [GEO danışmanlığı](${GEO}) sayfası hazır.` },
+    cta: { title: 'Yanlış cümleyi bize gönderin', text: 'Yanıtı ve doğru bilgiyi getirin; hangi kaydın düzeltilmesi gerektiğini birlikte bulalım.' },
+  }, {
+    serviceName: 'Where AI gets its information',
+    title: 'Where Does AI Get Clinic Information?',
+    description: 'Where AI gets information about clinics and doctors: training data, web search, business records and chats, plus how to trace and correct a wrong detail.',
+    h1: 'Where does AI get information about clinics and doctors?',
+    lede: 'If AI still shows a branch you closed, first find out where the information may come from.',
+    answer: { title: 'Short answer', text: 'Information in an answer can come from four places: the model’s training data, a web search made at that moment, shared sources such as business and map records, and the person’s own chat. If there is a link, you can trace it. Without a link, the exact source is unknown, so start by checking your own records.' },
+    sections: [
+      { id: 'katmanlar', title: 'Four sources of information', table: { head: ['Source', 'What it is like', 'What you can do'], rows: [
+        ['Training data', 'Can be old, and the source is not visible', 'Publish current information clearly'],
+        ['Web search', 'Current pages, often with links', 'Correct the page and keep it open to crawlers'],
+        ['Business and map data', 'Address, phone, opening hours', 'Update the records'],
+        ['The person’s chat and memory', 'Different for everyone', 'Measure in a new chat without memory'],
+      ] }, outro: 'The tools do not disclose how much they use each source. The table simply shows an order for checking.' },
+      { id: 'yanlis', title: 'How do you trace wrong information?', steps: [
+        ['Record the sentence', 'Note the tool, date, question and wrong sentence.'],
+        ['Open the link', 'If a source is shown, does it say this?'],
+        ['Search for the sentence', 'Check old sites, PDFs, directories and news.'],
+        ['Correct your own page first', 'Update the old page or redirect it to the right one.'],
+        ['Write to the other site', 'Send the wrong sentence and the official source in a short message.'],
+        ['Ask again', 'Check with the same question a few weeks later.'],
+      ] },
+      { id: 'doktor', title: 'Which records about doctors are often forgotten?', bullets: [
+        'The former clinic’s list of doctors',
+        'Conference programmes and CVs in PDF',
+        'Appointment and health portals',
+        'Old pages in other languages',
+        'Unused social accounts',
+      ] },
+      { id: 'sinir', title: 'What can you not change?', intro: 'No agency can correct a model’s past training data for you, and you cannot force another site’s owner to change a page. You can make correct information easier to find, ask for corrections and follow the results.', outro: 'If wrong information causes serious harm to patients or your organisation, talk to your legal adviser.' },
+    ],
+    faq: [
+      ['Does AI read patient reviews?', 'Reviews on public pages can be found in searches. Nobody outside knows how much each one counts. Fake reviews are not a solution.'],
+      ['Can PDFs on our site be a source?', 'Yes, they can. Remove or update old price lists and brochures.'],
+      ['When will the answer change after a correction?', 'There is no fixed time. Information from web search may update sooner, while information from training data may remain longer.'],
+    ],
+    related: { title: 'If it does not know you at all', text: `If details are missing rather than wrong, read [why ChatGPT does not know your brand](${UNKNOWN}). If you would like us to track sources, see our [GEO consulting](${GEO}).` },
+    cta: { title: 'Send us the wrong sentence', text: 'Bring the answer and the correct information. We will find which record needs correcting.' },
+  }),
+
+  guide(UNKNOWN, ['gptSearch', 'gptBots', 'google'], {
+    serviceName: 'Yapay zekâda çıkmak',
+    title: 'ChatGPT Markamı Neden Tanımıyor? Kayıt ve Çözüm',
+    description: 'ChatGPT markanızı neden tanımıyor? İşletme kaydı var mı, yapay zekâda çıkmak için ne yapmalı? Beş neden, kontrol yolu ve 30 günlük iş planı.',
+    h1: 'ChatGPT markamı neden tanımıyor, ne yapabilirim?',
+    lede: 'İşletmenizi sordunuz ve “bilgi bulamadım” yanıtını aldınız. Bunun birkaç olağan nedeni var ve çoğu kontrol edilebilir.',
+    answer: { title: 'Kısa cevap', text: 'ChatGPT markanızı tanımıyorsa siteniz arama tarayıcısına kapalı, bilgileriniz az veya çelişkili ya da adınız başka bir işletmeyle aynı olabilir. Organik yanıtlarda çıkmak için doldurulan genel bir işletme kayıt formu bilmiyoruz. Erişimi açın, işletmenizi sitenizde açıkça anlatın ve herkese açık kayıtlarınızı eşitleyin.' },
+    sections: [
+      { id: 'nedenler', title: 'Beş olası neden ve kontrolü', table: { head: ['Neden', 'Nasıl anlarsınız?', 'İlk iş'], rows: [
+        ['Tarayıcı engelli', 'robots.txt veya güvenlik duvarında OAI-SearchBot kapalı', 'Arama iznini açın'],
+        ['Site çok yeni veya zayıf', 'Google’da marka adınızla da çıkmıyor', 'Dizin sorununu çözün'],
+        ['Bilgi açık değil', 'Ne yaptığınız ana sayfada tek cümleyle yazmıyor', 'Tanım cümlesi ekleyin'],
+        ['Ad karışıyor', 'Yanıt başka bir şirketi anlatıyor', 'Şehir ve sektörle birlikte tanımlayın'],
+        ['Soru web araması başlatmadı', 'Yanıtta hiç kaynak yok', 'Web aramasını açıp yeniden sorun'],
+      ] } },
+      { id: 'kayit', title: 'ChatGPT’ye işletme kaydı yapılır mı?', intro: 'Üç farklı şey karıştırılıyor:', table: { head: ['Ne?', 'Ne işe yarar?', 'Organik yanıta sokar mı?'], rows: [
+        ['ChatGPT hesabı', 'Aracı kullanmanızı sağlar', 'Hayır'],
+        ['Reklam hesabı', 'Uygun sektörlerde reklam vermek içindir', 'Hayır'],
+        ['Site ve herkese açık kayıtlar', 'Aramanın bulabileceği bilgiyi sağlar', 'Mümkün kılar, garanti etmez'],
+      ] }, outro: '“Sizi ChatGPT’ye kaydederiz” diyen bir teklif görürseniz hangi resmî ekranı kullandığını sorun.' },
+      { id: 'cikmak', title: 'Yapay zekâda çıkmak için 30 günlük plan', steps: [
+        ['1. hafta: erişim', 'robots.txt, dizin ve güvenlik duvarını kontrol edin.'],
+        ['2. hafta: tanım', 'Kim olduğunuzu, nerede olduğunuzu ve kime ne sunduğunuzu ana sayfada ve hakkımızda sayfasında yazın.'],
+        ['3. hafta: cevaplar', 'Müşterinin en çok sorduğu beş soruya beş açık cevap yazın.'],
+        ['4. hafta: kayıtlar ve ölçüm', 'Harita, sosyal hesap ve meslek kayıtlarını eşitleyin; on soruyla ilk ölçümü alın.'],
+      ], outro: 'Otuz gün iş için konmuş bir süredir. Yanıtların ne zaman değişeceğini göstermez.' },
+      { id: 'ornek', title: 'İyi bir tanım cümlesi', intro: 'Zayıf örnek: “Sektörün öncü markası olarak mükemmeli sunuyoruz.” Açık örnek: “X, İstanbul Şişli’de implant ve estetik diş hekimliği hizmeti veren, Almanca ve İngilizce hasta kabul eden bir diş kliniğidir.”', outro: 'İkinci cümle insana da yapay zekâya da ne yaptığınızı söyler. Örnek işletme gerçek değildir.' },
+    ],
+    faq: [
+      ['Sohbette markamı anlatırsam herkes görür mü?', 'Hayır. Kendi sohbetinize yazdığınız tanıtım, başkalarının yanıtlarına eklenen bir kayıt değildir.'],
+      ['Yapay zekâda çıkmak ücretli mi?', 'Organik yanıt için ödeme yapılan resmî bir sıra bilmiyoruz. Ücret, ajansın yaptığı erişim, içerik ve ölçüm işine ödenir.'],
+      ['ChatGPT yanlış şirketi anlatıyorsa?', 'Marka adınızı şehir ve hizmetle birlikte kullanın, resmî hesaplarınızı sitenize bağlayın ve karışan kaynağı bulun.'],
+    ],
+    related: { title: 'Size uygun rehber', text: `Klinikseniz [ChatGPT’de klinik nasıl görünür](${HOW_CLINIC}), hekimseniz [doktor ChatGPT’de nasıl görünür](/blog/doktor-chatgptde-nasil-gorunur) yazısına geçin. Ölçüm ve düzeltme desteği [GEO ajansı](${GEO}) sayfasındadır.` },
+    cta: { title: 'Markanız neden çıkmıyor, bakalım', text: 'Site adresinizi ve sorduğunuz soruyu yazın; beş nedeni birlikte kontrol edelim.' },
+  }, {
+    serviceName: 'Appearing in AI answers',
+    title: 'Why Does ChatGPT Not Know My Brand?',
+    description: 'Why ChatGPT may not know your brand, whether you can register a business and how to appear in AI answers: five reasons, checks and a 30-day plan.',
+    h1: 'Why does ChatGPT not know my brand, and what can I do?',
+    lede: 'You asked about your business and got “no information found”. There are several ordinary reasons, and you can check most of them.',
+    answer: { title: 'Short answer', text: 'If ChatGPT does not know your brand, your site may be closed to its search crawler, your details may be scarce or contradictory, or another business may share your name. We know of no general registration form for organic answers. Open access, describe your business clearly on your site and match your public records.' },
+    sections: [
+      { id: 'nedenler', title: 'Five possible reasons and how to check', table: { head: ['Reason', 'How to tell', 'First task'], rows: [
+        ['Crawler blocked', 'OAI-SearchBot is off in robots.txt or the firewall', 'Allow search access'],
+        ['New or weak site', 'You do not appear on Google for your brand name either', 'Solve the indexing problem'],
+        ['Unclear information', 'The homepage does not say what you do in one sentence', 'Add a clear description'],
+        ['Shared name', 'The answer describes another company', 'Mention your city and field'],
+        ['No web search was made', 'The answer has no sources', 'Turn on web search and ask again'],
+      ] } },
+      { id: 'kayit', title: 'Can you register a business with ChatGPT?', intro: 'Three different things are often confused:', table: { head: ['What?', 'What is it for?', 'Does it put you in organic answers?'], rows: [
+        ['A ChatGPT account', 'Using the tool', 'No'],
+        ['An advertising account', 'Running ads in eligible sectors', 'No'],
+        ['Your site and public records', 'Giving search something to find', 'Makes it possible, without a guarantee'],
+      ] }, outro: 'If an offer says “we will register you with ChatGPT”, ask which official screen they use.' },
+      { id: 'cikmak', title: 'A 30-day plan for appearing in AI', steps: [
+        ['Week 1: access', 'Check robots.txt, indexing and the firewall.'],
+        ['Week 2: description', 'State who you are, where you are and what you offer on the homepage and about page.'],
+        ['Week 3: answers', 'Write five clear answers to the questions customers ask most.'],
+        ['Week 4: records and measurement', 'Match maps, social accounts and professional records, then take a first measurement with ten questions.'],
+      ], outro: 'Thirty days is a schedule for the work. It does not tell you when answers will change.' },
+      { id: 'ornek', title: 'A good descriptive sentence', intro: 'Weak: “As the leading brand in our field, we deliver excellence.” Clear: “X is a dental clinic in Şişli, Istanbul, that offers implants and cosmetic dentistry and sees patients in German and English.”', outro: 'The second sentence tells both people and AI what you do. The business in the example is not real.' },
+    ],
+    faq: [
+      ['If I describe my brand in a chat, will everyone see it?', 'No. What you write in your own chat is not a record added to other people’s answers.'],
+      ['Do you have to pay to appear in AI answers?', 'We know of no official paid position in organic answers. Agency fees pay for access, content and measurement work.'],
+      ['What if ChatGPT describes the wrong company?', 'Use your brand name with your city and service, link official accounts to your site and find the source of the confusion.'],
+    ],
+    related: { title: 'The right guide for you', text: `Clinics can continue with [appearing in ChatGPT](${HOW_CLINIC}), and doctors with [how doctors appear in ChatGPT](/blog/doktor-chatgptde-nasil-gorunur). For measurement and corrections, see our [GEO agency](${GEO}) page.` },
+    cta: { title: 'Let us see why you are missing', text: 'Send us your site address and the question you asked. We will check the five reasons together.' },
+  }),
+
+  guide(AUDIT, ['gscAi', 'bing', 'gptSearch', 'gemini'], {
+    serviceName: 'Yapay zekâ görünürlük analizi',
+    title: 'Yapay Zekâ Görünürlük Analizi Nasıl Yapılır?',
+    description: 'ChatGPT, Gemini, Perplexity ve Copilot için yapay zekâ görünürlük analizi: soru listesi, kayıt tablosu, hazır raporlar ve sonucu doğru okuma.',
+    h1: 'Yapay zekâ görünürlük analizi nasıl yapılır?',
+    lede: 'Tek bir ekran görüntüsü rapor değildir. Bu rehber, aynı soruları düzenli sorup karşılaştırabileceğiniz basit bir yöntem verir.',
+    answer: { title: 'Kısa cevap', text: 'Yirmi müşteri sorusu yazın, her birini ChatGPT, Gemini, Perplexity ve Copilot’ta yeni bir sohbette sorun. Markanın geçip geçmediğini, bilginin doğruluğunu ve kaynak adresini kaydedin. Bunu Search Console ve Bing Webmaster Tools’un yapay zekâ raporlarıyla birlikte okuyun. Her ay aynı yöntemi tekrarlayın.' },
+    sections: [
+      { id: 'soru-secimi', title: 'Yirmi soru nasıl seçilir?', table: { head: ['Grup', 'Sayı', 'Örnek'], rows: [
+        ['Marka adıyla', '5', 'X Klinik hangi tedavileri yapıyor?'],
+        ['Hizmet ve şehir', '5', 'İstanbul’da tüp bebek merkezi nasıl seçilir?'],
+        ['Karşılaştırma', '5', 'Diş implantını Türkiye’de mi Almanya’da mı yaptırmalıyım?'],
+        ['Kaygı ve süreç', '5', 'Yüz germe ameliyatından sonra ne zaman uçabilirim?'],
+      ] }, outro: 'Marka adı geçen soruları ayrı hesaplayın. Adınızı soruya yazdığınızda yanıtta geçmesi olağandır.' },
+      { id: 'kayit', title: 'Kayıt tablosunda ne olmalı?', bullets: [
+        'Tarih, araç, hesap türü, ülke ve dil',
+        'Sorunun tam metni ve web aramasının açık olup olmadığı',
+        'Marka geçti mi: evet veya hayır',
+        'Bilgi doğru mu: doğru, eksik veya yanlış',
+        'Gösterilen kaynak adresleri',
+      ], outro: 'Hafızayı kapatın ve her soruda yeni sohbet açın. Kaynak yoksa “kaynak yok” yazın; tahmin eklemeyin.' },
+      { id: 'raporlar', title: 'Hangi araç hazır veri verir?', table: { head: ['Araç', 'Ne gösterir?', 'Ne göstermez?'], rows: [
+        ['Google Search Console', 'AI Overviews ve AI Mode tıklama ve gösterimi', 'Gemini uygulamasını'],
+        ['Bing Webmaster Tools', 'Copilot ve Bing özetlerinde kaynak gösterilen sayfalar', 'Yanıt içindeki sırayı veya önemi'],
+        ['Google Analytics', 'Yapay zekâ araçlarından gelen ziyaretler', 'Adınızı görüp sonra arayanları'],
+        ['Elle soru kaydı', 'Yanıtın metni ve doğruluğu', 'Bütün kullanıcıların gördüğünü'],
+      ] } },
+      { id: 'copilot', title: 'Copilot görünürlüğü nasıl izlenir?', intro: 'Bing Webmaster Tools’daki yapay zekâ raporu, sitenizin kaç kez kaynak gösterildiğini, hangi sayfaların kullanıldığını ve içeriğin hangi ifadelerle bulunduğunu gösterir. Microsoft bu ifadelerin bütün verinin bir örneği olduğunu yazar.', outro: 'Sitenizi önce Bing Webmaster Tools’da doğrulayın. Copilot yalnız kaynak değil metin de ürettiği için birkaç soruyu elle de kontrol edin.' },
+      { id: 'okuma', title: 'Rapor nasıl okunur?', intro: 'Örnek hesap varsayımdır: marka adı geçmeyen 15 soru dört araçta sorulursa 60 yanıt olur. Marka 9 yanıtta geçiyorsa anılma oranı %15’tir. Bu 9 yanıtın 6’sı doğruysa doğruluk oranı %67’dir.', table: { head: ['Durum', 'Anlamı', 'Karar'], rows: [
+        ['Anılma düşük, bilgi doğru', 'Tanınıyor ama az soruda çıkıyor', 'Cevaplanmayan soruları yazın'],
+        ['Anılma yüksek, bilgi yanlış', 'Önce güven sorunu var', 'Yanlış kaynağı düzeltin'],
+        ['Kaynak hep başka site', 'Bilginizi başkaları anlatıyor', 'Kendi sayfanızı güçlendirin'],
+        ['Sonuç sıfır', 'Soruldu ve çıkmadı', '“Ölçülmedi” ile karıştırmayın'],
+      ] } },
+    ],
+    faq: [
+      ['Ne sıklıkla ölçmeli?', 'Ayda bir çoğu işletme için yeterlidir. Yanıtlar kendiliğinden değişebildiği için günlük iniş çıkışa göre karar vermeyin.'],
+      ['Ücretli takip aracı gerekli mi?', 'Yirmi soruda hayır. Çok dil, ülke ve marka varsa zaman kazandırabilir. Aracın soruları nasıl sorduğunu mutlaka öğrenin.'],
+      ['Artış bizim çalışmamızdan mı geldi?', 'Tek ölçüm bunu göstermez. Hangi sayfayı ne zaman değiştirdiğinizi yazın ve en az birkaç ay aynı yöntemle izleyin.'],
+    ],
+    related: { title: 'Sonuçtan işe geçin', text: `Yanlış bilgi için [yapay zekânın kaynakları](${SOURCES}), hiç çıkmayan marka için [ChatGPT markamı neden tanımıyor](${UNKNOWN}) yazısını kullanın. Ölçümü bizim yapmamızı isterseniz [GEO hizmeti](${GEO}) sayfasına bakın.` },
+    cta: { title: 'İlk yirmi sorunuzu yazalım', text: 'Müşterinizin sorularını getirin; ölçüm tablosunu birlikte kuralım.' },
+  }, {
+    serviceName: 'AI visibility analysis',
+    title: 'How to Do an AI Visibility Analysis',
+    description: 'AI visibility analysis for ChatGPT, Gemini, Perplexity and Copilot: a list of questions, a record table, ready-made reports and how to read the results.',
+    h1: 'How do you do an AI visibility analysis?',
+    lede: 'One screenshot is not a report. This guide gives you a simple method for asking the same questions regularly and comparing the answers.',
+    answer: { title: 'Short answer', text: 'Write twenty customer questions and ask each in a new chat in ChatGPT, Gemini, Perplexity and Copilot. Record whether your brand appears, whether the information is correct and which source is shown. Read this with the AI reports in Search Console and Bing Webmaster Tools. Repeat the same method every month.' },
+    sections: [
+      { id: 'soru-secimi', title: 'How do you choose twenty questions?', table: { head: ['Group', 'Number', 'Example'], rows: [
+        ['With the brand name', '5', 'Which treatments does Clinic X offer?'],
+        ['Service and city', '5', 'How do I choose an IVF centre in Istanbul?'],
+        ['Comparison', '5', 'Should I get a dental implant in Turkey or Germany?'],
+        ['Concerns and process', '5', 'When can I fly after a facelift?'],
+      ] }, outro: 'Calculate questions with your brand name separately. If your name is in the question, it will naturally appear in the answer.' },
+      { id: 'kayit', title: 'What belongs in the record table?', bullets: [
+        'Date, tool, type of account, country and language',
+        'The full question and whether web search was on',
+        'Did the brand appear: yes or no',
+        'Is the information correct, incomplete or wrong',
+        'The source addresses shown',
+      ], outro: 'Turn memory off and open a new chat for each question. If there is no source, write “no source”; do not guess.' },
+      { id: 'raporlar', title: 'Which tools provide ready-made data?', table: { head: ['Tool', 'What it shows', 'What it does not show'], rows: [
+        ['Google Search Console', 'Clicks and impressions in AI Overviews and AI Mode', 'The Gemini app'],
+        ['Bing Webmaster Tools', 'Pages cited in Copilot and Bing summaries', 'Position or importance within an answer'],
+        ['Google Analytics', 'Visits from AI tools', 'People who saw your name and searched later'],
+        ['Manual question record', 'The text and accuracy of answers', 'What all users see'],
+      ] } },
+      { id: 'copilot', title: 'How do you follow visibility in Copilot?', intro: 'The AI report in Bing Webmaster Tools shows how often your site is cited, which pages are used and which phrases led to your content. Microsoft says these phrases are a sample of all the data.', outro: 'Verify your site in Bing Webmaster Tools first. Copilot also writes text, so check a few questions by hand.' },
+      { id: 'okuma', title: 'How do you read the report?', intro: 'This example is an assumption: 15 questions without the brand name in four tools give 60 answers. If the brand appears in 9, the mention rate is 15%. If 6 of those 9 are correct, the accuracy rate is 67%.', table: { head: ['Result', 'Meaning', 'Decision'], rows: [
+        ['Few mentions, correct information', 'You are known but appear for few questions', 'Answer the missing questions'],
+        ['Many mentions, wrong information', 'Trust is the first problem', 'Correct the wrong source'],
+        ['The source is always another site', 'Others tell your story', 'Strengthen your own page'],
+        ['Zero', 'It was asked and you did not appear', 'Do not confuse this with “not measured”'],
+      ] } },
+    ],
+    faq: [
+      ['How often should we measure?', 'Once a month is enough for most businesses. Answers can change by themselves, so do not decide based on daily changes.'],
+      ['Do we need a paid tracking tool?', 'Not for twenty questions. It can save time with many languages, countries and brands. Always find out how the tool asks its questions.'],
+      ['Did the increase come from our work?', 'One measurement cannot show that. Note which page you changed and when, and use the same method for several months.'],
+    ],
+    related: { title: 'From results to work', text: `Use [where AI gets clinic information](${SOURCES}) for wrong details and [why ChatGPT does not know your brand](${UNKNOWN}) if you never appear. If you would like us to measure, see our [GEO service](${GEO}).` },
+    cta: { title: 'Let us write your first twenty questions', text: 'Bring your customers’ questions, and we will set up the table together.' },
+  }),
+
+  guide(BRAND, ['local', 'gptSearch', 'google'], {
+    serviceName: 'Marka anılması (brand mention)',
+    title: 'Sağlık Markaları İçin Brand Mention Nedir?',
+    description: 'Brand mention nedir, backlink’ten farkı ne? Sağlık markasının başka sitelerde doğru anılması, takip tablosu ve uzak durulması gereken yöntemler.',
+    h1: 'Sağlık markaları için brand mention nedir, nasıl izlenir?',
+    lede: 'Adınızın başka bir sitede geçmesi ancak doğruysa işe yarar. Kapanmış şubenizi anlatan bir haber de sonuçta bir marka anılmasıdır.',
+    answer: { title: 'Kısa cevap', text: 'Brand mention, marka adınızın başka bir sitede bağlantılı veya bağlantısız geçmesidir. Okuyan kişinin sizi tanımasına yardım eder ve yapay zekâ aramalarında kaynak olarak bulunabilir. Google veya OpenAI, bağlantısız anılmaya verilen bir puan yayımlamış değildir. Bu yüzden sayıya değil, kaynağın ve bilginin doğruluğuna bakın.' },
+    sections: [
+      { id: 'fark', title: 'Brand mention ile backlink farkı', table: { head: ['', 'Marka anılması', 'Backlink'], rows: [
+        ['Nedir?', 'Adın metinde geçmesi', 'Sitenize tıklanabilir bağlantı'],
+        ['Ziyaret getirir mi?', 'Kişi sizi ararsa', 'Bağlantıya tıklarsa'],
+        ['Ne kontrol edilir?', 'Ad, hizmet ve bilgi doğru mu?', 'Doğru sayfaya mı gidiyor?'],
+      ] } },
+      { id: 'takip', title: 'Takip tablosu nasıl kurulur?', table: { head: ['Sütun', 'Ne yazılır?'], rows: [
+        ['Kaynak', 'Sitenin adı ve sayfa adresi'],
+        ['İlişki', 'Bağımsız haber, üyelik, iş ortağı veya ücretli yayın'],
+        ['Bilgi', 'Doğru, eski veya yanlış'],
+        ['Bağlantı', 'Var, yok veya yanlış sayfaya'],
+        ['Yapılacak', 'Teşekkür, düzeltme isteği veya işlem yok'],
+      ] }, outro: 'Marka adını tırnak içinde aratın; eski adı, sık yazım hatalarını ve kurucu hekimin adını da ekleyin.' },
+      { id: 'anlatilacak', title: 'Hangi bilgi anılmaya değer?', bullets: [
+        'Kaynağı ve yöntemi açık, kendi topladığınız anonim ve izinli veri',
+        'Hekimin mesleki yayını veya kongre sunumu',
+        'Sektöre yararlı bir kontrol listesi veya rehber',
+        'Kurumla ilgili tarihli ve belgeli bir gelişme',
+      ] },
+      { id: 'uzak-durun', title: 'Nelerden uzak durmalısınız?', bullets: [
+        'Forumlarda hasta gibi davranarak kliniği övmek',
+        'Ücretli yazıyı bağımsız haber gibi göstermek',
+        'Hastanın adını, fotoğrafını veya hikâyesini izinsiz vermek',
+        'Toplu yorum ve anılma paketi satın almak',
+      ], outro: 'Hekimlerin basında yer alması ayrıca tanıtım kurallarına bağlıdır.' },
+    ],
+    faq: [
+      ['Reddit ve forumlardaki yorumlar yapay zekâyı etkiler mi?', 'Herkese açık bir sayfa aramada kaynak olarak çıkabilir. Etkinin büyüklüğü bilinmez. Sahte hesapla yorum yazmak yanıltıcıdır.'],
+      ['Bağlantı vermeyen siteden bağlantı istemeli miyiz?', 'Okura yararı varsa kısa ve nazik bir mesajla isteyebilirsiniz. Karar sitenindir.'],
+      ['Yanlış bir haberi nasıl düzeltiriz?', 'Yanlış cümleyi, doğrusunu ve belgesini editöre gönderin. Ciddi zarar varsa hukuk danışmanınıza başvurun.'],
+    ],
+    related: { title: 'Bilgiyi önce kendinizde düzeltin', text: `Kurum adını ve şubeleri netleştirmek için [klinik entity SEO](${CLINIC}), yanlış yapay zekâ yanıtları için [bilgi kaynakları](${SOURCES}) yazısına bakın. Takibi [GEO hizmetinde](${GEO}) biz de yapabiliriz.` },
+    cta: { title: 'Adınız nerelerde geçiyor?', text: 'Marka adınızı ve eski adlarınızı yazın; ilk takip tablosunu birlikte çıkaralım.' },
+  }, {
+    serviceName: 'Brand mentions',
+    title: 'Brand Mentions for Healthcare Brands',
+    description: 'What a brand mention is and how it differs from a backlink: checking that other sites describe your healthcare brand correctly, and methods to avoid.',
+    h1: 'What are brand mentions, and how do healthcare brands track them?',
+    lede: 'A mention on another site helps only if it is correct. An article about a branch you closed is a brand mention too.',
+    answer: { title: 'Short answer', text: 'A brand mention is your brand’s name on another site, with or without a link. It helps readers recognise you, and AI search may find it as a source. Neither Google nor OpenAI has published a score for mentions without links. Look at the source and the accuracy rather than the number.' },
+    sections: [
+      { id: 'fark', title: 'How does a mention differ from a backlink?', table: { head: ['', 'Brand mention', 'Backlink'], rows: [
+        ['What is it?', 'Your name in the text', 'A clickable link to your site'],
+        ['Does it bring visits?', 'If the person searches for you', 'If the person clicks the link'],
+        ['What to check', 'Are the name, service and details correct?', 'Does it lead to the right page?'],
+      ] } },
+      { id: 'takip', title: 'How do you set up a tracking table?', table: { head: ['Column', 'What to write'], rows: [
+        ['Source', 'Name of the site and page address'],
+        ['Relationship', 'Independent news, membership, partner or paid content'],
+        ['Information', 'Correct, old or wrong'],
+        ['Link', 'Yes, no or to the wrong page'],
+        ['Action', 'Thanks, request for correction or none'],
+      ] }, outro: 'Search for your brand in quotation marks. Include old names, common misspellings and the founding doctor’s name.' },
+      { id: 'anlatilacak', title: 'What is worth mentioning?', bullets: [
+        'Your own anonymous data, collected with permission and a clear method',
+        'A doctor’s professional publication or conference talk',
+        'A useful checklist or guide for the sector',
+        'News about the organisation with a date and documents',
+      ] },
+      { id: 'uzak-durun', title: 'What should you avoid?', bullets: [
+        'Praising the clinic in forums while posing as a patient',
+        'Presenting paid content as independent news',
+        'Sharing a patient’s name, photo or story without permission',
+        'Buying packages of reviews and mentions',
+      ], outro: 'Press appearances by doctors are also subject to promotion rules.' },
+    ],
+    faq: [
+      ['Do comments on Reddit and forums affect AI?', 'A public page may appear as a source in search. Nobody outside knows how strong the effect is. Commenting from fake accounts is misleading.'],
+      ['Should we ask for a link if a site mentions us without one?', 'You can ask in a short, polite message if it helps readers. The decision belongs to the site.'],
+      ['How do we correct a wrong article?', 'Send the editor the wrong sentence, the correct one and the evidence. If the harm is serious, ask your legal adviser.'],
+    ],
+    related: { title: 'Correct your own details first', text: `See [entity SEO for clinics](${CLINIC}) to settle names and branches, and [where AI gets clinic information](${SOURCES}) for wrong AI answers. We can also handle tracking as part of our [GEO service](${GEO}).` },
+    cta: { title: 'Where does your name appear?', text: 'Send us your brand name and any old names. We will draw up the first tracking table together.' },
+  }),
+];
