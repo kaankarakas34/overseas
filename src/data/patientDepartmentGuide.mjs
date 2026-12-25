@@ -114,7 +114,7 @@ export const PATIENT_DEPARTMENT_GUIDE = {
       steps: [
         ['Kapsamı yazın', 'Hangi branş, hangi ülke, hangi dil? Bir branş ve bir iki dille başlamak yönetimi kolaylaştırır.'],
         ['Sorumluyu ve yedeğini atayın', 'Dil belgesini, diplomayı ve çalışma belgesini dosyalayın. Personeli EKİP üzerinden bildirin.'],
-        ['Tek kayıt yeri seçin', 'Telefon, form, WhatsApp ve aracı kuruluş başvuruları aynı listeye düşsün. Bunu [sağlık turizmi CRM](/hizmetler/saglik-turizmi-crm-yazilimi) ile kurabilirsiniz.'],
+        ['Tek kayıt yeri seçin', 'Telefon, form, WhatsApp ve aracı kuruluş başvuruları aynı listeye düşsün. Bunu [sağlık turizmi CRM](/hizmetler/saglik-turizmi-crm-yazilimi) ile kurabilirsiniz; adımlar [CRM kurulum rehberinde](/blog/saglik-turizmi-crm-nasil-kurulur).'],
         ['Yanıt akışını yazın', 'İlk yanıt, hekim değerlendirmesi ve teklif için ayrı süre koyun. Süre aşılınca kimin uyarılacağını belirleyin.'],
         ['Belgeleri hazırlayın', 'Onam, aydınlatma metni, teklif ve taburculuk belgelerini hizmet verdiğiniz dillerde hazırlayın.'],
         ['Üç deneme hastasıyla prova yapın', 'Ekipten biri hasta gibi yazsın. Aksayan yeri gerçek başvuru gelmeden düzeltin.'],
@@ -279,7 +279,7 @@ export const PATIENT_DEPARTMENT_GUIDE_EN = {
       steps: [
         ['Write down the scope', 'Which specialty, which country, which language? One specialty and one or two languages are easier to run.'],
         ['Appoint a manager and a backup', 'File the language proof, diploma and work document. Report the staff through EKİP.'],
-        ['Choose one place for records', 'Phone, form, WhatsApp and facilitator enquiries should land in one list. A [health tourism CRM](/hizmetler/saglik-turizmi-crm-yazilimi) can do this.'],
+        ['Choose one place for records', 'Phone, form, WhatsApp and facilitator enquiries should land in one list. A [health tourism CRM](/hizmetler/saglik-turizmi-crm-yazilimi) can do this; our [CRM setup guide](/blog/saglik-turizmi-crm-nasil-kurulur) lists the steps.'],
         ['Write the response flow', 'Set separate times for first reply, medical review and quote. Decide who is alerted when time runs out.'],
         ['Prepare the documents', 'Have consent, privacy notice, quote and discharge papers ready in every language you serve.'],
         ['Rehearse with three test patients', 'Let a colleague write in as a patient. Fix what breaks before real enquiries come.'],

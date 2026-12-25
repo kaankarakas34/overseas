@@ -86,7 +86,7 @@ export const CRM_TR = {
       title: 'Hazır CRM mi, özel yazılım mı?',
       image: 'dental_case_visual',
       alt: 'Diş hekimi muayenehanede hastaya tablet üzerinden tedavi planını anlatıyor',
-      text: ['Her kuruma özel yazılım gerekmez. Kullandığınız sistem aşamalarınızı karşılıyorsa onu düzenlemek daha doğru olabilir. Özel yazılım, farklı dilleri, şubeleri veya onay adımları olup hazır araçlara sığmayan ekiplerde anlamlıdır.'],
+      text: ['Her kuruma özel yazılım gerekmez. Kullandığınız sistem aşamalarınızı karşılıyorsa onu düzenlemek daha doğru olabilir. Özel yazılım, farklı dilleri, şubeleri veya onay adımları olup hazır araçlara sığmayan ekiplerde anlamlıdır. Kendi ekibinizle başlayacaksanız [CRM kurulum rehberini](/blog/saglik-turizmi-crm-nasil-kurulur) kullanın.'],
       steps: [
         ['Akışı çıkarırız', 'Başvurunun nereden geldiğini, kimden kime geçtiğini ve nerede beklediğini ekibinizle birlikte yazarız.'],
         ['Kurar ve bağlarız', 'Aşamaları, yetkileri, formu ve izin verilen mesaj kanallarını bağlarız. Eski kayıtları temizleyerek aktarırız.'],
@@ -185,7 +185,7 @@ export const CRM_EN = {
       kicker: 'Setup',
       title: 'Ready-made CRM or custom software?',
       image: 'dental_case_visual',
-      text: ['Not every organisation needs custom software. If your current system covers your stages, improving it may be the better choice. Custom software makes sense for teams whose languages, branches or approval steps do not fit ready-made tools.'],
+      text: ['Not every organisation needs custom software. If your current system covers your stages, improving it may be the better choice. Custom software makes sense for teams whose languages, branches or approval steps do not fit ready-made tools. If you plan to start with your own team, use our [CRM setup guide](/blog/saglik-turizmi-crm-nasil-kurulur).'],
       steps: [
         ['Map the flow', 'Together with your team we write down where inquiries come from, who passes them to whom and where they wait.'],
         ['Set up and connect', 'We connect stages, permissions, forms and the message channels allowed. Old records are cleaned before they are moved.'],
