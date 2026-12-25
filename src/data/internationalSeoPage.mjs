@@ -54,7 +54,7 @@ export const INTERNATIONAL_SEO_TR = {
       text: [
         'Hreflang, aynı sayfanın diğer dil ve ülke sürümlerini Google’a bildiren işarettir. Her sürüm kendisini ve diğer sürümleri listelemelidir; karşılıklı olmayan işaret dikkate alınmayabilir. Hreflang sıralama yükseltmez, doğru dildeki sayfanın gösterilmesine yardım eder.',
         'Sık yapılan hatalar yanlış ülke kodu (İngiltere için “en-UK” değil “en-GB” yazılır), yönlendirilen adresin listelenmesi ve bütün dillerin canonical etiketinde Türkçe sayfayı göstermesidir.',
-        'Yerelleştirme ise metnin işidir. Ölçü, para birimi, örnek ve soru o ülkeye göre yazılır. Makine çevirisi taslak olabilir; o dili bilen biri okumadan yayına çıkmamalıdır. Klinik siteleri için ayrıntı [çok dilli web sitesi rehberinde](/saglik-turizmi/cok-dilli-web-sitesi).',
+        'Yerelleştirme ise metnin işidir. Ölçü, para birimi, örnek ve soru o ülkeye göre yazılır. Makine çevirisi taslak olabilir; o dili bilen biri okumadan yayına çıkmamalıdır. Klinik siteleri için ayrıntı [çok dilli web sitesi rehberinde](/saglik-turizmi/cok-dilli-web-sitesi), etiketlerin yazımı [hreflang rehberinde](/blog/saglik-sitelerinde-hreflang-canonical).',
       ],
       sources: [
         ['Google Arama Merkezi: Çok bölgeli ve çok dilli siteler', 'https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites'],
@@ -158,7 +158,7 @@ export const INTERNATIONAL_SEO_EN = {
       text: [
         'Hreflang tells Google about the other language and country versions of a page. Each version should list itself and all the others; annotations that do not point back may be ignored. Hreflang does not raise rankings. It helps the right language version appear.',
         'Common errors are a wrong country code (the United Kingdom is “en-GB”, not “en-UK”), listing a redirected address and pointing the canonical tag of every language to the Turkish page.',
-        'Localisation is about the text itself. Units, currency, examples and questions are written for that country. Machine translation can be a draft, but someone who knows the language should read it before it goes live.',
+        'Localisation is about the text itself. Units, currency, examples and questions are written for that country. Machine translation can be a draft, but someone who knows the language should read it before it goes live. Our [hreflang guide](/blog/saglik-sitelerinde-hreflang-canonical) shows how to write the tags.',
       ],
       sources: [
         ['Google Search Central: Managing multi-regional and multilingual sites', 'https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites'],

@@ -150,11 +150,15 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
                 <UserCheck className="w-4 h-4 text-om-blue" />
                 <span>Hazırlayan: <strong>{article.author}</strong></span>
               </div>
-              <span>•</span>
-              <div className="flex items-center gap-1.5">
-                <FileCheck className="w-4 h-4 text-om-blue" />
-                <span>İnceleyen: <strong>{article.reviewer}</strong></span>
-              </div>
+              {article.reviewer && (
+                <>
+                  <span>•</span>
+                  <div className="flex items-center gap-1.5">
+                    <FileCheck className="w-4 h-4 text-om-blue" />
+                    <span>İnceleyen: <strong>{article.reviewer}</strong></span>
+                  </div>
+                </>
+              )}
               <span>•</span>
               <div className="flex items-center gap-1.5">
                 <Clock className="w-4 h-4 text-om-blue" />

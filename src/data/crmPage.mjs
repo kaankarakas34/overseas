@@ -101,7 +101,7 @@ export const CRM_TR = {
       alt: 'Ülkelere göre başvuruları, aday hunisini ve kanal dağılımını gösteren örnek sağlık turizmi CRM paneli',
       text: [
         'Rapor, reklam ekibi ile koordinatörlerin aynı kaydı okumasını sağlar. Hangi kampanyanın randevu getirdiğini görmek için başvurunun kaynağı baştan kaydedilmelidir. Bu bilgi [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) kararlarını da değiştirir.',
-        'Dört sayı çoğu ekip için yeterli bir başlangıçtır: ilk insan yanıtının süresi, aşamalar arası geçiş, kayıp nedenleri ve kaynak başına randevu. Gider tarafı için [hasta kazanma maliyeti](/blog/saglik-turizminde-hasta-kazanma-maliyeti) rehberine bakın.',
+        'Dört sayı çoğu ekip için yeterli bir başlangıçtır: ilk insan yanıtının süresi, aşamalar arası geçiş, kayıp nedenleri ve kaynak başına randevu. Raporun kurulumu [nitelikli lead ölçümü](/blog/saglik-turizmi-nitelikli-lead-olcumu) yazısındadır. Gider tarafı için [hasta kazanma maliyeti](/blog/saglik-turizminde-hasta-kazanma-maliyeti) rehberine bakın.',
       ],
     },
   ],

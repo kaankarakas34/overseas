@@ -1510,7 +1510,7 @@ for (const route of ROUTES) {
         <h1 style="font-size: 32px; color: #16202E; margin-bottom: 16px; line-height: 1.2;">${route.h1}</h1>
         <p style="font-size: 16px; color: #595F69; line-height: 1.6; margin-bottom: 24px;">${route.description}</p>
         <div style="margin-top: 24px; line-height: 1.6; color: #222222;">
-          ${route.article ? `<p>Hazırlayan: ${navEscape(route.article.author)} · İnceleyen: ${navEscape(route.article.reviewer)} · Yayın: ${navEscape(route.article.publishedDate)}</p>` : ''}
+          ${route.article ? `<p>Hazırlayan: ${navEscape(route.article.author)}${route.article.reviewer ? ` · İnceleyen: ${navEscape(route.article.reviewer)}` : ''} · Yayın: ${navEscape(route.article.publishedDate)}</p>` : ''}
           ${route.content}
           ${route.article ? `<section><h2>Kaynaklar</h2><ul>${route.article.officialSources
             .filter(source => /^https?:\/\//i.test(source.url))

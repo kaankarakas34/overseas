@@ -59,8 +59,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "12 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Mevzuat Masası",
-    "reviewer": "Mevzuat Uyum Danışmanı",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Türkiye’de 12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete’de yayımlanan yönetmelik uyarınca sağlık hizmetlerinde doğrudan veya örtülü reklam yapılması yasaktır. Ancak uluslararası sağlık turizmi yetki belgesine sahip kurumlar; hedef ülkenin dilinde, HealthTürkiye portalı bağlantısıyla ve bilimsel kanıta dayalı olarak yurt dışına yönelik tanıtım yapabilir. 29 Temmuz 2023 tarihli eski yönetmelik tamamen yürürlükten kalkmıştır.",
     "sections": [
       {
@@ -147,8 +147,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "9 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Yapay Zekâ Ekibi",
-    "reviewer": "AI Politika Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "OpenAI platform politikaları uyarınca tıbbi tedaviler, reçeteli ilaçlar ve cerrahi işlemler için doğrudan sponsorlu reklam vermek katı kısıtlamalara tabidir. Ancak klinikler ve hekimler Generative Engine Optimization (GEO) stratejileriyle, ChatGPT ve benzeri yapay zekâ sistemlerinin organik bilgi tabanında güvenilir kaynak ve otorite olarak doğal biçimde yer alabilir.",
     "sections": [
       {
@@ -229,8 +229,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "8 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas Hukuk ve Medikal İçerik Kurulu",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Türkiye'de doktorların dijital ortamda hiç görünemeyeceği düşüncesi de, isteyen hekimin istediği reklamı verebileceği düşüncesi de doğru bir başlangıç noktası değildir. 12 Kasım 2025 tarihli Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik, sağlık hizmetinde örtülü ve açık reklamı yasaklarken, tanıtım ve bilgilendirmeyi belirli sınırlar içinde düzenlemektedir. Hekimler tescilli unvanlarını, çalışma yeri ve saatlerini, bilimsel ve koruyucu sağlık bilgilerini mevzuat sınırları içinde paylaşabilir; ancak talep yaratıcı ve üstünlük iddialı reklamlardan kaçınmalıdır.",
     "sections": [
       {
@@ -375,8 +375,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "7 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas Dijital Reklam ve Mevzuat Masası",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Google'ın bir reklamı teknik olarak onaylaması, o reklamın Türkiye'deki sağlık tanıtım kurallarına uygun olduğu anlamına gelmez. Türkiye'de sağlık hizmetlerinde örtülü ve açık reklam yasaktır; hekimler arama motorlarına ücretli ve öne çıkarmaya yönelik olmadan kayıt yaptırabilir. Yurt dışı sağlık turizminde ise yalnızca Bakanlıkça yetkilendirilmiş sağlık tesisleri ve aracı kuruluşlar, hedef ülke politikalarına ve Türk mevzuatına uyarak sponsorlu Google Ads kampanyası yürütebilir.",
     "sections": [
       {
@@ -480,8 +480,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "7 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas Sosyal Medya & Hukuk Masası",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Doktorlar Instagram hesabı açabilir ve bilimsel sınırlar içinde koruyucu sağlık bilgilendirmesi yapabilir; ancak Türkiye'de yurt içi kitleye yönelik gönderi öne çıkarma veya sponsorlu reklam verilmesi yasaktır. Ayrıca Meta'nın sağlık politikaları kişisel sağlık durumunu ima eden reklamları engeller. Yurt dışı sağlık turizmi için ise yalnızca yetki belgeli sağlık tesisleri ve aracı kuruluşlar, yabancı dilde ve Türkiye dışı hedeflemeyle şartlı tanıtım yapabilir.",
     "sections": [
       {
@@ -594,8 +594,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "8 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Doktorlar reklam bütçesi harcamadan; tescilli uzmanlık ve akademik unvanlarını doğru göstererek, kullanıcıların tedavi ve semptom sorularına kanıta dayalı bilgilendirici makalelerle yanıt vererek, Google profil kayıtlarını güncel tutarak ve teknik SEO altyapısını güçlendirerek Google arama sonuçlarında organik olarak üst sıralarda yer alabilir.",
     "sections": [
       {
@@ -699,8 +699,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "8 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas İçerik ve Mevzuat Masası",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Doktorlar sosyal medyada; tescilli uzmanlıklarını, akademik yayınlarını, çalışma yerini ve genel koruyucu sağlık önerilerini paylaşabilir. Ancak kesin tedavi garantisi, başka hekimlerle üstünlük karşılaştırması, yönlendirici çağrılar, fiyat/indirim duyuruları ve izinsiz hasta hikâyeleri paylaşamazlar.",
     "sections": [
       {
@@ -822,8 +822,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "8 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas KVKK & Medikal Görsel Masası",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Öncesi–sonrası fotoğraflarının paylaşımı katı kurallara tabidir. Hastadan özel yazılı açık rıza alınmalı, fotoğraflar aynı ortam/açı/ışıkta çekilmeli, filtre veya dijital rötuş kullanılmamalı, işlem ve çekim tarihleri belirtilmeli, yorum ve beğeni etkileşimleri kapatılmalı ve sponsorlu olarak yayınlanmamalıdır. Uluslararası sağlık turizminde ise yetkili sağlık tesisleri yabancı dildeki hesaplarında rızalı görselleri belirli şartlarla sunabilir.",
     "sections": [
       {
@@ -927,8 +927,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "7 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas Hasta İletişimi Masası",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Türkiye'deki genel tanıtım kurallarına göre hasta ve yakınlarının memnuniyet, teşekkür ve övgü ifadelerinin hekim tarafından reklam ve talep yaratma amacıyla paylaşılması yasaktır. Hasta izin vermiş veya ekran görüntüsü alınmış olsa dahi bu kural geçerlidir. Yurt dışı sağlık turizminde ise yetki belgeli sağlık tesisleri, açık rızası alınmış hastaların deneyimlerini ayrı yabancı dildeki mecralarında şartlı olarak paylaşabilir.",
     "sections": [
       {
@@ -1022,8 +1022,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "9 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas Sağlık Turizmi Mevzuat Masası",
-    "reviewer": "Hukuk ve Sağlık İletişimi Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Yurt dışına hedefleme yapmak tek başına reklam serbestliği sağlamaz. 12 Kasım 2025 yönetmeliğinin 8. maddesi ve 26 Nisan 2025 Uluslararası Sağlık Turizmi Yönetmeliği uyarınca; sponsorlu yurt dışı tanıtım hakkı yalnızca Bakanlıkça yetkilendirilmiş sağlık tesislerine ve yetkili aracı kuruluşlara tanınmıştır. Bireysel muayenehane hekiminin şahsi hesabından kontrolsüz tedavi reklamı çıkması hukuken geçersizdir.",
     "sections": [
       {
@@ -1132,8 +1132,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "8 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas Doktor Marka Masası",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Doktor kişisel marka yönetimi; yasak reklamların yerine alternatif aramak değil, tescilli uzmanlık, doğrulanabilir akademik geçmiş, bilimsel içerik üretimi ve kurumsal ilişkilerin şeffaf biçimde dijital ortama aktarılmasıdır. Satın alınmış övgüler veya garanti vaatleri yerine; hastaların sorularını yanıtlayan kaliteli içerik mimarisi ve teknik SEO ile kalıcı itibar inşa edilir.",
     "sections": [
       {
@@ -1235,8 +1235,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "8 dk okuma",
     "publishedDate": "29 Eylül 2026",
-    "author": "Overseas GEO & Yapay Zekâ Masası",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "ChatGPT reklamları organik yanıtlardan bağımsız ve etiketli olarak sunulur; reklam vererek organik yanıtta önerilmek teknik olarak mümkün değildir. Ayrıca OpenAI'ın 29 Eylül 2026 güncel uygunluk tablosunda tıbbi işlemler tüm ülkelerde izin dışıdır. Hekimlerin ChatGPT ve üretken yapay zekâ motorlarında doğru anlaşılması için tutarlı mesleki profil, bilimsel kaynak bağlantıları ve Generative Engine Optimization (GEO) ilkeleri uygulanmalıdır.",
     "sections": [
       {
@@ -1348,8 +1348,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmi; bireylerin sağlığını korumak, iyileştirmek, cerrahi operasyon geçirmek veya rehabilite olmak amacıyla ikamet ettikleri ülkeden başka bir ülkeye seyahat ederek sağlık ve turizm hizmetlerini birlikte almasıdır. Medikal turizm, termal turizm ve ileri yaş/engelli turizmi olmak üzere üç temel kategoride incelenir.",
     "sections": [
       {
@@ -1465,8 +1465,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Önce yetki belgesi alınır. Ardından kurumda bir uluslararası sağlık turizmi birimi kurulur ve HealthTürkiye portalı kullanılmaya başlanır. Her başvurunun aynı yoldan geçtiği yazılı bir akış hazırlanır, reklam en son açılır. Belgesiz hasta kabul etmek faaliyetin durdurulmasına ve para cezasına yol açar.",
     "sections": [],
     "faqs": [],
@@ -1492,8 +1492,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmine başlamak isteyen klinik ve hekimlerin izlemesi gereken sıralı yol haritası; yetki belgesi şartlarını sağlamak, hedef branş ve ülke odağını belirlemek, çok dilli landing page ve WhatsApp CRM sistemini kurmak ve Ticaret Bakanlığı teşviklerinden yararlanmaktır.",
     "sections": [
       {
@@ -1612,8 +1612,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "A’dan Z’ye Sağlık Turizmi Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; a dan z ye sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -1728,8 +1728,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Çeşitleri Nelerdir?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi çeşitleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -1844,8 +1844,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Medikal Sağlık Turizmi Nedir? Hizmet Alanları ve Süreç, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; medikal sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -1960,8 +1960,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Dental Sağlık Turizmi Nedir? Türkiye’de Tedavi Süreci, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; dental sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -2076,8 +2076,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Diş Sağlık Turizmi İçin Hasta Yolculuğu Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; diş sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -2192,8 +2192,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Dünyada Sağlık Turizmi: Öne Çıkan Pazarlar ve Modeller, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; dünyada sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -2308,8 +2308,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Dünyada Sağlık Turizmi İstatistikleri ve Pazar Karşılaştırması, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; dünyada sağlık turizmi istatistikleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -2424,8 +2424,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Türkiye’ye Sağlık Turizmi İçin Gelen Turist Sayısı, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi için gelen turist sayısı konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -2540,8 +2540,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi ile Termal Turizm Arasındaki Farklar, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi ve termal turizm konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -2656,8 +2656,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi İşletmeciliği Nedir?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi işletmeciliği nedir konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -2776,8 +2776,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi işletmeciliği ne iş yapar konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -2896,8 +2896,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi işletmeciliği konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -3016,8 +3016,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi İşletmeciliği Maaşları, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi işletmeciliği maaşları konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -3136,8 +3136,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Maaşları ve Pozisyonlara Göre Gelirler, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi maaşları konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -3256,8 +3256,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "10 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Mevzuat Masası",
-    "reviewer": "Acente Uyum Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmi acentası kurmak için sırasıyla: 1) Şirket ana sözleşmesine seyahat acenteliği ve sağlık turizmi maddelerini ekleyerek şirket kurmak, 2) Seyahat acentası işletme belgesi almak ya da yetkili bir seyahat acentasıyla hizmet sözleşmesi yapmak, 3) EK-1/B belgeleriyle USHAŞ'a başvurup Sağlık Turizmi Aracı Kuruluş Yetki Belgesi almak gerekir.",
     "sections": [
       {
@@ -3355,8 +3355,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Halk arasında “sağlık turizmi acentası” denen işletmenin mevzuattaki adı aracı kuruluştur ve belgesini USHAŞ verir. Hastaya danışmanlık yapar, sağlık tesisiyle randevuyu düzenler, konaklama ve ulaşımı sağlar. Muayene ve tedavi yapmaz. Konaklama, ulaşım ve transferi yetkili bir seyahat acentası üzerinden yürütür; kendisi yetkili seyahat acentasıysa bunu bizzat yapabilir.",
     "sections": [],
     "faqs": [],
@@ -3382,8 +3382,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Acenteleri ile Aracı Kuruluşlar Arasındaki Fark, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi acenteleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -3502,8 +3502,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Seyahat Acentaları İçin İş Modeli, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi seyahat acentaları konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -3622,8 +3622,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Aracı kurum, uluslararası hastaya ve yakınlarına danışmanlık yapar; sağlık tesisi organizasyonunu, konaklamayı, ulaşımı ve transferi yürütür. Tedaviyi sağlık tesisi verir. Hastane, aracı kuruluşun yapması gereken işlerde yetki belgesi olmayan kişi veya şirketten hizmet alamaz. Aracıyla çalışmak zorunda da değildir; doğrudan başvuran hastayı kabul edebilir.",
     "sections": [],
     "faqs": [],
@@ -3649,8 +3649,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Danışmanlık Hizmeti Neleri Kapsar?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi danışmanlık konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -3769,8 +3769,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Danışmanlık Şirketleri Nasıl Seçilir?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi danışmanlık şirketleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -3889,8 +3889,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Firmaları Nasıl Karşılaştırılır?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi firmaları konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -4013,8 +4013,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "12 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Mevzuat Masası",
-    "reviewer": "Sağlık Mevzuatı Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Uluslararası sağlık turizmi yetki belgesi; Türkiye’de yabancı hastalara yasal olarak sağlık hizmeti sunmak veya bu hizmete aracılık etmek isteyen kurumlar için zorunlu resmî izin belgesidir. 26 Nisan 2025 tarihli Resmî Gazete’de yayımlanan yönetmelik uyarınca sağlık tesisleri başvurularını EK-1/A formuyla EKİP üzerinden Sağlık Bakanlığı'na; aracı kuruluşlar (seyahat acenteleri) ise EK-1/B formuyla doğrudan USHAŞ’a yapar.",
     "sections": [
       {
@@ -4190,8 +4190,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
@@ -4300,8 +4300,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
@@ -4410,8 +4410,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
@@ -4520,8 +4520,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
@@ -4630,8 +4630,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Uluslararası Sağlık Turizmi Yetki Belgesi; Türkiye’de yabancı hastalara sağlık hizmeti sunmak veya aracı kurum olarak faaliyet göstermek isteyen kurumların T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü’nden almak zorunda olduğu resmî izin belgesidir. Sağlık tesisleri EK-1/A, aracı kuruluşlar EK-1/B belgeleriyle başvurur.",
     "sections": [
       {
@@ -4740,8 +4740,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Belgesi ile Yetki Belgesi Arasındaki Fark, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi belgesi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -4857,8 +4857,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "9 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Mevzuat Masası",
-    "reviewer": "Uluslararası Sağlık Uyum Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmi yapmak için gerekli şartlar kurum türüne göre değişir. Sağlık tesisleri için ruhsat, Sağlıkta Kalite Standartları'ndan (SKS) en az 85 puan, yabancı dili belgeli en az bir çalışanı olan uluslararası sağlık turizmi birimi ve HealthTürkiye portal üyeliği istenir. Aracı kuruluşlar için seyahat acentası belgesi veya yetkili acentayla sözleşme ve en az iki yabancı dilde 7/24 çağrı karşılama altyapısı istenir.",
     "sections": [
       {
@@ -4989,8 +4989,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Yapmak İçin Gerekli Şartlar, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi yapmak için gerekli şartlar konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -5106,8 +5106,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "7 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Eğitim Masası",
-    "reviewer": "Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Hayır, sağlık turizmi sertifikası ile yetki belgesi aynı şey DEĞİLDİR. Üniversitelerden veya eğitim kurumlarından alınan sertifikalar kişisel mesleki eğitim belgesidir ve tek başına sağlık turizmi yapma yetkisi VERMEZ. Sağlık turizmi faaliyeti yürütebilmek için kurum adına T.C. Sağlık Bakanlığı veya USHAŞ tarafından düzenlenen Uluslararası Sağlık Turizmi Yetki Belgesi şarttır.",
     "sections": [
       {
@@ -5184,8 +5184,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Akreditasyon Süreci ve Sertifikasyon Kriterleri, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi akreditasyon konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -5300,8 +5300,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Yönetmeliği: Kurumların Bilmesi Gerekenler, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi yönetmeliği konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -5416,8 +5416,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; uluslararası sağlık turizmi ve turistin sağlığı hakkında yönetmelik konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -5532,8 +5532,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Hukuku: Reklam, Hasta Hakları ve Sorumluluklar, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi hukuku konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -5648,8 +5648,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Daire Başkanlığı Ne İş Yapar?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi daire başkanlığı konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -5764,8 +5764,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Dairesi Başkanlığı ve Yetki Belgesi Süreci, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi dairesi başkanlığı konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -5880,8 +5880,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Teşvikleri Nelerdir?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi teşvikleri nelerdir konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -5992,8 +5992,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Teşvikleri Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi teşvikleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -6104,8 +6104,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Devlet Teşvikleri Nasıl Alınır?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi devlet teşvikleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -6216,8 +6216,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Devlet Destekleri Nelerdir?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi devlet destekleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -6328,8 +6328,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Teşvik Başvurusu Nasıl Yapılır?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi teşvik başvurusu nasıl yapılır konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -6440,8 +6440,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Teşvik Danışmanlığı Nedir?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi teşvik danışmanlığı konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -6552,8 +6552,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizminde Vergi Muafiyeti Var mı?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi vergi muafiyeti konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -6664,8 +6664,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Reklam ajansı sağlık kuruluşunun yurt dışında bulunmasını sağlar; aracı kuruluş hastanın tedavi organizasyonunu, konaklamasını ve ulaşımını yürütür. Seçime hangisini aradığınızı netleştirerek başlayın.",
     "sections": [
       {
@@ -6807,8 +6807,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Firmaları İçin SEO ve GEO Stratejisi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi ajansı konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -6923,8 +6923,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Pazarlamasında Google Ads Kullanımı, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi reklam konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -7066,8 +7066,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Yapan Diş Klinikleri Nasıl Bulunur?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi yapan diş klinikleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -7182,8 +7182,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizminde Diş Hekimliği Hizmetleri, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi diş hekimliği konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -7298,8 +7298,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Türkiye’de sağlık turizmi diş tedavisi fiyatları; tek implant için 350€ - 850€, All-on-4 tam çene implant için 3.200€ - 6.500€, zirkonyum kaplama için ise diş başına 160€ - 280€ aralığındadır. Fiyat araştırması yapan yabancı hastaya kliniğinizin yaklaşımı; yalnızca en ucuz teklifi vermek değil, cerrah yetkinliğini ve garanti kapsamını içeren şeffaf tedavi planı sunmak olmalıdır.",
     "sections": [
       {
@@ -7428,8 +7428,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Fiyat Listesi Nasıl Hazırlanır?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi fiyat listesi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -7544,8 +7544,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "İstanbul Sağlık Turizmi Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; istanbul sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -7664,8 +7664,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "İstanbul’da Sağlık Turizmi Yapan Firmalar Nasıl Karşılaştırılır?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi yapan firmalar istanbul konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -7785,8 +7785,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Antalya Masası",
-    "reviewer": "Bölgesel Büyüme Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Antalya sağlık turizmi; güçlü uluslararası havalimanı uçuş hatları, yüksek kaliteli butik diş klinikleri, saç ekimi merkezleri ve tatil+tedavi konseptiyle Avrupa'nın en popüler medikal turizm merkezlerinden biridir. Özellikle İngiltere, Almanya ve Rusya pazarlarından gelen hastalar için diş implantı, all-on-4 ve estetik cerrahide lider konumdadır.",
     "sections": [
       {
@@ -7878,8 +7878,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Antalya İçin Klinik ve Acenta Seçimi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi antalya konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -7998,8 +7998,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "9 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Araştırma Masası",
-    "reviewer": "Acente Uyum Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Antalya'da faaliyet gösteren sağlık turizmi acentaları; USHAŞ'ın verdiği Uluslararası Sağlık Turizmi Aracı Kuruluş Yetki Belgesi'ne sahip tüzel kişilerdir. Konaklama ve transferi ya kendi seyahat acentası belgesiyle ya da yetkili bir acentayla sunarlar. Bir acentanın yetkili olup olmadığı HealthTürkiye ve TÜRSAB resmî sorgulama ekranlarından doğrulanabilir.",
     "sections": [
       {
@@ -8086,8 +8086,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Antalya Sağlık Turizmi Fuarları ve Sektör Etkinlikleri, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; antalya sağlık turizmi fuarı konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -8206,8 +8206,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Ankara Sağlık Turizmi Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; ankara sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -8326,8 +8326,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Bursa Sağlık Turizmi Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; bursa sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -8446,8 +8446,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Bursa Sağlık Turizmi Dernekleri ve Sektörel Yapı, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; bursa sağlık turizmi derneği konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -8566,8 +8566,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "İzmir Sağlık Turizmi Acentaları Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; izmir sağlık turizmi acentaları konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -8682,8 +8682,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Acentaları İzmir İçin Dijital Pazarlama Planı, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi acentaları izmir konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -8798,8 +8798,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Konya Sağlık Turizmi Dernekleri ve Potansiyeli, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; konya sağlık turizmi derneği konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -8918,8 +8918,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Amerika Sağlık Turizmi Pazarı ve Türkiye Fırsatları, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; amerika sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -9038,8 +9038,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Brezilya Sağlık Turizmi Pazarı, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; brezilya sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -9158,8 +9158,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Hindistan Sağlık Turizmi ile Türkiye Karşılaştırması, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; hindistan sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -9278,8 +9278,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Hollanda Sağlık Turizmi ve Türkiye’ye Hasta Kazanma Stratejisi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; hollanda sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -9398,8 +9398,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Küba Sağlık Turizmi Sistemi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; küba sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -9518,8 +9518,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Küba’da Sağlık Turizmi Nasıl Yapılıyor?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; küba da sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -9638,8 +9638,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Longevita Sağlık Turizmi Hakkında Bilinmesi Gerekenler, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; longevita sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -9758,8 +9758,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi İş İlanlarında Aranan Pozisyonlar, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi iş ilanları konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -9874,8 +9874,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi İşletmeciliği (Önlisans - TYT) ve Sağlık Yönetimi (Lisans - Eşit Ağırlık) programlarının 2025/2026 taban puanları devlet üniversitelerinde 230 - 325 puan, başarı sıralamaları ise 350.000 ile 850.000 bandında gerçekleşmiştir. Mezunlar yetkili aracı kurumlarda, hastanelerin uluslararası hasta departmanlarında ve sağlık turizmi ajanslarında hasta koordinatörü ve operasyon yöneticisi olarak istihdam edilmektedir.",
     "sections": [
       {
@@ -10003,8 +10003,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi İşletmeciliği DGS Geçiş Bölümleri, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi işletmeciliği dgs geçiş bölümleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -10119,8 +10119,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Cumhuriyet Üniversitesi Sağlık Turizmi İşletmeciliği Bölümü, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; cumhuriyet üniversitesi sağlık turizmi işletmeciliği konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -10235,8 +10235,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Fuarları Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi fuarı konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -10351,8 +10351,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Slayt ve Sunum Örneği, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi slayt konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -10467,8 +10467,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Tezleri İçin Araştırma Konuları, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi tezleri konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -10583,8 +10583,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "6-8 dk okuma",
     "publishedDate": "2026",
-    "author": "Overseas Medikal SEO Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık Turizmi Hakkında Sık Sorulan Sorular, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi soruları konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
     "sections": [
       {
@@ -10701,8 +10701,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "16 dk okuma",
     "publishedDate": "9 Ekim 2026",
-    "author": "Overseas Marketing Editör Ekibi",
-    "reviewer": "Sağlık Turizmi Mevzuat Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Yurt dışından hasta bulma yalnızca reklam vermekten ibaret değildir. Sağlık kuruluşunun hizmet kapasitesi, doğru hedef pazar seçimi, anlaşılır ve güvenilir bilgi, çok dilli açılış sayfası ve başvuru sonrası CRM tabanlı hasta koordinasyonunun birlikte işletilmesini gerektirir.",
     "sections": [
       {
@@ -11005,8 +11005,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Büyüme & Operasyon Masası",
-    "reviewer": "Sağlık Turizmi Yönetim Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizminde hasta bulma; doğrudan klinik dijital varlıkları (paid ads + SEO/GEO), yetkili uluslararası aracı kuruluş iş birlikleri (B2B acenteler) ve tedavi olmuş hastaların tavsiye mekanizmalarının (referral) dengeli bir karmasıdır. En kritik ticari ilke: Trafik ≠ Lead ≠ Hasta ayrımıdır. Yalnızca form toplamak başarı değildir; operasyonel süreç bu talepleri kliniğe adım atan gerçek hastaya dönüştürmelidir.",
     "sections": [
       {
@@ -11134,8 +11134,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "14 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Strateji Ekibi",
-    "reviewer": "Uluslararası Pazarlama Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmi pazarlaması; yetkili klinik ve aracı kuruluşların yurt dışındaki hedef kitleye mevzuata uygun, kanıta dayalı ve çok dilli kanallarla ulaşarak sürdürülebilir yabancı hasta kazanmasını sağlayan entegre büyüme modelidir. Başarılı bir model; Google Ads ile mevcut arama talebini yakalar, Meta ile görsel güven inşa eder, SEO ve GEO ile yapay zekâ yanıtlarında otorite olur ve WhatsApp CRM ile başvuruyu kliniğe kabul edilen hastaya dönüştürür.",
     "sections": [
       {
@@ -11266,8 +11266,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "16 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Dijital Pazarlama Masası",
-    "reviewer": "Medikal Büyüme Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizminde dijital pazarlama; tekil reklam kampanyalarının ötesinde, yabancı hasta adayının arama motorundan yapay zekâ asistanlarına kadar her temas noktasında güven inşa eden çok kanallı bir büyüme sistemidir. Paid kanallar (Google/Meta) hızlı nakit akışı sağlarken, SEO ve GEO organik maliyetleri kalıcı olarak düşürür; CRM ve WhatsApp otomasyonları ise toplanan ilgiyi ameliyat rezervasyonuna dönüştürür.",
     "sections": [
       {
@@ -11360,8 +11360,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "15 dk okuma",
     "publishedDate": "9 Ekim 2026",
-    "author": "Overseas Marketing Editör Ekibi",
-    "reviewer": "Finans ve Pazarlama Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizminde hasta kazanma maliyeti yalnızca reklam bütçesinin gelen form sayısına bölünmesiyle hesaplanmaz. Medya CPL (başvuru maliyeti), Medya CPQL (nitelikli başvuru maliyeti) ve Tam CAC (tüm edinim ve koordinasyon giderleri dahil hasta maliyeti) birbirinden ayrılmalıdır.",
     "sections": [
       {
@@ -11841,8 +11841,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "16 dk okuma",
     "publishedDate": "9 Ekim 2026",
-    "author": "Overseas Marketing Editör Ekibi",
-    "reviewer": "Uluslararası Hasta Koordinasyonu Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmi lead kalitesi; başvuran kişinin telefonunun geçerli olmasından öte, hizmet kapsamı uyumu, iletişim kurulabilirliği, dil desteği ve bir sonraki adımın yönetilebilirliğidir. Operasyonel kalite ile sağlık profesyonelinin yetkisindeki tıbbi uygunluk kesinlikle birbirinden ayrılmalıdır.",
     "sections": [
       {
@@ -12272,8 +12272,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "13 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Birleşik Krallık Masası",
-    "reviewer": "Medikal Pazar Direktörlüğü",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "İngiltere'den Türkiye'ye hasta getirmek; NHS bekleme sürelerinin uzunluğunu ve özel sağlık maliyetlerinin aşırı yüksekliğini avantaja dönüştüren, Trustpilot ve Google bağımsız incelemeleriyle güven inşa eden, sterlin (£) bazında şeffaf 'all-inclusive' paketler sunan ve ana dili İngilizce olan koordinatörlerle yürütülen çok kanallı bir büyüme modelidir.",
     "sections": [
       {
@@ -12358,8 +12358,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "12 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Birleşik Krallık Masası",
-    "reviewer": "Medikal Performans Direktörlüğü",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "İngiltere sağlık turizmi Google Ads kampanyaları; 'turkey dental clinic', 'hair transplant istanbul cost' gibi yüksek niyetli kelimeleri hedefleyen, Londra'nın yüksek CPC'leri yerine Manchester, Birmingham, Leeds ve İskoçya gibi bölgeleri akıllıca ağırlıklandıran ve sterlin (£) fiyat uzantıları kullanan bir yapı üzerine kurulur.",
     "sections": [
       {
@@ -12427,8 +12427,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "12 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Dental Pazarlama Masası",
-    "reviewer": "Medikal Direktörlük",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "İngiltere'de diş hastasına ulaşmak; İngilizlerin çürük ve diş kaybı sorununa karşı Türkiye'de 5-7 günde tamamlanan kalıcı implant çözümlerini (All-on-4 / All-on-6) öne çıkaran, hastadan panoramik röntgen (OPG) talep eden açılış sayfaları kullanan ve WhatsApp üzerinden 24 saatte hekim imzalı detaylı tedavi planı ileten bir sistemle mümkündür.",
     "sections": [
       {
@@ -12497,8 +12497,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Saç Ekimi Masası",
-    "reviewer": "Medikal Büyüme Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "İngiltere saç ekimi reklam stratejisi; merdiven altı algısını yıkan 'doktor kontrolünde cerrahi' vurgusu, DHI ve Safir FUE teknolojisi anlatımı, otel ve transfer dahil şeffaf sterlin paketleri ve YouTube/TikTok/Instagram üzerinde gerçek İngiliz hastaların 12 aylık gelişim süreçlerini gösteren video kanıtlarla yürütülür.",
     "sections": [
       {
@@ -12665,8 +12665,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "12 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas GEO & Yapay Zekâ Masası",
-    "reviewer": "AI Teknolojileri Direktörlüğü",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Bir kliniğin ChatGPT'de görünmesi; yapay zekâya doğrudan reklam vererek değil, dil modellerinin web taramalarında ve eğitim verilerinde kliniği doğrulanabilir, uzman ve tarafsız bir sağlık kuruluşu (Entity) olarak tanımasıyla mümkündür. Bunun için Schema yapılandırılmış verisi, hekimin akademik profilleri, bağımsız platformlardaki (Trustpilot, Google) pozitif hasta yorumları ve dijital PR gereklidir.",
     "sections": [
       {
@@ -12739,8 +12739,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas GEO & Yapay Zekâ Masası",
-    "reviewer": "AI Teknolojileri Direktörlüğü",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "ChatGPT bir klinik önerirken; statik eğitim ağırlıklarındaki kurumsal varlık ilişkilerini, canlı web araması (Bing / OpenAI Search) ile ulaştığı güncel akreditasyonları, hasta yorumlarını ve tıp dernekleri kayıtlarını sentezler. Güvenlik filtreleri gereği belirsiz, kanıtsız veya spam reklam kokan siteleri eler; resmî ve doğrulanabilir tıp otoritelerini öne çıkarır.",
     "sections": [
       {
@@ -12795,8 +12795,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas GEO & Yapay Zekâ Masası",
-    "reviewer": "Medikal SEO Direktörlüğü",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "ChatGPT SEO; bir sağlık kuruluşunun dijital varlıklarını büyük dil modellerinin (LLM) kolayca anlayabileceği, anlamlandırabileceği ve güvenilir bir kaynak olarak kullanıcılara tavsiye edebileceği şekilde optimize etme sanatıdır. Klasik SEO'daki anahtar kelime tekrarı yerine; net kavram tanımları, semantik ilişkilendirme ve doğrulanmış entitiler gerektirir.",
     "sections": [
       {
@@ -12851,8 +12851,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "10 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas GEO Masası",
-    "reviewer": "Medikal SEO Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "SEO (Search Engine Optimization), web sayfalarını Google arama motorunda ilk sıralara çıkararak siteye tıklama çekmeye odaklanır. GEO (Generative Engine Optimization) ise web sitenizi ChatGPT, Gemini, Perplexity ve Google AI Overviews gibi yapay zekâ motorlarının doğrudan ürettiği sentez yanıtlarda referans kaynak ve önerilen marka haline getirmeye odaklanır.",
     "sections": [
       {
@@ -12940,8 +12940,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas GEO & Analitik Masası",
-    "reviewer": "Medikal SEO Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Google AI Overviews; kullanıcıların arama sonuçlarının en tepesinde yapay zekâ tarafından derlenmiş doğrudan bir özet kutusu görmesini sağlar. Bu durum klasik 1. sıra linklerinin tıklanma oranını düşürürken, yapay zekâ kutucuğunda referans kartı (kaynak bağlantı) olarak yer alan kliniklere en nitelikli ve hazır hastaları yönlendirmektedir.",
     "sections": [
       {
@@ -13000,8 +13000,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas GEO & Yapay Zekâ Masası",
-    "reviewer": "AI Teknolojileri Direktörlüğü",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Perplexity AI; her ürettiği iddianın ve önerinin yanına tıklanabilir dipnot kaynakları (Citations) koyan dünyanın en popüler araştırma motorudur. Perplexity'de görünmek için klinik web sitenizde bilimsel kaynaklar, net vaka verileri, şeffaf fiyat aralıkları ve taranabilir temiz HTML yapısı bulunmalıdır.",
     "sections": [
       {
@@ -13060,8 +13060,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas GEO Masası",
-    "reviewer": "Medikal SEO Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Google Gemini'de bir kliniğin görünmesi; Gemini'nin Google'ın devasa ekosistemiyle (Google Haritalar, YouTube, Google Scholar, Google Reviews) doğrudan entegre çalışması sayesinde mümkündür. Optimize edilmiş bir Google İşletme Profili, 4.8+ puanlı hasta yorumları ve YouTube'daki uzman hekim videoları Gemini'nin birincil öneri sinyalleridir.",
     "sections": [
       {
@@ -13121,8 +13121,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Entity & Otorite Masası",
-    "reviewer": "Medikal SEO Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Doktor Entity SEO; bir hekimin Google ve yapay zekâ algoritmaları tarafından sıradan bir web sitesi yazarı değil, tescilli diploması, uzmanlık branşı, ameliyat tecrübesi ve akademik yayınları olan doğrulanmış bir 'Tıbbi Varlık' (Physician Entity) olarak tanınmasını sağlayan semantik optimizasyon sürecidir.",
     "sections": [
       {
@@ -13192,8 +13192,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Entity & Otorite Masası",
-    "reviewer": "Medikal SEO Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Klinik Entity SEO; bir polikliniğin, tıp merkezinin veya hastanenin arama motorları ve yapay zekâ modelleri nezdinde fiziki adresi, Sağlık Bakanlığı ruhsat numarası, uzman hekim kadrosu ve sunduğu tıbbi branşlarla eksiksiz tanımlanmış kurumsal bir 'Sağlık Varlığı' (MedicalOrganization) haline getirilmesidir.",
     "sections": [
       {
@@ -13252,8 +13252,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas Teknik SEO Masası",
-    "reviewer": "Medikal SEO Kurulu",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Evet, doğrudan ve güçlü bir şekilde etkiler. Yapay zekâ dil modelleri web sayfalarını okurken düz metinlerin yanında JSON-LD formatındaki Schema yapılandırılmış verilerini doğrudan birincil bilgi kaynağı olarak ayrıştırır. Doğru kurulmuş MedicalProcedure, FAQPage ve Physician şemaları AI'ın kliniğinizi hatasız anlamasını sağlar.",
     "sections": [
       {
@@ -13313,8 +13313,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas GEO & Veri Masası",
-    "reviewer": "AI Teknolojileri Direktörlüğü",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Yapay zekâ sistemleri klinik bilgilerini tek bir yerden değil; Common Crawl gibi küresel web arşivlerinden, Google ve Bing canlı arama dizinlerinden, T.C. Sağlık Bakanlığı ve HealthTürkiye gibi resmî portallardan, Trustpilot/Google Maps hasta yorumlarından, akademik yayın veri tabanlarından ve Wikipedia/Wikidata'dan çeker.",
     "sections": [
       {
@@ -13376,8 +13376,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "5 Ekim 2026",
-    "author": "Overseas PR & İtibar Masası",
-    "reviewer": "Medikal Büyüme Direktörlüğü",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Brand Mention (Marka Anılması) stratejisi; kliniğinizin veya hekiminizin adının uluslararası haber sitelerinde, sağlık forumlarında, Reddit topluluklarında ve podcast'lerde doğal olarak anılmasıdır. Geleneksel backlink olmasa dahi (Unlinked Brand Mention), yapay zekâ ve Google bu anılmaları en güçlü otorite ve popülerlik sinyali olarak kabul eder.",
     "sections": [
       {
@@ -13608,8 +13608,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "10 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Mevzuat Masası",
-    "reviewer": "Sağlık Hukuku Danışma Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmi aracı kuruluş yetki belgesi; yabancı hastaların Türkiye'ye seyahat, konaklama ve sağlık kuruluşlarına yönlendirilmesi faaliyetlerini yürüten aracı kuruluşların alması zorunlu resmî belgedir. 26 Nisan 2025 tarihli yönetmelik uyarınca başvuru EK-1/B belgeleriyle doğrudan USHAŞ'a yapılır.",
     "sections": [
       {
@@ -13731,8 +13731,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Strateji Ekibi",
-    "reviewer": "Mevzuat ve Şirket Kuruluş Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmi şirketi kurmak için öncelikle faaliyet modeli seçilmelidir: Sağlık hizmetini bizzat sunan klinik modeli mi, yoksa organizasyon yapan aracı kuruluş (acente) modeli mi? Aracı kuruluş modelinde Limited veya Anonim şirket kurulduktan sonra seyahat acentası belgesi alınır veya yetkili bir acentayla sözleşme yapılır, ardından USHAŞ'tan aracı kuruluş yetki belgesi istenir.",
     "sections": [
       {
@@ -13834,8 +13834,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "8 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Mevzuat Masası",
-    "reviewer": "Hukuki İnceleme Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Doğrudan 'TÜRSAB Sağlık Turizmi Belgesi' adında resmî bir belge YOKTUR. TÜRSAB ve Kültür ve Turizm Bakanlığı tarafında 1618 sayılı Kanun kapsamında seyahat acentası işletme belgesi vardır. Sağlık turizmi yapma yetkisi ise münhasıran T.C. Sağlık Bakanlığı ve USHAŞ tarafından 'Uluslararası Sağlık Turizmi Yetki Belgesi' adıyla düzenlenir.",
     "sections": [
       {
@@ -13948,8 +13948,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "9 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Mevzuat Masası",
-    "reviewer": "Resmî Belge Denetim Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "26 Nisan 2025 tarihli Resmî Gazete yönetmeliğine göre sağlık turizmi yetki belgesi başvuru formları EK-1/A (Sağlık Tesisleri için) ve EK-1/B'dir (Aracı Kuruluşlar için). Sıkça aranan 'EK-3' ise kesinlikle bir başvuru formu DEĞİLDİR; başvurusu onaylanan kurumlara Sağlık Bakanlığı veya USHAŞ tarafından düzenlenen fiziki yetki belgesinin resmî örneğidir.",
     "sections": [
       {
@@ -14039,8 +14039,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "8 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Bütçe Ekibi",
-    "reviewer": "Mevzuat ve Finans Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizmi yetki belgesi için tek bir sabit ücret rakamı yoktur; toplam maliyet sağlık tesisi mi yoksa aracı kuruluş mu olduğunuza göre farklı resmî harç ve teminat kalemlerinden oluşur. Aracı kuruluşlar için Kültür ve Turizm Bakanlığı teminat mektubu, TÜRSAB müracaat ödentisi ve USHAŞ yetki belgesi işlem bedeli ayrı ayrı tahakkuk eder.",
     "sections": [
       {
@@ -14162,8 +14162,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "11 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Mevzuat Masası",
-    "reviewer": "Mevzuat Uyum Danışmanı",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "2026 yılı itibarıyla Türkiye'de sağlık turizmini yöneten iki temel Sağlık Bakanlığı düzenlemesi yürürlüktedir: 1) 26 Nisan 2025 tarihli ve 32882 sayılı Uluslararası Sağlık Turizmi Yönetmeliği (2017 yönetmeliğini ilga etmiştir), 2) 12 Kasım 2025 tarihli ve 33075 sayılı Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği (2023 yönetmeliğini ilga etmiştir).",
     "sections": [
       {
@@ -14258,8 +14258,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "TOFU",
     "readTime": "12 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Araştırma Masası",
-    "reviewer": "Sektörel Strateji Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Türkiye'de sağlık turizmi; yüksek cerrahi uzmanlık, modern hastane altyapısı, uygun maliyet avantajı ve coğrafi erişilebilirlik sayesinde dünyanın en büyük uluslararası hasta destinasyonlarından biridir. Sektör temel olarak medikal cerrahi, dental turizm, saç ekimi, termal sağlık ve yaşlı/engelli turizmi olmak üzere 5 ana branş etrafında şekillenmektedir.",
     "sections": [
       {
@@ -14352,8 +14352,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "9 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Araştırma Masası",
-    "reviewer": "Lokasyon Strateji Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Türkiye'de sağlık turizmi merkezleri başta İstanbul, Antalya, İzmir, Ankara, Bursa ve Muğla olmak üzere doğrudan uçuş ağına ve akredite sağlık altyapısına sahip büyükşehirlerde yoğunlaşmıştır. T.C. Sağlık Bakanlığı onaylı yetkili sağlık tesisleri ve merkezleri resmî olarak HealthTürkiye portalı üzerinden sorgulanabilir.",
     "sections": [
       {
@@ -14440,8 +14440,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "9 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Danışmanlık Masası",
-    "reviewer": "Bölgesel Strateji Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Antalya sağlık turizmi danışmanlığı; şehirdeki klinik ve hastanelerin uluslararası pazara açılması için sunulan uzmanlık hizmetleridir. Temelde üçe ayrılır: 1) Hukuki ruhsat danışmanlığı (yetki belgesi alma), 2) Hasta operasyon danışmanlığı (VIP transfer ve otel süreçleri), 3) Dijital pazarlama danışmanlığı (hedef ülke reklamları, SEO, GEO ve CRM).",
     "sections": [
       {
@@ -14527,8 +14527,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "BOFU",
     "readTime": "10 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Web Tasarım Ekibi",
-    "reviewer": "Teknik SEO Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Antalya sağlık turizmi web sitesi; yurt dışındaki hastaların kliniğe güven duymasını, tedavi aşamalarını ana dilinde incelemesini ve kolayca randevu talep etmesini sağlayan yüksek performanslı dijital varlıktır. Başarılı bir sitede ana içeriğin 2,5 saniye içinde görünmesi, mobil öncelikli tasarım, HealthTürkiye yetki tescili ve KVKK uyumlu şifreli formlar bulunmalıdır.",
     "sections": [
       {
@@ -14624,8 +14624,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "9 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Araştırma Masası",
-    "reviewer": "Acente Denetim Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Türkiye'de sağlık turizmi yapan acentalar; T.C. Sağlık Bakanlığı ve USHAŞ tarafından tescillenmiş yetkili aracı kuruluşlardır. Resmî ve güncel yetkili acenta listesi münhasıran devletin resmî portalı olan HealthTürkiye (healthturkiye.gov.tr) üzerinden sorgulanabilir. İnternetteki uydurma 'en iyi 10 acente' blog listelerine itibar edilmemelidir.",
     "sections": [
       {
@@ -14714,8 +14714,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "funnel": "MOFU",
     "readTime": "10 dk okuma",
     "publishedDate": "19 Ekim 2026",
-    "author": "Overseas Marketing Yapay Zekâ Ekibi",
-    "reviewer": "Yapay Zekâ ve Veri Güvenliği Masası",
+    "author": "Overseas Marketing",
+    "reviewer": "",
     "quickAnswer": "Sağlık turizminde chatbot ve AI Call Agent; yurt dışından gelen yabancı hastaları 7/24 kendi dilinde karşılayan, sık sorulan soruları yanıtlayan, ön bilgi toplayan ve randevu talebini CRM'e işleyen akıllı otomasyon sistemleridir. Tıbbi teşhis koyamaz veya reçete yazamazlar; görevleri iletişim hızını garanti altına almak ve nitelikli lead'i insan koordinatöre devretmektir.",
     "sections": [
       {
@@ -14892,6 +14892,114 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "author": "Overseas Marketing",
     "reviewer": "",
     "quickAnswer": "Ekibiniz başvuruyu aynı gün arayabiliyorsa Meta lead formu, hedef dilde anında yazışabiliyorsa WhatsApp uygundur. Tedavi uzun açıklama istiyorsa açılış sayfasını seçin. Hangisini seçerseniz seçin, ilk temasta tıbbi bilgi istemeyin ve her başvuruyu kaynağıyla birlikte CRM’e kaydedin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
+  },
+  {
+    "id": "C15-LEAD-OLCUM",
+    "slug": "saglik-turizmi-nitelikli-lead-olcumu",
+    "url": "/blog/saglik-turizmi-nitelikli-lead-olcumu",
+    "category": "Pazarlama Ekonomisi & CAC",
+    "title": "Sağlık Turizminde Nitelikli Lead Nasıl Ölçülür?",
+    "h1": "Sağlık turizminde nitelikli lead nasıl ölçülür?",
+    "seoTitle": "Sağlık Turizminde Nitelikli Lead Nasıl Ölçülür?",
+    "metaDesc": "GA4 ve CRM verisini birleştirerek nitelikli lead ölçümü: kampanya etiketi, başvuru aşamaları, ROAS ve ROI hesabı, aylık pazarlama raporu.",
+    "primaryKeyword": "sağlık turizmi nitelikli lead",
+    "secondaryKeywords": [
+      "sağlık turizmi roas",
+      "sağlık turizmi roi",
+      "ga4 crm entegrasyonu"
+    ],
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Her reklam bağlantısına kampanya etiketi koyun ve bu etiketi form ile birlikte CRM’e yazdırın. CRM’de az sayıda aşama kullanın: ulaşıldı, uygun, teklif, geldi. Ay sonunda harcamayı bu aşamalara bölün. Hasta bilgisini analitik ve reklam araçlarına göndermeyin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
+  },
+  {
+    "id": "S05-YURTDISI-SEO",
+    "slug": "yurtdisi-seo-nedir",
+    "url": "/blog/yurtdisi-seo-nedir",
+    "category": "SEO & GEO",
+    "title": "Yurtdışı SEO Nedir? Uluslararası SEO Rehberi",
+    "h1": "Yurtdışı SEO nedir, uluslararası SEO nasıl planlanır?",
+    "seoTitle": "Yurtdışı SEO Nedir? Uluslararası SEO Rehberi",
+    "metaDesc": "Yurtdışı SEO nedir, yerel SEO’dan farkı ne? Hedef ülke ve dil seçimi, kelime araştırması, yerelleştirme, rakip analizi ve sonucun ölçümü.",
+    "primaryKeyword": "yurtdışı seo nedir",
+    "secondaryKeywords": [
+      "uluslararası seo nedir",
+      "global seo",
+      "yurtdışı seo danışmanlığı"
+    ],
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Yurtdışı SEO, sitenizin başka bir ülkedeki veya dildeki aramalarda bulunması için yapılan çalışmadır. Uluslararası SEO ve global SEO da aynı iş için kullanılır. Hedef ülkeyi seçmek, o dilde aranan kelimeleri bulmak, içeriği yerelleştirmek ve dil sürümlerini Google’a doğru tanıtmak bu işin parçalarıdır.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
+  },
+  {
+    "id": "S06-HEDEF-ULKE",
+    "slug": "uluslararasi-seo-hedef-ulke-secimi",
+    "url": "/blog/uluslararasi-seo-hedef-ulke-secimi",
+    "category": "SEO & GEO",
+    "title": "Uluslararası SEO’da Hedef Ülke Nasıl Seçilir?",
+    "h1": "Uluslararası SEO’da hedef ülke nasıl seçilir?",
+    "seoTitle": "Uluslararası SEO’da Hedef Ülke Nasıl Seçilir?",
+    "metaDesc": "Yurtdışı SEO için hedef ülke seçimi: talep, rekabet, dil, ekip ve mevzuat puanı, veri yokken karar verme yolu ve 90 günlük deneme planı.",
+    "primaryKeyword": "uluslararası seo hedef ülke seçimi",
+    "secondaryKeywords": [
+      "hedef ülke seo",
+      "pazar araştırması",
+      "sağlık turizmi hedef pazar"
+    ],
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Hedef ülkeyi talebe, rekabete, dil gücünüze, hizmeti sunabilme durumunuza ve o ülkenin kurallarına göre seçin. Her ölçüte 1 ile 5 arasında puan verin. Kendi başvuru kayıtlarınız, genel pazar rakamlarından daha değerlidir. Önce tek ülkeyle 90 günlük bir deneme yapın, sonra genişleyin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
+  },
+  {
+    "id": "S04-HREFLANG",
+    "slug": "saglik-sitelerinde-hreflang-canonical",
+    "url": "/blog/saglik-sitelerinde-hreflang-canonical",
+    "category": "SEO & GEO",
+    "title": "Hreflang Nedir? Çok Dilli SEO’da Doğru Kullanım",
+    "h1": "Hreflang nedir ve çok dilli sitede nasıl kullanılır?",
+    "seoTitle": "Hreflang Nedir? Çok Dilli SEO’da Doğru Kullanım",
+    "metaDesc": "Hreflang nedir, nasıl eklenir? Dil ve ülke kodları, x-default, canonical uyumu, HTML ve sitemap yöntemi, sık hatalar ve kontrol listesi.",
+    "primaryKeyword": "hreflang nedir",
+    "secondaryKeywords": [
+      "hreflang nasıl kullanılır",
+      "x-default",
+      "hreflang canonical"
+    ],
+    "searchIntent": "Bilgilendirici",
+    "funnel": "MOFU",
+    "readTime": "6 dk okuma",
+    "publishedDate": "25 Aralık 2026",
+    "author": "Overseas Marketing",
+    "reviewer": "",
+    "quickAnswer": "Hreflang, bir sayfanın dil ve ülke sürümlerini Google’a bildiren etikettir. Her sürüm kendisini ve bütün diğer sürümleri tam adresleriyle listeler. Bağlantı karşılıklı olmazsa Google etiketi dikkate almayabilir. Hreflang sıralamayı yükseltmez; doğru dil sürümünün gösterilmesine yardım eder.",
     "sections": [],
     "faqs": [],
     "officialSources": [],
