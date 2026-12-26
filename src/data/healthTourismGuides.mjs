@@ -18,6 +18,7 @@ import { CHATGPT_AD_GUIDES } from './chatgptAdGuides.mjs';
 import { SOCIAL_CONTENT_GUIDES } from './socialContentGuides.mjs';
 import { AUTHORISATION_GUIDES } from './authorisationGuides.mjs';
 import { CLINIC_BRAND_GUIDES } from './clinicBrandGuide.mjs';
+import { PARTNERSHIP_GUIDES } from './partnershipGuide.mjs';
 import { META_ADS_GUIDES } from './metaAdsGuides.mjs';
 import { HOSPITAL_SEO_GUIDE } from './hospitalSeoGuide.mjs';
 
@@ -457,7 +458,7 @@ const FACILITATORS = {
       ['Bir hastane birden çok aracı kuruluşla çalışabilir mi?', 'Yönetmelikte sayı sınırı yoktur. Başvuru kaynağını ve sorumlu kişiyi her aracı için ayrı kaydedin.'],
     ],
     sources: SOURCES_TR,
-    related: { title: 'Konuyu derinleştirin', text: 'Aracı kuruluşun günlük işleyişini [sağlık turizmi acentaları](/saglik-turizmi/acentalari) rehberinde, tanıtım desteğimizi [aracı kuruluş pazarlama](/saglik-turizmi-araci-kurulus-pazarlama) sayfasında bulabilirsiniz. Bu rehber genel bilgidir, hukuki görüş yerine geçmez.' },
+    related: { title: 'Konuyu derinleştirin', text: 'Aracı kuruluşun günlük işleyişini [sağlık turizmi acentaları](/saglik-turizmi/acentalari) rehberinde, tanıtım desteğimizi [aracı kuruluş pazarlama](/saglik-turizmi-araci-kurulus-pazarlama) sayfasında bulabilirsiniz. Yeni ortak arıyorsanız [iş ortağı bulma](/blog/saglik-turizminde-is-ortakligi) rehberine geçin. Bu rehber genel bilgidir, hukuki görüş yerine geçmez.' },
     cta: { title: 'Doğrudan başvuru kanalınızı kuralım', text: 'Bugün aracı kuruluştan ve doğrudan gelen başvuruların oranını getirin; dengeyi birlikte planlayalım.', button: 'Strateji görüşmesi planla' },
   },
   en: {
@@ -540,12 +541,12 @@ const FACILITATORS = {
       ['Can a hospital work with several facilitators?', 'The regulation sets no limit. Record the enquiry source and contact person separately for each one.'],
     ],
     sources: SOURCES_EN,
-    related: { title: 'Read more', text: 'Daily work inside an agency is described in [how health tourism agencies work](/saglik-turizmi/acentalari), and our support on the [facilitator marketing](/saglik-turizmi-araci-kurulus-pazarlama) page. This guide is general information, not legal advice.' },
+    related: { title: 'Read more', text: 'Daily work inside an agency is described in [how health tourism agencies work](/saglik-turizmi/acentalari), and our support on the [facilitator marketing](/saglik-turizmi-araci-kurulus-pazarlama) page. Looking for new partners? See [how to find partners](/blog/saglik-turizminde-is-ortakligi). This guide is general information, not legal advice.' },
     cta: { title: 'Build your direct enquiry channel', text: 'Bring the share of enquiries that come directly and through facilitators, and we will plan the balance together.', button: 'Plan a strategy call' },
   },
 };
 
-export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
+export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
   path,
   tr: { path, ...turkish },
   en: { path, ...english },
