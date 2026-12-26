@@ -16,6 +16,7 @@ const COST = '/blog/saglik-turizminde-hasta-kazanma-maliyeti';
 const UNIT = '/blog/uluslararasi-hasta-departmani-nasil-kurulur';
 const FORMS = '/blog/saglik-turizmi-reklam-lead-formu-ve-whatsapp';
 const LANDING = '/blog/saglik-turizmi-landing-page-nasil-olmali';
+const WHATSAPP = '/blog/saglik-turizmi-whatsapp-otomasyonu';
 const CRM = '/hizmetler/saglik-turizmi-crm-yazilimi';
 const AI = '/hizmetler/yapay-zeka-otomasyon';
 
@@ -94,7 +95,7 @@ const SETUP_GUIDE = {
             ['Aracı kuruluş', 'Kuruluşun adı ve başvuru', 'Kaynak alanına elle yazılması unutulmasın'],
           ],
         },
-        outro: `WhatsApp CRM bağlantısında iki kural baştan bilinmelidir. Yalnız mesaj almaya izin vermiş kişiye yazabilirsiniz. Kişinin son mesajının üzerinden 24 saat geçtiyse yalnız onaylanmış şablon gönderilebilir. Reklamda form ile WhatsApp arasında seçim yapmak için [lead formu ve WhatsApp karşılaştırmasına](${FORMS}) bakın.`,
+        outro: `WhatsApp CRM bağlantısında iki kural baştan bilinmelidir. Yalnız mesaj almaya izin vermiş kişiye yazabilirsiniz. Kişinin son mesajının üzerinden 24 saat geçtiyse yalnız onaylanmış şablon gönderilebilir. Hangi mesajın otomatik gideceğini [WhatsApp otomasyonu](${WHATSAPP}) rehberinde anlattık. Reklamda form ile WhatsApp arasında seçim yapmak için [lead formu ve WhatsApp karşılaştırmasına](${FORMS}) bakın.`,
       },
       {
         id: 'takip',
@@ -238,7 +239,7 @@ const SETUP_GUIDE = {
             ['Facilitator', 'The company’s name and the inquiry', 'Remember to enter the source by hand'],
           ],
         },
-        outro: `Know two rules before you connect WhatsApp to a CRM. You may only write to people who agreed to receive messages. Once 24 hours have passed since their last message, you can only send an approved template. To choose between a form and WhatsApp in your ads, see our [comparison of lead forms and WhatsApp](${FORMS}).`,
+        outro: `Know two rules before you connect WhatsApp to a CRM. You may only write to people who agreed to receive messages. Once 24 hours have passed since their last message, you can only send an approved template. Our [WhatsApp automation](${WHATSAPP}) guide shows which messages to automate. To choose between a form and WhatsApp in your ads, see our [comparison of lead forms and WhatsApp](${FORMS}).`,
       },
       {
         id: 'takip',

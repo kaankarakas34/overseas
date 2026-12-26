@@ -43,7 +43,7 @@ export const CRM_TR = {
       alt: 'Hekim ve sağlık turizmi ekibi, dijital dünya haritası üzerinde hedef ülkeleri inceliyor',
       text: [
         'WhatsApp yazışmaları bir çalışanın telefonunda kalırsa o kişi izne çıktığında geçmiş de kaybolur. WhatsApp Business bağlantısı kurulduğunda mesajlar ortak ekrana düşer ve hastanın kaydına eklenir. Instagram ve Facebook mesajları için Meta’nın izin verdiği bağlantılar kullanılır.',
-        'WhatsApp’ın kuralı açıktır: Kişinin mesaj almaya izin vermiş olması gerekir. Son mesajından 24 saat geçtikten sonra yalnız önceden onaylanmış şablonla yazılabilir. Otomatik yanıt kullanılıyorsa hastanın bir insana ulaşma yolu da bulunmalıdır.',
+        'WhatsApp’ın kuralı açıktır: Kişinin mesaj almaya izin vermiş olması gerekir. Son mesajından 24 saat geçtikten sonra yalnız önceden onaylanmış şablonla yazılabilir. Otomatik yanıt kullanılıyorsa hastanın bir insana ulaşma yolu da bulunmalıdır. Mesaj örnekleri ve ücretler [WhatsApp otomasyonu rehberinde](/blog/saglik-turizmi-whatsapp-otomasyonu).',
       ],
       sources: [
         ['WhatsApp Business Mesajlaşma Politikası (İngilizce)', 'https://whatsappbusiness.com/policy/'],
@@ -144,7 +144,7 @@ export const CRM_EN = {
       image: 'hero_health_tech',
       text: [
         'If WhatsApp chats stay on one employee’s phone, the history is out of reach when that person is away. With a WhatsApp Business connection, messages arrive on a shared screen and are added to the patient’s record. Instagram and Facebook messages use the connections Meta allows.',
-        'WhatsApp’s rule is clear: the person must have agreed to receive messages. Once 24 hours have passed since their last message, you may only write with a pre-approved template. If you use automatic replies, the patient also needs a way to reach a human.',
+        'WhatsApp’s rule is clear: the person must have agreed to receive messages. Once 24 hours have passed since their last message, you may only write with a pre-approved template. If you use automatic replies, the patient also needs a way to reach a human. See our [WhatsApp automation guide](/blog/saglik-turizmi-whatsapp-otomasyonu) for sample messages and costs.',
       ],
       sources: [
         ['WhatsApp Business Messaging Policy', 'https://whatsappbusiness.com/policy/'],

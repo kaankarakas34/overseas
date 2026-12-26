@@ -358,7 +358,7 @@ const FORM_GUIDE = {
       ['Meta: WhatsApp’a yönlendiren reklamlar (İngilizce)', WHATSAPP],
       ['Meta: paylaşılması yasak bilgiler (İngilizce)', PROHIBITED],
     ],
-    related: { title: 'Reklamın geri kalanı', text: `Video, metin ve kitle ayarı için [Instagram reklamları rehberine](${INSTAGRAM}) bakın. Kampanyayı bizim yönetmemizi isterseniz [sağlık turizmi Meta reklamları](${SERVICE}) sayfasında kapsamı görebilirsiniz.` },
+    related: { title: 'Reklamın geri kalanı', text: `WhatsApp’ı seçtiyseniz önce [WhatsApp otomasyonunu](/blog/saglik-turizmi-whatsapp-otomasyonu) kurun. Video, metin ve kitle ayarı için [Instagram reklamları rehberine](${INSTAGRAM}) bakın. Kampanyayı bizim yönetmemizi isterseniz [sağlık turizmi Meta reklamları](${SERVICE}) sayfasında kapsamı görebilirsiniz.` },
     cta: { title: 'Başvuru yolunuzu birlikte seçelim', text: 'Hedef ülkenizi, ekibinizin dillerini ve çalışma saatlerini yazın; size uygun yolu birlikte belirleyelim.', button: 'Ön Görüşme Al' },
   },
   en: {
@@ -464,7 +464,7 @@ const FORM_GUIDE = {
       ['Meta: ads that click to WhatsApp', WHATSAPP],
       ['Meta: prohibited information', PROHIBITED],
     ],
-    related: { title: 'The rest of the campaign', text: `See the [Instagram ads guide](${INSTAGRAM}) for video, text and audience settings. If you would like us to run the campaign, our [Meta Ads service](${SERVICE}) page shows what is included.` },
+    related: { title: 'The rest of the campaign', text: `If you choose WhatsApp, set up [WhatsApp automation](/blog/saglik-turizmi-whatsapp-otomasyonu) first. See the [Instagram ads guide](${INSTAGRAM}) for video, text and audience settings. If you would like us to run the campaign, our [Meta Ads service](${SERVICE}) page shows what is included.` },
     cta: { title: 'Let us choose your contact route together', text: 'Tell us your target country, the languages your team speaks and your working hours.', button: 'Request a Consultation' },
   },
 };

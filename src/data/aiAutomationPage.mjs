@@ -57,7 +57,7 @@ export const AI_AUTOMATION_TR = {
       alt: 'Hekim ve sağlık turizmi ekibi, dijital dünya haritası üzerinde hedef ülkeleri inceliyor',
       text: [
         'Evet. Avrupa Birliği Yapay Zekâ Yasası’nın 50. maddesi, insanlarla doğrudan konuşan sistemlerin kişiyi bu konuda bilgilendirecek şekilde tasarlanmasını ister. AB dışında da aynı açıklığı öneririz: ilk mesajda veya çağrının başında kısa bir cümle yeter.',
-        'WhatsApp da otomatik yanıt kullanan işletmelerden, kişinin insana kolayca ulaşabileceği bir yol sunmasını ister. Çağrı kaydı ve sağlık bilgisi için ayrıca izin ve hukuki dayanak gerekir; bunu hedef ülkeye göre hukuk danışmanınızla netleştiririz.',
+        'WhatsApp da otomatik yanıt kullanan işletmelerden, kişinin insana kolayca ulaşabileceği bir yol sunmasını ister; kuralların tamamı [WhatsApp otomasyonu rehberinde](/blog/saglik-turizmi-whatsapp-otomasyonu). Çağrı kaydı ve sağlık bilgisi için ayrıca izin ve hukuki dayanak gerekir; bunu hedef ülkeye göre hukuk danışmanınızla netleştiririz.',
       ],
       sources: [
         ['Avrupa Komisyonu: Yapay Zekâ Yasası, madde 50 (İngilizce)', 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50'],
@@ -149,7 +149,7 @@ export const AI_AUTOMATION_EN = {
       image: 'hero_health_tech',
       text: [
         'Yes. Article 50 of the EU AI Act requires systems that interact directly with people to be designed so that they know they are dealing with AI. We recommend the same openness outside the EU: one short sentence in the first message or at the start of the call is enough.',
-        'WhatsApp also asks businesses using automated replies to offer a clear way to reach a person. Call recording and health information need permission and a legal basis as well, which we clarify with your legal adviser for each target country.',
+        'WhatsApp also asks businesses using automated replies to offer a clear way to reach a person; our [WhatsApp automation guide](/blog/saglik-turizmi-whatsapp-otomasyonu) covers the rules. Call recording and health information need permission and a legal basis as well, which we clarify with your legal adviser for each target country.',
       ],
       sources: [
         ['European Commission: AI Act, Article 50', 'https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50'],
