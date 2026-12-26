@@ -21,3 +21,7 @@ CSV güncel derlemeden yenilendi: 44 ticari sayfa. Kısa adresler asıl sayfaya 
 - LinkedIn sayfasının açıklamasındaki sonuç vaadi kalktı.
 - Kullanıcının odak dışı bıraktığı dermatoloji, medikal estetik ve fizik tedavi başlıklarına dokunulmadı.
 - Rehber sayfalarındaki uzun başlıklar marka ekinden geliyor; soru kısmı başta olduğu için bırakıldı.
+
+## SORGU-02 sonrası kontrol (27.12.2026)
+
+Onaylanan 19 ifadenin 13'ü 11 ticari sayfaya bağlı. Bu sayfaların title, H1 ve açıklamaları okundu; ifadelerdeki bütün kelimeler sayfa metninde geçiyor. Başlık değişikliği gerekmedi.
