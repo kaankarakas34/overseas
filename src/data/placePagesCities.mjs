@@ -19,6 +19,7 @@ const IST_TR = {
   overview: 'Overseas İstanbul’da çalışan bir sağlık turizmi reklam ajansıdır. Bu şehirde sorun görünmek değil, binlerce yetkili tesis arasında neden sizin seçileceğinizi anlatmaktır; reklamı, siteyi ve başvuru takibini bu cevabın etrafında kurarız.',
   faq: [
     { q: 'İstanbul’da yüz yüze görüşebilir miyiz?', a: 'Evet, ofisimiz Kağıthane Çeliktepe’de. İlk görüşme çevrim içi de olabilir, yüz yüze de; hangisini istediğinizi formda yazın.' },
+    { q: 'İstanbul sağlık turizmi ajansı olarak hasta yönlendiriyor musunuz?', a: 'Hayır. Biz tanıtım, site ve başvuru takibi tarafındayız. Hasta yönlendirmek yetki belgeli aracı kuruluşun işidir. Ajans ararken bu iki işi ayrı değerlendirin.' },
     { q: 'İlk görüşmeye nasıl hazırlanalım?', a: 'Şu dört bilgi yeter: öne çıkarmak istediğiniz tedavi, düşündüğünüz ülkeler, ekibinizin cevap verebildiği diller ve son aylarda gelen başvuru sayısı. Reklam hesabınız varsa görüşmede birlikte bakarız. Hasta dosyası veya fotoğrafı göndermeyin.' },
     { q: 'Avrupa ve Anadolu yakası için ayrı sayfa gerekir mi?', a: 'Yabancı hasta için çoğu zaman gerekmez. O, ilçeyi değil havalimanına uzaklığı ve konaklamayı sorar. Ayrı sayfa ancak iki yakada gerçek şubeniz varsa anlamlıdır.' },
     { q: 'Yetki belgemiz yoksa başlayabilir misiniz?', a: 'Site düzeni, ölçüm ve içerik hazırlığı yapılabilir. Yurt dışına yönelik sağlık turizmi reklamı yetki belgesi alınmadan açılmaz.' },
@@ -110,6 +111,7 @@ const IST_EN = {
   overview: 'Overseas is a health tourism advertising agency working in Istanbul. The problem here is not being visible; it is explaining why a patient should choose you among thousands of authorised facilities. We build ads, website and inquiry tracking around that answer.',
   faq: [
     { q: 'Can we meet in person in Istanbul?', a: 'Yes, our office is in Çeliktepe, Kağıthane. The first meeting can be online or in person; tell us in the form which you prefer.' },
+    { q: 'Do you refer patients to clinics in Istanbul?', a: 'No. We work on promotion, the website and inquiry tracking. Referring patients is the job of an authorised facilitator. Assess these two services separately when you look for an agency.' },
     { q: 'How should we prepare for the first meeting?', a: 'Four details are enough: the treatment you want to promote, the countries you have in mind, the languages your team can answer in, and the number of inquiries in recent months. If you have an ad account, we can look at it together. Do not send patient files or photos.' },
     { q: 'Do the European and Asian sides need separate pages?', a: 'Usually not for foreign patients. They ask about airport distance and accommodation, not the district. Separate pages make sense only if you have real branches on both sides.' },
     { q: 'Can you start if we have no authorisation yet?', a: 'We can prepare site structure, tracking and content. Health tourism ads aimed abroad do not start before the authorisation is issued.' },

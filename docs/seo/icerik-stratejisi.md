@@ -8,7 +8,7 @@ Overseas İstanbul'da, sağlık turizmi alanında çalışan bir dijital pazarla
 
 | Dosya | İçinde ne var |
 |---|---|
-| [keyword-task-map.csv](keyword-task-map.csv) | 1.258 ifadenin her biri: hedef sayfa ve Notion görevi |
+| [keyword-task-map.csv](keyword-task-map.csv) | 1.283 ifadenin her biri: hedef sayfa ve Notion görevi |
 | [icerik-plani.csv](icerik-plani.csv) | 132 sayfa: sıra, iş, ana sorgu, önerilen H1 ve H2'ler |
 | [ic-link-plani.csv](ic-link-plani.csv) | 836 bağlantı önerisi: kaynak, hedef, bağlantı metni, uygulama dalgası |
 | [keyword-url-map.csv](keyword-url-map.csv) | 15 ana sorgunun Search Console kanıtı |

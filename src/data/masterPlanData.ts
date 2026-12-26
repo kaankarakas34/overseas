@@ -144,6 +144,8 @@ export const MASTER_SERVICES: ServiceItem[] = [
     ],
     subChannels: ['Google Ads', 'Meta Ads', 'Yandex Ads', 'LinkedIn Ads', 'TikTok Ads'],
     faq: [
+      { q: 'Sağlık turizmi reklam kanalları arasında hangisiyle başlanmalı?', a: 'Hasta tedaviyi zaten arıyorsa Google ile başlanır. Kliniği tanıtmak ve soru toplamak için Meta daha uygundur. Sağlık turizmi TikTok reklamları kısa video üretebilen klinikler için denenir. Sağlık turizmi LinkedIn reklamları hastaya değil, aracı kuruluş ve kurumlara ulaşmak içindir. İlk dönemde tek kanal seçmek sonucu okumayı kolaylaştırır.' },
+      { q: 'Sağlık turizmi remarketing nasıl yapılır?', a: 'Remarketing, sitenize daha önce gelen kişiye yeniden ulaşmaktır. Sağlıkta platform kuralları ve çerez izni bunu sınırlar; hangi tedaviye baktığı kişiye karşı kullanılamaz. Bu yüzden her hesapta önce neye izin verildiğini kontrol eder, planı ona göre kurarız.' },
       {
         q: 'Sağlık turizmi reklam yönetimi hizmetiniz neleri kapsıyor?',
         a: 'Hedef ülkenize, sunduğunuz sağlık hizmetlerine ve bütçenize uygun dijital reklam stratejilerinin oluşturulması, planlanması, yönetilmesi ve geliştirilmesi süreçlerini kapsar.'
@@ -433,6 +435,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
     ],
     subChannels: ['Kurumsal Web Sitesi', 'Landing Page', 'Çok Dilli Yapı', 'CRM Bağlantısı', 'Ölçüm Kurulumu'],
     faq: [
+      { q: 'Hastane web sitesi tasarımı klinik sitesinden nasıl ayrılır?', a: 'Hastanede branş, hekim ve birim sayfaları çoktur. Bu yüzden önce site haritası ve onay sırası belirlenir: hangi branşın metnini kim onaylar, ayrılan hekimin sayfası ne olur, başvuru hangi birime düşer? Tasarım bundan sonra başlar.' },
       { q: 'Sağlık turizmi web sitesi fiyatları neye göre değişir?', a: 'Sayfa ve dil sayısı, metinlerin hazır olup olmaması, CRM bağlantısı ve eski siteden taşınacak içerik fiyatı belirler. Bunları görmeden rakam vermeyiz; teklifi kalem kalem yazarız.' },
       { q: 'Site ne kadar sürede hazır olur?', a: 'Süreyi en çok sayfa sayısı, dil sayısı ve metin onayı etkiler. Kapsam netleşince aşamaları ve tarihleri teklifte yazarız.' },
       { q: 'Mevcut sitemizi yenilersek Google’daki yerimizi kaybeder miyiz?', a: 'Her yenilemede dalgalanma olabilir. Riski azaltmak için ziyaret alan sayfaları korur, değişen her adresi yeni karşılığına yönlendirir ve yayından sonra hataları izleriz.' },
@@ -468,6 +471,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
     ],
     subChannels: ['Web Formu', 'WhatsApp Business', 'Meta Lead Ads', 'Telefon Kaydı', 'Raporlama'],
     faq: [
+      { q: 'Sağlık turizmi CRM entegrasyonu hangi kanalları kapsar?', a: 'Genellikle web formu, WhatsApp Business, Meta form reklamları ve telefon kaydı bağlanır. Hangisinin doğrudan, hangisinin ara yazılımla bağlanacağı kullandığınız sisteme göre değişir. Bağlantıdan sonra her kanaldan bir deneme başvurusu göndererek kaydın doğru düştüğünü kontrol ederiz.' },
       { q: 'Kullandığımız CRM’i değiştirmek zorunda mıyız?', a: 'Hayır. Önce mevcut sisteminizi inceleriz. Aşama, yetki ve bağlantı ihtiyacınızı karşılıyorsa onu düzenlemek yeterli olabilir.' },
       { q: 'Sağlık turizmi CRM yazılımı fiyatı neye göre değişir?', a: 'Kullanıcı ve şube sayısı, bağlanacak kanallar, taşınacak eski kayıtlar ve özel ekran ihtiyacı fiyatı belirler. Kurulum, lisans ve bakım bedelini teklifte ayrı yazarız.' },
       { q: 'Eski başvurulara toplu mesaj gönderebilir miyiz?', a: 'Yalnız mesaj almaya izin vermiş kişilere ve kanalın kurallarına uyarak. İzni belli olmayan listelere toplu gönderim yapmayız.' },
@@ -535,6 +539,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
       'Aylık Sosyal Medya Raporu'
     ],
     faq: [
+      { q: 'Hastane sosyal medya ajansı branşları tek hesapta mı toplar?', a: 'Çoğu hastanede tek kurumsal hesap yeterlidir; branşlar ortak takvimde sıraya girer. Yurt dışına sponsorlu tanıtım yapılacaksa ayrı hesap açılır. Sağlık sektörü sosyal medya ajansı seçerken hekim onayını ve hasta izinlerini kimin takip edeceğini de sorun.' },
       { q: 'Takipçi artışı garantisi veriyor musunuz?', a: 'Hayır. Takipçi satın almayız ve sayı sözü vermeyiz. Hedef ülkeden gelen erişime ve başvuruya bakarız.' },
       { q: 'Klinik sosyal medya yönetimi fiyatı neye göre değişir?', a: 'Hesap ve dil sayısı, aylık içerik miktarı, çekim ihtiyacı ve mesaj takibinin kapsamı belirler. Reklam bütçesi bu bedele dahil değildir; teklifte ayrı yazılır.' },
       { q: 'Tek hesapla hem Türkiye’ye hem yurt dışına seslenebilir miyiz?', a: 'Yurt dışına sponsorlu tanıtım yapacaksanız yönetmelik ayrı bir hesap veya site ister. Bu nedenle iki hesabı baştan ayırmayı öneririz.' },
@@ -568,6 +573,8 @@ export const MASTER_SERVICES: ServiceItem[] = [
       'Onay Listesi ve Medya Arşivi'
     ],
     faq: [
+      { q: 'Hastane tanıtım filmi ile sağlık turizmi tanıtım filmi aynı mı?', a: 'Hayır. Hastane tanıtım filmi kurumu genel olarak anlatır. Sağlık turizmi tanıtım filmi ise yurt dışındaki hastanın sorusuna cevap verir: beni kim karşılayacak, kaç gün kalacağım, dönünce kime ulaşacağım? Sağlık turizmi video prodüksiyon planında iki kullanım da varsa tek çekimden ayrı kurgular çıkarırız.' },
+      { q: 'Doktor video çekimi için hekim nasıl hazırlanır?', a: 'Hastaların en çok sorduğu üç soruyu seçmesi yeter. Cevapları kendi cümleleriyle anlatır, yayından önce izleyip onaylar. Hastayı tanıtan bilgi kullanılmaz.' },
       { q: 'Hekimlerimizin kamera deneyimi yoksa ne yapıyoruz?', a: 'Ezber metin yerine kısa sorularla ilerleriz. Hekim istediği bölümü tekrar anlatabilir; kurguda en anlaşılır kısımları kullanırız.' },
       { q: 'Çekim klinik çalışmasını durdurur mu?', a: 'Genellikle gerekmez. Alanları ve saatleri randevulara göre önceden planlarız. Hasta mahremiyeti sağlanamayan yerde çekim yapmayız.' },
       { q: 'Klinik video çekimi fiyatı neye göre değişir?', a: 'Çekim günü sayısı, şehir, video adedi, dil sayısı ve kurgu kapsamı belirler. Bu kalemleri teklifte ayrı yazarız.' },

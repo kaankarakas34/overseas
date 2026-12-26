@@ -78,6 +78,7 @@ export const HEALTH_AD_PAGE = {
   ],
   faqTitle: 'Sık sorulan sorular',
   faq: [
+    ['Sağlık pazarlama ajansı ile sağlık iletişim ajansı aynı işi mi yapar?', 'Tam olarak değil. Sağlık iletişim ajansı daha çok kurumun ne söylediğiyle ilgilenir: basın, kurumsal metin ve bilgilendirme. Sağlık pazarlama ajansı başvuruya giden yolu yönetir: site, arama, reklam ve takip. Teklif alırken ada değil, yazılan işlere bakın.'],
     ['Klinikler Google’a reklam verebilir mi?', 'Türkiye’deki hastaya yönelik ücretli arama reklamı veremez; arama motorunda ücretsiz yer alabilir. Yeni açılan tesisler için ilk bir aylık bir istisna vardır. Sağlık turizmi yetki belgesi olan tesisler ise yurt dışına, Türkçe dışındaki dillerde sponsorlu tanıtım yapabilir.'],
     ['Sağlık turizmi yetki belgemiz yok, sizinle çalışabilir miyiz?', 'Evet, ama ücretli yurt dışı kampanyası olmadan. Web sitesi, tedavi bilgisi, hekim profili ve organik arama üzerinde çalışabiliriz.'],
     ['Sosyal medyada öncesi ve sonrası fotoğraf paylaşılabilir mi?', 'Koşulları vardır: hastanın açık rızası, aynı çekim koşulları ve tarih bilgisi gerekir, görsel üzerinde düzeltme yapılamaz ve paylaşım yoruma kapatılır. Yurt içinde bu görseller ücretli olarak öne çıkarılamaz. Ayrıntı için [öncesi-sonrası fotoğraf rehberine](/blog/doktor-oncesi-sonrasi-fotograf) bakın.'],

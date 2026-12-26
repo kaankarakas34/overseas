@@ -27,6 +27,8 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
     ],
     subChannels: ['Google Ads', 'Meta Ads', 'Yandex Ads', 'LinkedIn Ads', 'TikTok Ads'],
     faq: [
+      { q: 'Which advertising channel should we start with?', a: 'If patients already search for the treatment, start with Google. Meta suits introducing the clinic and collecting questions. TikTok is worth testing for clinics that can produce short videos. LinkedIn is for reaching facilitators and institutions, not patients. One channel at the start makes the result easier to read.' },
+      { q: 'How does remarketing work in medical tourism?', a: 'Remarketing means reaching people who have already visited your website. In healthcare, platform rules and cookie consent limit it, and the treatment someone viewed may not be used to target them. We check what each account allows first and plan within that.' },
       {
         q: 'What is included in your medical tourism advertising management?',
         a: 'Our scope encompasses end-to-end strategy, target market research, ad creative production, multilingual copy, conversion tracking, CRM integration, and ongoing lead quality optimization.'
@@ -150,6 +152,7 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
     ],
     subChannels: ['Corporate Website', 'Landing Page', 'Multilingual Structure', 'CRM Connection', 'Tracking Setup'],
     faq: [
+      { q: 'How does a hospital website differ from a clinic website?', a: 'A hospital has many department, physician and unit pages. We first settle the site map and approvals: who approves each department’s text, what happens to the page of a physician who leaves, and which unit receives each inquiry. Design starts after that.' },
       { q: 'What determines the price of a medical tourism website?', a: 'The number of pages and languages, whether the text is ready, the CRM connection and the content to move from the old site. We quote after seeing these and list each item.' },
       { q: 'How long does a website take?', a: 'The number of pages, languages and text approvals affect the time most. We put stages and dates in the quote once the scope is clear.' },
       { q: 'Will we lose our Google position if we renew the site?', a: 'Some movement is possible with any redesign. To reduce the risk we keep pages that receive visits, redirect every changed address and watch for errors after launch.' },
@@ -183,6 +186,7 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
     ],
     subChannels: ['Web Forms', 'WhatsApp Business', 'Meta Lead Ads', 'Phone Records', 'Reporting'],
     faq: [
+      { q: 'Which channels can be connected to the CRM?', a: 'Usually the web form, WhatsApp Business, Meta lead forms and call records. Whether a channel connects directly or through a connector depends on your system. After setup we send a test inquiry from every channel to check that it is recorded correctly.' },
       { q: 'Do we have to replace our current CRM?', a: 'No. We review your current system first. If it covers your stages, permissions and connections, improving it may be enough.' },
       { q: 'What determines the price?', a: 'The number of users and branches, the channels to connect, old records to move and any custom screens. We list setup, licence and maintenance costs separately in the quote.' },
       { q: 'Can we message all our old inquiries?', a: 'Only people who agreed to receive messages, and only within the rules of the channel. We do not send bulk messages to lists without clear permission.' },
@@ -249,6 +253,7 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
     ],
     subChannels: ['Instagram', 'YouTube', 'TikTok', 'Facebook', 'LinkedIn'],
     faq: [
+      { q: 'Should a hospital keep all departments in one account?', a: 'One corporate account is enough for most hospitals; departments take turns in a shared calendar. Sponsored promotion abroad needs a separate account. When you choose an agency, also ask who tracks physician approval and patient consent.' },
       { q: 'Do you guarantee follower growth?', a: 'No. We do not buy followers or promise numbers. We look at reach and inquiries from the target country.' },
       { q: 'What determines the price?', a: 'The number of accounts and languages, monthly content, filming needs and the scope of message follow-up. The advertising budget is separate and listed separately in the quote.' },
       { q: 'Can one account serve both Türkiye and other countries?', a: 'If you plan sponsored promotion abroad, Turkish regulation requires a separate account or website. We recommend separating them from the start.' },
@@ -282,6 +287,8 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
     ],
     subChannels: ['Physician Videos', 'Clinic Photography', 'Short Videos', 'Multilingual Subtitles', 'Written Content'],
     faq: [
+      { q: 'Is a hospital film the same as a medical tourism film?', a: 'No. A hospital film introduces the institution in general. A medical tourism film answers the questions of a patient abroad: who will meet me, how long will I stay, who can I reach after I return? If you need both, we make separate edits from one shoot.' },
+      { q: 'How does a physician prepare for filming?', a: 'Choosing the three questions patients ask most is enough. Physicians answer in their own words, then watch and approve the video before it is published. Nothing that identifies a patient is used.' },
       { q: 'What if our physicians have no camera experience?', a: 'We use short questions instead of a script to memorise. Physicians can repeat any part, and we use the clearest sections in the edit.' },
       { q: 'Does filming stop the clinic’s work?', a: 'Usually not. We plan areas and times around appointments. We do not film where patient privacy cannot be protected.' },
       { q: 'What determines the price?', a: 'The number of shooting days, the city, the number of videos and languages, and the scope of editing. We list these separately in the quote.' },

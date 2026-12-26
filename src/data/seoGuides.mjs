@@ -126,6 +126,7 @@ const MEASURE_GUIDE = {
       },
     ],
     faq: [
+      ['Sağlık turizmi dönüşüm takibi için en az ne kurulmalı?', 'Üç şey: form, telefon ve WhatsApp tıklamasının ayrı ölçülmesi, her reklam bağlantısında kampanya etiketi ve CRM’de başvurunun kaynağı. Bunlar yoksa hangi reklamın başvuru getirdiği tahmin olarak kalır.'],
       ['MQL ve SQL ayrımı gerekli mi?', 'Küçük ekipte hayır. “Ulaşıldı” ve “uygun” çoğu zaman yeterlidir. Pazarlama ve satış ayrı ekiplerse, başvurunun hangi koşulda devredileceğini yazmak için MQL ve SQL ayrımı işe yarar.'],
       ['GA4 ile reklam panelindeki sayılar neden farklı?', 'Araçlar tıklamayı, süreyi ve izin vermeyen ziyaretçiyi farklı sayar. Karar için tek kaynak seçin: başvuru sayısını CRM’den, harcamayı reklam panelinden alın.'],
       ['Nitelikli lead oranı kaç olmalı?', 'Herkes için geçerli bir oran yok. Uygun kişi sayısını ulaşılan veya bütün başvurulara bölün, hangisini seçtiğinizi yazın ve kendi geçmiş aylarınızla karşılaştırın.'],
@@ -239,6 +240,7 @@ const MEASURE_GUIDE = {
       },
     ],
     faq: [
+      ['What is the minimum setup for conversion tracking?', 'Three things: separate measurement of forms, calls and WhatsApp clicks, a campaign tag on every ad link, and the source of each inquiry in the CRM. Without them, knowing which ad brought an inquiry is guesswork.'],
       ['Do we need separate MQL and SQL stages?', 'Not in a small team: “reached” and “suitable” are usually enough. If marketing and sales are separate, MQL and SQL help you define when an inquiry is handed over.'],
       ['Why do GA4 and ad platforms show different numbers?', 'They count clicks, time periods and visitors without consent differently. Choose one source per decision: inquiries from the CRM, spend from the ad platform.'],
       ['What should the qualified lead rate be?', 'There is no rate that fits everyone. Divide suitable people by people reached or by all inquiries, note which one you chose and compare it with your own earlier months.'],

@@ -19,6 +19,7 @@ const DENTAL_TR = {
   metaDesc: 'Diş kliniği reklam ajansı ne yapar? Yurt dışındaki hastanın sorduğu sorular, röntgenle ön değerlendirme, kanal seçimi ve başvuru maliyeti tek sayfada.',
   overview: 'Yurt dışındaki diş hastası önce şunu öğrenmek ister: Tedaviyi kim yapacak, kaç kez gelmem gerekecek, dönünce sorun çıkarsa ne olacak? Sitenizi, reklamınızı ve başvuru takibinizi bu soruların etrafında kurarız.',
   faq: [
+    { q: 'Diş kliniği SEO hizmeti reklamdan ayrı alınabilir mi?', a: 'Evet. SEO çalışmasında tedavi sayfaları, hekim bilgisi ve hedef dildeki sorular ele alınır; reklam bütçesi gerekmez. Yakın dönemde başvuru bekliyorsanız reklamla birlikte planlamak daha uygundur.' },
     { q: 'Röntgen görmeden fiyat vermeli miyiz?', a: 'Kesin plan ve fiyat vermeyin. İngiltere’nin diş hekimliği kurumu GDC, hastaya tedavi planı ve maliyet verilmeden önce bir diş hekiminin değerlendirme yapması gerektiğini söylüyor. İlk yanıtta sürecin nasıl işlediğini ve hangi görüntünün gerektiğini anlatmak yeterlidir.' },
     { q: 'Diş kliniği reklama hangi tedaviyle başlamalı?', a: 'Ekibinizin sık yaptığı, seyahat planı net olan ve hedef dilde anlatabildiğiniz tek bir tedaviyle. Bütün tedavileri aynı anda açmak bütçeyi böler ve hangi sayfanın işe yaradığını gizler.' },
     { q: 'Kendi diş hekimi hesabımdan reklam verebilir miyim?', a: 'Hekimin kişisel hesabı ile sağlık turizmi yetki belgesi olan kliniğin yurt dışı hesabı aynı kurallara bağlı değildir. Önce belgenizi ve hesabın kime ait olduğunu kontrol ederiz.' },
@@ -108,6 +109,7 @@ const DENTAL_EN = {
   metaDesc: 'What a dental advertising agency does: the questions patients abroad ask, when to request X-rays, which channel suits which treatment, and what an inquiry costs.',
   overview: 'Dental patients abroad first want to know who will treat them, how many visits they need and what happens if something goes wrong at home. We build your website, ads and follow-up around those questions.',
   faq: [
+    { q: 'Can we take dental SEO without advertising?', a: 'Yes. SEO covers treatment pages, dentist information and questions in the target language, and needs no ad budget. If you expect inquiries soon, planning it together with advertising works better.' },
     { q: 'Should we quote a price before seeing an X-ray?', a: 'Do not give a final plan or price. The UK dental regulator, the GDC, says patients should be assessed by a qualified dentist before they receive a treatment plan and cost estimate. In the first reply, explain how the process works and which images are needed.' },
     { q: 'Which treatment should a dental clinic advertise first?', a: 'One treatment your team performs often, with a clear travel plan, that you can explain in the patient’s language. Launching every treatment at once splits the budget and hides which page works.' },
     { q: 'Can I advertise from my personal dentist account?', a: 'A dentist’s personal account and the international account of a clinic with a health tourism authorisation are not under the same rules in Türkiye. We check the authorisation and the account owner first.' },
@@ -196,6 +198,7 @@ const HAIR_TR = {
   metaDesc: 'Saç ekimi reklam ajansı seçerken: hastanın hekime sorduğu sorular, reklamda kaçınılacak sözler, fotoğrafla ön değerlendirme ve başvuru takibi.',
   overview: 'Saç ekiminde klinikler birbirine çok benzeyen paketler anlatıyor. Hastanın asıl sorusu ise ameliyatı kimin yapacağı. Reklamı ve sayfaları fiyat yarışına değil, bu sorunun açık cevabına kurarız.',
   faq: [
+    { q: 'Saç ekimi SEO hizmeti neleri kapsar?', a: 'Hedef dilde yöntem, iyileşme ve kalış süresi sayfalarını, operasyonu kimin yaptığını anlatan hekim sayfasını ve teknik düzeltmeleri kapsar. Hangi sayfanın önce yazılacağını gelen başvurulardaki sorulara bakarak seçeriz.' },
     { q: 'Reklamda greft sayısı söylemek doğru mu?', a: 'Herkese aynı sayıyı söylemek doğru değildir. Sayı, hekimin değerlendirmesinden sonra kişiye göre belirlenir. Reklamda sayı vaadi yerine değerlendirmenin nasıl yapıldığını anlatmak daha güvenlidir.' },
     { q: 'DHI ve FUE için ayrı kampanya açmalı mıyız?', a: 'Yalnız ikisini de uyguluyorsanız ve hedef ülkede ikisi de aranıyorsa. Yöntemi sayfada hekim karşılaştırır; reklam bir yöntemin diğerinden üstün olduğunu söylemez.' },
     { q: 'Saç ekimi başvuruları neden randevuya dönmüyor?', a: 'En sık baktığımız üç yer şunlar: başvurunun geç yanıtlanması, hekim değerlendirmesinden önce fiyat gönderilmesi ve hastanın dilinde yanıt verilememesi. Önce son başvurularınızı okur, hangisi olduğunu buluruz.' },
@@ -283,6 +286,7 @@ const HAIR_EN = {
   metaDesc: 'Choosing a hair transplant advertising agency: what patients ask the surgeon, claims to avoid in ads, photo assessment and inquiry tracking.',
   overview: 'Hair transplant clinics often describe very similar packages, while the patient’s real question is who will perform the surgery. We build ads and pages around a clear answer instead of a price race.',
   faq: [
+    { q: 'What does hair transplant SEO include?', a: 'Pages in the target language on methods, recovery and length of stay, a physician page that explains who performs the operation, and technical fixes. We choose the first page from the questions in your inquiries.' },
     { q: 'Should an ad promise a graft number?', a: 'Not the same number for everyone. It is set for each person after a physician’s assessment. Explaining how that assessment works is safer than promising a figure.' },
     { q: 'Do DHI and FUE need separate campaigns?', a: 'Only if you offer both and people in the target country search for both. The physician compares the methods on the page; the ad does not claim that one is superior.' },
     { q: 'Why do hair transplant inquiries not become bookings?', a: 'We check three things first: slow replies, prices sent before a physician’s assessment and no reply in the patient’s language. We read your recent inquiries to see which applies.' },
@@ -369,6 +373,7 @@ const PLASTIC_TR = {
   metaDesc: 'Plastik cerrahi reklam ajansı: kurum ve cerrah tanıtımının farkı, ameliyat sonrası kalış ve uçuş bilgisi, görsel kuralları, SEO, GEO ve CRM takibi.',
   overview: 'Plastik cerrahide hasta bir uygulama değil, bir ameliyat satın alacağını düşünerek araştırır. Cerrahın kim olduğunu, ameliyatın nerede yapıldığını ve dönüşten sonra ne olacağını açıkça anlatan bir düzen kurarız.',
   faq: [
+    { q: 'Estetik cerrahi SEO çalışması nereden başlar?', a: 'Tek bir ameliyat sayfasından. Sayfada cerrahın kim olduğu, ameliyatın yeri, riskler, kalış süresi ve kontrol planı hedef dilde yer alır. Bu sayfa düzgün çalışınca aynı düzen diğer ameliyatlara uygulanır.' },
     { q: 'Cerrahi hasta ne kadar sürede karar verir?', a: 'Bunun için genel bir süre vermiyoruz; ameliyata ve kişiye göre değişir. Kendi başvurularınızda ilk mesaj ile ameliyat tarihi arasındaki günü ölçer, hatırlatma ve yeniden pazarlama planını bu gerçek süreye göre kurarız.' },
     { q: 'Medikal estetik ile plastik cerrahi aynı kampanyada olur mu?', a: 'Ayırmanızı öneririz. Dolgu veya botoks düşünen kişi ile ameliyat düşünen kişinin soruları, riskleri ve seyahat süresi farklıdır. İki hizmetiniz de varsa sayfa, form ve bütçe ayrı olmalıdır.' },
     { q: 'Hasta yorumlarını reklamda kullanabilir miyiz?', a: 'Kurala bakmadan kullanmayın. Yorumun gerçek olması tek başına yetmez; izin, hesap türü ve ülke de önemlidir. Kullanacağınız metni ve görseli hukuk danışmanınız onaylamalıdır.' },
@@ -455,6 +460,7 @@ const PLASTIC_EN = {
   metaDesc: 'Plastic surgery advertising: clinic and surgeon promotion, stay and flight information after surgery, image rules, SEO, GEO and CRM follow-up.',
   overview: 'People considering plastic surgery are researching an operation, not a quick treatment. We help you explain who the surgeon is, where the surgery takes place and what happens after the patient goes home.',
   faq: [
+    { q: 'Where does SEO for plastic surgery start?', a: 'With one operation page. It explains, in the target language, who the surgeon is, where the operation takes place, the risks, the length of stay and the follow-up plan. Once that page works, the same structure is used for other operations.' },
     { q: 'How long do surgical patients take to decide?', a: 'We do not give a general figure because it depends on the operation and the person. We measure the days between first message and surgery date in your own inquiries, then plan reminders and remarketing around that.' },
     { q: 'Can medical aesthetics and plastic surgery share a campaign?', a: 'We suggest separating them. People considering fillers and people considering surgery have different questions, risks and travel times. If you offer both, use separate pages, forms and budgets.' },
     { q: 'Can we use patient reviews in ads?', a: 'Not without checking the rules. A genuine review is not enough; consent, account type and country also matter. Your legal adviser should approve the text and image.' },

@@ -82,6 +82,7 @@ export const HOSPITAL_AD_PAGE = {
   ],
   faqTitle: 'Sık sorulan sorular',
   faq: [
+    ['Hastane reklamları Türkiye’deki hastaya gösterilebilir mi?', 'Ücretli olarak hayır; Türkiye’de hastane bilgilendirme yapabilir. Yeni açılan tesisler için ilk bir aylık istisna bulunur. Sağlık turizmi yetki belgesi olan hastane, yurt dışına yönelik ayrı hesabından Türkçe dışındaki dillerde reklam verebilir.'],
     ['Hastanenin kendi pazarlama ekibi varken ajans ne ekler?', 'Kurum bilgisi ve onay ekibinizde kalır. Biz arama, içerik yapısı, yurt dışı kampanyası ve ölçüm gibi uzmanlık isteyen işleri üstleniriz. Görev paylaşımı başlangıçta yazılı hale gelir.'],
     ['Bütün branşlar aynı anda tanıtılabilir mi?', 'Teknik olarak mümkündür, ama onay ve bütçe bölündüğü için çoğu branş yarım kalır. Bu nedenle bir iki branşla başlayıp düzeni genişletmeyi öneririz.'],
     ['Hastane grubunda her şube için ayrı site gerekir mi?', 'Her zaman gerekmez. Şubelerin branşı, hekimi ve adresi farklıysa tek sitede ayrı şube sayfaları çoğu zaman yeterlidir. Kararı mevcut adresleri ve içeriği inceledikten sonra veririz.'],
