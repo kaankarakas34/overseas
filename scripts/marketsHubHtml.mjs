@@ -8,7 +8,6 @@ const escape = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;',
 // React and the initial no-JavaScript HTML read the same copy and link registry.
 export function marketsHubHtml() {
   const { markets, copy: { tr: copy } } = marketsHub;
-  const faq = {'@context':'https://schema.org','@type':'FAQPage',mainEntity:copy.faqs.map(item => ({'@type':'Question',name:item.q,acceptedAnswer:{'@type':'Answer',text:item.a}}))};
   return `
     <nav aria-label="İçerik yolu"><a href="/">${escape(copy.home)}</a> / <span aria-current="page">${escape(copy.directory)}</span></nav>
     <p>${escape(copy.intro)}</p><p><a href="/teklif-al">${escape(copy.cta)}</a></p>
@@ -19,6 +18,5 @@ export function marketsHubHtml() {
     <section><h2>${escape(copy.specialtiesTitle)}</h2><p>${escape(copy.specialtiesIntro)}</p><a href="/sektorler">${escape(copy.specialtiesLink)}</a></section>
     <section><h2>${escape(copy.servicesTitle)}</h2><p>${escape(copy.servicesIntro)}</p><ul>${families.map(family => `<li><a href="${escape(family.url)}">${escape(family.name.tr)}</a>: ${escape(family.description.tr)}</li>`).join('')}</ul></section>
     <section><h2>${escape(copy.faqTitle)}</h2>${copy.faqs.map(item => `<h3>${escape(item.q)}</h3><p>${escape(item.a)}</p>`).join('')}</section>
-    <section><h2>${escape(copy.ctaTitle)}</h2><p>${escape(copy.ctaText)}</p><a href="/teklif-al">${escape(copy.cta)}</a></section>
-    <script type="application/ld+json">${JSON.stringify(faq).replace(/</g,'\\u003c')}</script>`;
+    <section><h2>${escape(copy.ctaTitle)}</h2><p>${escape(copy.ctaText)}</p><a href="/teklif-al">${escape(copy.cta)}</a></section>`;
 }

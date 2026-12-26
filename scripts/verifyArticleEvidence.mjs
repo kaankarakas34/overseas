@@ -37,7 +37,7 @@ try {
     await home.route('**/*', route => new URL(route.request().url()).origin === base.origin
       ? route.continue() : route.abort());
     assert.equal((await home.goto(base.origin)).status(), 200);
-    if (javaScriptEnabled) await home.locator('script[data-prerender-organization]').waitFor({ state: 'detached' });
+    if (javaScriptEnabled) await home.waitForFunction(() => !document.querySelector('script[data-prerender-schema]'));
     await home.waitForFunction(id => [...document.querySelectorAll('script[type="application/ld+json"]')]
       .some(tag => JSON.parse(tag.textContent)['@id'] === id), identity['@id']);
     const identities = await home.locator('script[type="application/ld+json"]').evaluateAll(
@@ -54,6 +54,7 @@ try {
   ]) {
     assert.equal((await page.goto(base.origin + url + '/')).status(), 200);
     await page.getByText('Geri Dön', {exact:true}).waitFor();
+    await page.waitForFunction(() => !document.querySelector('script[data-prerender-schema]'));
     const schemas = await page.locator('script[type="application/ld+json"]').evaluateAll(tags =>
       tags.map(tag => JSON.parse(tag.textContent)).filter(schema => schema['@type'] === 'Article'));
     assert.equal(schemas.length, 1, url);

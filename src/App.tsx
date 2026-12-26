@@ -51,7 +51,7 @@ let firstPaintDone = false;
 const waitForPage = new Promise<never>(() => {});
 
 const PageLoadingFallback = () => {
-  if (!firstPaintDone) use(waitForPage);
+  if (!firstPaintDone && typeof window !== 'undefined') use(waitForPage);
   return (
   <div className="min-h-[60vh] flex items-center justify-center bg-[#F8FAFC]">
     <div className="w-8 h-8 border-3 border-[#446CB5] border-t-transparent rounded-full animate-spin" />

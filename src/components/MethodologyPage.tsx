@@ -84,7 +84,7 @@ export const MethodologyPage: React.FC<MethodologyPageProps> = ({ onOpenConsulta
           : "Overseas Marketing'in 6 aşamalı sağlık turizmi metodolojisi: Analiz, strateji, dönüşüm altyapısı, çok kanallı reklam, CRM ölçümü ve yapay zekâ ölçekleme."}
         canonicalUrl="https://www.overseas.marketing/metodoloji"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="Metodoloji" customUrl="https://www.overseas.marketing/metodoloji" />
 
       {/* Hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">

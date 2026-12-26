@@ -71,7 +71,7 @@ export const ContactPage: React.FC = () => {
           : "Overseas Marketing ile iletişime geçin: Sağlık turizmi strateji toplantısı planlayın, ajans telefon, e-posta, WhatsApp ve adres bilgileri."}
         canonicalUrl="https://www.overseas.marketing/iletisim"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="İletişim" customUrl="https://www.overseas.marketing/iletisim" />
 
       {/* Header */}
       <section className="mx-auto w-full max-w-[1320px] px-5 sm:px-8 mb-14">

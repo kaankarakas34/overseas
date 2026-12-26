@@ -7,10 +7,6 @@ const escape = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;',
 // The initial, JavaScript-free page shares its copy and URLs with the React hub.
 export function specialtiesHubHtml() {
   const { branches, categories, planningRows, copy: { tr: copy } } = specialtiesHub;
-  const faqSchema = {
-    '@context': 'https://schema.org', '@type': 'FAQPage',
-    mainEntity: copy.faqs.map(faq => ({'@type':'Question', name:faq.q, acceptedAnswer:{'@type':'Answer', text:faq.a}}))
-  };
   return `
     <nav aria-label="İçerik yolu"><a href="/">${escape(copy.home)}</a> / <span aria-current="page">${escape(copy.directory)}</span></nav>
     <p>${escape(copy.intro)}</p><p><a href="/teklif-al">${escape(copy.cta)}</a></p>
@@ -24,6 +20,5 @@ export function specialtiesHubHtml() {
     <section><h2>${escape(copy.reviewTitle)}</h2><p>${escape(copy.reviewIntro)}</p>${copy.reviews.map(item => `<h3>${escape(item.title)}</h3><p>${escape(item.text)}</p>`).join('')}</section>
     <section><h2>${escape(copy.servicesTitle)}</h2><p>${escape(copy.servicesIntro)}</p><ul>${families.map(family => `<li><a href="${escape(family.url)}">${escape(family.name.tr)}</a>: ${escape(family.description.tr)}</li>`).join('')}</ul></section>
     <section><h2>${escape(copy.faqTitle)}</h2>${copy.faqs.map(faq => `<h3>${escape(faq.q)}</h3><p>${escape(faq.a)}</p>`).join('')}</section>
-    <section><h2>${escape(copy.ctaTitle)}</h2><p>${escape(copy.ctaText)}</p><a href="/teklif-al">${escape(copy.cta)}</a></section>
-    <script type="application/ld+json">${JSON.stringify(faqSchema).replace(/</g, '\\u003c')}</script>`;
+    <section><h2>${escape(copy.ctaTitle)}</h2><p>${escape(copy.ctaText)}</p><a href="/teklif-al">${escape(copy.cta)}</a></section>`;
 }

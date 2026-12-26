@@ -31,7 +31,7 @@ assert.equal((html.match(/<h1\b/g) || []).length, 1);
 assert.ok(html.includes('rel="canonical" href="https://www.overseas.marketing/sektorler"'));
 assert.ok(html.includes(escape(hub.copy.tr.h1)));
 assert.match(html.match(/<meta\b[^>]*name="robots"[^>]*>/)?.[0] || '', /content="index, follow/);
-const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+const schemas = [...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
 const faq = schemas.find(s => s['@type'] === 'FAQPage');
 assert.deepEqual(faq.mainEntity.map(q => ({q:q.name, a:q.acceptedAnswer.text})), hub.copy.tr.faqs);
 for (const entry of hub.copy.tr.faqs) assert.ok(main.includes(escape(entry.a)));

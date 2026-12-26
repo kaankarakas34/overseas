@@ -83,7 +83,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation }) => {
           : "Overseas Marketing; sağlık turizminde klinik, doktor ve hastaneler için uluslararası hasta kazanımı, reklam yönetimi, SEO, GEO ve CRM altyapısı kuran dijital büyüme ajansıdır."}
         canonicalUrl="https://www.overseas.marketing/hakkimizda"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="Hakkımızda" customUrl="https://www.overseas.marketing/hakkimizda" />
 
       {/* Hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">

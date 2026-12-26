@@ -38,7 +38,7 @@ export const ReferencesPage: React.FC<ReferencesPageProps> = ({ onOpenConsultati
           : "Overseas Marketing ile uluslararası hasta edinimini büyüten doğrulanabilir klinik, hastane ve hekim referansları."}
         canonicalUrl="https://www.overseas.marketing/referanslar"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="Referanslar" customUrl="https://www.overseas.marketing/referanslar" />
 
       {/* Hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">

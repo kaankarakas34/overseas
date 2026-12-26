@@ -1,7 +1,6 @@
 import { serviceDirectoryRoutes } from './serviceDirectoryRoutes.mjs';
 import fs from 'fs';
 import { DICTIONARY_TERMS, dictionaryGuides } from '../src/data/dictionaryTerms.mjs';
-import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
@@ -37,9 +36,10 @@ import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
+import { NOINDEX_URLS } from '../src/data/noindexUrls.mjs';
 import { loadContent } from './contentChunks.mjs';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
 
 const navEscape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const ukEvidence = JSON.parse(fs.readFileSync(new URL('../src/data/ukMarketEvidence.json', import.meta.url), 'utf8'));
@@ -55,173 +55,7 @@ if (!fs.existsSync(templatePath)) {
 
 const templateHtml = fs.readFileSync(templatePath, 'utf-8');
 const BASE_DOMAIN = 'https://www.overseas.marketing';
-const serviceRelations = JSON.parse(fs.readFileSync(new URL('../src/data/serviceRelationsData.json', import.meta.url), 'utf8'));
 
-function generateBreadcrumbSchema(route) {
-  const p = route.path;
-  if (p === '/') return null;
-
-  const items = [
-    {
-      '@type': 'ListItem',
-      position: 1,
-      name: 'Ana Sayfa',
-      item: BASE_DOMAIN
-    }
-  ];
-
-  // 1. Services Root
-  if (p === '/hizmetler') {
-    items.push({
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Hizmetler',
-      item: `${BASE_DOMAIN}/hizmetler`
-    });
-  }
-  // 2. Service Family Hubs
-  else if (p === '/hizmetler/crm-otomasyon') {
-    items.push(
-      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: `${BASE_DOMAIN}/hizmetler` },
-      { '@type': 'ListItem', position: 3, name: 'CRM & Otomasyon', item: `${BASE_DOMAIN}/hizmetler/crm-otomasyon` }
-    );
-  } else if (p === '/hizmetler/icerik-marka-yonetimi') {
-    items.push(
-      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: `${BASE_DOMAIN}/hizmetler` },
-      { '@type': 'ListItem', position: 3, name: 'İçerik & Marka Yönetimi', item: `${BASE_DOMAIN}/hizmetler/icerik-marka-yonetimi` }
-    );
-  }
-  // 3. Doctor Branding
-  else if (p === '/doktor-marka-yonetimi') {
-    items.push(
-      { '@type': 'ListItem', position: 2, name: 'Hizmetler', item: `${BASE_DOMAIN}/hizmetler` },
-      { '@type': 'ListItem', position: 3, name: 'İçerik & Marka Yönetimi', item: `${BASE_DOMAIN}/hizmetler/icerik-marka-yonetimi` },
-      { '@type': 'ListItem', position: 4, name: 'Doktor Marka Yönetimi', item: `${BASE_DOMAIN}/doktor-marka-yonetimi` }
-    );
-  }
-  // 4. Detailed Services
-  else if (p.startsWith('/hizmetler/') || [
-    '/saglik-turizmi-google-ads',
-    '/saglik-turizmi-meta-reklamlari',
-    '/saglik-turizmi-landing-page',
-    '/saglik-turizmi-dijital-pazarlama',
-    '/uluslararasi-hasta-kazanimi'
-  ].includes(p)) {
-    const slug = p.replace(/^\/hizmetler\//, '').replace(/^\//, '');
-    const rel = serviceRelations[slug];
-
-    items.push({
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Hizmetler',
-      item: `${BASE_DOMAIN}/hizmetler`
-    });
-
-    if (rel && rel.parentHub) {
-      items.push({
-        '@type': 'ListItem',
-        position: 3,
-        name: rel.parentHub.title,
-        item: `${BASE_DOMAIN}${rel.parentHub.url}`
-      });
-      items.push({
-        '@type': 'ListItem',
-        position: 4,
-        name: route.h1 || route.title.split('|')[0].trim(),
-        item: `${BASE_DOMAIN}${p}`
-      });
-    } else {
-      items.push({
-        '@type': 'ListItem',
-        position: 3,
-        name: route.h1 || route.title.split('|')[0].trim(),
-        item: `${BASE_DOMAIN}${p}`
-      });
-    }
-  }
-  // 5. Clinical Specialties / Branches
-  else if (p === '/sektorler') {
-    items.push({
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Uzmanlık Alanları',
-      item: `${BASE_DOMAIN}/sektorler`
-    });
-  } else if (
-    p.endsWith('-reklam-ajansi') ||
-    p.endsWith('-pazarlamasi') ||
-    p.endsWith('-klinigi-reklam-ajansi') ||
-    p === '/doktor-reklam-ajansi' ||
-    p === '/saglik-turizmi-araci-kurulus-pazarlama'
-  ) {
-    items.push(
-      { '@type': 'ListItem', position: 2, name: 'Uzmanlık Alanları', item: `${BASE_DOMAIN}/sektorler` },
-      { '@type': 'ListItem', position: 3, name: route.h1 || route.title.split('|')[0].trim(), item: `${BASE_DOMAIN}${p}` }
-    );
-  }
-  // 6. Target Markets
-  else if (p === '/ulkeler') {
-    items.push({
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Hedef Pazarlar',
-      item: `${BASE_DOMAIN}/ulkeler`
-    });
-  } else if (p.endsWith('-reklamlari') || p.endsWith('-pazari-saglik-turizmi')) {
-    items.push(
-      { '@type': 'ListItem', position: 2, name: 'Hedef Pazarlar', item: `${BASE_DOMAIN}/ulkeler` },
-      { '@type': 'ListItem', position: 3, name: route.h1 || route.title.split('|')[0].trim(), item: `${BASE_DOMAIN}${p}` }
-    );
-  }
-  // 7. Blog & Knowledge Base
-  else if (p === '/blog' || p === '/kaynaklar') {
-    items.push({
-      '@type': 'ListItem',
-      position: 2,
-      name: 'Bilgi Merkezi',
-      item: `${BASE_DOMAIN}/blog`
-    });
-  } else if (p.startsWith('/blog/')) {
-    items.push(
-      { '@type': 'ListItem', position: 2, name: 'Bilgi Merkezi', item: `${BASE_DOMAIN}/blog` },
-      { '@type': 'ListItem', position: 3, name: route.h1 || route.title.split('|')[0].trim(), item: `${BASE_DOMAIN}${p}` }
-    );
-  }
-  // 8. Dictionary
-  else if (p === '/sozluk' || p === '/bilgi-merkezi/sozluk') {
-    items.push(
-      { '@type': 'ListItem', position: 2, name: 'Bilgi Merkezi', item: `${BASE_DOMAIN}/blog` },
-      { '@type': 'ListItem', position: 3, name: 'Sağlık Turizmi Sözlüğü', item: `${BASE_DOMAIN}/sozluk` }
-    );
-  }
-  // 9. Generic 2nd level pages
-  else {
-    items.push({
-      '@type': 'ListItem',
-      position: 2,
-      name: route.h1 || route.title.split('|')[0].trim(),
-      item: `${BASE_DOMAIN}${p}`
-    });
-  }
-
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: items
-  };
-}
-
-const NOINDEX_URLS = new Set([
-  '/saglik-turizmi-yapay-zeka-gorunurluk-testi',
-  '/saglik-turizmi-isletmeciligi/taban-puanlari',
-  '/saglik-turizmi-isletmeciligi/dgs',
-  '/cumhuriyet-universitesi-saglik-turizmi-isletmeciligi',
-  '/saglik-turizmi-slayt',
-  '/saglik-turizmi-tezleri',
-  '/saglik-turizmi-is-ilanlari',
-  '/saglik-turizmi-isletmeciligi/maaslari',
-  '/saglik-turizmi/maaslari'
-]);
 
 // 27 Core Route definitions with rich static SEO content for non-JS bots (AI & Search Engines)
 const ROUTES = [
@@ -1135,137 +969,25 @@ const ROUTES = [
 
 ];
 
-// Load all 86 SEO Knowledge Base Articles dynamically from src/data/seoArticlesData.json
-const seoArticlesJsonPath = path.resolve(__dirname, '../src/data/seoArticlesData.json');
-if (fs.existsSync(seoArticlesJsonPath)) {
-  const seoArticles = JSON.parse(fs.readFileSync(seoArticlesJsonPath, 'utf-8'));
-  for (const art of seoArticles) {
-    if ([AGENCY_GUIDE_PAGE.path, PATIENT_DEPARTMENT_GUIDE.path, ...HEALTH_TOURISM_GUIDE_PATHS].includes(art.url)) continue;
-    let sectionsHtml = '';
-    if (art.sections && art.sections.length > 0) {
-      for (const sec of art.sections) {
-        sectionsHtml += `
-          <div style="margin-top: 24px;">
-            <h3 style="font-size: 20px; color: #16202E; margin-bottom: 8px;">${sec.heading}</h3>
-            ${sec.subheading ? `<p style="color: #595F69; font-size: 14px; margin-bottom: 12px;">${sec.subheading}</p>` : ''}
-            ${sec.paragraphs ? sec.paragraphs.map(p => `<p style="line-height: 1.6; margin-bottom: 12px; color: #334155;">${p}</p>`).join('') : ''}
-            ${sec.bulletPoints && sec.bulletPoints.length > 0 ? `
-              <ul style="line-height: 1.7; margin-bottom: 16px; padding-left: 20px;">
-                ${sec.bulletPoints.map(bp => `<li style="color: #334155; margin-bottom: 6px;">${bp}</li>`).join('')}
-              </ul>
-            ` : ''}
-            ${sec.table ? `
-              <div style="overflow-x: auto; margin: 16px 0;">
-                <table style="width: 100%; border-collapse: collapse; font-size: 14px; text-align: left;">
-                  <thead>
-                    <tr style="background: #16202E; color: #ffffff;">
-                      ${sec.table.headers.map(h => `<th style="padding: 10px 12px;">${h}</th>`).join('')}
-                    </tr>
-                  </thead>
-                  <tbody>
-                    ${sec.table.rows.map((row, rIdx) => `
-                      <tr style="background: ${rIdx % 2 === 0 ? '#ffffff' : '#f8fafc'}; border-bottom: 1px solid #dde2e8;">
-                        ${row.map((c, cIdx) => `<td style="padding: 10px 12px; color: #334155;">${cIdx === 0 ? `<strong>${c}</strong>` : c}</td>`).join('')}
-                      </tr>
-                    `).join('')}
-                  </tbody>
-                </table>
-              </div>
-            ` : ''}
-          </div>
-        `;
-      }
-    }
+// Makaleler: gövde ekrandaki makaleyle aynı bölümleri ve başlık düzeyini taşır (SeoArticlePage.tsx).
+const articleBody = art => `
+  <article>
+    <p><strong>Özet / Doğrudan Cevap:</strong> ${art.quickAnswer || ''}</p>
+    ${(art.sections || []).map(sec => `<section><h2>${sec.heading}</h2>
+      ${sec.subheading ? `<p>${sec.subheading}</p>` : ''}
+      ${(sec.paragraphs || []).map(p => `<p>${p}</p>`).join('')}
+      ${sec.bulletPoints?.length ? `<ul>${sec.bulletPoints.map(item => `<li>${item}</li>`).join('')}</ul>` : ''}
+      ${sec.table ? `<div style="overflow-x: auto;"><table><thead><tr>${sec.table.headers.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${sec.table.rows.map(row => `<tr>${row.map(cell => `<td>${cell}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : ''}
+      ${sec.callout ? `<p><strong>${sec.callout.title}</strong> ${sec.callout.text}</p>` : ''}</section>`).join('')}
+    ${art.faqs?.length ? `<section><h2>Sıkça Sorulan Sorular</h2>${art.faqs.map(f => `<h3>${f.q}</h3><p>${f.a}</p>`).join('')}</section>` : ''}
+    ${art.internalLinks?.length ? `<section><h2>İlgili Rehberler</h2><ul>${art.internalLinks.map(l => `<li><a href="${l.url}">${l.title}</a></li>`).join('')}</ul></section>` : ''}
+  </article>`;
 
-    let faqsHtml = '';
-    if (art.faqs && art.faqs.length > 0) {
-      faqsHtml = `
-        <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #dde2e8;">
-          <h3 style="font-size: 20px; color: #16202E; margin-bottom: 16px;">Sıkça Sorulan Sorular</h3>
-          ${art.faqs.map(f => `
-            <div style="margin-bottom: 16px;">
-              <h4 style="font-size: 16px; color: #16202E; margin-bottom: 4px;">${f.q}</h4>
-              <p style="color: #595F69; font-size: 14px; line-height: 1.6;">${f.a}</p>
-            </div>
-          `).join('')}
-        </div>
-      `;
-    }
-
-    let internalLinksHtml = '';
-    if (art.internalLinks && art.internalLinks.length > 0) {
-      internalLinksHtml = `
-        <div style="margin-top: 30px; padding: 16px; background: #f8fafc; border-radius: 12px; border: 1px solid #dde2e8;">
-          <h4 style="font-size: 15px; color: #16202E; margin-bottom: 10px;">İlgili Sağlık Turizmi Rehberleri</h4>
-          <ul style="padding-left: 20px; line-height: 1.8;">
-            ${art.internalLinks.map(l => `<li><a href="${l.url}" style="color: #446CB5; text-decoration: none;"><strong>${l.title}</strong></a></li>`).join('')}
-          </ul>
-        </div>
-      `;
-    }
-
-    ROUTES.push({
-      path: art.url,
-      title: art.seoTitle,
-      description: art.metaDesc,
-      h1: art.h1,
-      isArticle: true,
-      article: art,
-      content: `
-        <article>
-          <div style="padding: 16px; background: #EEF3FB; border-radius: 12px; border-left: 4px solid #446CB5; margin-bottom: 24px;">
-            <p style="margin: 0; font-size: 15px; color: #16202E; line-height: 1.6;"><strong>Özet / Doğrudan Cevap:</strong> ${art.quickAnswer}</p>
-          </div>
-          ${sectionsHtml}
-          ${faqsHtml}
-          ${internalLinksHtml}
-        </article>
-      `
-    });
-  }
-}
-
-
-// Load Doctor Articles dynamically from src/data/doctorArticlesData.json
-const doctorArticlesJsonPath = path.resolve(__dirname, '../src/data/doctorArticlesData.json');
-if (fs.existsSync(doctorArticlesJsonPath)) {
-  const doctorArticles = JSON.parse(fs.readFileSync(doctorArticlesJsonPath, 'utf-8'));
-  for (const art of doctorArticles) {
-    if (!ROUTES.some(r => r.path === art.url)) {
-      ROUTES.push({
-        path: art.url,
-        title: art.seoTitle || `${art.title} | Overseas Marketing`,
-        description: art.metaDesc || '',
-        h1: art.h1 || art.title,
-        isArticle: true,
-        article: art,
-        content: `
-          <article>
-            <div style="padding: 16px; background: #EEF3FB; border-radius: 12px; border-left: 4px solid #446CB5; margin-bottom: 24px;">
-              <p style="margin: 0; font-size: 15px; color: #16202E; line-height: 1.6;"><strong>Özet / Doğrudan Cevap:</strong> ${art.quickAnswer || ''}</p>
-            </div>
-            ${(art.sections || []).map(sec => `
-              <div style="margin-top: 24px;">
-                <h3 style="font-size: 20px; color: #16202E; margin-bottom: 8px;">${sec.heading}</h3>
-                ${sec.subheading ? `<p style="color: #595F69; font-size: 14px; margin-bottom: 12px;">${sec.subheading}</p>` : ''}
-                ${(sec.paragraphs || []).map(p => `<p style="line-height: 1.6; margin-bottom: 12px; color: #334155;">${p}</p>`).join('')}
-              </div>
-            `).join('')}
-            ${art.faqs && art.faqs.length > 0 ? `
-              <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #dde2e8;">
-                <h3 style="font-size: 20px; color: #16202E; margin-bottom: 16px;">Sıkça Sorulan Sorular</h3>
-                ${art.faqs.map(f => `
-                  <div style="margin-bottom: 16px;">
-                    <h4 style="font-size: 16px; color: #16202E; margin-bottom: 4px;">${f.q}</h4>
-                    <p style="color: #595F69; font-size: 14px; line-height: 1.6;">${f.a}</p>
-                  </div>
-                `).join('')}
-              </div>
-            ` : ''}
-          </article>
-        `
-      });
-    }
+const guidePaths = [AGENCY_GUIDE_PAGE.path, PATIENT_DEPARTMENT_GUIDE.path, ...HEALTH_TOURISM_GUIDE_PATHS];
+for (const file of ['seoArticlesData.json', 'doctorArticlesData.json']) {
+  for (const art of JSON.parse(fs.readFileSync(path.resolve(__dirname, '../src/data', file), 'utf-8'))) {
+    if (guidePaths.includes(art.url) || (file.startsWith('doctor') && ROUTES.some(r => r.path === art.url))) continue;
+    ROUTES.push({ path: art.url, h1: art.h1 || art.title, isArticle: true, article: art, content: articleBody(art) });
   }
 }
 
@@ -1403,8 +1125,56 @@ for (const [alias, main] of Object.entries(SERVICE_ALIASES)) {
   Object.assign(target, { ...source, path: alias });
 }
 
+// Statik HTML'in başlığı, açıklaması, robots etiketi ve schema verisi ekrandaki sayfadan okunur (src/entry-static.tsx).
+const ssrDir = path.resolve(__dirname, '../dist-ssr');
+const { renderPage } = await import(pathToFileURL(path.resolve(ssrDir, 'entry-static.js')).href);
+const KEEP_ATTRS = /\s(?:href|id|lang|datetime|scope|colspan|rowspan|start)="[^"]*"/g;
+
+// Tasarım sınıflarını, simgeleri ve düğmeleri atar; metin, başlık, liste, tablo ve bağlantılar kalır.
+const plainMarkup = html => html
+  .replace(/<!--[\s\S]*?-->/g, '')
+  .replace(/<(script|style|svg|form|noscript|template|iframe|video)\b[\s\S]*?<\/\1>/g, '')
+  .replace(/<(?:img|input|link|meta|source)\b[^>]*>/g, '')
+  .replace(/<\/?(?:button|main|picture)\b[^>]*>/g, ' ')
+  .replace(/<([a-z][a-z0-9]*)(\s[^>]*)>/g, (_, tag, attrs) => `<${tag}${(attrs.match(KEEP_ATTRS) || []).join('')}>`)
+  .replace(/<\/span></g, '</span> <')
+  .replace(/<(div|span|p)>\s*<\/\1>/g, '');
+
+async function readPage(route) {
+  const html = await renderPage(route.path);
+  const first = (pattern, name) => {
+    const found = pattern.exec(html)?.[1];
+    if (!found) throw new Error(`Sayfa üretilemedi: ${route.path} (${name})`);
+    return found;
+  };
+  return {
+    title: first(/<title[^>]*>([^<]+)<\/title>/, 'başlık'),
+    description: first(/<meta[^>]*name="description"[^>]*content="([^"]+)"/, 'açıklama'),
+    robots: first(/<meta[^>]*name="robots"[^>]*content="([^"]+)"/, 'robots'),
+    canonical: first(/<link[^>]*rel="canonical"[^>]*href="([^"]+)"/, 'canonical'),
+    schemas: [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.stringify(JSON.parse(m[1])).replaceAll('<', '\\u003c')),
+    body: plainMarkup(html.slice(html.indexOf('<main'), html.lastIndexOf('</main>'))),
+  };
+}
+
+// Metni ekranla aynı veri dosyasından yazılan sayfalar kendi statik gövdesini korur (kapalı soru yanıtları da içindedir).
+const hasOwnBody = route => contentPages.has(route.path) || route.schemas || ['/sektorler', '/ulkeler'].includes(route.path)
+  || BRANCH_PAGES[route.path.slice(1)] || PLACE_PAGES[route.path.slice(1)];
+
+// Sayfa yüklenene kadar görünen metnin biçimi; React sayfayı çizince #root içeriğiyle birlikte kalkar.
+const STATIC_STYLE = '<style>#root>main h1{font-size:32px;line-height:1.2;font-weight:700;color:#16202E;margin:0 0 16px}#root>main h2{font-size:24px;line-height:1.3;font-weight:700;color:#16202E;margin:28px 0 10px}#root>main h3{font-size:18px;line-height:1.4;font-weight:600;color:#16202E;margin:18px 0 6px}#root>main p,#root>main ul,#root>main ol,#root>main table{margin:0 0 12px}#root>main ul{list-style:disc;padding-left:20px}#root>main ol{list-style:decimal;padding-left:20px}#root>main td,#root>main th{padding:6px 12px 6px 0;text-align:left;vertical-align:top}</style>';
+
+const renderedPages = new Map(await Promise.all(ROUTES.filter(route => !route.isAuthorProfile)
+  .map(async route => [route.path, await readPage(route)])));
+
 for (const route of ROUTES) {
-  const isNoindex = NOINDEX_URLS.has(route.path);
+  const page = renderedPages.get(route.path);
+  if (page) {
+    route.title = page.title;
+    route.description = page.description;
+    route.noindex = /noindex/.test(page.robots);
+  }
+  const isNoindex = route.noindex ?? false;
   const canonicalPath = SERVICE_ALIASES[route.path] ?? route.path;
   const canonicalUrl = `${BASE_DOMAIN}${canonicalPath === '/' ? '' : canonicalPath}`;
   const title = route.isAuthorProfile ? navEscape(route.title) : route.title;
@@ -1461,29 +1231,8 @@ for (const route of ROUTES) {
 
   pageHtml = pageHtml.replace('</head>', () => `${pagePreloads(route)}</head>`);
 
-  // Inject Standardized BreadcrumbList Schema into <head>
-  const breadcrumbSchema = route.isAuthorProfile || route.schemas ? null : generateBreadcrumbSchema(route);
-  if (breadcrumbSchema) {
-    pageHtml = pageHtml.replace(
-      /<\/head>/i,
-      `  <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>\n</head>`
-    );
-  }
-
-  if (route.path === '/') {
-    const identity = fs.readFileSync(new URL('../src/data/organizationIdentity.json', import.meta.url), 'utf8');
-    pageHtml = pageHtml.replace('</head>', () => `<script data-prerender-organization type="application/ld+json">${identity}</script>\n</head>`);
-  }
-
-  for (const schema of route.schemas ?? []) {
-    const json = JSON.stringify(schema).replaceAll('<', '\\u003c');
-    pageHtml = pageHtml.replace('</head>', () => `<script data-rh="true" type="application/ld+json">${json}</script>\n</head>`);
-  }
-
-  if (route.article) {
-    const json = JSON.stringify(buildArticleSchema(route.article)).replaceAll('<', '\\u003c');
-    pageHtml = pageHtml.replace('</head>', () => `<script data-prerender-article type="application/ld+json">${json}</script>\n</head>`);
-  }
+  const schemaTags = (page?.schemas ?? []).map(json => `<script data-prerender-schema type="application/ld+json">${json}</script>\n`).join('');
+  pageHtml = pageHtml.replace('</head>', () => `${schemaTags}</head>`);
 
   if (route.isAuthorProfile) {
     const { language } = route;
@@ -1505,6 +1254,7 @@ for (const route of ROUTES) {
   // Inject Static Machine-Scannable Crawl Body inside <div id="root">
   const staticCrawlBody = `
     <div id="root">
+      ${route.isAuthorProfile ? '' : STATIC_STYLE}
       ${route.isAuthorProfile ? profileHeaderHtml(route.language) : navHeaderHtml}
       ${route.isAuthorProfile ? `
       <main>
@@ -1515,6 +1265,10 @@ for (const route of ROUTES) {
           </header>
           <div class="author-profile__content">${route.content}</div>
         </article>
+      </main>
+      ` : page && !hasOwnBody(route) ? `
+      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 20px; line-height: 1.6; color: #222222; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+        ${page.body}
       </main>
       ` : `
       <main style="max-width: 1200px; margin: 0 auto; padding: 40px 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
@@ -1589,7 +1343,7 @@ const permanentRedirectSources = new Set(redirects
   .filter(rule => rule.permanent === true || rule.statusCode === 301 || rule.statusCode === 308)
   .map(rule => rule.source));
 const indexableRoutes = uniqueRoutes.filter(r =>
-  !NOINDEX_URLS.has(r.path) && !permanentRedirectSources.has(r.path) && !SERVICE_ALIASES[r.path]);
+  !r.noindex && !permanentRedirectSources.has(r.path) && !SERVICE_ALIASES[r.path]);
 
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -1610,3 +1364,4 @@ ${indexableRoutes.map(r => {
 fs.writeFileSync(path.resolve(__dirname, '../public/sitemap.xml'), sitemapXml, 'utf-8');
 fs.writeFileSync(path.resolve(distDir, 'sitemap.xml'), sitemapXml, 'utf-8');
 console.log(`✅ sitemap.xml ${indexableRoutes.length} indekslenebilir URL ile hem public/ hem dist/ dizininde güncellendi!`);
+fs.rmSync(ssrDir, { recursive: true, force: true });

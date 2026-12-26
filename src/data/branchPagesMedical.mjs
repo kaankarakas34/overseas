@@ -71,7 +71,7 @@ export const IVF_TR = {
       title: 'Tüp bebek SEO ve IVF GEO nasıl ele alınır?',
       text: [
         'Tüp bebek SEO çalışmasında amaç talep yaratmak değil, zaten kurumunuzu veya süreci arayan kişinin doğru bilgiye ulaşmasıdır. Sayfalar kaynak gösterir, hekim kontrol tarihi taşır ve vaat içermez. IVF GEO tarafında yapay zekâ araçlarının kurum adını, ruhsatını ve hizmet dilini doğru aktarıp aktarmadığına bakarız.',
-        'Fertilite sağlık turizmi içeriğinin sınırını yine hukuki görüş belirler. Yöntem için [sağlık turizmi SEO](/saglik-turizmi-seo) ve [GEO](/saglik-turizmi-geo), genel kurallar için [reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) sayfasına bakın. Birden çok branşınız varsa [sağlık reklam ajansı](/saglik-reklam-ajansi) sayfasından başlayın.',
+        'Fertilite sağlık turizmi içeriğinin sınırını yine hukuki görüş belirler. Ülke seçmeden önce evlilik ve donör kuralını [tüp bebek hedef ülke araştırması](/blog/tup-bebek-hedef-ulke-arastirmasi) rehberinde okuyun. Yöntem için [sağlık turizmi SEO](/saglik-turizmi-seo) ve [GEO](/saglik-turizmi-geo), genel kurallar için [reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) sayfasına bakın. Birden çok branşınız varsa [sağlık reklam ajansı](/saglik-reklam-ajansi) sayfasından başlayın.',
       ],
     },
   ],
@@ -140,7 +140,7 @@ export const IVF_EN = {
       title: 'How do we approach SEO and GEO for IVF?',
       text: [
         'The aim of SEO here is not to create demand, but to help people already looking for your clinic or the process find correct information. Pages cite sources, carry a physician review date and make no promises. For GEO, we check whether AI tools state the clinic’s name, licence and languages correctly.',
-        'The legal opinion also sets the limits of this content. For the method, see [health tourism SEO](/saglik-turizmi-seo) and [GEO](/saglik-turizmi-geo); for general rules, read [advertising regulation](/blog/saglik-turizmi-reklam-mevzuati-2026). If you have several specialties, begin with [healthcare advertising](/saglik-reklam-ajansi).',
+        'The legal opinion also sets the limits of this content. Before choosing a country, read about the marriage and donor rules in [target country research for IVF clinics](/blog/tup-bebek-hedef-ulke-arastirmasi). For the method, see [health tourism SEO](/saglik-turizmi-seo) and [GEO](/saglik-turizmi-geo); for general rules, read [advertising regulation](/blog/saglik-turizmi-reklam-mevzuati-2026). If you have several specialties, begin with [healthcare advertising](/saglik-reklam-ajansi).',
       ],
     },
   ],

@@ -53,7 +53,7 @@ export const AuthorsPage: React.FC = () => {
           : "Overseas Marketing rehberlerinin, vaka analizlerinin ve mevzuat içeriklerinin arkasındaki editoryal kadro ve sağlık turizmi stratejistleri."}
         canonicalUrl="https://www.overseas.marketing/yazarlar"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="Yazarlar" customUrl="https://www.overseas.marketing/yazarlar" />
 
       {/* Hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">

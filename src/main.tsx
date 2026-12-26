@@ -15,7 +15,7 @@ async function renderApp() {
     : undefined;
 
   // React 19 hoists SEO tags. The template copies stay until the first page is on screen, so the head never lacks a canonical.
-  const templateTags = document.head.querySelectorAll('meta[data-rh], link[data-rh], script[data-prerender-article], script[data-prerender-organization], script[data-prerender-profile]');
+  const templateTags = document.head.querySelectorAll('meta[data-rh], link[data-rh], script[data-prerender-schema], script[data-prerender-profile]');
   const TemplateTagCleanup = () => {
     useLayoutEffect(() => templateTags.forEach(tag => tag.remove()), []);
     return null;

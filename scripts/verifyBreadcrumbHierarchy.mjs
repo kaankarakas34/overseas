@@ -50,8 +50,7 @@ assert(dictionaryContent.includes('to="/blog"'), 'DictionaryPage görsel breadcr
 // 5. prerender.js kontrolleri
 const prerenderPath = path.resolve(rootDir, 'scripts/prerender.js');
 const prerenderContent = fs.readFileSync(prerenderPath, 'utf8');
-assert(prerenderContent.includes('generateBreadcrumbSchema'), 'prerender.js generateBreadcrumbSchema fonksiyonu içeriyor');
-assert(prerenderContent.includes('serviceRelationsData.json'), 'prerender.js serviceRelationsData.json okuyor');
+assert(prerenderContent.includes('renderPage'), 'prerender.js schema verisini ekrandaki sayfadan okuyor');
 assert(prerenderContent.includes('application/ld+json'), 'prerender.js statik head içine JSON-LD şeması enjekte ediyor');
 
 // 6. dist/ Statik Çıktı Kontrolleri

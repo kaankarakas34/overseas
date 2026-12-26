@@ -42,7 +42,6 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
     image: `${DOMAIN}/images/hero_health_tech.jpg`,
     description: 'Sağlık turizminde performans pazarlama, uluslararası SEO, GEO, dönüşüm odaklı web siteleri, özel CRM ve yapay zekâ otomasyonları sunan dijital büyüme ajansı.',
     telephone: '+90 536 319 76 97',
-    priceRange: '$$$',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'İstanbul',
@@ -58,8 +57,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
     sameAs: [
       'https://www.linkedin.com/company/overseasmarketing',
       'https://www.instagram.com/overseasmarketing',
-      'https://x.com/overseasagency',
-      'https://github.com/kaankarakas34/overseas'
+      'https://x.com/overseasagency'
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
@@ -98,7 +96,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
       '@type': 'Service',
       name: service.title,
       description: service.metaDesc || service.shortDesc,
-      provider: { '@type': 'ProfessionalService', name: 'Overseas Marketing', url: DOMAIN },
+      provider: { '@type': 'ProfessionalService', '@id': organizationIdentity['@id'], name: 'Overseas Marketing', url: DOMAIN },
       areaServed: ['TR', 'GB', 'DE', 'US', 'AE'],
       serviceType: service.category,
       url: activeUrl,
@@ -111,7 +109,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
       '@type': 'Service',
       name: branch.title,
       description: branch.metaDesc || branch.shortDesc,
-      provider: { '@type': 'ProfessionalService', name: 'Overseas Marketing', url: DOMAIN },
+      provider: { '@type': 'ProfessionalService', '@id': organizationIdentity['@id'], name: 'Overseas Marketing', url: DOMAIN },
       areaServed: ['TR', 'GB', 'DE', 'US', 'AE'],
       serviceType: 'Sağlık Turizmi Branş Pazarlaması',
       url: activeUrl,

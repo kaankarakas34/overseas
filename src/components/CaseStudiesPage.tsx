@@ -48,7 +48,7 @@ export const CaseStudiesPage: React.FC<CaseStudiesPageProps> = ({ onOpenConsulta
           : "Gerçek sağlık turizmi vaka analizleri: Sorun, strateji, uygulama, ölçülebilir CPL sonuçları ve öğrenimler. Diş, saç ekimi ve estetik cerrahi başarı hikayeleri."}
         canonicalUrl="https://www.overseas.marketing/basari-hikayeleri"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="Başarı Hikayeleri" customUrl="https://www.overseas.marketing/basari-hikayeleri" />
 
       {/* Hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">

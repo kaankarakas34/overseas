@@ -74,7 +74,7 @@ export const BlogIndexPage: React.FC = () => {
           : "Sağlık turizmi pazarlaması, SEO, GEO, Google Ads reklamları, mevzuat, yetki belgeleri ve hasta kazanımı hakkında kapsamlı rehberler."}
         canonicalUrl="https://www.overseas.marketing/blog"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="Bilgi Merkezi" customUrl="https://www.overseas.marketing/blog" />
 
       {/* Hero */}
       <section className="mx-auto w-full max-w-[1320px] px-5 sm:px-8 mb-12">

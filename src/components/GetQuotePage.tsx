@@ -86,7 +86,7 @@ export const GetQuotePage: React.FC = () => {
           : "Kliniğinize özel sağlık turizmi pazarlama teklifi alın: Tahmini lead başı maliyet (CPL), hedef ülke büyüme planı ve reklam bütçe simülasyonu."}
         canonicalUrl="https://www.overseas.marketing/teklif-al"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="Teklif Al" customUrl="https://www.overseas.marketing/teklif-al" />
 
       <section className="mx-auto mb-12 w-full max-w-[960px] px-5 text-center sm:px-8">
         <div className="mb-3 inline-flex items-center gap-2 text-[15px] font-semibold text-om-blue">

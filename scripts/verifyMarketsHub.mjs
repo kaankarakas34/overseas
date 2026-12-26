@@ -33,7 +33,7 @@ for (const market of hub.markets) {
     targets.add('/'+slug);
   }
 }
-const schemas = text => [...text.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
+const schemas = text => [...text.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
 for (const url of targets) {
   assert.ok(main.includes(`href="${url}"`),'Crawlable link: '+url);
   const target = fs.readFileSync('dist'+url+'/index.html','utf8');

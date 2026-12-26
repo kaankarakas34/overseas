@@ -15,7 +15,7 @@ const proxy = {
   },
 };
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
@@ -24,12 +24,12 @@ export default defineConfig({
     tailwindcss(),
     contentChunks(),
   ],
-  // prerender.js okuyup siler
-  build: { manifest: 'chunks.json' },
+  // prerender.js ikisini de okuyup siler: tarayıcı derlemesinin dosya listesi ve dist-ssr klasörü
+  build: isSsrBuild ? { copyPublicDir: false } : { manifest: 'chunks.json' },
   server: {
     port: 3000,
     open: false,
     proxy,
   },
   preview: { proxy },
-});
+}));

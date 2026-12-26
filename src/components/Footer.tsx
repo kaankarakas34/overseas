@@ -247,7 +247,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
           <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs">
             <Link to="/hakkimizda" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'About Us' : 'Hakkımızda'}</Link>
             <Link to="/yayin-ilkeleri" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Editorial Policy' : 'Yayın İlkeleri'}</Link>
-            <Link to="/ekip" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Our Team' : 'Ekibimiz'}</Link>
+            <Link to="/ekibimiz" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Our Team' : 'Ekibimiz'}</Link>
             <Link to="/referanslar" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'References' : 'Referanslar'}</Link>
             <Link to="/basari-hikayeleri" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Case Studies' : 'Başarı Hikayeleri'}</Link>
             <Link to="/metodoloji" className="text-slate-300 hover:text-white transition-colors">{isEn ? 'Methodology' : 'Metodoloji'}</Link>

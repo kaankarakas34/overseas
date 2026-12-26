@@ -70,7 +70,7 @@ const DENTAL_TR = {
       title: 'Hangi diş tedavisi için hangi kanal?',
       text: [
         'Diş kliniği dijital pazarlama planında kanalı tedavi belirler. İmplant arayan kişi Google’a yazar; gülüş tasarımını düşünen kişi çoğu zaman önce bir video görür. Aşağıdaki ayrım bizim başlangıç önerimizdir, sonuçlara göre değişir.',
-        'Diş kliniği SEO çalışmasında her tedaviye ayrı sayfa açar, aynı metni ülke adı değiştirerek çoğaltmayız. Diş kliniği GEO çalışması ise ChatGPT gibi araçların klinik hakkında doğru bilgi bulabilmesi içindir. Ayrıntılar: [sağlık turizmi SEO](/saglik-turizmi-seo) ve [sağlık turizmi GEO](/saglik-turizmi-geo).',
+        'Diş kliniği SEO çalışmasında her tedaviye ayrı sayfa açar, aynı metni ülke adı değiştirerek çoğaltmayız. Diş kliniği GEO çalışması ise ChatGPT gibi araçların klinik hakkında doğru bilgi bulabilmesi içindir. Ekibinizle başlamak için [diş kliniği SEO ve GEO](/blog/dis-klinigi-seo-ve-geo-stratejisi) rehberine, hizmetimiz için [sağlık turizmi SEO](/saglik-turizmi-seo) ve [sağlık turizmi GEO](/saglik-turizmi-geo) sayfalarına bakın.',
       ],
       table: {
         head: ['Tedavi', 'İlk kanal', 'Sayfanın ana konusu'],
@@ -158,7 +158,7 @@ const DENTAL_EN = {
       title: 'Which channel suits which dental treatment?',
       text: [
         'The treatment decides the channel. People who need implants type it into Google; people considering a smile makeover often see a video first. The split below is our suggested starting point and changes with results.',
-        'For search, each treatment gets its own page instead of one text copied with a different country name. GEO helps tools such as ChatGPT find correct information about the clinic. See [health tourism SEO](/saglik-turizmi-seo) and [health tourism GEO](/saglik-turizmi-geo).',
+        'For search, each treatment gets its own page instead of one text copied with a different country name. GEO helps tools such as ChatGPT find correct information about the clinic. To start with your own team, read [SEO and GEO for dental clinics](/blog/dis-klinigi-seo-ve-geo-stratejisi). Our services are [health tourism SEO](/saglik-turizmi-seo) and [health tourism GEO](/saglik-turizmi-geo).',
       ],
       table: {
         head: ['Treatment', 'First channel', 'Main topic of the page'],
@@ -255,7 +255,7 @@ const HAIR_TR = {
       kicker: 'SEO, GEO ve reklam',
       title: 'Saç ekimi SEO, GEO ve reklam birlikte nasıl çalışır?',
       text: [
-        'Arama reklamı bugün klinik karşılaştıran kişiyi getirir. Saç ekimi SEO çalışması, haftalarca araştıran kişinin “kaç gün kalmalıyım” veya “ne zaman işe dönerim” gibi sorularına hedef dilde cevap verir. Saç ekimi GEO çalışmasında ise hekim adı, adres ve yöntem bilgisinin her yerde aynı olmasına bakarız; yapay zekâ araçları çelişkili bilgiyi yanlış aktarabilir.',
+        'Arama reklamı bugün klinik karşılaştıran kişiyi getirir. Saç ekimi SEO çalışması, haftalarca araştıran kişinin “kaç gün kalmalıyım” veya “ne zaman işe dönerim” gibi sorularına hedef dilde cevap verir. Saç ekimi GEO çalışmasında ise hekim adı, adres ve yöntem bilgisinin her yerde aynı olmasına bakarız; yapay zekâ araçları çelişkili bilgiyi yanlış aktarabilir. Sayfa sırası ve iyileşme takvimi örneği [saç ekimi SEO ve GEO](/blog/sac-ekimi-seo-ve-geo-stratejisi) rehberindedir.',
         'Daha önce sitenize gelen kişilere yeniden pazarlama, uygun izin ve platform kuralları içinde planlanır. Bütçe ve kanal düzeni [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama), arama tarafı [SEO](/saglik-turizmi-seo) ve [GEO](/saglik-turizmi-geo) sayfalarındadır.',
         'İngiltere’yi hedefliyorsanız [İngiltere saç ekimi reklam stratejisi](/blog/ingiltere-sac-ekimi-reklam-stratejisi) rehberiyle başlayın. Ülke sayfaları: [İngiltere](/ingiltere-saglik-turizmi-reklamlari) ve [Almanya](/almanya-saglik-turizmi-reklamlari).',
       ],
@@ -341,7 +341,7 @@ const HAIR_EN = {
       kicker: 'SEO, GEO and ads',
       title: 'How do SEO, GEO and ads work together for hair clinics?',
       text: [
-        'Search ads reach people comparing clinics today. SEO answers those who research for weeks: how long to stay, when to return to work. For GEO, we check that the physician’s name, address and method are the same everywhere, because AI tools may repeat conflicting information incorrectly.',
+        'Search ads reach people comparing clinics today. SEO answers those who research for weeks: how long to stay, when to return to work. For GEO, we check that the physician’s name, address and method are the same everywhere, because AI tools may repeat conflicting information incorrectly. The page order and a sample recovery timeline are in our [hair transplant SEO and GEO](/blog/sac-ekimi-seo-ve-geo-stratejisi) guide.',
         'Remarketing to earlier visitors is planned with suitable consent and within platform rules. See [advertising management](/hizmetler/performans-pazarlama), [SEO](/saglik-turizmi-seo) and [GEO](/saglik-turizmi-geo) for the details.',
         'If you target the UK, begin with our [UK hair transplant advertising guide](/blog/ingiltere-sac-ekimi-reklam-stratejisi). Country pages: [United Kingdom](/ingiltere-saglik-turizmi-reklamlari) and [Germany](/almanya-saglik-turizmi-reklamlari).',
       ],
@@ -436,7 +436,7 @@ const PLASTIC_TR = {
       kicker: 'Görünürlük',
       title: 'Plastik cerrahi SEO ve GEO çalışmasında neye bakılır?',
       text: [
-        'Plastik cerrahi SEO için her ameliyata cerrahın kontrol ettiği ayrı bir sayfa gerekir: kimlere uygun olmayabilir, riskleri neler, iyileşme nasıl ilerler? Plastik cerrahi GEO tarafında ise cerrahın adı, uzmanlığı ve çalıştığı tesis bütün kaynaklarda aynı yazılmalıdır. [GEO hizmeti](/saglik-turizmi-geo) sayfasında ölçüm yöntemini görebilirsiniz.',
+        'Plastik cerrahi SEO için her ameliyata cerrahın kontrol ettiği ayrı bir sayfa gerekir: kimlere uygun olmayabilir, riskleri neler, iyileşme nasıl ilerler? Bölümlerin sırasını [estetik ameliyat sayfası](/blog/estetik-ameliyat-sayfasi-nasil-olmali) rehberinde verdik. Plastik cerrahi GEO tarafında ise cerrahın adı, uzmanlığı ve çalıştığı tesis bütün kaynaklarda aynı yazılmalıdır. [GEO hizmeti](/saglik-turizmi-geo) sayfasında ölçüm yöntemini görebilirsiniz.',
         'Öncesi-sonrası görselleri izin, çekim koşulu ve paylaşım yeri bakımından ayrı kurallara bağlıdır. Yayımlamadan önce [görsel kurallarını](/blog/doktor-oncesi-sonrasi-fotograf) okuyun.',
       ],
     },
@@ -521,7 +521,7 @@ const PLASTIC_EN = {
       kicker: 'Visibility',
       title: 'What matters in SEO and GEO for plastic surgery?',
       text: [
-        'For SEO, each operation needs its own page reviewed by the surgeon: who may not be suitable, the risks and how recovery progresses. For GEO, the surgeon’s name, specialty and facility should be written the same way across sources. Our [GEO page](/saglik-turizmi-geo) explains how we measure it.',
+        'For SEO, each operation needs its own page reviewed by the surgeon: who may not be suitable, the risks and how recovery progresses. The order of sections is in our [cosmetic surgery page](/blog/estetik-ameliyat-sayfasi-nasil-olmali) guide. For GEO, the surgeon’s name, specialty and facility should be written the same way across sources. Our [GEO page](/saglik-turizmi-geo) explains how we measure it.',
         'Before-and-after images have separate rules on consent, photography and where they may appear. Read the [image rules](/blog/doktor-oncesi-sonrasi-fotograf) before publishing.',
       ],
     },

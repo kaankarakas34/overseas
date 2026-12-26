@@ -79,7 +79,7 @@ export const TeamPage: React.FC<TeamPageProps> = ({ onOpenConsultation }) => {
           : "Overseas Marketing'in sağlık turizmi stratejistleri, medikal SEO uzmanları ve CRM mühendisleriyle tanışın. E-E-A-T uyumlu profesyonel ekip."}
         canonicalUrl="https://www.overseas.marketing/ekibimiz"
       />
-      <JsonLdSchema type="home" />
+      <JsonLdSchema type="home" customTitle="Ekibimiz" customUrl="https://www.overseas.marketing/ekibimiz" />
 
       {/* Hero */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">

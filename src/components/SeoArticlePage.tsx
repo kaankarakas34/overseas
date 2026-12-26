@@ -18,6 +18,7 @@ import {
   Share2
 } from 'lucide-react';
 import type { SeoArticleItem } from '../data/seoArticlesData';
+import { NOINDEX_URLS } from '../data/noindexUrls.mjs';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton } from './ui/sheen-pill-button';
@@ -77,7 +78,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
         '@type': 'ListItem',
         position: 2,
         name: 'Sağlık Turizmi Rehberi',
-        item: 'https://www.overseas.marketing/#rehber'
+        item: 'https://www.overseas.marketing/blog'
       },
       {
         '@type': 'ListItem',
@@ -97,6 +98,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
         description={article.metaDesc}
         canonicalUrl={canonicalUrl}
         hasEnAlternate={false}
+        robots={NOINDEX_URLS.has(article.url) ? 'noindex, follow' : undefined}
       />
 
       {/* JSON-LD Injections */}

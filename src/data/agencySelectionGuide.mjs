@@ -144,8 +144,8 @@ export const guideArticleSchema = page => ({
   inLanguage: page.lang ?? 'tr',
   dateModified: page.updated,
   mainEntityOfPage: `https://www.overseas.marketing${page.path}`,
-  author: { '@type': 'Organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
-  publisher: { '@type': 'Organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
+  author: { '@type': 'Organization', '@id': 'https://www.overseas.marketing/#organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
+  publisher: { '@type': 'Organization', '@id': 'https://www.overseas.marketing/#organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
 });
 
 export const guideBreadcrumbSchema = page => ({
