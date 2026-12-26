@@ -671,7 +671,7 @@ const ROUTES = [
           <li><strong>Hassas ICP ve Karar Verici Segmentasyonu:</strong> Sales Navigator ve gelişmiş filtreleme ile doğrudan bütçe sahibi yöneticileri hedefleyin.</li>
           <li><strong>Doğal ve Değer Odaklı İletişim Akışları:</strong> Sektöre özel acı noktalarını çözen, robotik olmayan 3-4 adımlı takip mesajları.</li>
           <li><strong>Otomatik Takvim Entegrasyonu:</strong> Yanıt veren potansiyel müşterilerin doğrudan satış ekibinizin takvimine randevu olarak düşmesi.</li>
-          <li><strong>Güvenli ve Algoritma Dostu Altyapı:</strong> Günlük limitleri aşmayan, hesap askıya alma riski barındırmayan bulut tabanlı otomasyon.</li>
+          <li><strong>Güvenli ve Algoritma Dostu Altyapı:</strong> Günlük limitleri aşmayan bulut tabanlı otomasyon.</li>
         </ul>
       </section>
     `

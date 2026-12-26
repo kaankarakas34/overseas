@@ -163,16 +163,8 @@ export const B2BOutreachLandingPage: React.FC = () => {
               </a>
             </div>
 
-            {/* Quick Proof Metrics */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-16 pt-10 border-t border-slate-800/80">
-              <div className="p-4 rounded-xl bg-slate-900/60 border border-slate-800">
-                <div className="text-2xl sm:text-3xl font-extrabold text-[#38BDF8]">%38+</div>
-                <div className="text-xs text-slate-400 mt-1">Ortalama Yanıt Oranı</div>
-              </div>
-              <div className="p-4 rounded-xl bg-slate-900/60 border border-slate-800">
-                <div className="text-2xl sm:text-3xl font-extrabold text-[#38BDF8]">%100</div>
-                <div className="text-xs text-slate-400 mt-1">Doğrulanmış Karar Verici</div>
-              </div>
+            {/* Çalışma ilkesi */}
+            <div className="grid max-w-xs mx-auto mt-16 pt-10 border-t border-slate-800/80">
               <div className="p-4 rounded-xl bg-slate-900/60 border border-slate-800">
                 <div className="text-2xl sm:text-3xl font-extrabold text-[#38BDF8]">0 Spam</div>
                 <div className="text-xs text-slate-400 mt-1">Güvenli ve Doğal Yaklaşım</div>
