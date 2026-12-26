@@ -119,6 +119,7 @@ export const AGENCY_GUIDE_PAGE = {
     ['Reklam ajansının sağlık turizmi yetki belgesi olması gerekir mi?', 'Yönetmelik yetki belgesini sağlık tesisi ve aracı kuruluş için zorunlu tutar. Yalnız kuruluşa pazarlama hizmeti veren ajans bu tanımın dışındadır. Ajans hastaya organizasyon, konaklama veya transfer de sunuyorsa durum değişir. Emin olmadığınız sözleşmede hukuki görüş alın.'],
     ['Aynı anda hem reklam ajansı hem aracı kuruluşla çalışılabilir mi?', 'Evet, işleri farklıdır. Hangi başvurunun hangi taraftan geldiğini baştan aynı kayıtta işaretleyin; yoksa aynı hasta iki kez sayılır.'],
     ['Aracı kuruluşun yetkili olduğunu nasıl anlarım?', 'Yetki belgesini isteyin ve üzerindeki unvanı sözleşmedeki ve internet sitesindeki unvanla karşılaştırın. Yönetmelik, sitedeki isim ile belgedeki unvanın uyumlu olmasını şart koşar.'],
+    ['Kendi pazarlama ekibimizi mi kurmalıyız, ajansla mı çalışmalıyız?', 'Her gün reklam, içerik ve ölçüm işiniz varsa ve bu işleri yönetecek biri bulunuyorsa kendi ekibiniz anlamlıdır. İş dönemlikse ya da reklam, yazılım ve yabancı dil gibi ayrı uzmanlıklar gerekiyorsa ajans daha uygundur. İki durumda da gelen başvuruyu yanıtlayan kişi kliniğin içinde olmalıdır.'],
     ['İlk sözleşme ne kadar süreli olmalı?', 'Tek bir doğru süre yoktur. Reklamda kısa bir deneme dönemi anlamlı veri verebilir, organik arama ise daha uzun sürer. Süreden çok, dönem sonunda hangi ölçüte göre karar vereceğinizi ve nasıl ayrılacağınızı yazın.'],
   ],
   sourcesTitle: 'Kaynak',

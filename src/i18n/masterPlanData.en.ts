@@ -40,6 +40,10 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
         a: 'We also prepare the landing page, the inquiry record and the reply process. Your team has the conversation with the patient, and medical assessment stays with you.'
       },
       {
+        q: 'How soon do patients arrive after the ads start?',
+        a: 'We cannot give an exact day. Inquiries may start once the ads are live, but the patient still needs time to decide, send documents and plan the trip. This differs by treatment and country. In the first weeks we look at whether inquiries come from the right country and for the right treatment, not at the number of patients.'
+      },
+      {
         q: 'How do you ensure the quality of international patient leads?',
         a: 'We use negative keyword scrubbing, intent-based landing page forms, pre-qualification criteria, and continuous feedback loops with your patient coordinators.'
       },

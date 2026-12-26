@@ -273,6 +273,10 @@ export const MASTER_SERVICES: ServiceItem[] = [
         a: 'Kampanya metinleri ve temel hedeflemeler ajansımız tarafından hedef dile uygun hazırlanır, ancak gelen formları arayıp hastayla konuşacak ana dil seviyesinde satış/iletişim personellerini kliniğinizin bünyesinde bulundurmanız gerekir.'
       },
       {
+        q: 'Reklama başladıktan ne kadar sonra hasta gelir?',
+        a: 'Kesin bir gün veremeyiz. Reklam yayına girince başvuru gelmeye başlayabilir, ama hastanın karar vermesi, belgelerini göndermesi ve seyahatini planlaması ayrı zaman ister. Bu süre tedaviye ve ülkeye göre değişir. İlk haftalarda hasta sayısına değil, doğru ülkeden ve doğru tedavi için başvuru gelip gelmediğine bakarız.'
+      },
+      {
         q: 'Reklam hesapları kime ait olur?',
         a: 'Hesaplar kurumunuzun adına açılır; biz yönetici erişimiyle çalışırız. Çalışma bittiğinde hesap ve geçmiş veriler sizde kalır.'
       },
