@@ -593,7 +593,7 @@ const BUDGET_GUIDE = {
       ['Sağlık turizmi reklamı için en az ne kadar bütçe gerekir?', 'Herkes için geçerli bir alt sınır veremeyiz. Tutar ülkeye, tedaviye ve tıklama maliyetine göre değişir. Hedef ülkenin güncel tıklama tahminini alıp kaç başvuru görebileceğinizi hesaplayın.'],
       ['Reklam bütçesi için devlet desteği var mı?', 'Hizmet ihracatı destekleri içinde reklam ve tanıtım başlıkları bulunur. Şartlar, oranlar ve üst sınırlar değişebildiği için burada rakam vermiyoruz. Güncel metni Ticaret Bakanlığından kontrol edin ve bütçenizi destek hiç gelmeyecekmiş gibi kurun.'],
       ['Bütçeyi Google ile Meta arasında nasıl bölmeliyim?', 'Hazır bir oran yoktur. Bütçe küçükse tek kanalla başlayın. İkisi de açıksa payı form sayısına göre değil, uygun başvuru başına maliyete göre değiştirin.'],
-      ['Ajans ücreti reklam bütçesine dahil mi?', 'İkisini ayrı yazın. Reklam bütçesi platforma, yönetim ücreti ajansa ödenir. Hasta başına tam maliyeti hesaplarken ikisini toplarsınız.'],
+      ['Ajans ücreti reklam bütçesine dahil mi?', 'İkisini ayrı yazın. Reklam bütçesi platforma, yönetim ücreti ajansa ödenir. Hasta başına tam maliyeti hesaplarken ikisini toplarsınız. Ücrete ne dahil olmalı, [ajans fiyatları](/blog/saglik-turizmi-reklam-ajansi-fiyatlari) rehberinde.'],
     ],
     sources: [
       ['Google: günlük bütçe ve harcama sınırları (İngilizce)', DAILY],
@@ -700,7 +700,7 @@ const BUDGET_GUIDE = {
       ['What is the minimum budget for medical tourism advertising?', 'We cannot give a minimum that applies to everyone. It depends on the country, treatment and cost per click. Take the current click estimate for your target country and work out how many inquiries it could bring.'],
       ['Is there government support for advertising costs in Türkiye?', 'Support for service exports includes advertising and promotion. We do not quote figures here, because conditions, rates and limits can change. Check the current text with the Ministry of Trade and plan your budget as if no support will arrive.'],
       ['How should I split the budget between Google and Meta?', 'There is no ready-made ratio. With a small budget, start with one channel. If both are running, adjust the split by cost per suitable inquiry, not by the number of forms.'],
-      ['Is the agency fee part of the ad budget?', 'Keep them separate. The ad budget goes to the platform and the management fee to the agency. Add them together when you calculate the full cost per patient.'],
+      ['Is the agency fee part of the ad budget?', 'Keep them separate. The ad budget goes to the platform and the management fee to the agency. Add them together when you calculate the full cost per patient. See what a fee should include in our [agency pricing guide](/blog/saglik-turizmi-reklam-ajansi-fiyatlari).'],
     ],
     sources: [
       ['Google: daily budgets and spending limits', DAILY],

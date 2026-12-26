@@ -95,7 +95,7 @@ export const AD_MANAGEMENT_TR = {
       alt: 'Ülkelere göre başvuruları, aday hunisini ve kanal dağılımını gösteren örnek sağlık turizmi CRM paneli',
       text: [
         'Bütçeyi hazır bir rakamdan değil, kapasitenizden çıkarırız: ayda kaç yeni yabancı hasta kabul edebilirsiniz, ekibiniz kaç başvuruya cevap verebilir ve bir hasta için en fazla ne harcayabilirsiniz? Hedef ülkedeki tıklama maliyetini de reklam hesabındaki güncel tahminle kontrol ederiz.',
-        'Reklam platformuna ödenen tutar ile yönetim ücreti teklifte ayrı yazılır. Hesaplama adımları için [bütçe rehberine](/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir) bakabilirsiniz. Reklam dışındaki kanalları da planlıyorsanız [pazarlama rehberi](/blog/saglik-turizmi-pazarlamasi-nasil-yapilir) iyi bir başlangıçtır.',
+        'Reklam platformuna ödenen tutar ile yönetim ücreti teklifte ayrı yazılır. Yönetim ücretine ne dahil olmalı, [ajans fiyatları](/blog/saglik-turizmi-reklam-ajansi-fiyatlari) rehberinde. Hesaplama adımları için [bütçe rehberine](/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir) bakabilirsiniz. Reklam dışındaki kanalları da planlıyorsanız [pazarlama rehberi](/blog/saglik-turizmi-pazarlamasi-nasil-yapilir) iyi bir başlangıçtır.',
       ],
     },
     {
