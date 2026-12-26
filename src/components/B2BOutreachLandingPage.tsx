@@ -139,7 +139,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
             </h1>
 
             <p className="text-base sm:text-xl text-slate-300 leading-relaxed mb-10">
-              Spam mesajlara son verin. Sektörünüzdeki karar vericilere (C-Level, Kurucu, Satın Alma Direktörleri) özel kurgulanan kişiselleştirilmiş LinkedIn outreach mimarisiyle ayda <strong>15-40 arası onaylı satış toplantısı</strong> oluşturun.
+              Spam mesajlara son verin. Sektörünüzdeki karar vericilere (C-Level, Kurucu, Satın Alma Direktörleri) özel kurgulanan kişiselleştirilmiş LinkedIn outreach mimarisiyle <strong>satış toplantıları</strong> oluşturun.
             </p>
 
             {/* CTA Group */}
@@ -164,14 +164,10 @@ export const B2BOutreachLandingPage: React.FC = () => {
             </div>
 
             {/* Quick Proof Metrics */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-10 border-t border-slate-800/80">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-16 pt-10 border-t border-slate-800/80">
               <div className="p-4 rounded-xl bg-slate-900/60 border border-slate-800">
                 <div className="text-2xl sm:text-3xl font-extrabold text-[#38BDF8]">%38+</div>
                 <div className="text-xs text-slate-400 mt-1">Ortalama Yanıt Oranı</div>
-              </div>
-              <div className="p-4 rounded-xl bg-slate-900/60 border border-slate-800">
-                <div className="text-2xl sm:text-3xl font-extrabold text-[#38BDF8]">15 - 40</div>
-                <div className="text-xs text-slate-400 mt-1">Aylık Nitelikli Toplantı</div>
               </div>
               <div className="p-4 rounded-xl bg-slate-900/60 border border-slate-800">
                 <div className="text-2xl sm:text-3xl font-extrabold text-[#38BDF8]">%100</div>
@@ -288,7 +284,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="w-5 h-5 text-[#38BDF8] shrink-0 mt-0.5" />
-                <span><strong>Algoritma Dostu Gönderim:</strong> Günlük limitlere uygun, hesap güvenliğini %100 koruyan bulut tabanlı otomasyon.</span>
+                <span><strong>Algoritma Dostu Gönderim:</strong> Günlük limitlere uygun bulut tabanlı otomasyon.</span>
               </li>
               <li className="flex items-start gap-3">
                 <CheckCircle2 className="w-5 h-5 text-[#38BDF8] shrink-0 mt-0.5" />

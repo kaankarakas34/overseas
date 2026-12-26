@@ -663,7 +663,7 @@ const ROUTES = [
       <section>
         <h2>LinkedIn B2B Outreach ve Otomatik Müşteri Edinimi</h2>
         <p>Overseas Marketing B2B büyüme birimi; teknoloji, SaaS, ihracat ve kurumsal hizmet firmalarının hedef pazar karar vericilerine (CEO, CMO, Kurucu Ortak, Satın Alma Direktörü) doğrudan ulaşmasını sağlayan kişiselleştirilmiş LinkedIn outreach mimarisi kurar.</p>
-        <p>Resmi çözüm partnerimiz <a href="https://www.b2blinkedin.marketing/linkedin-outreach/" target="_blank" rel="noopener noreferrer">b2blinkedin.marketing</a> ile entegre yürütülen süreçte spam şablonlar yerine, hesap güvenliğini %100 koruyan ve ayda 15-40 arası onaylı satış toplantısı üreten outbound sistemler inşa ediyoruz.</p>
+        <p>Resmi çözüm partnerimiz <a href="https://www.b2blinkedin.marketing/linkedin-outreach/" target="_blank" rel="noopener noreferrer">b2blinkedin.marketing</a> ile entegre yürütülen süreçte spam şablonlar yerine, satış toplantısı hedefleyen outbound sistemler inşa ediyoruz.</p>
       </section>
       <section style="margin-top: 30px;">
         <h2>B2B LinkedIn Outreach Sisteminin Temel Avantajları</h2>
