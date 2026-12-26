@@ -80,7 +80,7 @@ export const GetQuotePage: React.FC = () => {
     <div className="om-page min-h-screen overflow-x-clip pt-32 pb-24 sm:pt-36">
       <ArcticBackdrop />
       <SEOHead
-        title={isEn ? "Get Custom Proposal & Budget Analysis | Overseas Marketing" : "Sağlık Turizmi Teklif Al | Bütçe ve CPL Analizi | Overseas Marketing"}
+        title={isEn ? "Get Custom Proposal & Budget Analysis | Overseas Marketing" : "Sağlık Turizmi Reklam Teklifi Al | Overseas Marketing"}
         description={isEn
           ? "Request a customized healthcare marketing proposal: Estimated cost-per-lead, target market roadmap, and digital acquisition budget."
           : "Kliniğinize özel sağlık turizmi pazarlama teklifi alın: Tahmini lead başı maliyet (CPL), hedef ülke büyüme planı ve reklam bütçe simülasyonu."}

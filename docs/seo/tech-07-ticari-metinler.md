@@ -11,3 +11,13 @@ Ana sayfanın ana niyeti klinik ve hastanelerin ajans seçimi. Türkçe title, H
 NAV-01’de performans reklam yönetimi, video/prodüksiyon, sosyal medya yönetimi ve CRM/lead takibi için her çiftte rol, niyet ve kelime kümesi aynı. NAV-02 alternatif adresi aynı hizmete eşliyor. Sekiz URL × iki Chromium modu test edildi. Statik belgelerde alternatif adresler kendilerini canonical gösteriyor; React yüklenince her çift aynı hizmet H1’ini, açıklamayı ve /hizmetler/ canonical adresini veriyor. Dört çift için ayrı ticari niyet kanıtı yok. İçerik kararı mevcut metni korumak. Canonical tutarsızlığı TECH-03 bulgusudur.
 
 Tam beklenen title, H1, description ve canonical değerleri tech-07-hizmet-ciftleri.json içinde. Tekrar: npm run build, yerelde Vite preview başlat, CHROMIUM_EXECUTABLE=/usr/bin/chromium node scripts/auditCommercialPairs.mjs http://127.0.0.1:PORT çıktısını bu JSON ile karşılaştır. Test statik dosya için dizin adresini açar. Üretim HTTP yönlendirmesi ayrıca ölçülmelidir.
+
+## 26 Aralık 2026 güncellemesi
+
+CSV güncel derlemeden yenilendi: 44 ticari sayfa. Kısa adresler asıl sayfaya bağlı olduğu için, `/saglik-turizmi-reklam-ajansi` ise ana sayfaya birleştiği için listeden çıktı. Yukarıdaki dört hizmet çifti böylece kapandı.
+
+- 201 sayfanın tamamında title, H1 ve açıklama tekil; tekrar yok.
+- 15 başlık kısaltıldı. Türkçe başlıklardaki İngilizce ekler (Dental Marketing Turkey, IVF Marketing Turkey, UK Patient Acquisition) kalktı.
+- LinkedIn sayfasının açıklamasındaki sonuç vaadi kalktı.
+- Kullanıcının odak dışı bıraktığı dermatoloji, medikal estetik ve fizik tedavi başlıklarına dokunulmadı.
+- Rehber sayfalarındaki uzun başlıklar marka ekinden geliyor; soru kısmı başta olduğu için bırakıldı.

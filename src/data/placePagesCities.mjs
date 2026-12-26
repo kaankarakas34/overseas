@@ -18,7 +18,7 @@ const IST_TR = {
   metaDesc: 'İstanbul sağlık turizmi reklam ajansı: 2.252 yetkili tesisin bulunduğu şehirde klinik seçilme nedeni, SEO, GEO, Google Ads, sosyal medya ve CRM planı.',
   overview: 'Overseas İstanbul’da çalışan bir sağlık turizmi reklam ajansıdır. Bu şehirde sorun görünmek değil, binlerce yetkili tesis arasında neden sizin seçileceğinizi anlatmaktır; reklamı, siteyi ve başvuru takibini bu cevabın etrafında kurarız.',
   faq: [
-    { q: 'İstanbul’da yüz yüze görüşebilir miyiz?', a: 'Evet, İstanbul’dayız. İlk görüşme çevrim içi de olabilir, yüz yüze de; hangisini istediğinizi formda yazın.' },
+    { q: 'İstanbul’da yüz yüze görüşebilir miyiz?', a: 'Evet, ofisimiz Kağıthane Çeliktepe’de. İlk görüşme çevrim içi de olabilir, yüz yüze de; hangisini istediğinizi formda yazın.' },
     { q: 'Avrupa ve Anadolu yakası için ayrı sayfa gerekir mi?', a: 'Yabancı hasta için çoğu zaman gerekmez. O, ilçeyi değil havalimanına uzaklığı ve konaklamayı sorar. Ayrı sayfa ancak iki yakada gerçek şubeniz varsa anlamlıdır.' },
     { q: 'Yetki belgemiz yoksa başlayabilir misiniz?', a: 'Site düzeni, ölçüm ve içerik hazırlığı yapılabilir. Yurt dışına yönelik sağlık turizmi reklamı yetki belgesi alınmadan açılmaz.' },
   ],
@@ -31,6 +31,15 @@ const IST_TR = {
       text: [
         'Kliniğin hangi ülkeden, hangi tedavi için hasta alabileceğini belirler; sayfayı, reklamı ve başvuru sürecini buna göre kurar. Tedaviyi klinik verir, hastayla sözleşmeyi klinik yapar.',
         'Altı branşta çalışıyoruz: [diş](/dis-klinigi-reklam-ajansi), [saç ekimi](/sac-ekimi-reklam-ajansi), [estetik cerrahi](/plastik-cerrahi-reklam-ajansi), [yüz cerrahisi](/yuz-cerrahisi-reklam-ajansi), [göz](/goz-klinigi-reklam-ajansi) ve [tüp bebek](/tup-bebek-reklam-ajansi).',
+      ],
+    },
+    {
+      id: 'istanbul-ofis-adresi',
+      kicker: 'Ofisimiz',
+      title: 'Overseas’ın İstanbul ofisi nerede?',
+      text: [
+        'Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / İstanbul.',
+        'Yüz yüze görüşmek isterseniz [iletişim sayfasından](/iletisim) yazın, günü birlikte belirleyelim. Kliniğiniz başka bir ilçede veya şehirdeyse görüşme çevrim içi de yapılır.',
       ],
     },
     {
@@ -99,7 +108,7 @@ const IST_EN = {
   metaDesc: 'Istanbul health tourism advertising agency: how a clinic stands out in a city with 2,252 authorised facilities, with SEO, GEO, Google Ads, social media and CRM.',
   overview: 'Overseas is a health tourism advertising agency working in Istanbul. The problem here is not being visible; it is explaining why a patient should choose you among thousands of authorised facilities. We build ads, website and inquiry tracking around that answer.',
   faq: [
-    { q: 'Can we meet in person in Istanbul?', a: 'Yes, we are in Istanbul. The first meeting can be online or in person; tell us in the form which you prefer.' },
+    { q: 'Can we meet in person in Istanbul?', a: 'Yes, our office is in Çeliktepe, Kağıthane. The first meeting can be online or in person; tell us in the form which you prefer.' },
     { q: 'Do the European and Asian sides need separate pages?', a: 'Usually not for foreign patients. They ask about airport distance and accommodation, not the district. Separate pages make sense only if you have real branches on both sides.' },
     { q: 'Can you start if we have no authorisation yet?', a: 'We can prepare site structure, tracking and content. Health tourism ads aimed abroad do not start before the authorisation is issued.' },
   ],
@@ -112,6 +121,15 @@ const IST_EN = {
       text: [
         'It works out which countries and treatments the clinic can serve, then builds the page, the ad and the inquiry process around that. The clinic provides the treatment and signs the contract with the patient.',
         'We work in six branches: [dental](/dis-klinigi-reklam-ajansi), [hair transplant](/sac-ekimi-reklam-ajansi), [plastic surgery](/plastik-cerrahi-reklam-ajansi), [facial surgery](/yuz-cerrahisi-reklam-ajansi), [eye care](/goz-klinigi-reklam-ajansi) and [IVF](/tup-bebek-reklam-ajansi).',
+      ],
+    },
+    {
+      id: 'istanbul-ofis-adresi',
+      kicker: 'Our office',
+      title: 'Where is the Overseas office in Istanbul?',
+      text: [
+        'Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / Istanbul, Türkiye.',
+        'To meet in person, write to us on the [contact page](/iletisim) and we will agree on a day. If your clinic is in another district or city, we can also meet online.',
       ],
     },
     {

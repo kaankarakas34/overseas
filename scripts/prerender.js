@@ -492,7 +492,7 @@ const ROUTES = [
   {
     path: '/b2b-linkedin-outreach',
     title: 'B2B LinkedIn Outreach & Müşteri Edinimi | Overseas Marketing',
-    description: 'Hedef pazarınızdaki karar vericilere (CEO, Kurucu, C-Level) doğrudan ulaşan, soğuk mesajları nitelikli B2B toplantılarına dönüştüren otomatik LinkedIn Outreach büyüme sistemi.',
+    description: 'B2B LinkedIn outreach: hedef şirketlerdeki karar vericileri belirleyen, kişiye uygun mesajla ulaşan ve görüşme taleplerini takip eden çalışma.',
     h1: 'Hedef Müşterilerinize Doğrudan Ulaşın, Takviminizi Nitelikli B2B Toplantılarla Doldurun.',
     content: `
       <section>
@@ -586,7 +586,7 @@ const ROUTES = [
   },
   {
     path: '/teklif-al',
-    title: 'Sağlık Turizmi Teklif Al | Bütçe ve CPL Analizi | Overseas Marketing',
+    title: 'Sağlık Turizmi Reklam Teklifi Al | Overseas Marketing',
     description: 'Kliniğinize özel sağlık turizmi pazarlama teklifi alın: Tahmini lead başı maliyet (CPL), hedef ülke büyüme planı ve reklam bütçe simülasyonu.',
     h1: 'Kliniğinize Özel Sağlık Turizmi Pazarlama Teklifi ve Bütçe Planı',
     content: `

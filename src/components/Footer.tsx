@@ -181,7 +181,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
               </div>
               <div className="flex items-start gap-2">
                 <Globe2 className="w-3.5 h-3.5 text-[#60A5FA] shrink-0 mt-0.5" />
-                <span className="text-[11px] text-slate-400">Istanbul, Turkey · London, United Kingdom</span>
+                <span className="text-[11px] text-slate-400">{t.contact.addressText}</span>
               </div>
             </div>
           </div>

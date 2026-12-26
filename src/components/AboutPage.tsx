@@ -77,10 +77,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation }) => {
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#222222] pt-28 pb-20">
       <SEOHead
-        title={isEn ? "About Us | Overseas Marketing Health Tourism Agency" : "Overseas Marketing Hakkında | Sağlık Turizmi Reklam ve Büyüme Ajansı"}
+        title={isEn ? "About Us | Overseas Marketing Health Tourism Agency" : "Hakkımızda | Overseas Sağlık Turizmi Reklam Ajansı"}
         description={isEn
-          ? "Overseas Marketing is a digital growth agency specializing in medical tourism marketing, SEO/GEO, CRM, and patient acquisition for clinics, doctors, and hospitals."
-          : "Overseas Marketing; sağlık turizminde klinik, doktor ve hastaneler için uluslararası hasta kazanımı, reklam yönetimi, SEO, GEO ve CRM altyapısı kuran dijital büyüme ajansıdır."}
+          ? "Overseas Marketing is a health tourism digital marketing and advertising agency based in Istanbul. We work on ads, SEO, GEO, websites and CRM for clinics and hospitals."
+          : "Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır. Klinik ve hastaneler için reklam, SEO, GEO, web sitesi ve CRM hizmeti verir."}
         canonicalUrl="https://www.overseas.marketing/hakkimizda"
       />
       <JsonLdSchema type="home" customTitle="Hakkımızda" customUrl="https://www.overseas.marketing/hakkimizda" />
@@ -100,8 +100,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation }) => {
         </h1>
         <p className="text-lg text-[#595F69] max-w-3xl leading-relaxed">
           {isEn
-            ? "Overseas Marketing is a specialized digital marketing and technology agency focused exclusively on medical tourism and cross-border healthcare growth. We design the entire patient acquisition pipeline from paid advertising to first contact, sales follow-up, and performance analytics."
-            : "Overseas Marketing, sağlık turizmi ve uluslararası büyüme alanlarına odaklanan bir dijital pazarlama ve teknoloji ajansıdır. Klinikler, doktorlar, hastaneler ve sağlık turizmi şirketleri için hasta kazanımının reklamdan ilk temasa, satış takibinden raporlamaya kadar uzanan dijital altyapısını tasarlar."}
+            ? "Overseas Marketing is a health tourism digital marketing and advertising agency based in Istanbul. Our office is in Kağıthane. We design the entire patient acquisition pipeline from paid advertising to first contact, sales follow-up, and performance analytics."
+            : "Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır. Ofisimiz Kağıthane’dedir. Klinikler, doktorlar, hastaneler ve sağlık turizmi şirketleri için hasta kazanımının reklamdan ilk temasa, satış takibinden raporlamaya kadar uzanan dijital altyapısını tasarlar."}
         </p>
       </section>
 
@@ -113,21 +113,21 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation }) => {
           </h2>
           <p className="text-base text-[#16202E] font-medium leading-relaxed mb-4">
             {isEn
-              ? "Overseas Marketing is a digital growth and technology agency. We do not provide medical services, clinical treatments, or patient guarantees. Our mission is to provide healthcare organizations with transparent marketing strategies, software infrastructure, and international patient acquisition consulting in full compliance with advertising regulations."
+              ? "We do not provide medical services, clinical treatments, or patient guarantees. Our mission is to provide healthcare organizations with transparent marketing strategies, software infrastructure, and international patient acquisition consulting in full compliance with advertising regulations."
               : "Ajansın çalışma modeli; performans pazarlama, uluslararası SEO, üretken yapay zekâ aramalarına yönelik GEO, dönüşüm odaklı web geliştirme, CRM ve yapay zekâ otomasyonlarını aynı büyüme hedefi etrafında birleştirir. Overseas Marketing sağlık hizmeti vermez; sağlık kuruluşlarına pazarlama, yazılım ve büyüme danışmanlığı sağlar."}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-[#446CB5]/20 text-xs sm:text-sm text-[#595F69]">
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-[#446CB5] shrink-0" />
-              <span>Sağlık Bakanlığı Mevzuatına Uyum</span>
+              <span>{isEn ? "Work aligned with Ministry of Health rules" : "Sağlık Bakanlığı Mevzuatına Uyum"}</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-[#446CB5] shrink-0" />
-              <span>KVKK & GDPR Standartlarında Veri Güvenliği</span>
+              <span>{isEn ? "Data handling under KVKK and GDPR" : "KVKK & GDPR Standartlarında Veri Güvenliği"}</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-[#446CB5] shrink-0" />
-              <span>Uluslararası Arama ve GEO Uyumu</span>
+              <span>{isEn ? "International search and GEO" : "Uluslararası Arama ve GEO Uyumu"}</span>
             </div>
           </div>
         </div>

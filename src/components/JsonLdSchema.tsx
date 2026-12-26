@@ -40,7 +40,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
     ...organizationIdentity,
     alternateName: 'Overseas Marketing Sağlık Turizmi Reklam Ajansı',
     image: `${DOMAIN}/images/hero_health_tech.jpg`,
-    description: 'Sağlık turizminde performans pazarlama, uluslararası SEO, GEO, dönüşüm odaklı web siteleri, özel CRM ve yapay zekâ otomasyonları sunan dijital büyüme ajansı.',
+    description: 'Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır. Klinik, hastane ve hekimler için reklam yönetimi, SEO, GEO, web sitesi, sosyal medya, CRM ve yapay zekâ otomasyonu hizmeti verir.',
     telephone: '+90 536 319 76 97',
     address: {
       '@type': 'PostalAddress',

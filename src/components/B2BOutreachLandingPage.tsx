@@ -75,7 +75,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
     <div className="min-h-screen bg-[#0E1726] text-slate-100 flex flex-col selection:bg-[#0A66C2] selection:text-white font-sans antialiased">
       <SEOHead
         title="B2B LinkedIn Outreach & Müşteri Edinimi | Overseas Marketing"
-        description="Hedef pazarınızdaki karar vericilere (CEO, Kurucu, C-Level) doğrudan ulaşan, soğuk mesajları nitelikli B2B toplantılarına dönüştüren otomatik LinkedIn Outreach büyüme sistemi."
+        description="B2B LinkedIn outreach: hedef şirketlerdeki karar vericileri belirleyen, kişiye uygun mesajla ulaşan ve görüşme taleplerini takip eden çalışma."
         canonicalUrl="https://www.overseas.marketing/b2b-linkedin-outreach"
         robots="index, follow"
         hasEnAlternate={false}

@@ -223,7 +223,7 @@ export const translations = {
     },
     // Footer
     footer: {
-      desc: 'Sağlık turizminde klinik ve hekimlerin küresel pazarlarda büyümesini sağlayan entegre performans pazarlama, uluslararası SEO, GEO ve yapay zekâ ajansı.',
+      desc: 'Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır. Reklam yönetimi, SEO, GEO, web sitesi, sosyal medya ve CRM hizmeti verir.',
       colServices: 'Hizmetler',
       colBranches: 'Branşlar',
       colMarkets: 'Hedef Pazarlar',
@@ -467,7 +467,7 @@ export const translations = {
     },
     // Footer
     footer: {
-      desc: 'Integrated performance marketing, international SEO, GEO, and artificial intelligence agency helping healthcare providers expand globally.',
+      desc: 'Overseas Marketing is a health tourism digital marketing and advertising agency based in Istanbul. We work on ad management, SEO, GEO, websites, social media and CRM.',
       colServices: 'Services',
       colBranches: 'Specialties',
       colMarkets: 'Target Markets',
