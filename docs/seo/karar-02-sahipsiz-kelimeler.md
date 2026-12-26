@@ -1,6 +1,6 @@
 # KARAR-02 · Sahibi olmayan 250 ifade
 
-Tarih: 27.12.2026. Liste: [karar-02-sahipsiz-kelimeler.csv](karar-02-sahipsiz-kelimeler.csv). Durum: kullanıcı onayı bekliyor; `keyword-task-map.csv` değişmedi.
+Tarih: 27.12.2026. Liste: [karar-02-sahipsiz-kelimeler.csv](karar-02-sahipsiz-kelimeler.csv). Durum: kullanıcı 27.12.2026 tarihinde onayladı; `keyword-task-map.csv` güncellendi. Listeden çıkan 87 ifade bu kayıttaki CSV dosyasında durur.
 
 | Öneri | Sayı | Anlamı |
 | --- | --- | --- |

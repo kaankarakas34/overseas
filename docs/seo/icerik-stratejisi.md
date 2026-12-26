@@ -8,7 +8,7 @@ Overseas İstanbul'da, sağlık turizmi alanında çalışan bir dijital pazarla
 
 | Dosya | İçinde ne var |
 |---|---|
-| [keyword-task-map.csv](keyword-task-map.csv) | 1.326 ifadenin her biri: hedef sayfa ve Notion görevi |
+| [keyword-task-map.csv](keyword-task-map.csv) | 1.258 ifadenin her biri: hedef sayfa ve Notion görevi |
 | [icerik-plani.csv](icerik-plani.csv) | 132 sayfa: sıra, iş, ana sorgu, önerilen H1 ve H2'ler |
 | [ic-link-plani.csv](ic-link-plani.csv) | 836 bağlantı önerisi: kaynak, hedef, bağlantı metni, uygulama dalgası |
 | [keyword-url-map.csv](keyword-url-map.csv) | 15 ana sorgunun Search Console kanıtı |
@@ -18,7 +18,7 @@ Ayrıntılı brifler `seogeo/Overseas_Project/Reference_Archive_2026-12-17/01_SE
 ## Kelime evreni nasıl kullanılıyor
 
 - Evren kilitlidir. Yeni kelime yalnız öneri olur; kullanıcı onayıyla eklenir.
-- 1.060 ifadenin bir görevi var. 250 ifadenin sahibi belirsiz (KARAR-02). 16 ifade yalnız araştırma içindir, hedeflenmez.
+- 27.12.2026: 19 ifade eklendi, sahibi belirsiz 250 ifade KARAR-02 ile karara bağlandı (70 sayfaya, 93 bağlama, 87 liste dışı). 16 ifade yalnız araştırma içindir, hedeflenmez.
 - Evrende arama hacmi yok. Kelime sayısı önem göstergesi değildir; öncelik işe yakınlık ve Google kanıtıyla verilir.
 - Bir niyetin tek sahibi olur. Aynı niyetteki yazım farkları aynı sayfada karşılanır.
 
@@ -111,7 +111,7 @@ Yayından sonra 28. günde sorgu, gösterim ve nitelikli başvuru okunur. Veri y
 
 1. Bu strateji ve üretim sırası (STRATEJI-01)
 2. Ajans sayfalarının sahiplik kararları (NAV-10)
-3. Sahibi belirsiz 250 ifade (KARAR-02)
+3. Sahibi belirsiz 250 ifade (KARAR-02, 27.12.2026 karara bağlandı)
 4. Ana sayfa metin değişikliği (MONEY-01)
 
 Site dışı çalışmalar bu stratejide yoktur; kullanıcı söylemeden başlamaz.
