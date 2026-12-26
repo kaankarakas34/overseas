@@ -103,6 +103,11 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation }) => {
             ? "Overseas Marketing is a health tourism digital marketing and advertising agency based in Istanbul. Our office is in Kağıthane. We design the entire patient acquisition pipeline from paid advertising to first contact, sales follow-up, and performance analytics."
             : "Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır. Ofisimiz Kağıthane’dedir. Klinikler, doktorlar, hastaneler ve sağlık turizmi şirketleri için hasta kazanımının reklamdan ilk temasa, satış takibinden raporlamaya kadar uzanan dijital altyapısını tasarlar."}
         </p>
+        <p className="mt-4 text-lg text-[#595F69] max-w-3xl leading-relaxed">
+          {isEn
+            ? "We serve clinics in Istanbul and Antalya. We also work online with clinics in Mexico, Thailand, the United Kingdom, Poland, Panama, Switzerland, Germany and China."
+            : "İstanbul ve Antalya’daki kliniklere hizmet veriyoruz. Meksika, Tayland, İngiltere, Polonya, Panama, İsviçre, Almanya ve Çin’deki kliniklerle de çevrim içi çalışırız."}
+        </p>
       </section>
 
       {/* Explicit Regulatory / Entity Distinction Box */}

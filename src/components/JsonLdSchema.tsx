@@ -24,6 +24,9 @@ interface JsonLdSchemaProps {
 
 const DOMAIN = 'https://www.overseas.marketing';
 
+// Kullanıcının 26.12.2026'da bildirdiği hizmet bölgesi; Hakkımızda metniyle aynı kalmalı.
+const SERVICE_AREA = ['TR', 'MX', 'TH', 'GB', 'PL', 'PA', 'CH', 'DE', 'CN'];
+
 export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
   type = 'home',
   service,
@@ -99,7 +102,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
       name: service.title,
       description: service.metaDesc || service.shortDesc,
       provider: { '@type': 'ProfessionalService', '@id': organizationIdentity['@id'], name: 'Overseas Marketing', url: DOMAIN },
-      areaServed: ['TR', 'GB', 'DE', 'US', 'AE'],
+      areaServed: SERVICE_AREA,
       serviceType: service.category,
       url: activeUrl,
     };
@@ -112,7 +115,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
       name: branch.title,
       description: branch.metaDesc || branch.shortDesc,
       provider: { '@type': 'ProfessionalService', '@id': organizationIdentity['@id'], name: 'Overseas Marketing', url: DOMAIN },
-      areaServed: ['TR', 'GB', 'DE', 'US', 'AE'],
+      areaServed: SERVICE_AREA,
       serviceType: 'Sağlık Turizmi Branş Pazarlaması',
       url: activeUrl,
     };

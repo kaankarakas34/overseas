@@ -39,7 +39,7 @@ const IST_TR = {
       title: 'Overseas’ın İstanbul ofisi nerede?',
       text: [
         'Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / İstanbul.',
-        'Yüz yüze görüşmek isterseniz [iletişim sayfasından](/iletisim) yazın, günü birlikte belirleyelim. Kliniğiniz başka bir ilçede veya şehirdeyse görüşme çevrim içi de yapılır.',
+        'Yüz yüze görüşmek isterseniz [iletişim sayfasından](/iletisim) yazın, günü birlikte belirleyelim. İstanbul dışında Antalya’daki kliniklere de hizmet veriyoruz. Kliniğiniz başka bir şehirde veya ülkedeyse çevrim içi görüşürüz.',
       ],
     },
     {
@@ -129,7 +129,7 @@ const IST_EN = {
       title: 'Where is the Overseas office in Istanbul?',
       text: [
         'Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / Istanbul, Türkiye.',
-        'To meet in person, write to us on the [contact page](/iletisim) and we will agree on a day. If your clinic is in another district or city, we can also meet online.',
+        'To meet in person, write to us on the [contact page](/iletisim) and we will agree on a day. We also serve clinics in Antalya. If your clinic is in another city or country, we can meet online.',
       ],
     },
     {
