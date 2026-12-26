@@ -1137,8 +1137,13 @@ const plainMarkup = html => html
   .replace(/<(?:img|input|link|meta|source)\b[^>]*>/g, '')
   .replace(/<\/?(?:button|main|picture)\b[^>]*>/g, ' ')
   .replace(/<([a-z][a-z0-9]*)(\s[^>]*)>/g, (_, tag, attrs) => `<${tag}${(attrs.match(KEEP_ATTRS) || []).join('')}>`)
-  .replace(/<\/span></g, '</span> <')
-  .replace(/<(div|span|p)>\s*<\/\1>/g, '');
+  .replace(/<\/span></g, '</span> <');
+
+// Resmi veya simgesi atılınca boş kalan etiketleri içten dışa siler.
+const dropEmpty = html => {
+  const next = html.replace(/<(li|ul|div|span|p|a)(?:\shref="[^"]*")?>\s*<\/\1>/g, '');
+  return next === html ? html : dropEmpty(next);
+};
 
 async function readPage(route) {
   const html = await renderPage(route.path);
@@ -1153,7 +1158,7 @@ async function readPage(route) {
     robots: first(/<meta[^>]*name="robots"[^>]*content="([^"]+)"/, 'robots'),
     canonical: first(/<link[^>]*rel="canonical"[^>]*href="([^"]+)"/, 'canonical'),
     schemas: [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.stringify(JSON.parse(m[1])).replaceAll('<', '\\u003c')),
-    body: plainMarkup(html.slice(html.indexOf('<main'), html.lastIndexOf('</main>'))),
+    body: dropEmpty(plainMarkup(html.slice(html.indexOf('<main'), html.lastIndexOf('</main>')))),
   };
 }
 
