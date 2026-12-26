@@ -44,7 +44,10 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
     telephone: '+90 536 319 76 97',
     address: {
       '@type': 'PostalAddress',
-      addressLocality: 'İstanbul',
+      streetAddress: 'Çeliktepe Mah. İsmet İnönü Cd. No:11/501',
+      postalCode: '34413',
+      addressLocality: 'Kağıthane',
+      addressRegion: 'İstanbul',
       addressCountry: 'TR',
     },
     founder: {

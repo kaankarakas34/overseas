@@ -196,7 +196,7 @@ export const translations = {
       successDesc: 'En geç 2 saat içinde uzman ekibimiz sizinle iletişime geçerek toplantı takvimini netleştirecektir.',
       directContactTitle: 'Doğrudan İletişim',
       phoneText: '0536 319 76 97',
-      addressText: 'Maslak Mah. Büyükdere Cad. No:255 Sarıyer / İstanbul',
+      addressText: 'Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / İstanbul',
       hoursText: 'Pzt - Cmt: 09:00 - 19:00'
     },
     // Consultation Modal
@@ -440,7 +440,7 @@ export const translations = {
       successDesc: 'Our international medical marketing team will reach out within 2 hours to confirm your consultation schedule.',
       directContactTitle: 'Direct Contact',
       phoneText: '+90 536 319 76 97',
-      addressText: 'Maslak Mah. Buyukdere Cad. No:255 Sariyer / Istanbul, Turkey',
+      addressText: 'Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / Istanbul, Türkiye',
       hoursText: 'Mon - Sat: 09:00 - 19:00 (GMT+3)'
     },
     // Consultation Modal

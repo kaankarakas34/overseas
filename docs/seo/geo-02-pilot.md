@@ -30,7 +30,7 @@ Ham kayıt: `geo-02-pilot-2026-12-26.csv` (41 satır: soru, anılma, görünen k
 |---|---|
 | Schema'daki LinkedIn adresi 404, Instagram hesabı boş, X hesabı başka bir firmaya ait | Düzeltildi: doğrulanan LinkedIn ve Instagram hesapları yazıldı, X kaldırıldı (GEO-04, PR-10) |
 | İki platform da şirketin resmî unvanını sitede bulamadı | Unvan kullanıcıdan gelecek (GEO-04) |
-| Site Maslak, LinkedIn Kağıthane adresini gösteriyor | Doğru adres kullanıcıdan gelecek (GEO-04, YEREL-01) |
+| Site Maslak, LinkedIn Kağıthane adresini gösteriyor | Düzeltildi: kullanıcı Kağıthane adresini doğruladı, site ve schema güncellendi (GEO-04, YEREL-01) |
 | Bağımsız yorum ve referans bulunamıyor | İzinli müşteri örneği (GEO-12, PR-08); dış çalışma kullanıcı onayı bekler |
 | Ajans keşfi sorularında rakipler anılıyor | Marka adı ile "sağlık turizmi reklam ajansı" ifadesini birlikte kullanan sayfalar (MONEY-03, CNT-01) |
 

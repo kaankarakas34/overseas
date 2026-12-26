@@ -580,7 +580,7 @@ const ROUTES = [
       <section>
         <h2>Doğrudan İletişim & Strateji Görüşmesi</h2>
         <p>Telefon: 0536 319 76 97 | E-posta: info@overseas.marketing</p>
-        <p>Maslak Mah. Büyükdere Cad. No:255, Sarıyer / İstanbul</p>
+        <p>Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / İstanbul</p>
       </section>
     `
   },

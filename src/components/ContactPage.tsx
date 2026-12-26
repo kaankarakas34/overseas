@@ -293,7 +293,7 @@ export const ContactPage: React.FC = () => {
                   <div>
                     <div className="text-[15px] text-om-muted">{isEn ? "Location" : "Adres"}</div>
                     <div className="font-medium text-om-navy">
-                      Maslak Mah. Büyükdere Cad. No:255, Sarıyer / İstanbul
+                      Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / İstanbul
                     </div>
                   </div>
                 </div>
