@@ -68,7 +68,7 @@ export const SOCIAL_MEDIA_TR = {
       title: 'Sosyal medya yönetimi ile reklam aynı şey mi?',
       text: [
         'Hayır. Hesap yönetimi, profili ziyaret eden kişinin aradığını bulmasını sağlar. Reklam ise sizi henüz tanımayan kişilere ulaşır; bütçesi, hedeflemesi ve raporu ayrıdır.',
-        'İkisi birlikte çalışır, çünkü reklamı gören kişi çoğu zaman önce hesaba bakar. Ücretli tarafı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasında, Instagram kurulumunu [Instagram reklamları rehberinde](/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir) anlattık.',
+        'İkisi birlikte çalışır, çünkü reklamı gören kişi çoğu zaman önce hesaba bakar. Ücretli tarafı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasında, Instagram kurulumunu [Instagram reklamları rehberinde](/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir) anlattık. Hesabı kendi ekibiniz yürütecekse [klinik sosyal medya kontrol listesini](/blog/klinik-sosyal-medya-yonetimi-nasil-yapilir), teklif topluyorsanız [ajans seçme sorularını](/blog/saglik-turizmi-sosyal-medya-ajansi-secimi) kullanın.',
       ],
     },
     {
@@ -164,7 +164,7 @@ export const SOCIAL_MEDIA_EN = {
       title: 'Is social media management the same as advertising?',
       text: [
         'No. Account management helps people who visit your profile find what they need. Advertising reaches people who do not know you yet and has its own budget, targeting and reporting.',
-        'They work together, because people who see an ad often check the account first. The paid side is covered on our [advertising management](/hizmetler/performans-pazarlama) page.',
+        'They work together, because people who see an ad often check the account first. The paid side is covered on our [advertising management](/hizmetler/performans-pazarlama) page. If your own team runs the account, use the [clinic social media checklist](/blog/klinik-sosyal-medya-yonetimi-nasil-yapilir). If you are comparing offers, see the [questions to ask an agency](/blog/saglik-turizmi-sosyal-medya-ajansi-secimi).',
       ],
     },
     {

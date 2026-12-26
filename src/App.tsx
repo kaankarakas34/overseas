@@ -3,6 +3,7 @@ import { DOCTOR_BRAND_EN, DOCTOR_BRAND_TR } from './data/doctorBrandPage.mjs';
 import { DOCTOR_SEO_EN, DOCTOR_SEO_TR } from './data/doctorSeoGeoPage.mjs';
 import { DOCTOR_LINKEDIN_EN, DOCTOR_LINKEDIN_TR } from './data/doctorLinkedinPage.mjs';
 import { DOCTOR_PR_EN, DOCTOR_PR_TR } from './data/doctorPrPage.mjs';
+import { DOCTOR_VIDEO_EN, DOCTOR_VIDEO_TR } from './data/socialContentGuides.mjs';
 import { DOCTOR_PENALTY_EN, DOCTOR_PENALTY_TR, DOCTOR_REGULATION_EN, DOCTOR_REGULATION_TR } from './data/doctorLawGuides.mjs';
 import React, { useState, useEffect, Suspense, lazy } from 'react';
 import { Navigate, Routes, Route, useNavigate, useLocation, useParams } from 'react-router-dom';
@@ -258,6 +259,7 @@ const DOCTOR_SERVICE_PAGES = [
   [DOCTOR_SEO_TR, DOCTOR_SEO_EN],
   [DOCTOR_LINKEDIN_TR, DOCTOR_LINKEDIN_EN],
   [DOCTOR_PR_TR, DOCTOR_PR_EN],
+  [DOCTOR_VIDEO_TR, DOCTOR_VIDEO_EN],
   [DOCTOR_REGULATION_TR, DOCTOR_REGULATION_EN],
   [DOCTOR_PENALTY_TR, DOCTOR_PENALTY_EN],
 ];

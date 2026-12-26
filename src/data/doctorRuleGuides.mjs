@@ -397,7 +397,7 @@ export const DOCTOR_RULE_GUIDES = [
         ['Özel hayatımı paylaşmam yasak mı?', 'Yönetmelik sağlık alanındaki tanıtımı düzenler. Kişisel paylaşımın içine klinik, işlem veya hasta girerse aynı kurallar uygulanır.'],
       ],
       sources: [RULE_TR],
-      related: { title: 'İlgili sayfalar', text: NOTE_TR + ' Ücretli reklam için [doktor Instagram reklamı](' + INSTA + '), hesabı birlikte yürütmek için [doktor marka yönetimi](/doktor-marka-yonetimi) sayfasına bakın.' },
+      related: { title: 'İlgili sayfalar', text: NOTE_TR + ' Ücretli reklam için [doktor Instagram reklamı](' + INSTA + '), konu planı için [içerik takvimi örneği](/blog/doktor-sosyal-medya-icerik-takvimi), hesabı birlikte yürütmek için [doktor marka yönetimi](/doktor-marka-yonetimi) sayfasına bakın.' },
       cta: { title: 'Son on gönderinizi birlikte kontrol edelim', text: 'Hesap adresinizi yazın. Riskli olanları ve yerine ne paylaşılabileceğini konuşalım.', button: 'Ön Görüşme Al' },
     },
     en: {
@@ -470,7 +470,7 @@ export const DOCTOR_RULE_GUIDES = [
         ['Is sharing my private life banned?', 'The regulation covers promotion in health care. If a personal post includes your clinic, a procedure or a patient, the same rules apply.'],
       ],
       sources: [RULE_EN],
-      related: { title: 'Related pages', text: NOTE_EN + ' For paid ads, see [Instagram ads for doctors](' + INSTA + '). For help running your account, see [doctor brand management](/doktor-marka-yonetimi).' },
+      related: { title: 'Related pages', text: NOTE_EN + ' For paid ads, see [Instagram ads for doctors](' + INSTA + '). To plan topics, use the [sample content calendar](/blog/doktor-sosyal-medya-icerik-takvimi). For help running your account, see [doctor brand management](/doktor-marka-yonetimi).' },
       cta: { title: 'Let us check your last ten posts', text: 'Send us your account. We will discuss which posts carry a risk and what you could share instead.', button: 'Request a Consultation' },
     },
   },
