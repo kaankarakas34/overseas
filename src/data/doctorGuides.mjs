@@ -9,6 +9,7 @@ const PANEL = 'https://support.google.com/knowledgepanel/answer/7534842';
 const REMOVE = 'https://support.google.com/websearch/answer/9673730';
 
 const SITE = '/blog/doktor-web-sitesi-nasil-olmali';
+const WEBSITE = '/doktor-web-sitesi-tasarimi';
 const PRACTICE = '/blog/muayenehane-dijital-kimlik-yonetimi';
 const AUDIT = '/blog/doktor-dijital-gorunurluk-analizi';
 const ENTITY = '/blog/doktor-entity-seo-nedir';
@@ -132,7 +133,7 @@ const SITE_GUIDE = {
       ['Doktor sitesi için blog şart mı?', 'Hayır. Güncel tutamayacağınız bir blog yerine hastaların en çok sorduğu on soruyu iyi cevaplayan sayfalar yazın.'],
     ],
     sources: [RULE_TR, PROFILE_TR],
-    related: { title: 'Sonraki adım', text: `Yeni açılan muayenehane için [muayenehane dijital kimlik](${PRACTICE}) rehberine geçin. Hakkınızda ne göründüğünü [görünürlük analiziyle](${AUDIT}) kontrol edin. Hizmet kapsamı [doktor marka yönetimi](${BRAND}) sayfasında.` },
+    related: { title: 'Sonraki adım', text: `Yeni açılan muayenehane için [muayenehane dijital kimlik](${PRACTICE}) rehberine geçin. Hakkınızda ne göründüğünü [görünürlük analiziyle](${AUDIT}) kontrol edin. Siteyi bizim hazırlamamızı isterseniz [doktor web sitesi tasarımı](${WEBSITE}) sayfasına bakın.` },
     cta: { title: 'Sitenizi birlikte kontrol edelim', text: 'Site adresinizi gönderin; eksik bilgileri ve riskli ifadeleri birlikte işaretleyelim.', button: 'Ön Görüşme Al' },
   },
   en: {
@@ -237,7 +238,7 @@ const SITE_GUIDE = {
       ['Does a doctor’s site need a blog?', 'No. If you cannot keep a blog up to date, write pages that answer the ten questions patients ask most.'],
     ],
     sources: [RULE_EN, PROFILE_EN],
-    related: { title: 'Next step', text: `Opening a new practice? Read our guide to a [practice’s digital identity](${PRACTICE}). Use the [visibility check](${AUDIT}) to see what appears about you. Our service is described under [doctor branding](${BRAND}).` },
+    related: { title: 'Next step', text: `Opening a new practice? Read our guide to a [practice’s digital identity](${PRACTICE}). Use the [visibility check](${AUDIT}) to see what appears about you. If you would like us to build the site, see [doctor website design](${WEBSITE}).` },
     cta: { title: 'Let us check your website', text: 'Send us the address. We will mark missing details and risky wording together.', button: 'Request a Consultation' },
   },
 };

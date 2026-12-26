@@ -60,7 +60,7 @@ export const DOCTOR_AD_TR = {
       title: 'Doktorlar için hangi hizmetleri veriyoruz?',
       items: [
         ['Doktor SEO ve GEO', 'Hastanın Google’da ve ChatGPT gibi araçlarda sizi doğru bilgiyle bulmasına çalışırız. [SEO ve GEO sayfası](/doktorlar-icin-seo-ve-geo)'],
-        ['Web sitesi ve içerik', 'Hekim, tedavi ve iletişim sayfalarını planlar, metni sizin onayınızla yazarız. [Site kontrol listesi](/blog/doktor-web-sitesi-nasil-olmali)'],
+        ['Web sitesi ve içerik', 'Hekim, tedavi ve iletişim sayfalarını planlar, metni sizin onayınızla yazarız. [Doktor web sitesi tasarımı](/doktor-web-sitesi-tasarimi)'],
         ['Doktor sosyal medya yönetimi', 'YouTube ve Instagram için hasta sorularını cevaplayan içerikler hazırlarız. [Video ve Instagram](/doktorlar-icin-youtube-instagram-icerik-pazarlamasi)'],
         ['LinkedIn', 'Meslektaşlara ve sağlık yöneticilerine yönelik mesleki paylaşımları planlarız. [LinkedIn sayfası](/doktorlar-icin-linkedin-pazarlamasi)'],
         ['Basın', 'Uzmanlığınıza uygun görüş ve konu hazırlarız. Yayın kararı yayın kuruluşunundur. [PR ve medya](/doktor-pr-medya-tanitimi)'],
@@ -181,7 +181,7 @@ export const DOCTOR_AD_EN = {
       title: 'Which services do we offer doctors?',
       items: [
         ['SEO and GEO', 'We help patients find correct information about you on Google and in tools such as ChatGPT. [SEO and GEO](/doktorlar-icin-seo-ve-geo)'],
-        ['Website and content', 'We plan the doctor, treatment and contact pages and write the text with your approval. [Website checklist](/blog/doktor-web-sitesi-nasil-olmali)'],
+        ['Website and content', 'We plan the doctor, treatment and contact pages and write the text with your approval. [Doctor website design](/doktor-web-sitesi-tasarimi)'],
         ['Social media', 'We prepare YouTube and Instagram content that answers patients’ questions. [Video and Instagram](/doktorlar-icin-youtube-instagram-icerik-pazarlamasi)'],
         ['LinkedIn', 'We plan professional posts for colleagues and healthcare managers. [LinkedIn](/doktorlar-icin-linkedin-pazarlamasi)'],
         ['Press', 'We prepare topics and expert comments within your specialty. The publisher decides what to publish. [PR and media](/doktor-pr-medya-tanitimi)'],

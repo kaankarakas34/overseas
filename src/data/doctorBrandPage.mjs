@@ -75,7 +75,7 @@ export const DOCTOR_BRAND_TR = {
       title: 'Web sitesi, SEO ve GEO birlikte nasıl çalışır?',
       image: { ...WEB, alt: 'Dizüstü bilgisayar ve telefonda açık örnek sağlık turizmi web sitesi tasarımı', caption: 'Temsilî tasarım görselidir.' },
       items: [
-        ['Web sitesi', 'Hekim bilgisinin asıl kaynağıdır. Unvan veya adres değiştiğinde önce burası güncellenir.'],
+        ['Web sitesi', 'Hekim bilgisinin asıl kaynağıdır. Unvan veya adres değiştiğinde önce burası güncellenir. [Doktor web sitesi tasarımı](/doktor-web-sitesi-tasarimi)'],
         ['SEO', 'Google’ın bu sayfaları bulmasını ve adınızla uzmanlığınızı eşleştirmesini kolaylaştırır.'],
         ['GEO', 'ChatGPT ve Gemini gibi araçların doğru kaynağa ulaşıp ulaşmadığına bakar. Yanlış cevabın hangi sayfadan geldiğini bulmaya çalışırız.'],
       ],
@@ -219,7 +219,7 @@ export const DOCTOR_BRAND_EN = {
       title: 'How do the website, SEO and GEO work together?',
       image: { ...WEB, alt: 'Sample medical tourism website design shown on a laptop and phones', caption: 'Illustrative design.' },
       items: [
-        ['Website', 'The main source of information about you. When your title or address changes, this is updated first.'],
+        ['Website', 'The main source of information about you. When your title or address changes, this is updated first. [Doctor website design](/doktor-web-sitesi-tasarimi)'],
         ['SEO', 'Helps Google find these pages and connect your name with your specialty.'],
         ['GEO', 'Checks whether tools such as ChatGPT and Gemini reach the right source. When an answer is wrong, we try to find the page it came from.'],
       ],
