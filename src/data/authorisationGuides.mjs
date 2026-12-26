@@ -9,6 +9,7 @@ const TURSAB = '/blog/tursab-saglik-turizmi-belgesi-farki';
 const FORMS = '/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari';
 const COMPANY = '/blog/saglik-turizmi-sirketi-kurmak';
 const FEE = '/blog/saglik-turizmi-yetki-belgesi-ucreti';
+const SUPPORT = '/saglik-turizmi-tesvikleri';
 const HOWTO = '/saglik-turizmi/nasil-yapilir';
 const AGENCIES = '/saglik-turizmi/acentalari';
 const PARTNERS = '/saglik-turizmi/araci-kurumlar';
@@ -286,7 +287,7 @@ export const AUTHORISATION_GUIDES = [
       ],
       faq: [['Hangi şirket türü seçilmeli?', 'Yönetmelik tüzel kişi ister, limited veya anonim ayrımı yapmaz. Ortak sayısı ve vergi için mali müşavirinize danışın.'], ['Ne kadar sermaye gerekir?', 'Sağlık turizmi yönetmeliğinde aracı kuruluş için asgari sermaye yazmıyor. Sicil gazetesinde sermaye durumunuzun görünmesi isteniyor. Planınızdaki birkaç aylık gideri karşılayacak tutarı ayırın.'], ['Tek başıma başlayabilir miyim?', 'Çağrı düzeni 7/24 ve en az iki yabancı dilde olmalı. Çağrı merkezini kendiniz kurarsanız en az iki personel gerekir; dışarıdan hizmet de alabilirsiniz.']],
       sources: src('tr', 'rule', 'annex'),
-      related: { title: 'İlgili rehberler', text: `Resmî tutarlar [yetki belgesi ücreti](${FEE}) sayfasında, bütün yol [sağlık turizmi nasıl yapılır](${HOWTO}) rehberinde. ${NOTE_TR}` }, cta: CTA_TR,
+      related: { title: 'İlgili rehberler', text: `Resmî tutarlar [yetki belgesi ücreti](${FEE}) sayfasında, devlet destekleri [sağlık turizmi teşvikleri](${SUPPORT}) rehberinde, bütün yol [sağlık turizmi nasıl yapılır](${HOWTO}) rehberinde. ${NOTE_TR}` }, cta: CTA_TR,
     },
     en: {
       ...EN, path: COMPANY, serviceName: 'Starting a health tourism company',
@@ -304,7 +305,7 @@ export const AUTHORISATION_GUIDES = [
       ],
       faq: [['Which type of company should I choose?', 'The regulation asks for a legal entity and does not distinguish between limited and joint-stock companies. Ask your accountant about partners and tax.'], ['How much capital do I need?', 'The health tourism regulation sets no minimum capital for facilitators. It does ask for your capital to be shown in the registry gazette. Set aside enough for several months of planned costs.'], ['Can I start alone?', 'Calls must be handled 24/7 in at least two foreign languages. An in-house call centre needs at least two employees, but you can outsource it.']],
       sources: src('en', 'rule', 'annex'),
-      related: { title: 'Related guides', text: `Official amounts are on the [certificate fee](${FEE}) page, and the whole route is in [how to start health tourism](${HOWTO}). ${NOTE_EN}` }, cta: CTA_EN,
+      related: { title: 'Related guides', text: `Official amounts are on the [certificate fee](${FEE}) page, state support is in [health tourism incentives](${SUPPORT}), and the whole route is in [how to start health tourism](${HOWTO}). ${NOTE_EN}` }, cta: CTA_EN,
     },
   },
 ];
