@@ -1060,7 +1060,7 @@ export const GEO_GUIDES = [
       ['Bağlantı vermeyen siteden bağlantı istemeli miyiz?', 'Okura yararı varsa kısa ve nazik bir mesajla isteyebilirsiniz. Karar sitenindir.'],
       ['Yanlış bir haberi nasıl düzeltiriz?', 'Yanlış cümleyi, doğrusunu ve belgesini editöre gönderin. Ciddi zarar varsa hukuk danışmanınıza başvurun.'],
     ],
-    related: { title: 'Bilgiyi önce kendinizde düzeltin', text: `Kurum adını ve şubeleri netleştirmek için [klinik entity SEO](${CLINIC}), yanlış yapay zekâ yanıtları için [bilgi kaynakları](${SOURCES}) yazısına bakın. Takibi [GEO hizmetinde](${GEO}) biz de yapabiliriz.` },
+    related: { title: 'Bilgiyi önce kendinizde düzeltin', text: `Marka cümlenizi yazmak için [sağlık turizminde markalaşma](/blog/saglik-turizminde-markalasma), kurum adını ve şubeleri netleştirmek için [klinik entity SEO](${CLINIC}), yanlış yapay zekâ yanıtları için [bilgi kaynakları](${SOURCES}) yazısına bakın. Takibi [GEO hizmetinde](${GEO}) biz de yapabiliriz.` },
     cta: { title: 'Adınız nerelerde geçiyor?', text: 'Marka adınızı ve eski adlarınızı yazın; ilk takip tablosunu birlikte çıkaralım.' },
   }, {
     serviceName: 'Brand mentions',
@@ -1100,7 +1100,7 @@ export const GEO_GUIDES = [
       ['Should we ask for a link if a site mentions us without one?', 'You can ask in a short, polite message if it helps readers. The decision belongs to the site.'],
       ['How do we correct a wrong article?', 'Send the editor the wrong sentence, the correct one and the evidence. If the harm is serious, ask your legal adviser.'],
     ],
-    related: { title: 'Correct your own details first', text: `See [entity SEO for clinics](${CLINIC}) to settle names and branches, and [where AI gets clinic information](${SOURCES}) for wrong AI answers. We can also handle tracking as part of our [GEO service](${GEO}).` },
+    related: { title: 'Correct your own details first', text: `See [entity SEO for clinics](${CLINIC}) to settle names and branches, [branding in health tourism](/blog/saglik-turizminde-markalasma) for your positioning, and [where AI gets clinic information](${SOURCES}) for wrong AI answers. We can also handle tracking as part of our [GEO service](${GEO}).` },
     cta: { title: 'Where does your name appear?', text: 'Send us your brand name and any old names. We will draw up the first tracking table together.' },
   }),
 ];
