@@ -12,7 +12,7 @@ import {
   Cpu,
   FileCheck
 } from 'lucide-react';
-import { SEO_ARTICLES } from '../data/seoArticlesData';
+import ARTICLE_CARDS from 'virtual:article-cards';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { JsonLdSchema } from './JsonLdSchema';
@@ -36,7 +36,7 @@ export const BlogIndexPage: React.FC = () => {
   ];
 
   // Filter non-academic, high-value articles
-  const cleanArticles = SEO_ARTICLES.filter(a => 
+  const cleanArticles = ARTICLE_CARDS.filter(a => 
     !a.url.includes('taban-puanlari') && 
     !a.url.includes('dgs') && 
     !a.url.includes('slayt') && 

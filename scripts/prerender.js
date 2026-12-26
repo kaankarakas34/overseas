@@ -37,6 +37,7 @@ import { WEB_DESIGN_TR } from '../src/data/webDesignPage.mjs';
 import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
+import { loadContent } from './contentChunks.mjs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -1350,6 +1351,34 @@ const navFooterHtml = `
 
 let generatedCount = 0;
 
+// Sayfanın kendi kodu ve metni, ana dosyanın çalışmasını beklemeden inmeye başlasın.
+const manifestPath = path.resolve(distDir, 'chunks.json');
+const chunks = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+fs.rmSync(manifestPath); // yalnız derleme sırasında gerekli, yayına çıkmaz
+const { pages: contentPages } = await loadContent(path.resolve(__dirname, '..'));
+const SERVICE_PATHS = new Set(['/uluslararasi-hasta-kazanimi', '/saglik-turizmi-google-ads', '/saglik-turizmi-meta-reklamlari', '/saglik-turizmi-landing-page', ...Object.keys(SERVICE_ALIASES)]);
+const OTHER_SERVICE_PAGES = new Set(['/hizmetler/crm-otomasyon', '/hizmetler/icerik-marka-yonetimi', '/hizmetler/geo-generative-engine-optimization']); // App.tsx'te başka bileşen açar
+const PLACE_PATHS = new Set(Object.keys(PLACE_PAGES).map(slug => `/${slug}`));
+
+function pagePreloads(route) {
+  const content = contentPages.get(route.path);
+  const wanted = route.path === '/' ? ['src/components/home/GlassHome.tsx']
+    : content ? [`virtual:content${route.path}`, content.kind === 'guide' ? 'src/components/HealthTourismSeoPage.tsx' : 'src/components/SeoArticlePage.tsx']
+    : PLACE_PATHS.has(route.path) ? ['src/routes/PlaceRoutes.tsx']
+    : BRANCH_PAGES[route.path.slice(1)] ? ['src/routes/BranchRoute.tsx']
+    : SERVICE_PATHS.has(route.path) || (route.path.startsWith('/hizmetler/') && !OTHER_SERVICE_PAGES.has(route.path)) ? ['src/routes/ServiceRoute.tsx'] : [];
+  const files = new Set();
+  const visit = key => {
+    const chunk = chunks[key];
+    if (!chunk) throw new Error(`Ön yükleme için dosya bulunamadı: ${key} (${route.path})`);
+    if (files.has(chunk.file)) return;
+    files.add(chunk.file);
+    (chunk.imports || []).forEach(visit);
+  };
+  wanted.forEach(visit);
+  return [...files].filter(file => !templateHtml.includes(file)).map(file => `<link rel="modulepreload" crossorigin href="/${file}">`).join('');
+}
+
 // Özgün metni yazılmış branş, ülke ve şehirler: başlık, açıklama ve gövde ekrandaki Türkçe metinle aynı kaynaktan gelir.
 for (const [slug, { tr }] of Object.entries({ ...BRANCH_PAGES, ...PLACE_PAGES })) {
   const route = ROUTES.find(r => r.path === `/${slug}`);
@@ -1430,13 +1459,7 @@ for (const route of ROUTES) {
     `<meta data-rh="true" name="twitter:description" content="${route.description}" />`
   );
 
-  // Remove hero image preload on subpages to optimize LCP and bandwidth
-  if (route.path !== '/') {
-    pageHtml = pageHtml.replace(
-      /<link rel="preload" as="image" href="\/images\/hero_health_tech\.jpg" fetchpriority="high" \/>\s*/i,
-      ''
-    );
-  }
+  pageHtml = pageHtml.replace('</head>', () => `${pagePreloads(route)}</head>`);
 
   // Inject Standardized BreadcrumbList Schema into <head>
   const breadcrumbSchema = route.isAuthorProfile || route.schemas ? null : generateBreadcrumbSchema(route);
@@ -1535,7 +1558,6 @@ const notFoundHtml = templateHtml
   .replace(/<meta[^>]*?name=["']description["'][^>]*?>/i, '<meta data-rh="true" name="description" content="Aradığınız sayfa bulunamadı. Overseas Marketing ana sayfasına dönerek sağlık turizmi büyüme çözümlerini inceleyebilirsiniz." />')
   .replace(/<meta[^>]*?name=["']robots["'][^>]*?>/i, '<meta data-rh="true" name="robots" content="noindex, follow" />')
   .replace(/<link[^>]*?rel=["']canonical["'][^>]*?>/i, `<link data-rh="true" rel="canonical" href="${BASE_DOMAIN}/404" />`)
-  .replace(/<link rel="preload" as="image" href="\/images\/hero_health_tech\.jpg" fetchpriority="high" \/>\s*/i, '')
   .replace(
     /<div id="root"><\/div>/i,
     `

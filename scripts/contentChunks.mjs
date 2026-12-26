@@ -1,0 +1,67 @@
+// Vite eklentisi: rehber ve makale metinlerini sayfa başına ayrı dosyaya böler.
+// Önceden bütün metinler tek JavaScript dosyasındaydı ve her ziyaretçi hepsini indiriyordu.
+// virtual:content-routes  → adres → { kind, load } listesi (yalnız adresler)
+// virtual:content/<adres> → o adresin metni
+// virtual:article-cards   → blog listelerinin kullandığı kısa alanlar
+import fs from 'node:fs';
+import { pathToFileURL } from 'node:url';
+import path from 'node:path';
+
+const ROUTES = 'virtual:content-routes';
+const ENTRY = 'virtual:content/';
+const CARDS = 'virtual:article-cards';
+const CARD_FIELDS = ['id', 'url', 'category', 'title', 'h1', 'metaDesc', 'primaryKeyword', 'funnel', 'readTime', 'quickAnswer'];
+// App.tsx içinde kendi rotası olan adresler
+const OWN_ROUTES = ['/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur', '/saglik-turizmi-reklami-nasil-verilir'];
+
+export async function loadContent(root = process.cwd()) {
+  const load = file => import(pathToFileURL(path.resolve(root, 'src/data', file)).href);
+  const json = file => JSON.parse(fs.readFileSync(path.resolve(root, 'src/data', file), 'utf8'));
+  const { DOCTOR_PAGES } = await load('doctorServicePages.mjs');
+  const { HEALTH_TOURISM_GUIDES } = await load('healthTourismGuides.mjs');
+  const articles = json('seoArticlesData.json');
+  const pages = new Map();
+  const add = (url, kind, data) => { if (!OWN_ROUTES.includes(url) && !pages.has(url)) pages.set(url, { kind, data }); };
+  DOCTOR_PAGES.forEach(([tr, en]) => add(tr.path, 'guide', { tr, en }));
+  HEALTH_TOURISM_GUIDES.forEach(({ path: url, tr, en }) => add(url, 'guide', { tr, en }));
+  articles.forEach(article => add(article.url, 'article', article));
+  json('doctorArticlesData.json').forEach(article => add(article.url, 'article', article));
+  return { pages, cards: articles.map(article => Object.fromEntries(CARD_FIELDS.map(key => [key, article[key]]))) };
+}
+
+const asModule = data => `export default JSON.parse(${JSON.stringify(JSON.stringify(data))});`;
+
+export function contentChunks() {
+  let content;
+  let root;
+  let dev;
+  return {
+    name: 'overseas-content-chunks',
+    configResolved(config) { root = config.root; dev = config.command === 'serve'; },
+    async buildStart() { content = await loadContent(root); },
+    resolveId(id) { if (id === ROUTES || id === CARDS || id.startsWith(ENTRY)) return `\0${id}`; },
+    load(id) {
+      if (id === `\0${CARDS}`) return asModule(content.cards);
+      if (id === `\0${ROUTES}`) {
+        const rows = [...content.pages].map(([url, { kind }]) =>
+          `${JSON.stringify(url)}: { kind: ${JSON.stringify(kind)}, load: () => import(${JSON.stringify(ENTRY + url.slice(1))}) }`);
+        return `export default {\n${rows.join(',\n')}\n};`;
+      }
+      if (id.startsWith(`\0${ENTRY}`)) {
+        const url = `/${id.slice(ENTRY.length + 1)}`;
+        const { kind, data } = content.pages.get(url);
+        if (!dev) return asModule(data);
+        // Geliştirmede kaynağa bağlan; metin değişince sayfa kendiliğinden yenilensin.
+        const at = JSON.stringify(url);
+        return kind === 'guide'
+          ? `import { HEALTH_TOURISM_GUIDES as g } from '/src/data/healthTourismGuides.mjs';
+import { DOCTOR_PAGES as d } from '/src/data/doctorServicePages.mjs';
+const p = d.find(([tr]) => tr.path === ${at});
+export default p ? { tr: p[0], en: p[1] } : g.find(x => x.path === ${at});`
+          : `import a from '/src/data/seoArticlesData.json';
+import d from '/src/data/doctorArticlesData.json';
+export default [...a, ...d].find(x => x.url === ${at});`;
+      }
+    },
+  };
+}

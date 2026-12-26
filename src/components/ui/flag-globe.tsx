@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import createGlobe from "cobe";
-import * as Flags from "country-flag-icons/react/3x2";
+import { TR, GB, DE, NL, BE, FR, CH, AT, IT, ES, IE, SE, NO, DK, US, CA, SA, AE, KW, QA, BH, OM, AZ, KZ, RU, UA, RO, BG, GR, AU } from "country-flag-icons/react/3x2";
 
 type RGB = [number, number, number];
 type FlagSvg = React.ComponentType<React.SVGProps<SVGSVGElement>>;
@@ -458,6 +458,9 @@ function countryName(code: string) {
     return code;
   }
 }
+
+// Yalnız homeContent.ts içindeki globeMarkets ülkeleri; yeni ülke eklenirse bayrağı buraya da yazılır.
+const Flags = { TR, GB, DE, NL, BE, FR, CH, AT, IT, ES, IE, SE, NO, DK, US, CA, SA, AE, KW, QA, BH, OM, AZ, KZ, RU, UA, RO, BG, GR, AU };
 
 interface PlacedFlag {
   code: string;

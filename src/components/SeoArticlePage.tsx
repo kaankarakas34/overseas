@@ -17,7 +17,7 @@ import {
   FileCheck,
   Share2
 } from 'lucide-react';
-import { SeoArticleItem, SEO_ARTICLES } from '../data/seoArticlesData';
+import type { SeoArticleItem } from '../data/seoArticlesData';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { SheenPillButton } from './ui/sheen-pill-button';

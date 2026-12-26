@@ -9,7 +9,7 @@ import {
   Sparkles,
   ChevronDown
 } from 'lucide-react';
-import { SEO_ARTICLES } from '../data/seoArticlesData';
+import ARTICLE_CARDS from 'virtual:article-cards';
 import { useLanguage } from '../context/LanguageContext';
 
 interface BlogSectionProps {
@@ -50,7 +50,7 @@ export const BlogSection: React.FC<BlogSectionProps> = () => {
 
   // Filter logic
   const filteredArticles = useMemo(() => {
-    return SEO_ARTICLES.filter((art) => {
+    return ARTICLE_CARDS.filter((art) => {
       const matchesCat = activeCategory === 'all' || art.category.toLowerCase() === activeCategory.toLowerCase();
       const matchesFunnel = activeFunnel === 'all' || art.funnel === activeFunnel;
       const q = searchQuery.toLowerCase().trim();

@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { startTransition, useLayoutEffect } from 'react';
 import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
@@ -14,11 +14,18 @@ async function renderApp() {
     ? (await import('./components/AuthorProfilePage')).AuthorProfilePage
     : undefined;
 
-  // React 19 hoists SEO tags. Remove the template copies before Helmet owns the head.
-  document.head.querySelectorAll('meta[data-rh], link[data-rh], script[data-prerender-article], script[data-prerender-organization], script[data-prerender-profile]').forEach(tag => tag.remove());
+  // React 19 hoists SEO tags. The template copies stay until the first page is on screen, so the head never lacks a canonical.
+  const templateTags = document.head.querySelectorAll('meta[data-rh], link[data-rh], script[data-prerender-article], script[data-prerender-organization], script[data-prerender-profile]');
+  const TemplateTagCleanup = () => {
+    useLayoutEffect(() => templateTags.forEach(tag => tag.remove()), []);
+    return null;
+  };
 
-  ReactDOM.createRoot(document.getElementById('root')!).render(
+  // Sayfa hazır olana kadar statik HTML ekranda kalır (PageLoadingFallback ilk açılışta bekletir).
+  const root = ReactDOM.createRoot(document.getElementById('root')!);
+  startTransition(() => root.render(
     <React.StrictMode>
+      <TemplateTagCleanup />
       <HelmetProvider>
         <LanguageProvider>
           <BrowserRouter>
@@ -27,7 +34,7 @@ async function renderApp() {
         </LanguageProvider>
       </HelmetProvider>
     </React.StrictMode>
-  );
+  ));
 }
 
 void renderApp();
