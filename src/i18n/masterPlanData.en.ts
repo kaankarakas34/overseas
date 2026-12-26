@@ -40,6 +40,10 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
         a: 'We also prepare the landing page, the inquiry record and the reply process. Your team has the conversation with the patient, and medical assessment stays with you.'
       },
       {
+        q: 'What should be ready before the ads start?',
+        a: 'Four things: the health tourism authorisation, a treatment page in the target language, a person who can reply in that language, and one place where every inquiry is recorded. If one is missing, we complete it first. Ads without anyone to reply spend the budget on unanswered inquiries.'
+      },
+      {
         q: 'How soon do patients arrive after the ads start?',
         a: 'We cannot give an exact day. Inquiries may start once the ads are live, but the patient still needs time to decide, send documents and plan the trip. This differs by treatment and country. In the first weeks we look at whether inquiries come from the right country and for the right treatment, not at the number of patients.'
       },

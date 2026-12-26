@@ -273,6 +273,10 @@ export const MASTER_SERVICES: ServiceItem[] = [
         a: 'Kampanya metinleri ve temel hedeflemeler ajansımız tarafından hedef dile uygun hazırlanır, ancak gelen formları arayıp hastayla konuşacak ana dil seviyesinde satış/iletişim personellerini kliniğinizin bünyesinde bulundurmanız gerekir.'
       },
       {
+        q: 'Reklama başlamadan önce kurumumuzda neler hazır olmalı?',
+        a: 'Dört şey: sağlık turizmi yetki belgesi, hedef dilde bir tedavi sayfası, o dilde cevap verecek bir kişi ve başvuruların yazılacağı tek bir kayıt. Biri eksikse önce onu tamamlarız. Cevap verecek kimse yokken açılan reklam, bütçeyi yanıtsız başvuruya harcar.'
+      },
+      {
         q: 'Reklama başladıktan ne kadar sonra hasta gelir?',
         a: 'Kesin bir gün veremeyiz. Reklam yayına girince başvuru gelmeye başlayabilir, ama hastanın karar vermesi, belgelerini göndermesi ve seyahatini planlaması ayrı zaman ister. Bu süre tedaviye ve ülkeye göre değişir. İlk haftalarda hasta sayısına değil, doğru ülkeden ve doğru tedavi için başvuru gelip gelmediğine bakarız.'
       },

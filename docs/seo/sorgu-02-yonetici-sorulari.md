@@ -19,4 +19,4 @@ Tarih: 26.12.2026. Sorular: [sorgu-02-yonetici-sorulari.csv](sorgu-02-yonetici-s
 
 ## Kelime önerileri
 
-Onaylı listede olmayan 19 ifade mevcut sayfalara önerildi. Yeni sayfa gerekmiyor. Onay gelmeden kelime listesine eklenmez.
+Onaylı listede olmayan 19 ifade mevcut sayfalara önerildi. Yeni sayfa gerekmiyor. Kullanıcı 27.12.2026 tarihinde onayladı; `keyword-task-map.csv` dosyasına eklendi.

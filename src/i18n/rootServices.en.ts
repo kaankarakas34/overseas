@@ -32,6 +32,7 @@ const ROOT_SERVICES_EN: ServiceItem[] = [
     faq: [
       { q: 'How is this different from advertising management?', a: 'Advertising management covers paid campaigns only. This service plans market selection, the website, organic search, advertising and inquiry tracking together.' },
       { q: 'Should we start with SEO or advertising?', a: 'If you need data soon, a small search campaign in one language is a sensible start. Topics that work there can later become organic pages. If the website is not ready, fix that first.' },
+      { q: 'Do SEO and advertising have to come from the same agency?', a: 'No. With one team, the searches that bring inquiries in ads move into SEO pages more easily. If you use two agencies, make sure both see the same inquiry record and write down who may change which page.' },
       { q: 'Do you guarantee a number of patients?', a: 'No. We write down the assumptions and the risks. Medical assessment, pricing and patient acceptance remain with the healthcare provider.' },
     ],
   },
