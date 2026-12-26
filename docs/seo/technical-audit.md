@@ -38,6 +38,22 @@ Yöntem: `scripts/auditRenderParity.mjs`. Sitemap'teki her adres bir kez JavaScr
 - Zararsız iki yazım farkı kaldı: ana sayfa canonical'ında sondaki `/` ve `/b2b-linkedin-outreach` robots etiketinin kısa yazımı.
 - Sitemap 207 → 201: dört yasal sayfa zaten noindex, `/kaynaklar` ve `/ekip` ise `/blog` ve `/ekibimiz` adreslerini canonical gösteriyor. Altı sayfa da açık kalır.
 
+### Search Console kontrolü (26 Aralık 2026)
+
+| Sayfa | Dizinde | Son tarama | Google'ın seçtiği adres |
+|---|---|---|---|
+| / | evet | 25.12.2026 | okunmadı |
+| /istanbul-saglik-turizmi-reklam-ajansi | evet | 23.12.2026 | sayfanın kendisi |
+| /saglik-turizmi-google-ads | evet | 22.12.2026 | sayfanın kendisi |
+| /sac-ekimi-reklam-ajansi | evet | 22.12.2026 | sayfanın kendisi |
+| /saglik-turizmi-yetki-belgesi | evet | 24.12.2026 | sayfanın kendisi |
+| /blog/ingiltere-sac-ekimi-reklam-stratejisi | hayır, Google adresi henüz bilmiyor | – | – |
+
+- Toplu dizin raporu henüz hazır değil ("Veri işleniyor"). Core Web Vitals için yeterli kullanıcı verisi yok.
+- Site haritası en son 22 Aralık'ta okundu (193 adres). Bugünkü sürümde 201 adres var.
+- 22–24 Aralık: 344 gösterim, 4 tıklama, ortalama konum 43,9.
+- İncelenen kayıtlar bu düzeltmeden önceki taramalara aittir; yeni HTML'in etkisi sonraki taramada görülür.
+
 ## GEO-08 · Yapılandırılmış veri
 
 Yöntem: aynı betiğin topladığı JSON-LD blokları; sözdizimi, tür, zorunlu alan, sıra numarası, adres ve tekrar kontrolü. Google Rich Results testi çalıştırılmadı.

@@ -55,9 +55,8 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
       sameAs: [PROFILE_LINKEDIN]
     },
     sameAs: [
-      'https://www.linkedin.com/company/overseasmarketing',
-      'https://www.instagram.com/overseasmarketing',
-      'https://x.com/overseasagency'
+      'https://www.linkedin.com/company/overseas-marketing',
+      'https://www.instagram.com/overseas.marketing/'
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
