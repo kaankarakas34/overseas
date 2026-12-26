@@ -59,7 +59,27 @@
     { "source": "/blog/saglik-turizmi-sosyal-medya-yonetimi", "destination": "/hizmetler/sosyal-medya-yonetimi", "permanent": true },
     { "source": "/blog/saglik-turizmi-video-produksiyon", "destination": "/hizmetler/icerik-produksiyon", "permanent": true },
     { "source": "/blog/saglik-turizminde-yapay-zeka-kullanimi", "destination": "/blog/saglik-turizminde-chatbot", "permanent": true },
-    { "source": "/blog/saglik-turizminde-lead-kalitesi-nasil-artirilir", "destination": "/blog/saglik-turizminde-lead-kalitesi", "permanent": true }
+    { "source": "/blog/saglik-turizminde-lead-kalitesi-nasil-artirilir", "destination": "/blog/saglik-turizminde-lead-kalitesi", "permanent": true },
+    { "source": "/saglik-sektorunde-marka-yonetimi", "destination": "/blog/saglik-turizminde-markalasma", "permanent": true },
+    { "source": "/tag/yurtdisindan-hasta-getiren-acenteler", "destination": "/blog/turkiyede-saglik-turizmi-yapan-acentalar", "permanent": true },
+    { "source": "/saglik-turizmi-seo-ajansi-ile-dijital-pazarlamada-fark-yaratin", "destination": "/saglik-turizmi-seo", "permanent": true },
+    { "source": "/saglik-turizmi-nedir-avantajlari-nelerdir", "destination": "/saglik-turizmi/nedir", "permanent": true },
+    { "source": "/saglik-sektorunde-seo", "destination": "/saglik-turizmi-seo", "permanent": true },
+    { "source": "/saglik-turizmi-crm-kullanimi", "destination": "/blog/saglik-turizmi-crm-nasil-kurulur", "permanent": true },
+    { "source": "/tag/yabanci-hasta-bulma", "destination": "/blog/yurt-disindan-hasta-nasil-bulunur", "permanent": true },
+    { "source": "/kliniklerde-dijital-pazarlama", "destination": "/klinik-reklam-ajansi", "permanent": true },
+    { "source": "/seo", "destination": "/hizmetler/uluslararasi-seo-hizmeti", "permanent": true },
+    { "source": "/saglik-turizmi-chatbot-musteri-deneyimini-nasil-gelistirir", "destination": "/blog/saglik-turizminde-chatbot", "permanent": true },
+    { "source": "/saglik-turizmi-google-ads-yonetimi", "destination": "/saglik-turizmi-google-ads", "permanent": true },
+    { "source": "/saglik-turizmi-pazarlama-stratejileri", "destination": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir", "permanent": true },
+    { "source": "/turkiyede-saglik-turizmi-yapilan-yerler", "destination": "/blog/turkiyede-saglik-turizmi-merkezleri", "permanent": true },
+    { "source": "/turkiye-saglik-turizmi-verileri", "destination": "/saglik-turizmi/gelen-turist-sayisi", "permanent": true },
+    { "source": "/saglik-sektoru-chatbot-musteri-memnuniyetini-artirmanin-yolu", "destination": "/blog/saglik-turizminde-chatbot", "permanent": true },
+    { "source": "/web-sitesi", "destination": "/hizmetler/web-sitesi-landing-page", "permanent": true },
+    { "source": "/tag/saglik-turizmi-whatsapp-chatbot", "destination": "/blog/saglik-turizminde-chatbot", "permanent": true },
+    { "source": "/saglik-turizmi-pazarlamasi-rekabet-avantaji-saglamak-icin-neler-yapmalisiniz", "destination": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir", "permanent": true },
+    { "source": "/tag/saglik-turizmi-hasta-bulma", "destination": "/blog/yurt-disindan-hasta-nasil-bulunur", "permanent": true },
+    { "source": "/saglik-turizmine-yonelik-tesvikler", "destination": "/saglik-turizmi-tesvikleri", "permanent": true }
   ],
   "rewrites": [
     {

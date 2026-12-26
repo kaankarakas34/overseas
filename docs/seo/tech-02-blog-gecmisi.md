@@ -10,4 +10,4 @@ Eski sitenin adres listesi Search Console'dan geldi (alan adı, son 16 ay, 82 sa
 
 - 22 adres bugün açılıyor veya doğru sayfaya gidiyor: koru.
 - 52 adres 404. Eski içerik sitede bulunmadığı için bugünkü rehberlerle aynı anda yarışan eski yazı yok. Konusu örtüşenler için birleştirme (yönlendirme), diğerleri için kaldırma kararı `karar-01-eski-adresler.csv` dosyasında.
-- Yönlendirmelerin uygulanması kullanıcı onayını bekliyor.
+- Kullanıcı 20 yönlendirmeyi 26.12.2026 tarihinde onayladı; `vercel.json` dosyasına eklendi.
