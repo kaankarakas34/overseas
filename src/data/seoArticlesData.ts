@@ -451,8 +451,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Yurt dışında yaşayan Türkler sağlık turisti sayılır mı?",
+        "a": "Evet. Yönetmelik, sağlık amacıyla geçici süreyle gelen ve yurt dışında ikamet eden Türk vatandaşlarını da tanımın içine alır."
       }
     ],
     "officialSources": [
@@ -597,8 +597,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Reklama yetki belgesinden önce başlanabilir mi?",
+        "a": "Yurt dışına yönelik sponsorlu tanıtım için önce yetki belgesi gerekir. Beklerken tedavi sayfalarını, başvuru kaydını ve cevap verecek ekibi hazırlayabilirsiniz."
       }
     ],
     "officialSources": [
@@ -714,8 +714,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Sağlık turizminde ilk hangi iki karar verilir?",
+        "a": "Hangi tedaviyi sunacağınız ve hangi ülkeden başlayacağınız. Dil, site, ekip ve reklam bu iki karara göre seçilir."
       }
     ],
     "officialSources": [
@@ -830,8 +830,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Bir klinik kendisine uygun türü nasıl seçer?",
+        "a": "Hekim kadrosuna, cihazlarına ve hastanın kalış süresini karşılayıp karşılayamayacağına bakar. Sunamayacağı bir türü yalnız aranıyor diye tanıtmamalıdır."
       }
     ],
     "officialSources": [
@@ -946,8 +946,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Medikal turizmde tedaviye uygunluğa kim karar verir?",
+        "a": "Hekim karar verir. Ajans, koordinatör veya aracı kuruluş belgeleri toplayabilir ama hastaya “uygunsunuz” diyemez."
       }
     ],
     "officialSources": [
@@ -1062,8 +1062,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Diş hastasına ilk mesajda kesin fiyat verilir mi?",
+        "a": "Verilmemelidir. Kesin plan ve tutar, diş hekiminin değerlendirmesinden sonra çıkar. İlk mesajda sürecin nasıl ilerlediği anlatılır."
       }
     ],
     "officialSources": [
@@ -1178,8 +1178,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Diş hastası için ikinci seyahat gerekebilir mi?",
+        "a": "Tedaviye göre gerekebilir. Kaç kez gelineceğini hekim planlar; bu bilgi hastaya seyahat biletini almadan önce yazılı verilmelidir."
       }
     ],
     "officialSources": [
@@ -1294,8 +1294,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Başka bir ülkenin modeli Türkiye’de aynen uygulanabilir mi?",
+        "a": "Hayır. Reklam izni, yetki belgesi ve hasta hakları ülkeye göre değişir. Model örnek alınabilir, kural mutlaka Türkiye’nin mevzuatından kontrol edilir."
       }
     ],
     "officialSources": [
@@ -1410,8 +1410,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "İki ülkenin sağlık turizmi rakamı neden doğrudan karşılaştırılamaz?",
+        "a": "Çünkü sayım yöntemi farklıdır. Biri hastayı, diğeri ziyareti veya yalnız belirli tedavileri sayabilir. Önce tanıma ve yıla bakın."
       }
     ],
     "officialSources": [
@@ -1526,8 +1526,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Gelen turist sayısı bir klinik için ne işe yarar?",
+        "a": "Pazarın genel yönünü gösterir, kliniğin kaç hasta alacağını göstermez. Hedefinizi kendi başvuru kayıtlarınızdan ve kapasitenizden hesaplayın."
       }
     ],
     "officialSources": [
@@ -1642,8 +1642,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Termal otel tedavi hizmeti sunduğunu söyleyebilir mi?",
+        "a": "Tedavi sözü sağlık hizmeti anlamına gelir ve bunu yetkili sağlık tesisi verebilir. Konaklama ve dinlenme hizmeti ile tedavi, sitede ayrı anlatılmalıdır."
       }
     ],
     "officialSources": [
@@ -1758,8 +1758,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Sağlık turizmi işletmeciliği hekimlik eğitimi verir mi?",
+        "a": "Hayır. Bölüm işletme, iletişim ve operasyon tarafıyla ilgilidir. Tıbbi değerlendirme yapma yetkisi vermez."
       }
     ],
     "officialSources": [
@@ -1878,8 +1878,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Hasta koordinatörü ile satış temsilcisi aynı iş mi?",
+        "a": "Değildir. Satış temsilcisi başvuruyu görüşmeye taşır; koordinatör randevu, belge, seyahat ve kontrol adımlarını izler. Küçük kliniklerde ikisini bir kişi yapabilir."
       }
     ],
     "officialSources": [
@@ -1998,8 +1998,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Bu bölümü seçen öğrenci hangi beceriye ağırlık vermeli?",
+        "a": "Yabancı dil, düzenli kayıt tutma ve yazılı iletişim. Bölümün güncel dersleri ve koşulları için üniversitenin kendi sayfasına bakılmalıdır."
       }
     ],
     "officialSources": [
@@ -2116,10 +2116,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi işletmeciliği maaşları ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -2236,10 +2232,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi maaşları ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -2411,8 +2403,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Aracı kuruluş yetki belgesini kim verir?",
+        "a": "Aracı kuruluşun belgesini USHAŞ, sağlık tesisinin belgesini Sağlık Bakanlığı verir. İş birliğinden önce belgedeki unvanı sözleşmedekiyle karşılaştırın."
       }
     ],
     "officialSources": [
@@ -2531,8 +2523,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Seyahat acentası yalnız konaklama ve transfer satarsa ne değişir?",
+        "a": "Hastayı sağlık tesisine yönlendirme işi yapmıyorsa rolü seyahat hizmetiyle sınırlı kalır. Tedavi organizasyonuna girdiğinde sağlık turizmi yetki belgesi gündeme gelir."
       }
     ],
     "officialSources": [
@@ -2678,8 +2670,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Danışmanlık bittiğinde elinizde ne olmalı?",
+        "a": "Hedef ülke ve tedavi kararı, yapılacaklar listesi, her işin sorumlusu ve ölçüm yöntemi. Yalnız sunum dosyası kalan bir çalışma uygulamaya dönüşmez."
       }
     ],
     "officialSources": [
@@ -2798,8 +2790,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Danışman yetki belgesini garanti edebilir mi?",
+        "a": "Edemez. Kararı Sağlık Bakanlığı veya USHAŞ verir. Danışman dosyayı hazırlamaya ve eksikleri bulmaya yardım eder."
       }
     ],
     "officialSources": [
@@ -2918,8 +2910,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Bir firmanın hangi işi yaptığını en hızlı nasıl anlarsınız?",
+        "a": "Hastayla kim sözleşme yapıyor diye sorun. Hastayla yapıyorsa aracılık, yalnız kurumla yapıyorsa pazarlama veya danışmanlık tarafındadır; belgesini buna göre isteyin."
       }
     ],
     "officialSources": [
@@ -3057,10 +3049,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi yetki belgesi nasıl alınır ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -3167,10 +3155,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi yetki belgesi şartları ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -3277,10 +3261,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "uluslararası sağlık turizmi yetki belgesi ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -3387,10 +3367,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "uluslararası sağlık turizmi yetki belgesi nasıl alınır ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -3497,10 +3473,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık bakanlığı sağlık turizmi yetki belgesi ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -3613,10 +3585,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi belgesi ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -3862,10 +3830,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi yapmak için gerekli şartlar ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -4057,10 +4021,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi akreditasyon ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -4175,8 +4135,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Yetkili hastane aracı kuruluş olmadan yabancı hasta kabul edebilir mi?",
+        "a": "Evet. Yetkili sağlık tesisi, kendisine doğrudan başvuran hastayı kabul edebilir."
       }
     ],
     "officialSources": [
@@ -4291,8 +4251,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Klinik sitesindeki isim yetki belgesiyle aynı olmalı mı?",
+        "a": "Yönetmelik, internet sitesindeki isim ile yetki belgesindeki unvanın uyumlu olmasını ister. Marka adınız farklıysa başvurudan önce bunu kontrol edin."
       }
     ],
     "officialSources": [
@@ -4407,8 +4367,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Hasta yazışmaları kişisel veri sayılır mı?",
+        "a": "Evet. Sağlık bilgisi içeren yazışma özel nitelikli kişisel veridir. Kimin göreceği ve ne kadar saklanacağı yazılı olmalıdır."
       }
     ],
     "officialSources": [
@@ -4521,10 +4481,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi daire başkanlığı ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -4637,10 +4593,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi dairesi başkanlığı ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -4782,10 +4734,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi teşvikleri ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -4894,10 +4842,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi devlet teşvikleri ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -5006,10 +4950,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi devlet destekleri ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -5118,10 +5058,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi teşvik başvurusu nasıl yapılır ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -5230,10 +5166,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi teşvik danışmanlığı ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -5342,10 +5274,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi vergi muafiyeti ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -5454,10 +5382,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi ajansı ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -5599,8 +5523,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Google Ads’te Türkiye’deki kişiler hedeflenebilir mi?",
+        "a": "Sağlık turizmi tanıtımı Türkiye’yi hedefleyemez. Yetkili kuruluş yalnız hedef ülkeyi seçer ve reklamı Türkçe dışındaki bir dilde yayınlar."
       }
     ],
     "officialSources": [
@@ -5742,8 +5666,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Diş kliniğinin yetkili olduğu nasıl kontrol edilir?",
+        "a": "Klinikten sağlık turizmi yetki belgesini isteyin ve belgedeki unvanı sitedeki ve sözleşmedeki unvanla karşılaştırın."
       }
     ],
     "officialSources": [
@@ -5858,8 +5782,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Röntgen hangi aşamada istenmeli?",
+        "a": "İlk mesajda değil, hasta görüşmeyi kabul ettikten sonra ve kurumun güvenli yolundan. Değerlendirmeyi diş hekimi yapar."
       }
     ],
     "officialSources": [
@@ -5988,8 +5912,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Buradaki fiyatlar teklif yerine geçer mi?",
+        "a": "Hayır. Fiyat; kullanılan malzemeye, yapılacak işleme ve hekimin planına göre değişir. Güncel tutarı kliniğin yazılı teklifi gösterir."
       }
     ],
     "officialSources": [
@@ -6104,8 +6028,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Fiyat listesine neler dahil olduğu yazılmalı mı?",
+        "a": "Evet. Muayene, tetkik, işlem, ilaç, konaklama ve kontrolün hangisinin dahil olduğu ayrı satırlarda durmalıdır. Hariç kalanlar da yazılır."
       }
     ],
     "officialSources": [
@@ -6220,8 +6144,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Hasta İstanbul’un hangi yakasını seçmeli?",
+        "a": "Önce kliniğe, sonra ulaşıma bakmalıdır. Kullanacağı havalimanına ve konaklayacağı yere uzaklık, yakadan daha belirleyicidir."
       }
     ],
     "officialSources": [
@@ -6340,8 +6264,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "İstanbul’da ofisi olmak firmayı daha güvenilir yapar mı?",
+        "a": "Tek başına yapmaz. Adresi, yetki belgesini ve sözleşmedeki unvanı birlikte kontrol edin."
       }
     ],
     "officialSources": [
@@ -6554,8 +6478,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Antalya’da tatil ile tedavi aynı haftaya sığar mı?",
+        "a": "Bu, tedaviye ve hekimin iyileşme önerisine bağlıdır. Güneş, deniz ve uçuş kısıtı olup olmadığını hekime sormadan tatil planı yapılmamalıdır."
       }
     ],
     "officialSources": [
@@ -6762,8 +6686,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Fuara gitmeden önce ne hazırlanmalı?",
+        "a": "Görüşmek istediğiniz kuruluşların listesi, tek sayfalık kurum tanıtımı ve görüşme notlarının yazılacağı bir form. Tarihi ve yeri düzenleyenin sitesinden doğrulayın."
       }
     ],
     "officialSources": [
@@ -6882,8 +6806,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Ankara’daki bir klinik hastaya ulaşımı nasıl anlatmalı?",
+        "a": "Hastanın ülkesinden doğrudan uçuş olup olmadığını, aktarma süresini ve havalimanından kliniğe ulaşımı yazmalıdır. Uçuş bilgisi değiştiği için tarih eklenmelidir."
       }
     ],
     "officialSources": [
@@ -7002,8 +6926,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Bursa’ya gelen hasta için ulaşım nasıl planlanmalı?",
+        "a": "Hangi havalimanını kullanacağı ve oradan kliniğe nasıl geleceği randevudan önce yazılı verilmelidir. Kontrol günü ile dönüş uçuşu aynı güne konmamalıdır."
       }
     ],
     "officialSources": [
@@ -7122,8 +7046,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Derneğe üye olmak yetki belgesi yerine geçer mi?",
+        "a": "Hayır. Dernek üyeliği ile sağlık turizmi yetkisi ayrı şeylerdir. Belgeyi kurumun kendisinden isteyin."
       }
     ],
     "officialSources": [
@@ -7242,8 +7166,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "İzmir’deki acentayla sözleşmede ne yazmalı?",
+        "a": "Kimin hangi hizmeti verdiği, hastanın kime ödeme yapacağı, iptal koşulu ve sorun çıkarsa kimin arayacağı. Yetki belgesi sözleşmeye eklenmelidir."
       }
     ],
     "officialSources": [
@@ -7358,8 +7282,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "İzmir’deki acenta reklamda tedaviyi mi, organizasyonu mu anlatmalı?",
+        "a": "Kendi verdiği organizasyon hizmetini anlatmalıdır. Sağlık hizmetini tesisin verdiği ve acentanın tesis olmadığı açıkça yazılmalıdır."
       }
     ],
     "officialSources": [
@@ -7474,8 +7398,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Konya’daki bir klinik dernek dışında nereden bilgi alabilir?",
+        "a": "Yetki belgesi için Sağlık Bakanlığı ve USHAŞ, destekler için Ticaret Bakanlığı kaynaklarına bakabilir. Dernekten gelen bilgiyi de bu kaynaklarla karşılaştırmalıdır."
       }
     ],
     "officialSources": [
@@ -7594,8 +7518,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Amerika’daki hastayla görüşme saati nasıl ayarlanmalı?",
+        "a": "Ülkede birden çok saat dilimi vardır. Formda hastanın eyaletini sorun ve randevuyu hem onun saatiyle hem Türkiye saatiyle yazın."
       }
     ],
     "officialSources": [
@@ -7712,10 +7636,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "brezilya sağlık turizmi ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -7832,10 +7752,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "hindistan sağlık turizmi ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -7954,8 +7870,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Hollandalı hastaya hangi dilde sayfa hazırlanmalı?",
+        "a": "Ekibinizin cevap verebildiği dilde. Felemenkçe reklam açıp İngilizce cevap verecekseniz bunu sayfada baştan söyleyin."
       }
     ],
     "officialSources": [
@@ -8072,10 +7988,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "küba sağlık turizmi ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -8192,10 +8104,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "küba da sağlık turizmi ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -8312,10 +8220,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "longevita sağlık turizmi ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -8432,10 +8336,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi iş ilanları ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -8561,10 +8461,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi işletmeciliği taban puanları ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -8677,10 +8573,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi işletmeciliği dgs geçiş bölümleri ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -8793,10 +8685,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "cumhuriyet üniversitesi sağlık turizmi işletmeciliği ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -8911,8 +8799,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Fuarın işe yaradığı nasıl ölçülür?",
+        "a": "Toplanan kart sayısıyla değil, üç ay içinde yapılan görüşme ve başlayan iş birliğiyle. Her görüşmenin notunu ve sonraki adımını aynı gün yazın."
       }
     ],
     "officialSources": [
@@ -9025,10 +8913,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi slayt ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -9141,10 +9025,6 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       {
         "q": "sağlık turizmi tezleri ile ilgili resmi bilgilere nereden ulaşılabilir?",
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
       }
     ],
     "officialSources": [
@@ -9259,8 +9139,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
       },
       {
-        "q": "Bu alanda ajans desteği veya danışmanlık ne sağlar?",
-        "a": "Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar."
+        "q": "Cevabını bulamadığınız soruyu kime sormalısınız?",
+        "a": "Tıbbi soruyu hekime, belge sorusunu Sağlık Bakanlığı veya USHAŞ’a, sözleşme sorusunu avukata sorun. Tanıtım ve başvuru takibi için bize yazabilirsiniz."
       }
     ],
     "officialSources": [

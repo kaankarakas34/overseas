@@ -123,10 +123,6 @@ const fullArticles = rawItems.map((item) => {
     {
       q: `${primaryKw} ile ilgili resmi bilgilere nereden ulaşılabilir?`,
       a: `Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir.`
-    },
-    {
-      q: 'Bu alanda ajans desteği veya danışmanlık ne sağlar?',
-      a: 'Doğru strateji, mevzuata uygun çok dilli dijital varlık yönetimi ve uluslararası hasta adaylarının güvenini kazanan sürdürülebilir bir büyüme altyapısı sağlar.'
     }
   ];
 
