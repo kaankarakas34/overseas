@@ -218,9 +218,6 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
             <Link to="/saglik-turizmi-tesvikleri" className="text-slate-400 hover:text-white transition-colors">
               {isEn ? 'Government Subsidies' : 'Devlet Teşvikleri'}
             </Link>
-            <Link to="/saglik-turizmi-tesvik-danismanligi" className="text-slate-400 hover:text-white transition-colors">
-              {isEn ? 'Subsidy Consulting' : 'Teşvik Danışmanlığı'}
-            </Link>
             <Link to="/saglik-turizmi-acentesi-acmak" className="text-slate-400 hover:text-white transition-colors">
               {isEn ? 'Setting Up Facilitator Agency' : 'Acenta Açmak'}
             </Link>
