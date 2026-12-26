@@ -6,6 +6,7 @@ Tarih: 26.12.2026. 14 sorgu, tek okuma. Ayrıntı: [sorgu-01-baslangic-2026-12-2
 
 - Türkiye, İstanbul (IP konumu), Türkçe, masaüstü, `pws=0`. Google hesabı açıktı; sonuç sayfası "Sonuçlar kişiselleştirilmemiş" diyordu.
 - Yalnız ilk sayfa okundu. Google bazı sorgularda 8–9 organik sonuç gösterdi; eksik sıra uydurulmadı.
+- Sayfa türü sonuç başlığı ve adresinden belirlendi; sayfalar tek tek açılmadı.
 - "Yapay zekâ özeti izi" sayfa metninde ilgili ifadenin geçmesine dayanır, tek tek gözle doğrulanmadı.
 
 ## Sonuç
