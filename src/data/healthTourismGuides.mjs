@@ -16,6 +16,7 @@ import { DOCTOR_RULE_GUIDES } from './doctorRuleGuides.mjs';
 import { DOCTOR_LAW_GUIDES } from './doctorLawGuides.mjs';
 import { CHATGPT_AD_GUIDES } from './chatgptAdGuides.mjs';
 import { SOCIAL_CONTENT_GUIDES } from './socialContentGuides.mjs';
+import { AUTHORISATION_GUIDES } from './authorisationGuides.mjs';
 import { META_ADS_GUIDES } from './metaAdsGuides.mjs';
 import { HOSPITAL_SEO_GUIDE } from './hospitalSeoGuide.mjs';
 
@@ -150,7 +151,7 @@ const HOW_TO = {
             ['Where does it apply?', 'Through EKİP with the Annex 1/A documents', 'To USHAŞ with the Annex 1/B documents'],
           ],
         },
-        outro: 'This guide covers health facilities. To become a facilitator, see [how to open a health tourism agency](/saglik-turizmi-acentesi-acmak) (in Turkish).',
+        outro: 'This guide covers health facilities. To become a facilitator, see [how to open a health tourism agency](/saglik-turizmi-acentesi-acmak).',
       },
       {
         id: 'sureler',
@@ -165,7 +166,7 @@ const HOW_TO = {
             ['Issuing the certificate', 'Ministry of Health', 'Within 15 working days if approved'],
           ],
         },
-        outro: 'The document list and the quality score are in our [authorisation guide](/saglik-turizmi-yetki-belgesi) (in Turkish).',
+        outro: 'The document list and the quality score are in our [authorisation guide](/saglik-turizmi-yetki-belgesi).',
       },
       {
         id: 'hazirlik',
@@ -543,7 +544,7 @@ const FACILITATORS = {
   },
 };
 
-export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
+export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
   path,
   tr: { path, ...turkish },
   en: { path, ...english },
