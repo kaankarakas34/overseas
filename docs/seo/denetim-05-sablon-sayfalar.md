@@ -27,7 +27,7 @@ Aynı 41 sayfanın geri kalanı da büyük ölçüde şablondur:
 | 3 | 27.12.2026 | Sağlık turizmi nedir, çeşitleri, medikal, dental, diş hastasının yolculuğu, termal | `src/data/basicsGuides.mjs` |
 | 4 | 27.12.2026 | Gelen turist sayısı, istatistikler, dünyada, acenta ile aracı kuruluş farkı, seyahat acentaları, hukuk | `src/data/marketGuides.mjs` |
 
-Kalan şablon sayfa: 9. Yazılan sayfaların adresi değişmedi.
+Kalan şablon sayfa: 2 (`/amerika-saglik-turizmi`, `/hollanda-saglik-turizmi`; yurt dışı işi en sonda). Yazılan sayfaların adresi değişmedi.
 
 ## Birleştirmeler (27.12.2026, kullanıcı onayladı)
 
@@ -37,6 +37,9 @@ Kalan şablon sayfa: 9. Yazılan sayfaların adresi değişmedi.
 | `/saglik-turizmi/google-ads` | `/blog/saglik-turizmi-icin-google-ads-nasil-yapilir` |
 | `/saglik-turizmi-isletmeciligi/nedir`, `/saglik-turizmi-isletmeciligi/ne-is-yapar` | `/saglik-turizmi-isletmeciligi` (`src/data/careerGuide.mjs` ile baştan yazıldı) |
 | `/saglik-turizmi/baslangic-rehberi`, `/saglik-turizmi/a-dan-zye-rehber` | `/saglik-turizmi/nasil-yapilir` (iki yeni bölüm eklendi) |
+| `/saglik-turizmi/dis-hekimligi` | `/saglik-turizmi/dental` (diş hekimliği hizmetleri bölümü eklendi) |
+| `/antalya-saglik-turizmi-fuari` | `/saglik-turizmi-fuari` (Antalya bölümü var) |
+| `/bursa-saglik-turizmi-dernegi` | `/bursa-saglik-turizmi` (dernek bölümü eklendi) |
 
 Kullanıcı kuralı: birleştirirken kapanan sayfanın hedef kelimeleri kaybolmaz; kalan sayfada başlık, alt başlık veya soru olarak geçer. Kapanan altı sayfanın ana ve ikincil kelimeleri 27.12.2026'da tek tek kontrol edildi ve `keyword-task-map.csv` dosyasına yeni sahipleriyle işlendi.
 
@@ -53,7 +56,12 @@ Bakanlık listeleri 25.12.2026'da yenilendi. 27.12.2026'da sıra numaralarından
 | İzmir | 46 | 12 | 156 | 124 | 338 | 343 |
 | Ankara | 52 | 15 | 179 | 88 | 334 | 367 |
 | Bursa | 15 | 5 | 33 | 24 | 77 | yeni |
+| Konya | 14 | 0 | 20 | 6 | 40 | yeni |
 
 ## Türkiye rakamının kaynağı
 
 2025 toplamı (1.398.580 kişi, 3.022.452 bin dolar) USHAŞ sayfasında henüz yok; USHAŞ verisini aktaran Ajans Bizim haberinden (08.02.2026) alındı ve sayfada böyle yazıldı. USHAŞ sayfası yenilenince `marketGuides.mjs` ve `sourcedTables.mjs` birlikte güncellenir. 2026 için güvenilir dönem verisi bulunmadı.
+
+## Fuar sayfasının bakımı
+
+`src/data/fairGuides.mjs` 27.12.2026'da yazıldı (fuar, Konya, sorular, diş klinikleri). Fuar tarihleri Nisan 2027'de yeniden kontrol edilir; tarihi geçen satır silinir. HESTOUREX, BUSAT ve Antalya Turizm Fuarı siteleri 27.12.2026'da açılmadı; bu yüzden Antalya için 2027 tarihi yazılmadı.

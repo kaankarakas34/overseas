@@ -500,6 +500,18 @@ const DENTAL_GUIDE = {
     },
     sections: [
       {
+        id: 'hizmetler',
+        title: 'Sağlık turizminde diş hekimliği hizmetleri',
+        intro: 'Diş kliniğine yurt dışından gelen hasta çoğunlukla bu dört işten birini sorar. Hangisine uygun olduğunu diş hekimi muayenede söyler.',
+        bullets: [
+          'İmplant: eksik dişin yerine kök ve üst yapı yapılması.',
+          'Kaplama ve kron: dişin görünümünü veya hasarını düzeltmek için üstünün kaplanması.',
+          'Kanal ve dolgu: çürüğün ve kök sorununun tedavisi.',
+          'Diş eti tedavisi: başka işlemlerden önce de gerekebilir.',
+        ],
+        outro: 'Sitenizde her işi ayrı sayfada anlatın. Tek sayfada bütün tedavileri sıralamak hastanın sorusunu yanıtlamaz.',
+      },
+      {
         id: 'ziyaret',
         title: 'Hangi iş kaç ziyaret gerektirebilir?',
         intro: 'Sayıyı hekim belirler. Aşağıdaki tablo süre vermez; neyi önceden konuşmanız gerektiğini gösterir.',
@@ -552,12 +564,12 @@ const DENTAL_GUIDE = {
       },
     ],
     faq: [
-      ['Dental turizm ile diş sağlık turizmi aynı şey mi?', 'Evet, aynı işi anlatan iki addır. “Dental turizm” daha çok sektörde kullanılır.'],
+      ['Dental sağlık turizmi ile diş sağlık turizmi aynı şey mi?', 'Evet, dental turizm de dahil hepsi aynı işi anlatır. “Dental turizm” daha çok sektörde kullanılır.'],
       ['Diş polikliniği yabancı hasta kabul edebilir mi?', 'Yetki belgesi varsa edebilir. Diş poliklinikleri Bakanlığın “diğer sağlık tesisleri” listesinde yer alır.'],
       ['Kendi ülkesindeki diş hekimi takibi kabul eder mi?', 'Etmeyebilir. Hastaya gelmeden önce kendi diş hekimiyle konuşmasını önerin ve ayrıntılı rapor verin.'],
     ],
     sources: [GDC_TR, REG_TR, FAC_TR],
-    related: { title: 'Bundan sonra', text: `Hastanın gözünden bütün yolu [diş hastasının yolculuğu](${DENTAL_JOURNEY}) sayfasında anlattık. Kliniğinizi tanıtmak için [diş kliniği reklam ajansı](${DENTAL_AGENCY}) ve [diş kliniği SEO rehberine](${DENTAL_SEO}) bakın.` },
+    related: { title: 'Bundan sonra', text: `Yetkili klinikleri bulmak için [sağlık turizmi yapan diş klinikleri](/saglik-turizmi/dis-klinikleri) sayfasına bakın. Hastanın gözünden bütün yolu [diş hastasının yolculuğu](${DENTAL_JOURNEY}) sayfasında anlattık. Kliniğinizi tanıtmak için [diş kliniği reklam ajansı](${DENTAL_AGENCY}) ve [diş kliniği SEO rehberine](${DENTAL_SEO}) bakın.` },
     cta: { title: 'Hazırlık listenizi birlikte kontrol edelim', text: 'En çok yaptığınız diş tedavisini ve hedef ülkenizi yazın. Röntgen veya hasta bilgisi göndermeyin.', button: 'Ön Görüşme Al' },
   },
   en: {
@@ -572,6 +584,18 @@ const DENTAL_GUIDE = {
       text: 'Dental tourism means travelling to another country for dental treatment. It is the dental branch of medical tourism. A clinic should plan examination, laboratory and check-up days around the patient’s stay and say from the start if a second visit is needed. In Turkey, accepting patients from abroad requires a health tourism authorisation.',
     },
     sections: [
+      {
+        id: 'hizmetler',
+        title: 'Dental services in health tourism',
+        intro: 'Patients from abroad mostly ask about one of these four. The dentist decides which one suits them after an examination.',
+        bullets: [
+          'Implants: a root and crown in place of a missing tooth.',
+          'Veneers and crowns: covering a tooth to improve its look or repair damage.',
+          'Root canals and fillings: treating decay and root problems.',
+          'Gum treatment: sometimes needed before other work.',
+        ],
+        outro: 'Give each service its own page. A single page listing every treatment does not answer the patient’s question.',
+      },
       {
         id: 'ziyaret',
         title: 'Which work may need more than one visit?',
@@ -630,7 +654,7 @@ const DENTAL_GUIDE = {
       ['Will the patient’s own dentist agree to follow up?', 'Not always. Suggest that patients talk to their dentist before they travel, and give them a detailed report.'],
     ],
     sources: [GDC_EN, REG_EN, FAC_EN],
-    related: { title: 'What comes next', text: `See the whole route from the patient’s side in [the dental patient’s journey](${DENTAL_JOURNEY}). To promote your clinic, see our [dental advertising agency](${DENTAL_AGENCY}) page and [dental SEO guide](${DENTAL_SEO}).` },
+    related: { title: 'What comes next', text: `To check a clinic, see [finding authorised dental clinics](/saglik-turizmi/dis-klinikleri). See the whole route from the patient’s side in [the dental patient’s journey](${DENTAL_JOURNEY}). To promote your clinic, see our [dental advertising agency](${DENTAL_AGENCY}) page and [dental SEO guide](${DENTAL_SEO}).` },
     cta: { title: 'Let us check your preparation list together', text: 'Tell us your most common dental treatment and target country. Please do not send X-rays or patient data.', button: 'Request a Consultation' },
   },
 };
