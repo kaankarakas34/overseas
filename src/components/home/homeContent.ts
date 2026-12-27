@@ -187,6 +187,10 @@ export const faq = {
       a: 'Yurt dışından hasta kabul eden klinik, hastane ve yetkili kuruluşlar için hedef pazar araştırması, çok dilli reklam, SEO, içerik ve başvuru takibini planlar ve yönetir.',
     },
     {
+      q: 'Medikal turizm reklam ajansı ile turizm pazarlama ajansı arasında ne fark var?',
+      a: 'Turizm pazarlama ajansı otel, tur ve destinasyon tanıtır. Medikal turizm reklam ajansı ise yurt dışından hasta kabul eden sağlık kuruluşları için çalışır; yetki belgesi ve sağlık reklamı kuralları işin parçasıdır. Overseas ikinci alanda çalışır.',
+    },
+    {
       q: 'Overseas Marketing hangi hizmetleri sunuyor?',
       a: 'Performans pazarlama, uluslararası SEO ve GEO, marka ve sosyal medya yönetimi, web ve landing page, CRM ve satış otomasyonu ile doktor marka yönetimi.',
     },
