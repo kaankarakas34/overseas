@@ -25,8 +25,9 @@ Aynı 41 sayfanın geri kalanı da büyük ölçüde şablondur:
 | 1 | 27.12.2026 | Danışmanlık, danışmanlık şirketleri, firmalar, İstanbul rehberi, İstanbul firmaları, diş fiyatları | `src/data/supportGuides.mjs` |
 | 2 | 27.12.2026 | Ankara, Bursa, İzmir acentaları, İzmir pazarlama, fiyat listesi, Antalya klinik-acenta | `src/data/cityGuides.mjs` |
 | 3 | 27.12.2026 | Sağlık turizmi nedir, çeşitleri, medikal, dental, diş hastasının yolculuğu, termal | `src/data/basicsGuides.mjs` |
+| 4 | 27.12.2026 | Gelen turist sayısı, istatistikler, dünyada, acenta ile aracı kuruluş farkı, seyahat acentaları, hukuk | `src/data/marketGuides.mjs` |
 
-Kalan şablon sayfa: 20. Yazılan sayfaların adresi değişmedi.
+Kalan şablon sayfa: 14. Yazılan sayfaların adresi değişmedi.
 
 ## Birleştirmeler (27.12.2026, kullanıcı onayladı)
 
@@ -48,3 +49,7 @@ Bakanlık listeleri 25.12.2026'da yenilendi. 27.12.2026'da sıra numaralarından
 | İzmir | 46 | 12 | 156 | 124 | 338 | 343 |
 | Ankara | 52 | 15 | 179 | 88 | 334 | 367 |
 | Bursa | 15 | 5 | 33 | 24 | 77 | yeni |
+
+## Türkiye rakamının kaynağı
+
+2025 toplamı (1.398.580 kişi, 3.022.452 bin dolar) USHAŞ sayfasında henüz yok; USHAŞ verisini aktaran Ajans Bizim haberinden (08.02.2026) alındı ve sayfada böyle yazıldı. USHAŞ sayfası yenilenince `marketGuides.mjs` ve `sourcedTables.mjs` birlikte güncellenir. 2026 için güvenilir dönem verisi bulunmadı.
