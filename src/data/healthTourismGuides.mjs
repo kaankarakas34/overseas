@@ -11,6 +11,7 @@ import { SEO_GUIDES } from './seoGuides.mjs';
 import { GEO_GUIDES } from './geoGuides.mjs';
 import { CRM_GUIDES } from './crmGuides.mjs';
 import { AGENCY_PRICING_GUIDES } from './agencyPricingGuide.mjs';
+import { SUPPORT_GUIDES } from './supportGuides.mjs';
 import { WHATSAPP_GUIDES } from './whatsappGuides.mjs';
 import { DOCTOR_GUIDES } from './doctorGuides.mjs';
 import { DOCTOR_VISIBILITY_GUIDES } from './doctorVisibilityGuides.mjs';
@@ -551,7 +552,7 @@ const FACILITATORS = {
   },
 };
 
-export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
+export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
   path,
   tr: { path, ...turkish },
   en: { path, ...english },

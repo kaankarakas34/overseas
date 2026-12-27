@@ -38,7 +38,7 @@ export const AGENCY_GUIDE_PAGE = {
         ['Başvuru az geliyorsa', 'Sorun bulunmakla ilgilidir. Hedef ülkedeki görünürlüğü ve reklamı yürütecek bir pazarlama ajansı arayın.'],
         ['Başvuru var, hasta gelmiyorsa', 'Reklamı artırmadan önce cevap süresine, dile ve teklif takibine bakın. Bu durumda [CRM ve başvuru takibi](/hizmetler/saglik-turizmi-crm-yazilimi) kuracak bir ekip daha çok işe yarar.'],
         ['Hastanın yolculuğunu yönetemiyorsanız', 'Konaklama, transfer ve refakat için yetki belgeli bir aracı kuruluşla anlaşın.'],
-        ['Hangi ülkeyle başlayacağınızı bilmiyorsanız', 'Önce sağlık turizmi danışmanlığı alın: hedef ülke, branş ve kapasite çalışması. Kampanya bu çalışmanın ardından gelir.'],
+        ['Hangi ülkeyle başlayacağınızı bilmiyorsanız', 'Önce [sağlık turizmi danışmanlığı](/saglik-turizmi-danismanlik) alın: hedef ülke, branş ve kapasite çalışması. Kampanya bu çalışmanın ardından gelir.'],
       ],
     },
     {

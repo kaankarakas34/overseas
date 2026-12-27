@@ -922,8 +922,8 @@ en iyi sağlık turizmi reklam ajansları,P12,/saglik-turizmi-ajansi,variant,CNT
 sağlık turizmi ajans karşılaştırma,P12,/saglik-turizmi-ajansi,required,CNT-01
 sağlık turizmi ajansları karşılaştırması,P12,/saglik-turizmi-ajansi,variant,CNT-01
 sağlık turizmi ajansı seçimi,P12,/saglik-turizmi-ajansi,primary,CNT-01
-sağlık turizmi danışmanlığı,P12,/saglik-turizmi-ajansi,required,CNT-01
-sağlık turizmi firmaları,P12,/saglik-turizmi-ajansi,variant,CNT-01
+sağlık turizmi danışmanlığı,/saglik-turizmi-danismanlik,/saglik-turizmi-danismanlik,required,CNT-01
+sağlık turizmi firmaları,/saglik-turizmi/firmalari,/saglik-turizmi/firmalari,variant,CNT-01
 sağlık turizmi reklam ajansı tavsiyesi,P12,/saglik-turizmi-ajansi,variant,CNT-01
 sağlık turizmi acentaları listesi,P13,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,legacy candidate,CNT-01
 sağlık turizmi istihdam,P13,/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,legacy candidate,CNT-01
