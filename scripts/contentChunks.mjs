@@ -32,7 +32,14 @@ export async function loadContent(root = process.cwd()) {
     const fresh = guide && { title: guide.title, h1: guide.h1, metaDesc: guide.description, quickAnswer: guide.answer.text };
     return Object.fromEntries(CARD_FIELDS.map(key => [key, fresh?.[key] ?? article[key]]));
   };
-  return { pages, cards: articles.map(card) };
+  // Kalıcı yönlendirilen adresin kartı listede durmaz; okur doğrudan kalan sayfaya gider.
+  const { redirects } = JSON.parse(fs.readFileSync(path.resolve(root, 'vercel.json'), 'utf8'));
+  const moved = new Set(redirects.map(item => item.source));
+  const listed = new Set(articles.map(article => article.url));
+  // Eski makalesi olmayan yeni rehberler de listede görünür.
+  const added = HEALTH_TOURISM_GUIDES.filter(guide => !listed.has(guide.path))
+    .map(({ path: url, tr }) => ({ id: url, url, category: 'Hastane & Klinik Yönetimi', primaryKeyword: tr.serviceName, funnel: 'MOFU', readTime: '6 dk okuma' }));
+  return { pages, cards: [...articles, ...added].filter(article => !moved.has(article.url)).map(card) };
 }
 
 const asModule = data => `export default JSON.parse(${JSON.stringify(JSON.stringify(data))});`;

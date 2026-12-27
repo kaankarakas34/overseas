@@ -89,11 +89,11 @@ export const MASTER_SERVICES: ServiceItem[] = [
     metaDesc: 'Uluslararası hasta kazanımı: Hedef pazar seçimi, güven oluşturma, reklam ve organik görünürlük, çok dilli iletişim, hızlı ön değerlendirme ve CRM takibi.',
     fullDesc: 'Uluslararası hasta kazanımı; hedef pazar seçimi, güven oluşturma, reklam ve organik görünürlük, çok dilli iletişim, hızlı ön değerlendirme, CRM takibi ve satış süreçlerinin birlikte yönetilmesidir. Yalnızca reklam vermek yeterli değildir; lead\'in gerçek hastaya dönüşmesine kadar bütün yolculuğun ölçülmesi gerekir.',
     highlights: [
-      'Tıklamadan tedavi sonrasına kadar tüm hasta yolculuğunun (Patient Journey) şeffaf tasarımı',
-      'İngiltere, DACH, Fransa ve Hollanda pazarlarında kültürel bariyerleri aşan ana dilinde iletişim',
-      'WhatsApp ilk temas süresini düşürerek sıcak lead\'lerin rakiplere gitmesini önleyen sistem',
-      'Hekim yetkinliğini, ameliyathane güvenliğini ve şeffaf paket içeriklerini öne çıkaran yaklaşım',
-      'Reklam bütçesinin doğrudan ameliyat ve tedavi cirosuna etkisini gösteren kapalı devre (closed-loop) analitik'
+      'Başvurudan tedaviye kadar bütün aşamalar için tek plan',
+      'Hedef ülkenin dilinde bilgi ve yanıt',
+      'Her başvuruda sorumlu kişi ve sıradaki adım',
+      'Hekim, tesis ve teklif bilgisinin açık anlatımı',
+      'Reklamı tedaviye gelen hastayla karşılaştıran rapor'
     ],
     deliverables: [
       'Hasta Yolculuğu (Patient Journey) & Satış Hunisi Tasarımı',
@@ -106,15 +106,15 @@ export const MASTER_SERVICES: ServiceItem[] = [
     faq: [
       {
         q: 'Uluslararası hasta kazanımında en sık yapılan hata nedir?',
-        a: 'En sık yapılan hata, reklamdan gelen başvuruyu saatler sonra yanıtlamak ve hastayı generic metinlerle karşılamaktır. Sıcak ilgi 5-15 dakika içinde nitelikli şekilde karşılanmadığında hasta başka bir kliniği tercih eder.'
+        a: 'Reklamı açıp gelen mesajı kimin, hangi dilde yanıtlayacağını belirlememektir. Yanıt bekleyen kişi çoğu zaman başka bir kliniğe de yazmıştır.'
       },
       {
         q: 'Yabancı hastalar Türkiye\'yi seçerken nelere dikkat eder?',
-        a: 'Fiyat önemli bir faktör olsa da asıl belirleyici olan hekimin deneyimi, vaka sonuçlarının şeffaflığı, iletişim hızı ve dil engelinin bulunmamasıdır.'
+        a: 'Hekimin kim olduğunu, tesisin yetkili olup olmadığını, fiyata neyin dahil olduğunu ve tedaviden sonra kiminle görüşeceğini öğrenmek ister. Bu bilgileri kendi dilinde bulması kararını kolaylaştırır.'
       },
       {
-        q: 'Hasta kazanım sürecinde CRM neden zorunludur?',
-        a: 'Sağlık turizmi kararı ortalama 2 hafta ile 3 ay arasında verilir. CRM olmadan takip edilmeyen hasta adayları unutulur ve reklam yatırımı heba olur.'
+        q: 'Hasta kazanım sürecinde CRM neden gerekir?',
+        a: 'Yurt dışında tedavi kararı bir günde verilmez. CRM, kimin yanıt, kimin teklif beklediğini gösterir; kayıt tutulmazsa bu kişiler unutulur ve hangi reklamın hasta getirdiği anlaşılmaz.'
       }
     ]
   },

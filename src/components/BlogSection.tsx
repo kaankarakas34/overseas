@@ -92,7 +92,7 @@ export const BlogSection: React.FC<BlogSectionProps> = () => {
           </div>
 
           {/* Quick Funnel Filter */}
-          <div className="flex items-center gap-2 p-1.5 rounded-2xl bg-white border border-[#DDE2E8] shadow-2xs">
+          <div className="flex flex-wrap items-center gap-2 p-1.5 rounded-2xl bg-white border border-[#DDE2E8] shadow-2xs">
             {(['all', 'BOFU', 'MOFU', 'TOFU'] as const).map((f) => (
               <button
                 key={f}

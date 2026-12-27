@@ -45,7 +45,7 @@ assert(servicesDirContent.includes('customBreadcrumbs'), 'ServicesDirectoryPage 
 const dictionaryPath = path.resolve(rootDir, 'src/components/DictionaryPage.tsx');
 const dictionaryContent = fs.readFileSync(dictionaryPath, 'utf8');
 assert(dictionaryContent.includes("'@type': 'BreadcrumbList'"), 'DictionaryPage BreadcrumbList şeması içeriyor');
-assert(dictionaryContent.includes('to="/blog"'), 'DictionaryPage görsel breadcrumb /blog linki içeriyor');
+assert(dictionaryContent.includes("to: '/blog'"), 'DictionaryPage görsel breadcrumb /blog linki içeriyor');
 
 // 5. prerender.js kontrolleri
 const prerenderPath = path.resolve(rootDir, 'scripts/prerender.js');

@@ -21,6 +21,7 @@ import type { SeoArticleItem } from '../data/seoArticlesData';
 import { NOINDEX_URLS } from '../data/noindexUrls.mjs';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
+import { PageContents } from './ui/page-contents';
 import { Breadcrumbs } from './ui/breadcrumbs';
 import { SheenPillButton } from './ui/sheen-pill-button';
 import { Helmet } from 'react-helmet-async';
@@ -185,8 +186,11 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
 
         {/* Article Body Content */}
         <main className="space-y-16">
+          {article.sections.length > 2 && (
+            <PageContents label="İçindekiler" items={article.sections.map((section, idx) => ({ id: `bolum-${idx + 1}`, title: section.heading }))} />
+          )}
           {article.sections.map((section, idx) => (
-            <section key={idx} className="space-y-6">
+            <section key={idx} id={`bolum-${idx + 1}`} className="scroll-mt-32 space-y-6">
               <div className="space-y-2">
                 <h2 className="text-[clamp(26px,3vw,36px)] font-bold leading-[1.15] text-om-navy text-balance">
                   {section.heading}
@@ -300,7 +304,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
                   className="rounded-2xl border border-om-border overflow-hidden transition-colors"
                 >
                   <button
-                    onClick={() => toggleFaq(fIdx)}
+                    aria-expanded={openFaqIndex === fIdx} onClick={() => toggleFaq(fIdx)}
                     className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 font-semibold text-[17px] text-om-navy hover:bg-om-arctic cursor-pointer"
                   >
                     <span>{faq.q}</span>
@@ -311,11 +315,9 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
                     )}
                   </button>
 
-                  {openFaqIndex === fIdx && (
-                    <div className="px-4 sm:px-5 pb-5 pt-1 text-[16px] text-om-muted leading-relaxed border-t border-om-border/60 bg-white/55">
-                      {faq.a}
-                    </div>
-                  )}
+                  <div hidden={openFaqIndex !== fIdx} className="px-4 sm:px-5 pb-5 pt-1 text-[16px] text-om-muted leading-relaxed border-t border-om-border/60 bg-white/55">
+                    {faq.a}
+                  </div>
                 </div>
               ))}
             </div>

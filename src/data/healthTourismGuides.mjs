@@ -4,6 +4,7 @@
 // Mevzuat cümlelerinin dayanağı: 26.04.2025 tarihli ve 32882 sayılı Resmî Gazete ile ekleri; reklam cümleleri 12.11.2025 tarihli ve 33075 sayılı Resmî Gazete, madde 8.
 // Madde numarası verilmeyen öneriler Overseas'ın çalışma önerisidir.
 
+import { relatedPages } from './guideTopics.mjs';
 import { GERMANY_GUIDES } from './germanyGuides.mjs';
 import { GOOGLE_ADS_GUIDES } from './googleAdsGuides.mjs';
 import { WEB_GUIDES } from './webGuides.mjs';
@@ -618,10 +619,13 @@ const FACILITATORS = {
   },
 };
 
-export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...CITY_GUIDES, ...BASICS_GUIDES, ...FAIR_GUIDES, CAREER_GUIDE, ...MARKET_GUIDES, REGULATION_GUIDE, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
+const GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...CITY_GUIDES, ...BASICS_GUIDES, ...FAIR_GUIDES, CAREER_GUIDE, ...MARKET_GUIDES, REGULATION_GUIDE, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES];
+const RELATED = relatedPages(GUIDES);
+
+export const HEALTH_TOURISM_GUIDES = GUIDES.map(({ path, tr: turkish, en: english }) => ({
   path,
-  tr: { path, ...turkish },
-  en: { path, ...english },
+  tr: { path, ...turkish, relatedPages: RELATED.get(path).tr },
+  en: { path, ...english, relatedPages: RELATED.get(path).en },
 }));
 
 export const HEALTH_TOURISM_GUIDE_PATHS = HEALTH_TOURISM_GUIDES.map(guide => guide.path);

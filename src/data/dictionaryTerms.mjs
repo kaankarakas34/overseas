@@ -1,312 +1,324 @@
+// MONEY-05: /sozluk sayfasının terimleri, iki dilde. DictionaryPage.tsx ve scripts/prerender.js buradan okur.
+// slug sayfa içi adrestir (#cpl); başka sayfalar bağlantı verebileceği için değiştirilmez.
+// Sayılı örnekler hesabı göstermek içindir; müşteri sonucu değildir ve metinde "örnek" diye belirtilir.
+// Dayanaklar 27.12.2026'da okundu: DICTIONARY_SOURCES.
+
+export const DICTIONARY_CATEGORIES = {
+  strateji: ['Strateji ve Pazarlama', 'Strategy and Marketing'],
+  metrik: ['Ölçüm ve Maliyet', 'Measurement and Cost'],
+  teknoloji: ['CRM ve Teknoloji', 'CRM and Technology'],
+  arama: ['SEO ve Yapay Zekâ', 'SEO and AI'],
+  kural: ['Kurum ve Kural', 'Organisations and Rules'],
+};
+
+const term = (slug, category, tr, en, related, link) => ({ slug, category, tr, en, related, link });
+
 export const DICTIONARY_TERMS = [
-  {
-    slug: 'saglik-turizmi-pazarlamasi',
-    termTr: 'Sağlık Turizmi Pazarlaması',
-    termEn: 'Medical Tourism Marketing',
-    category: 'Strateji & Pazarlama',
-    shortAnswer: 'Sağlık turizmi pazarlaması; klinik, hastane ve hekimlerin uluslararası hasta adaylarına ulaşmak, medikal uzmanlıklarını sınır ötesi pazarlarda tanıtmak ve çok dilli iletişim kanallarıyla nitelikli tedavi randevusu oluşturmak amacıyla yürüttüğü stratejik dijital büyüme, reklam ve marka faaliyetlerinin bütünüdür. Yasal mevzuatlara, tıbbi deontolojiye ve hedef ülke regülasyonlarına tam uyum gerektirir.',
-    whyImportant: 'Uluslararası hasta edinimi yüksek maliyetli ve güven temelli bir süreçtir. Doğru yapılandırılmış bir sağlık turizmi pazarlaması, kliniklerin sadece genel talep toplamasını değil, hedeflenen branş ve ülkelerde yüksek niyetli, bütçesi uygun ve tedaviye hazır hastalara ulaşmasını sağlayarak yatırım getirisini (ROI) maksimize eder.',
-    howMeasuredOrApplied: 'Hedef pazar araştırması (İngiltere, DACH, Körfez), çok dilli Google Ads ve Meta Ads kampanyaları, yerel arama niyetine göre kurgulanmış medikal SEO ve çok dilli hasta iletişim ekiplerinin entegre edildiği CRM hatları üzerinden uçtan uca uygulanır ve hasta edinme maliyeti (CPPA) ile ölçülür.',
-    relatedTerms: [
-      { term: 'Uluslararası Hasta Kazanımı', slug: 'uluslararasi-hasta-kazanimi' },
-      { term: 'Sağlık CRM\'i', slug: 'saglik-crm' },
-      { term: 'Medikal SEO', slug: 'medikal-seo' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi Reklam Ajansı Hizmeti',
-      url: '/',
-      anchorText: 'Sağlık turizmi reklam ajansı çözümlerimizi inceleyin'
-    }
-  },
-  {
-    slug: 'uluslararasi-hasta-kazanimi',
-    termTr: 'Uluslararası Hasta Kazanımı',
-    termEn: 'International Patient Acquisition',
-    category: 'Strateji & Pazarlama',
-    shortAnswer: 'Uluslararası hasta kazanımı, sınır ötesinden tedavi arayışında olan hastaların çok dilli dijital kanallarda keşif aşamasından randevu oluşturma, konsültasyon, kliniğe kabul ve tedavi sonrası takibe kadar geçen tüm basamaklarının planlı, ölçülebilir ve mevzuata uygun biçimde yönetilmesidir.',
-    whyImportant: 'Sadece web form veya mesaj toplamak hasta kazanmak anlamına gelmez. Sağlık turizminde hastalar yabancı bir ülkeye seyahat kararı aldığından, güven inşası, hekim referansları ve hızlı ana dil desteği sunulmadığında edinilen adayların randevuya dönüşme oranı düşer.',
-    howMeasuredOrApplied: 'Çok kanallı performans pazarlaması (Google Ads, Meta Ads), akıllı lead scoring (aday puanlama) ve 5 dakikada çok dilli dönüş sağlayan çağrı merkezi / AI karşılayıcılar aracılığıyla uygulanır; Edinilen Hasta Başına Maliyet (CPPA) ve Hasta Ömür Boyu Değeri (LTV) metrikleriyle takip edilir.',
-    relatedTerms: [
-      { term: 'Hasta Yolculuğu (Patient Journey)', slug: 'hasta-yolculugu' },
-      { term: 'Nitelikli Hasta Adayı', slug: 'nitelikli-hasta-adayi' },
-      { term: 'CPPA (Hasta Edinme Maliyeti)', slug: 'cppa' }
-    ],
-    relatedService: {
-      title: 'Uluslararası Hasta Kazanımı Stratejimiz',
-      url: '/uluslararasi-hasta-kazanimi',
-      anchorText: 'Uluslararası hasta kazanımı stratejimizi keşfedin'
-    }
-  },
-  {
-    slug: 'saglikta-lead',
-    termTr: 'Sağlıkta Lead (Potansiyel Hasta)',
-    termEn: 'Healthcare Lead',
-    category: 'Performans & Metrik',
-    shortAnswer: 'Sağlıkta lead; belirli bir tedavi, klinik branş veya hekim hakkında bilgi almak, fiyat veya tedavi planı öğrenmek amacıyla dijital reklamlar, web formları, WhatsApp hatları veya telefon aramaları üzerinden iletişim bilgilerini bırakan potansiyel hasta adayıdır.',
-    whyImportant: 'Lead sayısı tek başına klinik başarısını kanıtlamaz. Sağlık sektöründe yüksek hacimli ancak düşük niyetli ve tıbbi uygunluğu olmayan lead akışı, kliniğin hasta temsilcilerini yorar, zaman kaybına ve yüksek reklam israfına neden olur.',
-    howMeasuredOrApplied: 'Web form doldurma, WhatsApp buton tıklaması, doğrudan telefon araması veya CRM webhook entegrasyonuyla sayılır. Kampanya optimizasyonunda maliyeti (CPL - Cost per Lead) hesaplanarak verimlilik analizi yapılır.',
-    relatedTerms: [
-      { term: 'Nitelikli Hasta Adayı', slug: 'nitelikli-hasta-adayi' },
-      { term: 'CPL (Hasta Adayı Başına Maliyet)', slug: 'cpl' },
-      { term: 'Lead Scoring', slug: 'lead-scoring' }
-    ],
-    relatedService: {
-      title: 'Performans Pazarlama & Lead Üretimi',
-      url: '/hizmetler/performans-pazarlama',
-      anchorText: 'Performans odaklı reklam modellerimize göz atın'
-    }
-  },
-  {
-    slug: 'nitelikli-hasta-adayi',
-    termTr: 'Nitelikli Hasta Adayı (Qualified Patient Lead)',
-    termEn: 'Qualified Patient Lead (MQL/SQL)',
-    category: 'Performans & Metrik',
-    shortAnswer: 'Nitelikli hasta adayı; kliniğin sunduğu spesifik cerrahi veya medikal prosedüre tıbbi olarak uygun olan, pasaport ve seyahat engeli bulunmayan, operasyon bütçesi tedavi maliyetiyle örtüşen ve belirli bir zaman aralığında tedavi olma kararlılığı taşıyan ön filtreden geçmiş hasta adayıdır.',
-    whyImportant: 'Kliniklerin satış ve sağlık danışmanlığı ekiplerinin verimliliği nitelikli aday oranına bağlıdır. Ham lead yerine nitelikli adaya odaklanmak, hekim görüşmelerinin randevuya ve fiili ameliyat/tedaviye dönüşüm oranını 3 ila 5 kat artırır.',
-    howMeasuredOrApplied: 'Açılış sayfalarındaki filtreleyici soru setleri (tedavi zamanı, tıbbi geçmiş özeti, bütçe aralığı) ve CRM üzerinde otomatik lead scoring kuralları uygulanarak filtrelenir. Metrik: Nitelikli Lead Oranı = (Nitelikli Aday / Toplam Lead) * 100.',
-    relatedTerms: [
-      { term: 'Lead Scoring', slug: 'lead-scoring' },
-      { term: 'Sağlık CRM\'i', slug: 'saglik-crm' },
-      { term: 'Dönüşüm Oranı', slug: 'donusum-orani' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi CRM ve Filtreleme Sistemleri',
-      url: '/hizmetler/saglik-turizmi-crm-yazilimi',
-      anchorText: 'Özel sağlık CRM ve aday kalifikasyon çözümlerimizi inceleyin'
-    }
-  },
-  {
-    slug: 'hasta-yolculugu',
-    termTr: 'Hasta Yolculuğu (Patient Journey)',
-    termEn: 'Patient Journey',
-    category: 'Strateji & Pazarlama',
-    shortAnswer: 'Hasta yolculuğu; uluslararası bir hastanın semptom veya estetik ihtiyacını ilk fark ettiği andan itibaren tedavi yöntemlerini araştırması, klinikleri karşılaştırması, ilk temas kurması, hekim konsültasyonu alması, tedavi için seyahat etmesi ve operasyon sonrası ülkesine dönüp iyileşme sürecini tamamlamasına kadar olan uçtan uca deneyim döngüsüdür.',
-    whyImportant: 'Uluslararası hasta karar verme döngüsü acil olmayan cerrahilerde 2 ila 8 hafta sürebilir. Bu döngünün her aşamasında doğru bilgi, hekim güveni, şeffaf süreç anlatımı ve hızlı iletişim sunulmadığında hasta adayları rakip kliniklere yönelir.',
-    howMeasuredOrApplied: 'Farkındalık (SEO/GEO), Değerlendirme (Landing Page & Hekim Videoları), Karar (WhatsApp/CRM danışmanlığı) ve Sadakat (Post-op takip) adımları CRM pipeline üzerinde aşama aşama modellenerek dönüşüm süreleri optimize edilir.',
-    relatedTerms: [
-      { term: 'Uluslararası Hasta Kazanımı', slug: 'uluslararasi-hasta-kazanimi' },
-      { term: 'Sağlık CRM\'i', slug: 'saglik-crm' },
-      { term: 'Aday İlişkilendirme', slug: 'aday-iliskilendirme' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi Dijital Pazarlama Stratejisi',
-      url: '/saglik-turizmi-dijital-pazarlama',
-      anchorText: 'Hasta yolculuğu mimarimizi inceleyin'
-    }
-  },
-  {
-    slug: 'lead-scoring',
-    termTr: 'Lead Scoring (Aday Puanlama)',
-    termEn: 'Patient Lead Scoring',
-    category: 'Teknoloji & CRM',
-    shortAnswer: 'Lead scoring; reklamlar veya organik kanallardan gelen hasta adaylarının form yanıtlarına, bütçe uygunluklarına, seyahat hazırlığına, tıbbi geçmişine ve web sitesindeki davranışlarına göre otomatik olarak sayısal bir değerle (1-100) derecelendirilmesidir.',
-    whyImportant: 'Çok dilli satış ekiplerinin en yüksek tedavi potansiyeli taşıyan "sıcak" hasta adaylarına ilk 5 dakika içinde odaklanmasını sağlar. Zaman kaybettiren veya henüz araştırma aşamasında olan adaylara ise otomatik bilgilendirme e-postaları veya WhatsApp dizileri iletilir.',
-    howMeasuredOrApplied: 'Sağlık CRM\'inde kurgulanan kurallar ile uygulanır. Örneğin: "Bütçesi hazır" (+30 puan), "Pasaportu var ve 30 gün içinde gelmek istiyor" (+25 puan), "Fotoğraf/tetkik yükledi" (+20 puan). Toplam skoru 70 üzeri olan adaylar anında kıdemli danışmana atanır.',
-    relatedTerms: [
-      { term: 'Nitelikli Hasta Adayı', slug: 'nitelikli-hasta-adayi' },
-      { term: 'Sağlık CRM\'i', slug: 'saglik-crm' },
-      { term: 'Dönüşüm Oranı', slug: 'donusum-orani' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi CRM Yazılımı',
-      url: '/hizmetler/saglik-turizmi-crm-yazilimi',
-      anchorText: 'Akıllı lead scoring altyapımızı keşfedin'
-    }
-  },
-  {
-    slug: 'cpl',
-    termTr: 'CPL (Hasta Adayı Başına Maliyet)',
-    termEn: 'Cost Per Lead (CPL)',
-    category: 'Performans & Metrik',
-    shortAnswer: 'CPL (Cost Per Lead), reklam kampanyalarında elde edilen her bir potansiyel hasta adayı (lead) başına harcanan reklam bütçesini ifade eden temel performans metriğidir. Toplam reklam harcamasının üretilen toplam lead sayısına bölünmesiyle hesaplanır.',
-    whyImportant: 'Kampanyaların erken aşamadaki maliyet verimliliğini gösterir. Ancak tek başına başarı kriteri değildir; düşük CPL yüksek kâr anlamına gelmez çünkü kalitesiz lead\'ler satış ekibinin vaktini boşa harcar. CPL mutlaka kalifikasyon oranıyla birlikte değerlendirilmelidir.',
-    howMeasuredOrApplied: 'Formül: CPL = Toplam Reklam Harcaması / Toplam Lead Sayısı. Örnek: 1.000 GBP harcama ile 50 form toplanmışsa CPL = 20 GBP\'dir. Google Ads ve Meta Ads panellerinde dönüşüm takibiyle anlık izlenir.',
-    relatedTerms: [
-      { term: 'CPPA (Edinilen Hasta Maliyeti)', slug: 'cppa' },
-      { term: 'Dönüşüm Oranı', slug: 'donusum-orani' },
-      { term: 'Sağlıkta Lead', slug: 'saglikta-lead' }
-    ],
-    relatedService: {
-      title: 'Performans Pazarlama & Reklam Yönetimi',
-      url: '/hizmetler/performans-pazarlama',
-      anchorText: 'CPL optimizasyon süreçlerimizi inceleyin'
-    }
-  },
-  {
-    slug: 'cppa',
-    termTr: 'CPPA (Edinilen Hasta Başına Maliyet)',
-    termEn: 'Cost Per Patient Acquisition (CPPA)',
-    category: 'Performans & Metrik',
-    shortAnswer: 'CPPA (Cost Per Patient Acquisition), bir hastanın kliniğe gelerek tedavisini fiilen yaptırmasını sağlamak için harcanan toplam pazarlama ve reklam maliyetidir. Sağlık turizmi yatırımlarının gerçek kârlılığını (ROI) belirleyen en kritik finansal göstergedir.',
-    whyImportant: 'Kliniklerin asıl hedefi form toplamak değil, tedaviye gelen hasta kazanmaktır. Düşük CPL ile toplanan 100 lead hiç hasta getirmezse CPPA sonsuzdur. Yüksek CPL ile toplanan 10 nitelikli lead 3 tedaviye dönüşürse CPPA son derece kârlı olabilir.',
-    howMeasuredOrApplied: 'Formül: CPPA = Toplam Pazarlama & Reklam Gideri / Tedavi Olan Gerçek Hasta Sayısı. Örnek: 5.000 € reklam bütçesiyle 5 saç ekimi veya obezite cerrahisi hastası kazanılmışsa CPPA = 1.000 €\'dur. CRM ve finans entegrasyonuyla hesaplanır.',
-    relatedTerms: [
-      { term: 'CPL (Hasta Adayı Başına Maliyet)', slug: 'cpl' },
-      { term: 'Lead Scoring', slug: 'lead-scoring' },
-      { term: 'Aday İlişkilendirme', slug: 'aday-iliskilendirme' }
-    ],
-    relatedService: {
-      title: 'Uluslararası Hasta Kazanımı Hizmeti',
-      url: '/uluslararasi-hasta-kazanimi',
-      anchorText: 'CPPA odaklı hasta kazanım modelimizi görün'
-    }
-  },
-  {
-    slug: 'saglik-crm',
-    termTr: 'Sağlık CRM\'i (Healthcare CRM)',
-    termEn: 'Healthcare CRM',
-    category: 'Teknoloji & CRM',
-    shortAnswer: 'Sağlık CRM\'i; uluslararası hasta adaylarının ilk temasından konsültasyona, teklif sunumundan seyahat planlamasına ve tedavi sonrası takibe kadar tüm iletişim, doküman ve satış aşamalarını KVKK ve GDPR uyumlu şekilde yöneten sağlık turizmine özel müşteri ilişkileri yazılımıdır.',
-    whyImportant: 'Genel amaçlı B2B/e-ticaret CRM yazılımları medikal dosya transferi, çok dilli pasaport ve uçuş takibi, hekim konsültasyon notları ve sağlık tanıtım regülasyonları için yetersiz kalır. Özel sağlık CRM\'i hasta kaybını önler ve dönüşüm hızını artırır.',
-    howMeasuredOrApplied: 'Reklam kanallarından (Meta, Google, Web) gelen formlar anında CRM\'e düşer; dil bazlı danışmana atanır, otomatik WhatsApp ve SMS bildirimleri tetiklenir, teklif PDF\'leri üretilir ve çağrı kayıtları hasta kartında saklanır.',
-    relatedTerms: [
-      { term: 'Lead Scoring', slug: 'lead-scoring' },
-      { term: 'Call Tracking', slug: 'call-tracking' },
-      { term: 'Hasta Yolculuğu', slug: 'hasta-yolculugu' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi CRM Yazılımı',
-      url: '/hizmetler/saglik-turizmi-crm-yazilimi',
-      anchorText: 'Sağlık turizmine özel CRM çözümlerimizi inceleyin'
-    }
-  },
-  {
-    slug: 'medikal-seo',
-    termTr: 'Medikal SEO',
-    termEn: 'Medical SEO',
-    category: 'SEO & Yapay Zekâ',
-    shortAnswer: 'Medikal SEO; klinik ve hastanelerin web sitelerini Google ve diğer arama motorlarında hedeflenen yabancı dillerde ve ülkelerde üst sıralara taşımak amacıyla uygulanan; E-E-A-T (Uzmanlık, Deneyim, Yetkinlik, Güvenilirlik), tıbbi içerik doğruluğu ve teknik optimizasyon kurallarını kapsayan arama motoru optimizasyonudur.',
-    whyImportant: 'Google, sağlık içeriklerini "YMYL" (Your Money or Your Life) kategorisinde en sıkı denetime tabi tutar. Hekim onayı olmayan, referanssız veya yanıltıcı vaatler içeren medikal siteler ceza alır. Doğru medikal SEO kliniğe sürdürülebilir, sıfır reklam maliyetli organik hasta akışı sağlar.',
-    howMeasuredOrApplied: 'Hekim biyografileri, MedicalWebPage ve FAQPage schema işaretlemeleri, uluslararası hreflang etiketleri, semantik içerik kümeleri ve hedef ülke yerel arama niyetine göre optimize edilmiş rehberler ile uygulanır. Organik oturum ve organik lead sayısı ile ölçülür.',
-    relatedTerms: [
-      { term: 'GEO (Generative Engine Optimization)', slug: 'geo' },
-      { term: 'Hreflang', slug: 'hreflang' },
-      { term: 'Landing Page', slug: 'landing-page' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi SEO Hizmeti',
-      url: '/saglik-turizmi-seo',
-      anchorText: 'Uluslararası medikal SEO stratejilerimizi öğrenin'
-    }
-  },
-  {
-    slug: 'geo',
-    termTr: 'GEO (Generative Engine Optimization)',
-    termEn: 'Generative Engine Optimization (GEO)',
-    category: 'SEO & Yapay Zekâ',
-    shortAnswer: 'GEO (Generative Engine Optimization); yapay zekâ destekli arama motorları ve dil modellerinin (ChatGPT Search, Perplexity, Google Gemini, Copilot) klinik ve hekim marka varlıklarını anlamasını, otoriter bir bilgi kaynağı olarak tanımasını ve tedavi aramalarında kaynak (citation) olarak önermesini sağlayan yeni nesil optimizasyon disiplinidir.',
-    whyImportant: 'Uluslararası hastalar artık sadece Google arama sonuçlarına tıklamak yerine, "Türkiye\'de saç ekimi için en güvenilir klinik nasıl seçilir?" gibi karmaşık soruları doğrudan yapay zekâ asistanlarına sormaktadır. GEO yapmayan klinikler yapay zekâ cevaplarında tamamen görünmez kalır.',
-    howMeasuredOrApplied: 'Direct Answer formatında net tanımlar, kurumsal şeffaflık (yayın ilkeleri, hekim künyesi), llms.txt dosyası, yapılandırılmış veri (Schema.org @graph) ve tarafsız istatistiksel karşılaştırma tabloları ile uygulanır. AI alıntılanma payı (Share of Model) ile takip edilir.',
-    relatedTerms: [
-      { term: 'Medikal SEO', slug: 'medikal-seo' },
-      { term: 'Hreflang', slug: 'hreflang' },
-      { term: 'Sağlık Turizmi Pazarlaması', slug: 'saglik-turizmi-pazarlamasi' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi GEO Çözümleri',
-      url: '/saglik-turizmi-geo',
-      anchorText: 'Yapay zekâ arama optimizasyonu (GEO) modelimizi inceleyin'
-    }
-  },
-  {
-    slug: 'hreflang',
-    termTr: 'Hreflang',
-    termEn: 'Hreflang Tags',
-    category: 'SEO & Yapay Zekâ',
-    shortAnswer: 'Hreflang; çok dilli ve çok bölgeli web sitelerinde arama motorlarına belirli bir sayfanın hangi dilde ve hangi coğrafi hedef kitleye yönelik olduğunu bildiren HTML meta etiketidir. Örneğin Türkçe konuşan bir kullanıcıya tr, İngiltere\'deki bir kullanıcıya en-GB içerik sunulmasını sağlar.',
-    whyImportant: 'Sağlık turizminde aynı tedaviyi hem İngiltere (en-GB) hem Almanya (de-DE) hem de Türkiye (tr-TR) için sunarken arama motorlarının içeriği "kopya içerik" (duplicate content) olarak algılamasını önler ve doğru ülkede doğru para birimi/dil eşleşmesini sağlar.',
-    howMeasuredOrApplied: 'HTML `<head>` etiketine veya XML sitemap dosyasına `rel="alternate" hreflang="en-GB" href="..."` ve varsayılan `hreflang="x-default"` biçiminde karşılıklı (bidirectional) olarak eklenir. Google Search Console Uluslararası Hedefleme denetimleriyle doğrulanır.',
-    relatedTerms: [
-      { term: 'Medikal SEO', slug: 'medikal-seo' },
-      { term: 'Landing Page', slug: 'landing-page' },
-      { term: 'GEO', slug: 'geo' }
-    ],
-    relatedService: {
-      title: 'Uluslararası Web Tasarım & Teknik SEO',
-      url: '/hizmetler/web-sitesi-landing-page',
-      anchorText: 'Teknik ve çok dilli web mimarimizi inceleyin'
-    }
-  },
-  {
-    slug: 'donusum-orani',
-    termTr: 'Dönüşüm Oranı (Conversion Rate)',
-    termEn: 'Conversion Rate (CR)',
-    category: 'Performans & Metrik',
-    shortAnswer: 'Dönüşüm oranı; bir sağlık turizmi web sitesini veya açılış sayfasını ziyaret eden kullanıcıların yüzde kaçının hedeflenen aksiyonu (iletişim formu doldurma, WhatsApp hattına yazma veya telefonla arama) gerçekleştirdiğini gösteren orandır.',
-    whyImportant: 'Dönüşüm oranı %2 olan bir klinik, web sitesini optimize ederek oranı %4\'e çıkardığında aynı reklam harcamasıyla iki kat daha fazla potansiyel hasta adayı elde eder. Bu da hasta edinme maliyetlerini doğrudan yarıya düşürür.',
-    howMeasuredOrApplied: 'Formül: CR (%) = (Dönüşüm Sayısı / Toplam Ziyaretçi Sayısı) * 100. A/B testleri, sayfa açılış hızı iyileştirmeleri, güven unsurları ve yalın mobil form tasarımlarıyla optimize edilir.',
-    relatedTerms: [
-      { term: 'Landing Page', slug: 'landing-page' },
-      { term: 'CPL (Hasta Adayı Başına Maliyet)', slug: 'cpl' },
-      { term: 'Nitelikli Hasta Adayı', slug: 'nitelikli-hasta-adayi' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi Landing Page Tasarımı',
-      url: '/saglik-turizmi-landing-page',
-      anchorText: 'Dönüşüm artıran landing page çözümlerimiz'
-    }
-  },
-  {
-    slug: 'landing-page',
-    termTr: 'Landing Page (Açılış Sayfası)',
-    termEn: 'Medical Landing Page',
-    category: 'Strateji & Pazarlama',
-    shortAnswer: 'Landing page (açılış sayfası); dijital reklam kampanyalarından gelen hasta adaylarının karşılandığı, dikkat dağıtıcı genel menülerden arındırılmış, yalnızca belirli bir medikal tedaviye ve güven verici hasta aksiyonuna odaklanan tek sayfalık dönüşüm arayüzüdür.',
-    whyImportant: 'Reklam trafiğini kliniğin ana sayfasına göndermek ziyaretçilerin kaybolmasına ve çıkış yapmasına yol açar. İyi tasarlanmış bir medikal landing page; hekim uzmanlığı, tedavi süreci, hasta yorumları ve net bir iletişim çağrısıyla (CTA) dönüşüm oranını katlar.',
-    howMeasuredOrApplied: '3 saniyenin altında mobil açılış hızı, hekim sertifikaları, şeffaf tedavi adımları ve tek tıkla WhatsApp/Form bağlantısı içerecek şekilde kodlanır. Ziyaretçi-lead dönüşüm oranı (CR) ve sıçrama oranı (Bounce Rate) ile ölçülür.',
-    relatedTerms: [
-      { term: 'Dönüşüm Oranı', slug: 'donusum-orani' },
-      { term: 'Medikal SEO', slug: 'medikal-seo' },
-      { term: 'Sağlıkta Lead', slug: 'saglikta-lead' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi Web Sitesi & Landing Page',
-      url: '/saglik-turizmi-landing-page',
-      anchorText: 'Dönüşüm odaklı medikal landing page tasarımımızı inceleyin'
-    }
-  },
-  {
-    slug: 'call-tracking',
-    termTr: 'Call Tracking (Arama Takibi)',
-    termEn: 'Healthcare Call Tracking',
-    category: 'Teknoloji & CRM',
-    shortAnswer: 'Call tracking; hastaların web sitesinde gördükleri telefon numaralarını aradıklarında, bu aramanın hangi reklam kanalından, hangi anahtar kelimeden ve hangi ülkeden geldiğini dinamik telefon numaraları (DNI) kullanarak tespit eden analitik teknolojisidir.',
-    whyImportant: 'Özellikle yüksek bütçeli cerrahi ve diş tedavilerinde uluslararası hastalar doğrudan telefonla aramayı tercih edebilir. Call tracking olmadan telefonla gelen hastaların hangi reklam bütçesinden kazanıldığı bilinemez ve bütçe yanlış optimize edilir.',
-    howMeasuredOrApplied: 'Web sitesine yerleştirilen dinamik script ile Google Ads, Meta Ads veya SEO ziyaretçilerine farklı sanal numaralar gösterilir. Görüşme süresi, ses kaydı ve kaynak verisi CRM\'e hasta kartı olarak işlenir.',
-    relatedTerms: [
-      { term: 'Aday İlişkilendirme', slug: 'aday-iliskilendirme' },
-      { term: 'Sağlık CRM\'i', slug: 'saglik-crm' },
-      { term: 'CPL', slug: 'cpl' }
-    ],
-    relatedService: {
-      title: 'Sağlık Turizmi CRM ve Takip Sistemleri',
-      url: '/hizmetler/saglik-turizmi-crm-yazilimi',
-      anchorText: 'Call tracking entegreli CRM mimarimiz'
-    }
-  },
-  {
-    slug: 'aday-iliskilendirme',
-    termTr: 'Aday İlişkilendirme (Attribution Modeling)',
-    termEn: 'Patient Attribution Modeling',
-    category: 'Performans & Metrik',
-    shortAnswer: 'Aday ilişkilendirme; bir hastanın kliniğe gelene kadar temas ettiği tüm pazarlama temas noktalarının (Google arama, Instagram videosu, retargeting reklamı, e-posta bülteni) nihai tedavi kararına olan katkısını matematiksel olarak paylaştıran analitik yöntemdir.',
-    whyImportant: 'Sağlık turizmi hastaları ilk gördükleri reklama tıklayıp hemen ameliyat satın almazlar. Sadece "son tıklama"ya (last-click) odaklanmak, hastanın güven duymasını sağlayan ilk YouTube videosunu veya hekim röportajını değersiz göstererek bütçenin yanlış kesilmesine neden olur.',
-    howMeasuredOrApplied: 'Veri odaklı ilişkilendirme (Data-Driven Attribution) veya çok kanallı temas modelleri (W-Shaped, Time-Decay) CRM ve Google Analytics 4 (GA4) entegrasyonuyla kurgulanır. Hangi kanalın farkındalık, hangisinin kapanış sağladığı şeffaflaşır.',
-    relatedTerms: [
-      { term: 'Hasta Yolculuğu', slug: 'hasta-yolculugu' },
-      { term: 'CPPA (Edinilen Hasta Maliyeti)', slug: 'cppa' },
-      { term: 'Call Tracking', slug: 'call-tracking' }
-    ],
-    relatedService: {
-      title: 'Performans Pazarlama & Uçtan Uca Analitik',
-      url: '/hizmetler/performans-pazarlama',
-      anchorText: 'İlişkilendirme ve analitik modelimizi keşfedin'
-    }
-  }
+  term('saglik-turizmi-pazarlamasi', 'strateji', {
+    name: 'Sağlık Turizmi Pazarlaması',
+    answer: 'Klinik, hastane ve yetkili aracı kuruluşun yurt dışındaki hasta adaylarına ulaşmak için yaptığı tanıtım çalışmasıdır. Reklam, SEO, web sitesi, sosyal medya ve başvuru takibini kapsar.',
+    why: 'Hasta başka bir ülkede tedavi olmaya karar verirken güven arar. Kendi dilinde açık bilgi bulamazsa başvurmaz.',
+    how: 'Hedef ülke, dil ve branş seçilir. Kanallar buna göre kurulur ve sonuç, tedaviye gelen hasta sayısıyla izlenir.',
+  }, {
+    name: 'Medical Tourism Marketing',
+    answer: 'The promotion a clinic, hospital or authorised facilitator does to reach patients abroad. It covers advertising, SEO, the website, social media and enquiry follow-up.',
+    why: 'People deciding on treatment in another country look for trust. If they cannot find clear information in their own language, they do not get in touch.',
+    how: 'You choose the target country, language and specialty, set up channels around them and judge the result by the number of patients who come for treatment.',
+  }, ['uluslararasi-hasta-kazanimi', 'hasta-yolculugu', 'medikal-seo'], ['/', 'Sağlık turizmi reklam ajansı', 'Health tourism advertising agency']),
+
+  term('uluslararasi-hasta-kazanimi', 'strateji', {
+    name: 'Uluslararası Hasta Kazanımı',
+    answer: 'Yurt dışındaki kişinin kliniği ilk görmesinden tedaviye gelmesine kadar geçen adımların planlanmasıdır: tanıtım, ilk yanıt, ön değerlendirme, teklif, seyahat ve takip.',
+    why: 'Form veya mesaj toplamak hasta kazanmak değildir. Geç yanıt verilen ya da kendi dilinde konuşulmayan kişi çoğu zaman kaybolur.',
+    how: 'Her aşamadaki kişi sayısı CRM’den okunur. En çok kaybın olduğu aşama önce düzeltilir.',
+  }, {
+    name: 'International Patient Acquisition',
+    answer: 'Planning every step from the moment someone abroad first sees the clinic to the day they arrive for treatment: promotion, first reply, assessment, quote, travel and follow-up.',
+    why: 'Collecting forms or messages is not the same as winning patients. People who get a late reply, or no reply in their language, are often lost.',
+    how: 'The CRM shows how many people are at each stage. You fix the stage with the biggest loss first.',
+  }, ['hasta-yolculugu', 'nitelikli-hasta-adayi', 'cppa'], ['/uluslararasi-hasta-kazanimi', 'Uluslararası hasta kazanımı hizmeti', 'International patient acquisition service']),
+
+  term('hasta-yolculugu', 'strateji', {
+    name: 'Hasta Yolculuğu',
+    answer: 'Hastanın ihtiyacını fark etmesinden tedavi sonrası takibe kadar geçtiği aşamalardır: araştırma, karşılaştırma, ilk temas, hekim görüşmesi, seyahat, tedavi ve kontrol.',
+    why: 'Her aşamada farklı bir soru sorulur. Araştıran kişiye fiyat, karar veren kişiye genel tanıtım göstermek işe yaramaz.',
+    how: 'Aşamalar yazılır, her birinin sorusuna bir sayfa veya konuşma karşılık gelir. Aşamalar arasındaki geçiş CRM’de izlenir.',
+  }, {
+    name: 'Patient Journey',
+    answer: 'The stages a patient goes through, from noticing a need to aftercare: research, comparison, first contact, talking to the physician, travel, treatment and check-ups.',
+    why: 'Each stage brings a different question. Prices do not help someone still researching, and general promotion does not help someone ready to decide.',
+    how: 'You write the stages down and match a page or a conversation to each question, then follow the move from one stage to the next in the CRM.',
+  }, ['uluslararasi-hasta-kazanimi', 'aday-iliskilendirme', 'saglik-crm'], ['/saglik-turizmi-dijital-pazarlama', 'Sağlık turizmi dijital pazarlama hizmeti', 'Health tourism digital marketing service']),
+
+  term('landing-page', 'strateji', {
+    name: 'Landing Page (Açılış Sayfası)',
+    answer: 'Reklama tıklayan kişinin geldiği, tek konuyu ve tek dili anlatan sayfadır. Reklamda verilen sözü sürdürür ve başvuruya götürür.',
+    why: 'Diş tedavisi arayan kişi genel ana sayfaya gelirse aradığını yeniden bulmak zorunda kalır ve çoğu zaman çıkar.',
+    how: 'Sayfayı gören kişi ile başvuran kişi sayısı karşılaştırılır. Telefonda açılış hızı ayrıca ölçülür.',
+  }, {
+    name: 'Landing Page',
+    answer: 'The page people reach after clicking an ad. It covers one topic in one language, continues what the ad said and leads to an enquiry.',
+    why: 'Someone looking for dental treatment who lands on a general homepage has to search again, and often leaves.',
+    how: 'You compare the number of visitors with the number of enquiries, and measure loading speed on phones separately.',
+  }, ['donusum-orani', 'saglikta-lead', 'cpl'], ['/saglik-turizmi-landing-page', 'Sağlık turizmi landing page hizmeti', 'Health tourism landing page service']),
+
+  term('yeniden-pazarlama', 'strateji', {
+    name: 'Yeniden Pazarlama (Remarketing)',
+    answer: 'Sitenizi ziyaret etmiş veya hesabınızla ilgilenmiş kişilere yeniden reklam göstermektir. Retargeting de denir.',
+    why: 'Yurt dışında tedavi kararı bir günde verilmez. Hatırlatma, araştırması süren kişiye yeniden ulaşmayı sağlar.',
+    how: 'Reklam platformlarının sağlık konusundaki kitle kuralları önce kontrol edilir. Ziyaretçiden gereken izin alınır ve gösterim sıklığı sınırlanır.',
+  }, {
+    name: 'Remarketing',
+    answer: 'Showing ads again to people who visited your site or interacted with your account. It is also called retargeting.',
+    why: 'Nobody decides on treatment abroad in one day. A reminder reaches people who are still researching.',
+    how: 'You check each platform’s audience rules for health first, collect the consent you need and limit how often the ad is shown.',
+  }, ['benzer-kitle', 'hasta-yolculugu', 'cpl'], ['/saglik-turizmi-meta-reklamlari', 'Sağlık turizmi Meta reklamları', 'Meta ads for health tourism']),
+
+  term('benzer-kitle', 'strateji', {
+    name: 'Benzer Kitle (Lookalike Audience)',
+    answer: 'Reklam platformunun, verdiğiniz bir kişi listesine benzeyen yeni kişileri bulmasıyla oluşan hedef kitledir.',
+    why: 'Yeni bir ülkede kime reklam gösterileceğini bulmayı kolaylaştırır. Kaynak liste kötüyse bulunan kişiler de uygun olmaz.',
+    how: 'Yüklenecek veri için hukuki dayanak ve platform kuralları kontrol edilir. Hasta sağlık bilgisi listeye konmaz.',
+  }, {
+    name: 'Lookalike Audience',
+    answer: 'An audience made of new people whom the ad platform finds because they resemble a list you provide.',
+    why: 'It helps you work out whom to reach in a new country. If the source list is poor, the people it finds will not fit either.',
+    how: 'You check the legal basis for the data and the platform rules before uploading. Patient health data stays out of the list.',
+  }, ['yeniden-pazarlama', 'nitelikli-hasta-adayi', 'cpl'], ['/hizmetler/performans-pazarlama', 'Performans pazarlama hizmeti', 'Performance marketing service']),
+
+  term('saglikta-lead', 'metrik', {
+    name: 'Sağlıkta Lead (Hasta Adayı)',
+    answer: 'Tedavi hakkında bilgi almak için form, WhatsApp veya telefonla iletişim bilgisini bırakan kişidir. Potansiyel hasta da denir.',
+    why: 'Lead sayısı tek başına başarıyı göstermez. Tedaviye uygun olmayan çok sayıda başvuru ekibin vaktini alır.',
+    how: 'Form, mesaj ve arama ayrı sayılır. Aynı kişinin ikinci başvurusu birleştirilir.',
+  }, {
+    name: 'Healthcare Lead',
+    answer: 'A person who leaves contact details by form, WhatsApp or phone to ask about treatment. Also called a potential patient.',
+    why: 'The number of leads does not show success on its own. Many unsuitable enquiries take up your team’s time.',
+    how: 'Forms, messages and calls are counted separately, and repeat enquiries from the same person are merged.',
+  }, ['nitelikli-hasta-adayi', 'cpl', 'lead-scoring'], ['/hizmetler/performans-pazarlama', 'Performans pazarlama hizmeti', 'Performance marketing service']),
+
+  term('nitelikli-hasta-adayi', 'metrik', {
+    name: 'Nitelikli Hasta Adayı (Qualified Lead)',
+    answer: 'Kliniğin verdiği tedaviyi soran, ulaşılabilen, seyahat edebilecek ve yakın bir tarih düşünen kişidir. Tedaviye tıbben uygun olup olmadığına hekim karar verir.',
+    why: 'Reklamı ham başvuru sayısına göre yönetmek, ucuz ama ilgisiz başvuruyu artırır.',
+    how: 'Ölçüt önce yazılır. Nitelikli lead oranı = nitelikli başvuru ÷ toplam başvuru × 100.',
+  }, {
+    name: 'Qualified Lead',
+    answer: 'A person who asks about a treatment the clinic offers, can be reached, is able to travel and has a near date in mind. Medical suitability is decided by a physician.',
+    why: 'Running ads by raw enquiry count brings more cheap but irrelevant enquiries.',
+    how: 'You write the criteria first. Qualified lead rate = qualified enquiries ÷ all enquiries × 100.',
+  }, ['saglikta-lead', 'lead-scoring', 'cppa'], ['/blog/saglik-turizmi-nitelikli-lead-olcumu', 'Nitelikli lead ölçümü rehberi', 'Guide to measuring qualified leads']),
+
+  term('cpl', 'metrik', {
+    name: 'CPL (Başvuru Başına Maliyet)',
+    answer: 'Bir başvuru için ortalama ne kadar reklam harcandığını gösterir. Cost per lead ifadesinin kısaltmasıdır.',
+    why: 'Kampanyaları erken aşamada karşılaştırmaya yarar. Düşük CPL, gelen kişilerin tedaviye uygun olduğunu göstermez.',
+    how: 'CPL = reklam harcaması ÷ başvuru sayısı. Örnek hesap: 1.000 sterlin ve 50 form için CPL 20 sterlindir.',
+  }, {
+    name: 'CPL (Cost per Lead)',
+    answer: 'The average ad spend for one enquiry.',
+    why: 'It helps you compare campaigns early on. A low CPL does not show that the people who enquire are suitable.',
+    how: 'CPL = ad spend ÷ number of enquiries. Worked example: £1,000 and 50 forms give a CPL of £20.',
+  }, ['cppa', 'saglikta-lead', 'roas'], ['/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir', 'Reklam bütçesi hesaplama rehberi', 'Advertising budget guide']),
+
+  term('cppa', 'metrik', {
+    name: 'CPPA (Hasta Kazanma Maliyeti)',
+    answer: 'Tedaviye gelen bir hasta için harcanan toplam pazarlama gideridir. Edinilen hasta başına maliyet de denir.',
+    why: 'Reklamın işe yarayıp yaramadığını CPL’den daha iyi anlatır, çünkü tedaviye gelen kişiyi sayar.',
+    how: 'CPPA = pazarlama gideri ÷ tedaviye gelen hasta. Örnek hesap: 5.000 avro ve 5 hasta için 1.000 avrodur. Ajans ve yazılım gideri de eklenir.',
+  }, {
+    name: 'CPPA (Cost per Patient Acquired)',
+    answer: 'The total marketing cost for one patient who comes for treatment.',
+    why: 'It tells you more than CPL about whether advertising works, because it counts people who actually arrive.',
+    how: 'CPPA = marketing cost ÷ patients treated. Worked example: €5,000 and 5 patients give €1,000. Agency and software costs are included.',
+  }, ['cpl', 'roas', 'uluslararasi-hasta-kazanimi'], ['/blog/saglik-turizminde-hasta-kazanma-maliyeti', 'Hasta kazanma maliyetini hesaplama', 'Calculating patient acquisition cost']),
+
+  term('roas', 'metrik', {
+    name: 'ROAS (Reklam Harcamasının Getirisi)',
+    answer: 'Reklamdan gelen cironun reklam harcamasına oranıdır. Return on ad spend ifadesinin kısaltmasıdır.',
+    why: 'Ciroyu gösterir, kârı göstermez. Tedavi, personel ve seyahat giderleri bu hesapta yoktur.',
+    how: 'ROAS = reklama bağlanan ciro ÷ reklam harcaması. Örnek hesap: 20.000 avro ciro ve 4.000 avro harcama için 5’tir.',
+  }, {
+    name: 'ROAS (Return on Ad Spend)',
+    answer: 'Revenue from ads divided by ad spend.',
+    why: 'It shows revenue, not profit. Treatment, staff and travel costs are not part of it.',
+    how: 'ROAS = revenue linked to ads ÷ ad spend. Worked example: €20,000 revenue and €4,000 spend give 5.',
+  }, ['cppa', 'aday-iliskilendirme', 'cpl'], ['/hizmetler/performans-pazarlama', 'Performans pazarlama hizmeti', 'Performance marketing service']),
+
+  term('donusum-orani', 'metrik', {
+    name: 'Dönüşüm Oranı',
+    answer: 'Sayfayı ziyaret edenlerin yüzde kaçının istenen adımı attığını gösterir. Bu adım form, WhatsApp mesajı veya telefon araması olabilir.',
+    why: 'Aynı reklam harcamasıyla daha çok başvuru alınıp alınamayacağını gösterir.',
+    how: 'Dönüşüm oranı = dönüşüm ÷ ziyaret × 100. Hangi adımın sayıldığı raporda yazılmalıdır. Az ziyaretle iki sayfa karşılaştırılmaz.',
+  }, {
+    name: 'Conversion Rate',
+    answer: 'The percentage of visitors who take the step you want, such as sending a form, writing on WhatsApp or calling.',
+    why: 'It shows whether the same ad spend could bring more enquiries.',
+    how: 'Conversion rate = conversions ÷ visits × 100. The report should say which step is counted. Do not compare two pages on very few visits.',
+  }, ['landing-page', 'cpl', 'saglikta-lead'], ['/hizmetler/web-sitesi-landing-page', 'Klinik web sitesi hizmeti', 'Clinic website service']),
+
+  term('aday-iliskilendirme', 'metrik', {
+    name: 'İlişkilendirme (Attribution)',
+    answer: 'Hastanın kararına hangi reklamın veya kanalın ne kadar katkı verdiğini belirleme yöntemidir.',
+    why: 'Hasta önce bir video görür, sonra Google’da arar, günler sonra yazar. Yalnız son tıklamaya bakmak ilk teması yok sayar.',
+    how: 'Google Ads bugün veri odaklı ve son tıklama modellerini kullanır; eski modelleri kaldırdı. Hastaya “bizi nereden buldunuz?” diye sormak bu veriyi tamamlar.',
+  }, {
+    name: 'Attribution',
+    answer: 'The method for deciding how much each ad or channel contributed to a patient’s decision.',
+    why: 'A patient may see a video, search on Google later and write days after that. Looking only at the last click ignores the first contact.',
+    how: 'Google Ads now supports data-driven and last-click models and has removed the older ones. Asking patients how they found you completes the picture.',
+  }, ['hasta-yolculugu', 'call-tracking', 'roas'], ['/hizmetler/performans-pazarlama', 'Performans pazarlama hizmeti', 'Performance marketing service']),
+
+  term('saglik-crm', 'teknoloji', {
+    name: 'Sağlık CRM’i',
+    answer: 'Hasta adaylarının başvurularını, konuşmalarını, tekliflerini ve randevularını tek kayıtta tutan yazılımdır.',
+    why: 'Başvurular telefonlara ve farklı kişilere dağılınca kimin yanıt beklediği görülmez.',
+    how: 'Her kayıtta sorumlu kişi, dil, kaynak ve sıradaki adım bulunur. Sağlık verisine kimlerin erişeceği KVKK’ya göre belirlenir.',
+  }, {
+    name: 'Healthcare CRM',
+    answer: 'Software that keeps a prospective patient’s enquiries, conversations, quotes and appointments in one record.',
+    why: 'When enquiries are spread across phones and people, nobody can see who is waiting for a reply.',
+    how: 'Each record has an owner, a language, a source and a next step. Access to health data is set according to data protection law.',
+  }, ['lead-scoring', 'call-tracking', 'nitelikli-hasta-adayi'], ['/hizmetler/saglik-turizmi-crm-yazilimi', 'Sağlık turizmi CRM yazılımı', 'Health tourism CRM software']),
+
+  term('lead-scoring', 'teknoloji', {
+    name: 'Lead Scoring (Aday Puanlama)',
+    answer: 'Başvurulara verdikleri bilgilere göre puan vererek önce kimin aranacağını belirleme yöntemidir.',
+    why: 'Ekip küçükse sıra önemlidir. Yakın tarih veren ve belgesini gönderen kişi önce aranır.',
+    how: 'Örnek kural: tarih belirtti 30, belge gönderdi 20, seyahat edebiliyor 25 puan. Puan satış sırasını belirler; tıbbi öncelik veya uygunluk kararı vermez.',
+  }, {
+    name: 'Lead Scoring',
+    answer: 'Giving enquiries points for the information they provide, to decide who gets called first.',
+    why: 'Order matters when the team is small. People who give a near date and send documents are called first.',
+    how: 'Example rule: gave a date 30, sent documents 20, able to travel 25 points. The score sets the call order; it does not decide medical priority or suitability.',
+  }, ['nitelikli-hasta-adayi', 'saglik-crm', 'saglikta-lead'], ['/blog/saglik-turizminde-lead-kalitesi', 'Lead kalitesi rehberi', 'Lead quality guide']),
+
+  term('call-tracking', 'teknoloji', {
+    name: 'Call Tracking (Arama Takibi)',
+    answer: 'Telefonla arayan kişinin hangi reklamdan veya sayfadan geldiğini gösteren yöntemdir. Ziyaretçilere kaynağa göre farklı numara gösterilir.',
+    why: 'Yalnız formlar sayılırsa telefon getiren reklam başarısız görünür.',
+    how: 'Arama kaydı CRM’e işlenir. Ses kaydı alınacaksa arayan bilgilendirilir ve KVKK yükümlülükleri yerine getirilir.',
+  }, {
+    name: 'Call Tracking',
+    answer: 'A way to see which ad or page a caller came from. Visitors are shown different numbers depending on the source.',
+    why: 'If you count only forms, an ad that brings phone calls looks like a failure.',
+    how: 'The call is logged in the CRM. If calls are recorded, callers must be informed and data protection duties met.',
+  }, ['aday-iliskilendirme', 'saglik-crm', 'cpl'], ['/hizmetler/crm-otomasyon', 'CRM ve otomasyon hizmeti', 'CRM and automation service']),
+
+  term('medikal-seo', 'arama', {
+    name: 'Medikal SEO',
+    answer: 'Klinik ve hastane sitesinin Google gibi arama motorlarında, hastanın aradığı dilde ve konuda bulunması için yapılan çalışmadır. Sağlık SEO’su da denir.',
+    why: 'Google, sağlık gibi kişinin yaşamını etkileyebilecek konularda güvenilirliğe daha çok önem verir. Buna YMYL denir. Yazarı ve kaynağı belli olmayan sayfa zayıf kalır.',
+    how: 'Teknik sorunlar giderilir, her soru için doğru sayfa yazılır, hekim ve kaynak bilgisi açıkça gösterilir. Kimse Google’da birinci sırayı garanti edemez.',
+  }, {
+    name: 'Medical SEO',
+    answer: 'Work that helps a clinic or hospital website be found on search engines such as Google, in the patient’s language and on the topic they search for.',
+    why: 'Google gives more weight to trust on topics that can affect people’s lives, such as health. This is called YMYL. Pages with no named author or sources are weaker.',
+    how: 'You fix technical problems, write the right page for each question and show physician and source information clearly. Nobody can guarantee first place on Google.',
+  }, ['geo', 'hreflang', 'e-e-a-t'], ['/saglik-turizmi-seo', 'Sağlık turizmi SEO hizmeti', 'Health tourism SEO service']),
+
+  term('geo', 'arama', {
+    name: 'GEO (Generative Engine Optimization)',
+    answer: 'ChatGPT, Gemini, Perplexity ve Google’ın yapay zekâ yanıtlarında kurumun doğru bilgiyle yer alması için yapılan çalışmadır.',
+    why: 'Hastalar klinik seçerken yapay zekâya da soru soruyor. Yanlış veya eski bilgi doğrudan hastaya ulaşabilir.',
+    how: 'Aynı sorular belirli aralıklarla sorulur; kurumun anılması, bilginin doğruluğu ve kaynak bağlantısı ayrı kaydedilir. Yanıtlar kişiye ve güne göre değiştiği için görünürlük garanti edilemez.',
+  }, {
+    name: 'GEO (Generative Engine Optimization)',
+    answer: 'Work that helps an organisation appear with correct information in answers from ChatGPT, Gemini, Perplexity and Google’s AI features.',
+    why: 'Patients also ask AI when they choose a clinic. Wrong or outdated information can reach them directly.',
+    how: 'You ask the same questions at set intervals and record mentions, accuracy and source links separately. Answers change by person and day, so visibility cannot be guaranteed.',
+  }, ['medikal-seo', 'e-e-a-t', 'schema'], ['/saglik-turizmi-geo', 'Sağlık turizmi GEO hizmeti', 'Health tourism GEO service']),
+
+  term('e-e-a-t', 'arama', {
+    name: 'E-E-A-T',
+    answer: 'Deneyim, uzmanlık, otorite ve güvenilirlik sözcüklerinin İngilizce kısaltmasıdır. Google’ın içerik kalitesini anlatırken kullandığı ölçüttür.',
+    why: 'Sağlık bilgisini kimin yazdığı ve neye dayandığı belli olmalıdır.',
+    how: 'Yazar, inceleyen hekim, kaynak ve güncelleme tarihi sayfada gösterilir. E-E-A-T bir puan değildir; Search Console’da ölçülen bir değeri yoktur.',
+  }, {
+    name: 'E-E-A-T',
+    answer: 'Short for experience, expertise, authoritativeness and trustworthiness. Google uses the idea to describe content quality.',
+    why: 'Readers should be able to see who wrote health information and what it is based on.',
+    how: 'You show the author, the reviewing physician, sources and the update date. E-E-A-T is not a score, and Search Console has no figure for it.',
+  }, ['medikal-seo', 'geo', 'schema'], ['/doktor-marka-yonetimi', 'Doktor marka yönetimi', 'Personal branding for doctors']),
+
+  term('hreflang', 'arama', {
+    name: 'Hreflang',
+    answer: 'Bir sayfanın diğer dil ve ülke sürümlerini arama motoruna bildiren işarettir. Örneğin de Almanca, en-GB İngiltere İngilizcesi içindir.',
+    why: 'Almanya’daki kişinin Türkçe sayfaya gelmesini önlemeye yardım eder.',
+    how: 'Sürümler birbirini karşılıklı göstermelidir; Google karşılıklı olmayan işareti yok sayar. HTML’de, HTTP başlığında veya site haritasında verilebilir.',
+  }, {
+    name: 'Hreflang',
+    answer: 'A tag that tells search engines about other language and country versions of a page. For example, de is German and en-GB is English for the UK.',
+    why: 'It helps keep someone in Germany from landing on the Turkish page.',
+    how: 'The versions must point to each other; Google ignores tags that are not mutual. They can be placed in the HTML, the HTTP header or the sitemap.',
+  }, ['canonical', 'medikal-seo', 'schema'], ['/blog/saglik-sitelerinde-hreflang-canonical', 'Hreflang ve canonical rehberi', 'Hreflang and canonical guide']),
+
+  term('canonical', 'arama', {
+    name: 'Canonical',
+    answer: 'Aynı veya çok benzer içerik birden fazla adreste bulunduğunda hangisinin asıl sayfa olduğunu bildiren etikettir.',
+    why: 'Benzer sayfalar aramada birbirinin yerine geçebilir. Asıl adres belirtilmezse Google kendisi seçer.',
+    how: 'Her dil sürümü kendi adresini canonical gösterir. İngilizce sayfanın canonical’ı Türkçe sayfaya verilmez.',
+  }, {
+    name: 'Canonical',
+    answer: 'A tag that says which address is the main one when the same or very similar content exists at several addresses.',
+    why: 'Similar pages can replace each other in search. If you do not name the main address, Google picks one.',
+    how: 'Each language version points to its own address. The English page should not use the Turkish page as its canonical.',
+  }, ['hreflang', 'medikal-seo', 'schema'], ['/hizmetler/uluslararasi-seo-hizmeti', 'Uluslararası SEO hizmeti', 'International SEO service']),
+
+  term('schema', 'arama', {
+    name: 'Schema (Yapılandırılmış Veri)',
+    answer: 'Sayfadaki kurum, kişi, hizmet ve makale bilgisini makinelerin okuyabileceği biçimde yazan koddur. Schema.org sözlüğünü kullanır.',
+    why: 'Arama motorunun sayfadaki bilgiyi doğru anlamasına yardım eder. Sıralamayı veya yapay zekâ yanıtında yer almayı garanti etmez.',
+    how: 'Koddaki bilgi ekranda da görünmelidir. Hata olup olmadığı Google’ın zengin sonuç testiyle kontrol edilir.',
+  }, {
+    name: 'Schema (Structured Data)',
+    answer: 'Code that describes the organisation, person, service or article on a page in a form machines can read. It uses the Schema.org vocabulary.',
+    why: 'It helps search engines understand the page. It does not guarantee rankings or a place in AI answers.',
+    how: 'What the code says must also be visible on the page. You check for errors with Google’s Rich Results Test.',
+  }, ['e-e-a-t', 'geo', 'canonical'], ['/blog/schema-markup-ai-gorunurlugunu-etkiler-mi', 'Schema ve yapay zekâ görünürlüğü rehberi', 'Schema and AI visibility guide']),
+
+  term('yetki-belgesi', 'kural', {
+    name: 'Sağlık Turizmi Yetki Belgesi',
+    answer: 'Sağlık kuruluşunun veya aracı kuruluşun uluslararası sağlık turizmi yapabilmesi için Sağlık Bakanlığının verdiği belgedir.',
+    why: 'Yurt dışına yönelik sağlık turizmi tanıtımı yetkili kuruluşlara tanınmıştır. Reklamdan önce belge kontrol edilir.',
+    how: 'Şartlar kuruluşun türüne göre değişir. Başvuru öncesinde güncel yönetmelik ve Bakanlık duyuruları okunur.',
+  }, {
+    name: 'Health Tourism Authorisation Certificate',
+    answer: 'The certificate Turkey’s Ministry of Health gives to a healthcare provider or facilitator so it can offer international health tourism services.',
+    why: 'Promotion aimed at patients abroad is open to authorised organisations. The certificate is checked before any advertising.',
+    how: 'Requirements depend on the type of organisation. Read the current regulation and Ministry announcements before you apply.',
+  }, ['araci-kurulus', 'saglik-turizmi-pazarlamasi', 'uluslararasi-hasta-kazanimi'], ['/saglik-turizmi-yetki-belgesi', 'Yetki belgesi rehberi', 'Authorisation certificate guide']),
+
+  term('araci-kurulus', 'kural', {
+    name: 'Aracı Kuruluş',
+    answer: 'Yurt dışından gelen hastaya danışmanlık, tesis organizasyonu, konaklama ve transfer hizmeti veren yetkili kuruluştur. Tedaviyi kendisi yapmaz.',
+    why: 'Klinikle hasta arasında çalışır. Tanıtımında sağlık tesisi izlenimi veremez.',
+    how: 'Yetki belgesi ve anlaşmalı sağlık tesisleriyle protokolü bulunur. Seyahat acentesi belgesi tek başına yeterli değildir.',
+  }, {
+    name: 'Health Tourism Facilitator',
+    answer: 'An authorised company that helps patients from abroad with advice, arranging the facility, accommodation and transfers. It does not provide treatment.',
+    why: 'It works between the clinic and the patient, and its promotion may not suggest that it is a healthcare facility.',
+    how: 'It holds the authorisation certificate and has protocols with healthcare facilities. A travel agency licence alone is not enough.',
+  }, ['yetki-belgesi', 'uluslararasi-hasta-kazanimi', 'hasta-yolculugu'], ['/saglik-turizmi-araci-kurulus-pazarlama', 'Aracı kuruluş pazarlama hizmeti', 'Marketing service for facilitators']),
 ];
 
 export const dictionaryGuides = [
-  {url: '/blog/saglik-turizmi-pazarlamasi-nasil-yapilir', title: 'Sağlık turizmi pazarlama rehberi'},
-  {url: '/blog/saglik-turizminde-hasta-kazanma-maliyeti', title: 'Hasta kazanma maliyetini hesaplama'},
-  {url: '/blog/geo-ile-seo-arasindaki-fark', title: 'GEO ile SEO arasındaki fark'},
+  { url: '/blog/saglik-turizmi-pazarlamasi-nasil-yapilir', title: ['Sağlık turizmi pazarlama rehberi', 'Health tourism marketing guide'] },
+  { url: '/blog/geo-ile-seo-arasindaki-fark', title: ['GEO ile SEO arasındaki fark', 'GEO and SEO compared'] },
+  { url: '/saglik-turizmi/nedir', title: ['Sağlık turizmi nedir?', 'What is health tourism?'] },
+  { url: '/uluslararasi-saglik-turizmi-yonetmeligi', title: ['Sağlık turizmi yönetmeliği', 'Turkey’s health tourism regulation'] },
 ];
+
+export const DICTIONARY_SOURCES = [
+  ['Google Ads: ilişkilendirme modelleri', 'Google Ads: attribution models', 'https://support.google.com/google-ads/answer/6259715?hl=en'],
+  ['Google Search Central: SEO uzmanı seçimi', 'Google Search Central: do you need an SEO?', 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo'],
+  ['Google Search Central: yararlı içerik, E-E-A-T ve YMYL', 'Google Search Central: helpful content, E-E-A-T and YMYL', 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content'],
+  ['Google Search Central: dil ve ülke sürümleri', 'Google Search Central: localized versions', 'https://developers.google.com/search/docs/specialty/international/localized-versions'],
+  ['Resmî Gazete 32882: sağlık turizmi yönetmeliği', 'Official Gazette 32882: health tourism regulation (in Turkish)', 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm'],
+  ['Resmî Gazete 33075: sağlık hizmetlerinde tanıtım', 'Official Gazette 33075: promotion in health services (in Turkish)', 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm'],
+];
+
+const slugs = DICTIONARY_TERMS.map(item => item.slug);
+const broken = DICTIONARY_TERMS.flatMap(item => item.related.filter(slug => !slugs.includes(slug) || slug === item.slug));
+if (broken.length || new Set(slugs).size !== slugs.length) throw new Error(`dictionaryTerms.mjs: tekrar eden terim veya karşılığı olmayan ilgili terim: ${broken}`);

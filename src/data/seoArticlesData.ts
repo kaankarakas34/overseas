@@ -6382,12 +6382,12 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/blog/almanyadan-turkiyeye-hasta-nasil-getirilir"
       },
       {
-        "title": "Brezilya Sağlık Turizmi Pazarı",
-        "url": "/brezilya-saglik-turizmi"
+        "title": "Dünyada Sağlık Turizmi",
+        "url": "/saglik-turizmi/dunyada"
       },
       {
-        "title": "Hindistan Sağlık Turizmi ile Türkiye Karşılaştırması",
-        "url": "/hindistan-saglik-turizmi"
+        "title": "İngiltere’den Hasta Nasıl Bulunur?",
+        "url": "/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir"
       }
     ]
   },
@@ -6502,8 +6502,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/amerika-saglik-turizmi"
       },
       {
-        "title": "Hindistan Sağlık Turizmi ile Türkiye Karşılaştırması",
-        "url": "/hindistan-saglik-turizmi"
+        "title": "İngiltere’den Hasta Nasıl Bulunur?",
+        "url": "/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir"
       }
     ]
   },
@@ -6618,8 +6618,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/amerika-saglik-turizmi"
       },
       {
-        "title": "Brezilya Sağlık Turizmi Pazarı",
-        "url": "/brezilya-saglik-turizmi"
+        "title": "Dünyada Sağlık Turizmi",
+        "url": "/saglik-turizmi/dunyada"
       }
     ]
   },
@@ -6738,8 +6738,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/amerika-saglik-turizmi"
       },
       {
-        "title": "Brezilya Sağlık Turizmi Pazarı",
-        "url": "/brezilya-saglik-turizmi"
+        "title": "Dünyada Sağlık Turizmi",
+        "url": "/saglik-turizmi/dunyada"
       }
     ]
   },
@@ -6854,8 +6854,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/amerika-saglik-turizmi"
       },
       {
-        "title": "Brezilya Sağlık Turizmi Pazarı",
-        "url": "/brezilya-saglik-turizmi"
+        "title": "Dünyada Sağlık Turizmi",
+        "url": "/saglik-turizmi/dunyada"
       }
     ]
   },
@@ -6970,8 +6970,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/amerika-saglik-turizmi"
       },
       {
-        "title": "Brezilya Sağlık Turizmi Pazarı",
-        "url": "/brezilya-saglik-turizmi"
+        "title": "Dünyada Sağlık Turizmi",
+        "url": "/saglik-turizmi/dunyada"
       }
     ]
   },
@@ -7086,8 +7086,8 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
         "url": "/amerika-saglik-turizmi"
       },
       {
-        "title": "Brezilya Sağlık Turizmi Pazarı",
-        "url": "/brezilya-saglik-turizmi"
+        "title": "Dünyada Sağlık Turizmi",
+        "url": "/saglik-turizmi/dunyada"
       }
     ]
   },

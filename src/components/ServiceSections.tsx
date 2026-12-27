@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
 import { splitLinks } from '../data/healthTourismSeoPage.mjs';
+import { useLanguage } from '../context/LanguageContext';
+import { PageContents } from './ui/page-contents';
 import { SiteImage } from './ui/site-image';
 
 interface ServiceSection {
@@ -24,10 +26,12 @@ const Rich = ({ text }: { text: string }) => (
 /** Hizmet sayfasının gövdesi; metin src/data altındaki sayfa dosyasından, seçili dilde gelir. */
 export function ServiceSections({ content, onOpenConsultation }: { content: { cta?: string; sections: unknown[] }; onOpenConsultation?: () => void }) {
   const sections = content.sections as ServiceSection[];
+  const { isEn } = useLanguage();
   const withImage = sections.filter(section => section.image);
 
   return (
     <div className="space-y-20 pt-10 text-left">
+      {sections.length > 3 && <PageContents label={isEn ? 'Contents' : 'İçindekiler'} items={sections} />}
       {sections.map(section => {
         const flipped = withImage.indexOf(section) % 2 === 1;
         const copy = (

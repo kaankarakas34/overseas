@@ -13,11 +13,13 @@ import { HEALTH_GEO_PAGE } from '../data/healthTourismGeoPage.mjs';
 import { HEALTH_SEO_PAGE, plainText, splitLinks } from '../data/healthTourismSeoPage.mjs';
 import { PATIENT_DEPARTMENT_GUIDE, PATIENT_DEPARTMENT_GUIDE_EN } from '../data/patientDepartmentGuide.mjs';
 import type { ServiceItem } from '../data/masterPlanData';
+import { EvidenceBox } from './EvidenceBox';
 import { JsonLdSchema } from './JsonLdSchema';
 import { SEOHead } from './SEOHead';
 import { SERVICE_RELATIONS } from '../data/serviceRelations';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { Breadcrumbs } from './ui/breadcrumbs';
+import { PageContents } from './ui/page-contents';
 import { SiteImage } from './ui/site-image';
 
 const H2 = 'text-[28px] font-semibold leading-[1.15] text-[var(--om-navy)] sm:text-[38px] text-balance';
@@ -62,6 +64,7 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
   const lang = 'lang' in page && page.lang === 'en' ? 'en' : 'tr';
   const contents = lang === 'en' ? 'Contents' : 'İçindekiler';
   const sources = 'sources' in page ? page.sources : [];
+  const relatedPages: string[][] = 'relatedPages' in page ? page.relatedPages as string[][] : [];
   const url = `https://www.overseas.marketing${page.path}`;
   const service = {
     id: page.path.slice(1),
@@ -107,14 +110,7 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
         </section>
 
         <div className="mt-16 grid gap-12 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-16">
-          <nav aria-label={contents} className="lg:sticky lg:top-32 lg:self-start">
-            <p className="text-[15px] font-semibold text-[var(--om-navy)]">{contents}</p>
-            <ul className="mt-3 space-y-1">
-              {[...page.sections, { id: 'sorular', title: page.faqTitle }].map(({ id, title }) => (
-                <li key={id}><a href={`#${id}`} className="om-focus block py-1.5 text-[15px] leading-snug text-[var(--om-muted)] hover:text-[var(--om-blue)]">{title}</a></li>
-              ))}
-            </ul>
-          </nav>
+          <PageContents sidebar label={contents} items={[...page.sections, { id: 'sorular', title: page.faqTitle }]} />
 
           <div className="min-w-0 space-y-20">
             {page.sections.map((section: any) => (
@@ -160,6 +156,8 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
               </section>
             ))}
 
+            <EvidenceBox path={page.path} lang={lang} />
+
             <section id="sorular" className="scroll-mt-32">
               <h2 className={H2}>{page.faqTitle}</h2>
               <div className="mt-6 divide-y divide-[var(--om-border)] border-y border-[var(--om-border)]">
@@ -190,6 +188,22 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
               <h2 className="text-[24px] font-semibold text-[var(--om-navy)]">{page.related.title}</h2>
               <p className={`mt-3 ${BODY}`}><Rich text={page.related.text} /></p>
             </section>
+
+            {relatedPages.length > 0 && (
+              <nav aria-labelledby="ilgili-sayfalar">
+                <h2 id="ilgili-sayfalar" className="text-[24px] font-semibold text-[var(--om-navy)]">{lang === 'en' ? 'Related pages' : 'İlgili sayfalar'}</h2>
+                <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                  {relatedPages.map(([title, to]) => (
+                    <li key={to}>
+                      <Link to={to} className="om-focus group flex h-full items-center justify-between gap-4 rounded-3xl border border-[var(--om-border)] bg-white/70 px-6 py-5 text-[17px] font-medium leading-snug text-[var(--om-navy)] transition-colors hover:border-[var(--om-blue)] hover:text-[var(--om-blue)]">
+                        {title}
+                        <ArrowRight size={18} aria-hidden="true" className="shrink-0 text-[var(--om-blue)] transition-transform group-hover:translate-x-1" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
           </div>
         </div>
 

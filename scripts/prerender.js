@@ -1,6 +1,6 @@
 import { serviceDirectoryRoutes } from './serviceDirectoryRoutes.mjs';
 import fs from 'fs';
-import { DICTIONARY_TERMS, dictionaryGuides } from '../src/data/dictionaryTerms.mjs';
+import { DICTIONARY_SOURCES, DICTIONARY_TERMS, dictionaryGuides } from '../src/data/dictionaryTerms.mjs';
 import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
@@ -23,6 +23,9 @@ import { GOOGLE_ADS_TR, LANDING_PAGE_TR, META_ADS_TR } from '../src/data/adChann
 import { BRANCH_PAGES } from '../src/data/branchPages.mjs';
 import { SOURCED_TABLE_PATHS, sourcedTable } from '../src/data/sourcedTables.mjs';
 import { PLACE_PAGES } from '../src/data/placePages.mjs';
+import { FOOTER_GROUPS, FOOTER_LEGAL } from '../src/data/footerLinks.mjs';
+import { PATIENT_ACQUISITION_TR } from '../src/data/patientAcquisitionPage.mjs';
+import { EVIDENCE_PATHS, serviceEvidenceHtml } from '../src/data/serviceEvidence.mjs';
 import { FACILITATOR_TR } from '../src/data/facilitatorPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { DOCTOR_BRAND_TR } from '../src/data/doctorBrandPage.mjs';
@@ -837,16 +840,7 @@ const ROUTES = [
     title: 'Uluslararası Hasta Kazanımı | Sağlık Turizmi Hasta Edinimi | Overseas',
     description: 'Uluslararası hasta kazanımı: Hedef pazar seçimi, güven oluşturma, reklam ve organik görünürlük, çok dilli iletişim, hızlı ön değerlendirme ve CRM takibi.',
     h1: 'Uluslararası Hasta Kazanımı',
-    content: `
-      <section>
-        <h2>Doğrudan Cevap: Uluslararası Hasta Kazanımı Nasıl Yönetilir?</h2>
-        <p>Uluslararası hasta kazanımı; hedef pazar seçimi, güven oluşturma, reklam ve organik görünürlük, çok dilli iletişim, hızlı ön değerlendirme, CRM takibi ve satış süreçlerinin birlikte yönetilmesidir. Yalnızca reklam vermek yeterli değildir; lead'in gerçek hastaya dönüşmesine kadar bütün yolculuğun ölçülmesi gerekir.</p>
-      </section>
-      <section style="margin-top: 24px;">
-        <h2>Hasta Yolculuğu (Patient Journey) Mimarisi</h2>
-        <p>İngiltere, DACH, Fransa ve Hollanda pazarlarında kültürel bariyerleri aşan ana dilinde iletişim, WhatsApp üzerinden hızlı ilk temas ve ameliyathane güvenliğini öne çıkaran şeffaf paket içerikleriyle sürdürülebilir hasta akışı kuruyoruz.</p>
-      </section>
-    `
+    content: serviceSectionsHtml(PATIENT_ACQUISITION_TR)
   },
   {
     path: '/yayin-ilkeleri',
@@ -889,24 +883,21 @@ const ROUTES = [
   },
   {
     path: '/sozluk',
-    title: 'Sağlık Turizmi ve Dijital Pazarlama Sözlüğü | Overseas Marketing',
-    description: 'Sağlık turizmi pazarlaması, uluslararası hasta kazanımı, medikal SEO, GEO, CPPA, CPL ve sağlık CRM kavramlarının doğrudan tanımları.',
-    h1: 'Sağlık Turizmi ve Dijital Pazarlama Terimleri Sözlüğü',
+    title: 'Sağlık Turizmi Sözlüğü: Pazarlama, SEO ve CRM Terimleri',
+    description: 'CPL, CPPA, lead, landing page, medikal SEO, GEO, hreflang ve yetki belgesi ne demek? Sağlık turizmi terimlerinin kısa ve açık tanımları.',
+    h1: 'Sağlık turizmi ve dijital pazarlama sözlüğü',
+    lastmod: '2026-12-27',
     content: `
-      <section>
-        <h2>Sağlık Turizmi & Büyüme Terminolojisi</h2>
-        <p>Klinikler, hekimler ve sağlık turizmi profesyonelleri için uluslararası hasta kazanımı, performans reklamları, medikal SEO, GEO ve sağlık CRM terminolojisi rehberi.</p>
-      </section>
-      <section style="margin-top: 24px;">
-        <dl>${DICTIONARY_TERMS.map(term => `
-          <dt id="${navEscape(term.slug)}">${navEscape(term.termTr)} (${navEscape(term.termEn)})</dt>
-          <dd>${navEscape(term.shortAnswer)}
-            <p>İlgili terimler: ${term.relatedTerms.map(item => `<a href="#${navEscape(item.slug)}">${navEscape(item.term)}</a>`).join(' · ')}</p>
-            <a href="${navEscape(term.relatedService.url)}">${navEscape(term.relatedService.anchorText)}</a>
-          </dd>`).join('')}</dl>
-        <h2>İlgili rehberler</h2>
-        <ul>${dictionaryGuides.map(item => `<li><a href="${navEscape(item.url)}">${navEscape(item.title)}</a></li>`).join('')}</ul>
-      </section>
+      <p>Klinik, hastane ve aracı kuruluşların reklam, SEO ve başvuru takibinde karşılaştığı ${DICTIONARY_TERMS.length} terimin kısa tanımı, neden önemli olduğu ve nasıl ölçüldüğü.</p>
+      <dl>${DICTIONARY_TERMS.map(({ slug, tr, en, related, link }) => `
+        <dt id="${slug}">${navEscape(tr.name)} <span lang="en">(${navEscape(en.name)})</span></dt>
+        <dd><p>${navEscape(tr.answer)}</p><p>${navEscape(tr.why)}</p><p>${navEscape(tr.how)}</p>
+          <p>İlgili terimler: ${related.map(item => `<a href="#${item}">${navEscape(DICTIONARY_TERMS.find(other => other.slug === item).tr.name)}</a>`).join(' · ')}</p>
+          <a href="${link[0]}">${navEscape(link[1])}</a></dd>`).join('')}</dl>
+      <h2>İlgili rehberler</h2>
+      <ul>${dictionaryGuides.map(item => `<li><a href="${item.url}">${navEscape(item.title[0])}</a></li>`).join('')}</ul>
+      <h2>Kaynaklar</h2>
+      <ul>${DICTIONARY_SOURCES.map(([label, , url]) => `<li><a href="${url}" rel="noopener">${navEscape(label)}</a></li>`).join('')}</ul>
     `
   },
   ...HEALTH_TOURISM_GUIDES.map(({ tr: guide }) => ({
@@ -974,7 +965,8 @@ const ROUTES = [
 const articleBody = art => `
   <article>
     <p><strong>Özet / Doğrudan Cevap:</strong> ${art.quickAnswer || ''}</p>
-    ${(art.sections || []).map(sec => `<section><h2>${sec.heading}</h2>
+    ${art.sections?.length > 2 ? `<nav aria-label="İçindekiler"><ul>${art.sections.map((sec, i) => `<li><a href="#bolum-${i + 1}">${sec.heading}</a></li>`).join('')}</ul></nav>` : ''}
+    ${(art.sections || []).map((sec, i) => `<section id="bolum-${i + 1}"><h2>${sec.heading}</h2>
       ${sec.subheading ? `<p>${sec.subheading}</p>` : ''}
       ${(sec.paragraphs || []).map(p => `<p>${p}</p>`).join('')}
       ${sec.bulletPoints?.length ? `<ul>${sec.bulletPoints.map(item => `<li>${item}</li>`).join('')}</ul>` : ''}
@@ -1024,53 +1016,25 @@ function profileHeaderHtml(language) {
 }
 
 // Footer Link Matrix for full internal link mesh
+const footerItems = (links, style) => links.map(([url, label]) => `<li><a href="${url}" style="${style}">${navEscape(label)}</a></li>`).join('');
 const navFooterHtml = `
   <footer style="margin-top: 60px; padding: 40px 24px; background: #16202E; color: #ffffff; font-family: sans-serif;">
-    <div style="max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; font-size: 13px;">
-      <div>
-        <h4 style="font-size: 15px; margin-bottom: 12px; color: #60A5FA;">Büyüme Hizmetleri</h4>
-        <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
-          <li><a href="/hizmetler" style="color: #94A3B8; text-decoration: none;">Tüm hizmet aileleri</a></li>
-          <li><a href="/hizmetler/performans-pazarlama" style="color: #94A3B8; text-decoration: none;">Performans Pazarlama</a></li>
-          <li><a href="/hizmetler/uluslararasi-seo-hizmeti" style="color: #94A3B8; text-decoration: none;">Uluslararası SEO</a></li>
-          <li><a href="/hizmetler/geo-generative-engine-optimization" style="color: #94A3B8; text-decoration: none;">GEO Optimizasyonu</a></li>
-          <li><a href="/hizmetler/web-sitesi-landing-page" style="color: #94A3B8; text-decoration: none;">Web Sitesi & Landing Page</a></li>
-          <li><a href="/hizmetler/saglik-turizmi-crm-yazilimi" style="color: #94A3B8; text-decoration: none;">Sağlık Turizmi CRM</a></li>
-          <li><a href="/hizmetler/yapay-zeka-otomasyon" style="color: #94A3B8; text-decoration: none;">Yapay Zekâ & AI Call Agent</a></li>
-        </ul>
+    <div style="max-width: 1200px; margin: 0 auto; font-size: 15px;">
+      <p style="color: #CBD5E1; line-height: 1.6;">Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır. <a href="tel:+905363197697" style="color: #CBD5E1;">+90 536 319 76 97</a></p>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px;">
+        ${FOOTER_GROUPS.map(group => `<nav aria-label="${navEscape(group.title[0])}"><p style="font-weight: 600;">${navEscape(group.title[0])}</p><ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">${footerItems(group.links, 'color: #CBD5E1; text-decoration: none;')}</ul></nav>`).join('')}
       </div>
-      <div>
-        <h4 style="font-size: 15px; margin-bottom: 12px; color: #60A5FA;">Klinik Branşları</h4>
-        <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
-          <li><a href="/sac-ekimi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Saç Ekimi Ajansı</a></li>
-          <li><a href="/dis-klinigi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Diş Kliniği Ajansı</a></li>
-          <li><a href="/estetik-klinigi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Estetik Kliniği Ajansı</a></li>
-          <li><a href="/plastik-cerrahi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Plastik Cerrahi Ajansı</a></li>
-          <li><a href="/yuz-cerrahisi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Yüz Cerrahisi Ajansı</a></li>
-          <li><a href="/obezite-cerrahisi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Obezite Cerrahisi Ajansı</a></li>
-          <li><a href="/tup-bebek-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Tüp Bebek (IVF) Ajansı</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 style="font-size: 15px; margin-bottom: 12px; color: #60A5FA;">Hedef Pazarlar & Şehirler</h4>
-        <ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">
-          <li><a href="/ingiltere-saglik-turizmi-reklamlari" style="color: #94A3B8; text-decoration: none;">İngiltere (UK) Pazarı</a></li>
-          <li><a href="/almanya-saglik-turizmi-reklamlari" style="color: #94A3B8; text-decoration: none;">Almanya (DACH) Pazarı</a></li>
-          <li><a href="/fransa-saglik-turizmi-reklamlari" style="color: #94A3B8; text-decoration: none;">Fransa Pazarı</a></li>
-          <li><a href="/hollanda-saglik-turizmi-reklamlari" style="color: #94A3B8; text-decoration: none;">Hollanda Pazarı</a></li>
-          <li><a href="/istanbul-saglik-turizmi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">İstanbul Ajansı</a></li>
-          <li><a href="/antalya-saglik-turizmi-reklam-ajansi" style="color: #94A3B8; text-decoration: none;">Antalya Ajansı</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4 style="font-size: 15px; margin-bottom: 12px; color: #60A5FA;">Kurumsal & İletişim</h4>
-        <p style="color: #94A3B8; line-height: 1.6; margin-bottom: 8px;">Overseas Marketing; sağlık turizminde klinik ve hekimler için büyüme stratejileri tasarlar.</p>
-        <p style="color: #94A3B8; line-height: 1.6; margin-bottom: 8px;"><strong>Telefon:</strong> 0536 319 76 97</p>
-        <p style="color: #64748B; font-size: 11px; margin-top: 12px; line-height: 1.5;">Overseas Marketing bir sağlık hizmeti sunucusu veya aracı kuruluş değildir. Pazarlama ve teknoloji danışmanlığı sağlar.</p>
-      </div>
+      <ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px;">${footerItems(FOOTER_LEGAL, 'color: #CBD5E1; text-decoration: none;')}</ul>
+      <p style="color: #CBD5E1; line-height: 1.6;">Overseas Marketing bir sağlık hizmeti sunucusu veya aracı kuruluş değildir. Pazarlama, yazılım ve teknoloji danışmanlığı sağlar.</p>
     </div>
   </footer>
 `;
+
+for (const path of EVIDENCE_PATHS) {
+  const route = ROUTES.find(item => item.path === path);
+  if (!route) throw new Error(`Kanıt kutusu olan sayfa bulunamadı: ${path}`);
+  route.content += serviceEvidenceHtml(path);
+}
 
 let generatedCount = 0;
 

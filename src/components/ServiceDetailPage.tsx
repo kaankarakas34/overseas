@@ -38,6 +38,9 @@ import { CRM_EN, CRM_TR } from '../data/crmPage.mjs';
 import { GEO_SERVICE_EN } from '../data/geoServiceEn.mjs';
 import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
 import { WEB_DESIGN_EN, WEB_DESIGN_TR } from '../data/webDesignPage.mjs';
+import { EvidenceBox } from './EvidenceBox';
+import { EVIDENCE_PATHS } from '../data/serviceEvidence.mjs';
+import { PATIENT_ACQUISITION_EN, PATIENT_ACQUISITION_TR } from '../data/patientAcquisitionPage.mjs';
 import { ServiceSections } from './ServiceSections';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -371,6 +374,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           <ServiceSections content={isEn ? META_ADS_EN : META_ADS_TR} onOpenConsultation={onOpenConsultation} />
         ) : serviceId === 'saglik-turizmi-landing-page' ? (
           <ServiceSections content={isEn ? LANDING_PAGE_EN : LANDING_PAGE_TR} onOpenConsultation={onOpenConsultation} />
+        ) : serviceId === 'uluslararasi-hasta-kazanimi' ? (
+          <ServiceSections content={isEn ? PATIENT_ACQUISITION_EN : PATIENT_ACQUISITION_TR} onOpenConsultation={onOpenConsultation} />
         ) : (
           /* Fallback Standard Modular View for other services */
           <div className="p-8 sm:p-12 rounded-3xl om-glass space-y-8">
@@ -394,6 +399,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
             </div>
           </div>
         )}
+
+        <EvidenceBox path={service.id === 'geo-generative-engine-optimization' ? '/saglik-turizmi-geo' : EVIDENCE_PATHS.find(path => path.split('/').pop() === service.id) ?? ''} lang={isEn ? 'en' : 'tr'} />
 
         {/* 3. Deep-Dive SSS (Search & Filter System for 32 FAQs) */}
         <div className="max-w-4xl mx-auto space-y-8 pt-8">
