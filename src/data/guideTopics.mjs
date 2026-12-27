@@ -40,8 +40,7 @@ const SERVICES = {
   '/hizmetler/sosyal-medya-yonetimi': ['Sosyal medya yönetimi hizmeti', 'Social media management service'],
   '/hizmetler/icerik-produksiyon': ['İçerik ve video prodüksiyonu', 'Content and video production'],
   '/hizmetler/icerik-marka-yonetimi': ['İçerik ve marka yönetimi', 'Content and brand management'],
-  '/doktor-reklam-yasagi': ['Doktor reklam yasağı özeti', 'Doctor advertising ban summary'],
-  '/doktor-reklami-yasak-mi': ['Doktor reklamı yasak mı?', 'Is doctor advertising banned?'],
+  '/doktor-reklam-yasagi': ['Doktor reklamı yasak mı?', 'Is doctor advertising banned?'],
   '/sozluk': ['Sağlık turizmi sözlüğü', 'Health tourism glossary'],
 };
 
@@ -164,7 +163,7 @@ const TOPICS = [
     ['/blog/doktor-reklam-yasagi-2026', '/doktor-reklam-ajansi', '/doktor-reklam-yasagi'],
     ['/blog/doktor-google-ads-verebilir-mi', '/doktor-reklam-ajansi', '/doktor-reklam-yasagi'],
     ['/blog/doktor-instagram-reklami-verebilir-mi', '/doktor-reklam-ajansi'],
-    ['/blog/doktor-sosyal-medya-kurallari', '/doktor-marka-yonetimi', '/doktor-reklami-yasak-mi'],
+    ['/blog/doktor-sosyal-medya-kurallari', '/doktor-marka-yonetimi', '/doktor-reklam-yasagi'],
     ['/blog/doktor-oncesi-sonrasi-fotograf', '/doktor-marka-yonetimi'],
     ['/blog/doktor-hasta-yorumu-paylasabilir-mi', '/doktor-marka-yonetimi'],
     ['/blog/doktor-yurt-disina-reklam-verebilir-mi', '/doktor-reklam-ajansi'],

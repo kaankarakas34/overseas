@@ -61,6 +61,7 @@
     { "source": "/bursa-saglik-turizmi-dernegi", "destination": "/bursa-saglik-turizmi", "permanent": true },
     { "source": "/almanya-saglik-turizmi", "destination": "/blog/almanyadan-turkiyeye-hasta-nasil-getirilir", "permanent": true },
     { "source": "/tup-mide-reklam-ajansi", "destination": "/sektorler", "permanent": true },
+    { "source": "/doktor-reklami-yasak-mi", "destination": "/doktor-reklam-yasagi", "permanent": true },
     { "source": "/estetik-klinigi-reklam-ajansi", "destination": "/plastik-cerrahi-reklam-ajansi", "permanent": true },
     { "source": "/medikal-estetik-reklam-ajansi", "destination": "/plastik-cerrahi-reklam-ajansi", "permanent": true },
     { "source": "/dermatoloji-reklam-ajansi", "destination": "/sektorler", "permanent": true },

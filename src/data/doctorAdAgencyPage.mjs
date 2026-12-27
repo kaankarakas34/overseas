@@ -92,7 +92,7 @@ export const DOCTOR_AD_TR = {
           ['Hangi maddeye dayanıyorsunuz?', 'Yönetmelik maddesini gösterebilmeli'],
         ],
       },
-      outro: 'Kısa cevaplar için [doktor reklamı yasak mı](/doktor-reklami-yasak-mi), madde madde anlatım için [doktor reklam yönetmeliği](/doktor-reklam-yonetmeligi), izin verilen adımlar için [doktor reklamı nasıl yapılır](/doktor-reklami-nasil-yapilir) sayfalarını kullanın.',
+      outro: 'Kısa cevaplar için [doktor reklamı yasak mı](/doktor-reklam-yasagi), madde madde anlatım için [doktor reklam yönetmeliği](/doktor-reklam-yonetmeligi), izin verilen adımlar için [doktor reklamı nasıl yapılır](/doktor-reklami-nasil-yapilir) sayfalarını kullanın.',
     },
     {
       id: 'hazirlik',
@@ -213,7 +213,7 @@ export const DOCTOR_AD_EN = {
           ['Which article do you rely on?', 'They should be able to show it in the regulation'],
         ],
       },
-      outro: 'More detail in Turkish: [is doctor advertising banned](/doktor-reklami-yasak-mi), [the regulation article by article](/doktor-reklam-yonetmeligi) and [the steps that are allowed](/doktor-reklami-nasil-yapilir).',
+      outro: 'More detail in Turkish: [is doctor advertising banned](/doktor-reklam-yasagi), [the regulation article by article](/doktor-reklam-yonetmeligi) and [the steps that are allowed](/doktor-reklami-nasil-yapilir).',
     },
     {
       id: 'hazirlik',

@@ -10,9 +10,19 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     title: "Doktor Reklam Yasağı 2026: Doktorlar Neleri Paylaşabilir?",
     h1: "Doktor Reklam Yasağı: Doktorlar İçin Güncel Tanıtım ve Bilgilendirme Sınırları",
     seoTitle: "Doktor Reklam Yasağı 2026: Doktorlar Neleri Paylaşabilir? | Overseas Marketing",
-    metaDesc: "Doktor reklam yasağı neyi kapsıyor? Web sitesi, sosyal medya, hasta görseli, fiyat, yorum ve sağlık turizmi için güncel kuralları öğrenin.",
+    metaDesc: "Doktor reklamı yasak mı, doktorlar reklam verebilir mi? Web sitesi, sosyal medya, hasta görseli, fiyat ve sağlık turizmi için güncel kurallar.",
     primaryKeyword: "doktor reklam yasağı",
-    secondaryKeywords: ["doktorlar için reklam yasağı", "hekim reklam yasağı", "sağlık tanıtım kuralları", "doktor sosyal medya yasağı"],
+    secondaryKeywords: [
+      "doktorlar için reklam yasağı",
+      "hekim reklam yasağı",
+      "sağlık tanıtım kuralları",
+      "doktor sosyal medya yasağı",
+      "doktor reklamı yasak mı",
+      "doktorlar reklam verebilir mi",
+      "doktor reklam verebilir mi",
+      "hekim reklam yasağı var mı",
+      "doktor tanıtımı yasal mı"
+    ],
     searchIntent: "Bilgilendirici",
     funnel: "MOFU",
     readTime: "7 dk okuma",
@@ -21,6 +31,24 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
     reviewer: "",
     quickAnswer: "Türkiye’de 12 Kasım 2025 tarihli Resmî Gazete’de yayımlanan yönetmelik uyarınca sağlık hizmet sunumunda açık veya örtülü reklam yapılması ve yaptırılması kesin olarak yasaktır. Ancak hekimler; tescilli ana ve yan dal uzmanlıklarını, akademik unvanlarını, çalışma yeri ve saatlerini ile uzmanlık alanlarına ilişkin sağlığı koruyucu ve geliştirici genel bilgileri mevzuat sınırları içinde paylaşabilir.",
     sections: [
+      {
+        heading: "Doktor Reklamı Yasak mı? Kısa Cevap",
+        subheading: "Doktorlar İnternette Neleri Yapabilir, Neleri Yapamaz?",
+        paragraphs: [
+          "Doktorlar reklam verebilir mi? Yurt içi hastaya açık veya örtülü reklam yasaktır. “Hekim reklam yasağı var mı?” sorusunun cevabı da evettir.",
+          "Doktor tanıtımı yasal mı? Sınırları yönetmelikle çizilmiş bilgilendirme yapılabilir. Peki bir doktor reklam verebilir mi, yurt dışına? Bu, kurumun sağlık turizmi yetkisine bağlıdır; ayrıntısı aşağıdaki sorularda.",
+          "Temel ayrım son derece basittir: Doktorun varlığı, branşı ve kamuya yararlı bilimsel açıklamaları serbesttir; ancak hastayı ameliyata veya tedaviye ikna etmeye yönelik her türlü ticari çağrı reklam sayılır.",
+          "Doktorlar bir web sitesine sahip olabilir, organik arama motoru optimizasyonu (SEO) yapabilir, YouTube'da bilgilendirici videolar yayınlayabilir ve LinkedIn'de makaleler paylaşabilir.",
+          "Yasak olan eylemler; indirim, kampanya, çekiliş, hasta tavsiyeleriyle övünme, rakipleri küçümseme ve yurt içi kitleye sponsorlu doğrudan reklam basmaktır."
+        ],
+        bulletPoints: [
+          "YAPILABİLİR: Tescilli uzmanlık alanında hastalık belirtilerini ve korunma yollarını anlatmak.",
+          "YAPILABİLİR: Web sitesinde muayenehane adresi, telefon ve randevu çalışma saatlerini belirtmek.",
+          "YAPILAMAZ: 'Ay sonuna kadar dolguda %30 indirim' gibi ticari promosyonlar yapmak.",
+          "YAPILAMAZ: 'En iyi burun cerrahı benim, kesin sonuç garanti' şeklinde iddialarda bulunmak.",
+          "YAPILAMAZ: Hasta teşekkür videolarını sponsorlu reklam olarak Instagram'da öne çıkarmak."
+        ]
+      },
       {
         heading: "Doktor Reklam Yasağı Nedir ve Kapsamı Nelerdir?",
         subheading: "12 Kasım 2025 Tarihli Yönetmeliğin Temel Çerçevesi",
@@ -44,13 +72,37 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
           "Buna karşılık genel hastalık belirtileri, koruyucu yaşam tarzı önerileri ve klinik süreçlerin tarafsızca anlatılması tanıtım ve bilgilendirme kapsamında değerlendirilir."
         ],
         table: {
-          headers: ["Özellik", "Yasak Reklam Faaliyeti", "Mevzuata Uygun Bilgilendirme"],
+          headers: [
+            "Özellik",
+            "Yasak Reklam Faaliyeti",
+            "Mevzuata Uygun Bilgilendirme"
+          ],
           rows: [
-            ["Temel Amaç", "Sağlık hizmetine talep yaratmak ve yönlendirmek", "Toplumu koruyucu sağlık konusunda bilinçlendirmek"],
-            ["Dil ve Üslup", "'En başarılı', 'garantili', 'sıfır risk' gibi vaatler", "Bilimsel, kanıta dayalı ve tarafsız anlatım"],
-            ["Fiyat / İndirim", "Ücret, kampanya, çekiliş, promosyon sunmak", "Her türlü fiyat, indirim ve hediye yasaktır"],
-            ["Hasta Görselleri", "Etkileşime açık, filtreli, sponsorlu paylaşımlar", "Açık rızalı, gerçekçi, etkileşime kapalı, sponsorsuz"],
-            ["Dağıtım Biçimi", "Yurt içi kitleye sponsorlu / ücretli öne çıkarma", "Organik arama (SEO), web sitesi ve bilgi serileri"]
+            [
+              "Temel Amaç",
+              "Sağlık hizmetine talep yaratmak ve yönlendirmek",
+              "Toplumu koruyucu sağlık konusunda bilinçlendirmek"
+            ],
+            [
+              "Dil ve Üslup",
+              "'En başarılı', 'garantili', 'sıfır risk' gibi vaatler",
+              "Bilimsel, kanıta dayalı ve tarafsız anlatım"
+            ],
+            [
+              "Fiyat / İndirim",
+              "Ücret, kampanya, çekiliş, promosyon sunmak",
+              "Her türlü fiyat, indirim ve hediye yasaktır"
+            ],
+            [
+              "Hasta Görselleri",
+              "Etkileşime açık, filtreli, sponsorlu paylaşımlar",
+              "Açık rızalı, gerçekçi, etkileşime kapalı, sponsorsuz"
+            ],
+            [
+              "Dağıtım Biçimi",
+              "Yurt içi kitleye sponsorlu / ücretli öne çıkarma",
+              "Organik arama (SEO), web sitesi ve bilgi serileri"
+            ]
           ]
         }
       },
@@ -83,17 +135,51 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
       {
         q: "Hasta ile çekilen önce-sonra fotoğrafları paylaşılabilir mi?",
         a: "Yurt içinde cerrahi ve girişimsel görsel paylaşımları çok sıkı şartlara tabidir. Yazılı açık rıza, filtre kullanılmaması, aynı ortam/açı şartı, zorunlu uyarı metni ve yorum-beğeni etkileşimlerinin kapatılması zorunludur. Sponsorlu yayınlanamaz."
+      },
+      {
+        q: "Doktorlar Google Ads ile reklam verebilir mi?",
+        a: "Yurt içi hastalara yönelik ücretli sponsorlu öne çıkma faaliyetleri yönetmelikle sınırlandırılmıştır. Ancak organik SEO çalışmaları ve arama motoru rehber içerikleri yönetmelik kurallarına uyulduğu sürece serbesttir."
+      },
+      {
+        q: "Yurt dışından hasta getirmek için reklam vermek yasak mı?",
+        a: "Hayır. Uluslararası sağlık turizmi yetki belgesine sahip kuruluşlar, yabancı dilde ve Türkiye dışını hedefleyerek sponsorlu sağlık turizmi reklamı verebilir."
       }
     ],
     officialSources: [
-      { title: "Resmî Gazete 12 Kasım 2025 Tarihli Yönetmelik", url: "https://resmigazete.gov.tr/eskiler/2025/11/20251112-2-1.pdf" },
-      { title: "Sağlık Bakanlığı Tanıtım ve Bilgilendirme Yönetmeliği", url: "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html" },
-      { title: "KVKK Özel Nitelikli Kişisel Veriler Kılavuzu", url: "https://www.kvkk.gov.tr/Icerik/2051/Ozel-Nitelikli-Kisisel-Veriler" }
+      {
+        title: "Resmî Gazete 12 Kasım 2025 Tarihli Yönetmelik",
+        url: "https://resmigazete.gov.tr/eskiler/2025/11/20251112-2-1.pdf"
+      },
+      {
+        title: "Sağlık Bakanlığı Tanıtım ve Bilgilendirme Yönetmeliği",
+        url: "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html"
+      },
+      {
+        title: "KVKK Özel Nitelikli Kişisel Veriler Kılavuzu",
+        url: "https://www.kvkk.gov.tr/Icerik/2051/Ozel-Nitelikli-Kisisel-Veriler"
+      }
     ],
     internalLinks: [
-      { title: "Doktor Reklam Ajansı Ana Sayfası", url: "/doktor-reklam-ajansi" },
-      { title: "Doktor Reklam Yönetmeliği Detayları", url: "/doktor-reklam-yonetmeligi" },
-      { title: "Doktor Reklamı Nasıl Yapılır?", url: "/doktor-reklami-nasil-yapilir" }
+      {
+        title: "Doktor Reklam Ajansı Ana Sayfası",
+        url: "/doktor-reklam-ajansi"
+      },
+      {
+        title: "Doktor Reklam Yönetmeliği Detayları",
+        url: "/doktor-reklam-yonetmeligi"
+      },
+      {
+        title: "Doktor Reklamı Nasıl Yapılır?",
+        url: "/doktor-reklami-nasil-yapilir"
+      },
+      {
+        title: "Doktorlar Google Ads Verebilir mi?",
+        url: "/blog/doktor-google-ads-verebilir-mi"
+      },
+      {
+        title: "Doktor Yurt Dışına Reklam Verebilir mi?",
+        url: "/blog/doktor-yurt-disina-reklam-verebilir-mi"
+      }
     ]
   },
 
@@ -168,63 +254,6 @@ export const DOCTOR_ARTICLES: SeoArticleItem[] = [
       { title: "Doktor Reklam Ajansı Çözümlerimiz", url: "/doktor-reklam-ajansi" },
       { title: "Doktor Reklam Cezası ve Yaptırımlar", url: "/doktor-reklam-cezasi" },
       { title: "Sağlık Turizmi Reklamı Nasıl Verilir?", url: "/saglik-turizmi-reklami-nasil-verilir" }
-    ]
-  },
-
-  // 3. Doktor Reklamı Yasak mı?
-  {
-    id: "DOC-003",
-    slug: "doktor-reklami-yasak-mi",
-    url: "/doktor-reklami-yasak-mi",
-    category: "Doktor İletişim Mevzuatı",
-    title: "Doktor Reklamı Yasak mı? 2026 Güncel ve Kısa Cevap",
-    h1: "Doktor Reklamı Yasak mı? Doktorlar Neleri Yapabilir, Neleri Yapamaz?",
-    seoTitle: "Doktor Reklamı Yasak mı? 2026 Güncel ve Kısa Cevap | Overseas Marketing",
-    metaDesc: "Doktorlar reklam verebilir mi? Türkiye’de doktor reklamı, sosyal medya, Google, SEO ve sağlık turizmi için güncel kuralları anlaşılır biçimde okuyun.",
-    primaryKeyword: "doktor reklamı yasak mı",
-    secondaryKeywords: ["doktorlar reklam verebilir mi", "doktor reklam verebilir mi", "hekim reklam yasağı var mı", "doktor tanıtımı yasal mı"],
-    searchIntent: "Soru / Cevap",
-    funnel: "TOFU",
-    readTime: "5 dk okuma",
-    publishedDate: "18 Eylül 2026",
-    author: "Overseas Marketing",
-    reviewer: "",
-    quickAnswer: "Evet, Türkiye’de sağlık hizmet sunumunda açık veya örtülü reklam yapılması ve yaptırılması kanunen ve yönetmelikle yasaktır. Ancak bu, doktorun dijital dünyada bulunamayacağı anlamına gelmez. Hekimler; tescilli uzmanlıklarını, akademik unvanlarını ve uzmanlık alanlarıyla ilgili sağlığı koruyucu bilimsel bilgileri mevzuatın çizdiği çerçevede paylaşabilir.",
-    sections: [
-      {
-        heading: "Doktorlar İnternette Neleri Yapabilir, Neleri Yapamaz?",
-        subheading: "Bilgilendirme Serbest, Ticari Reklam ve Talep Yaratma Yasak",
-        paragraphs: [
-          "Temel ayrım son derece basittir: Doktorun varlığı, branşı ve kamuya yararlı bilimsel açıklamaları serbesttir; ancak hastayı ameliyata veya tedaviye ikna etmeye yönelik her türlü ticari çağrı reklam sayılır.",
-          "Doktorlar bir web sitesine sahip olabilir, organik arama motoru optimizasyonu (SEO) yapabilir, YouTube'da bilgilendirici videolar yayınlayabilir ve LinkedIn'de makaleler paylaşabilir.",
-          "Yasak olan eylemler; indirim, kampanya, çekiliş, hasta tavsiyeleriyle övünme, rakipleri küçümseme ve yurt içi kitleye sponsorlu doğrudan reklam basmaktır."
-        ],
-        bulletPoints: [
-          "YAPILABİLİR: Tescilli uzmanlık alanında hastalık belirtilerini ve korunma yollarını anlatmak.",
-          "YAPILABİLİR: Web sitesinde muayenehane adresi, telefon ve randevu çalışma saatlerini belirtmek.",
-          "YAPILAMAZ: 'Ay sonuna kadar dolguda %30 indirim' gibi ticari promosyonlar yapmak.",
-          "YAPILAMAZ: 'En iyi burun cerrahı benim, kesin sonuç garanti' şeklinde iddialarda bulunmak.",
-          "YAPILAMAZ: Hasta teşekkür videolarını sponsorlu reklam olarak Instagram'da öne çıkarmak."
-        ]
-      }
-    ],
-    faqs: [
-      {
-        q: "Doktorlar Google Ads ile reklam verebilir mi?",
-        a: "Yurt içi hastalara yönelik ücretli sponsorlu öne çıkma faaliyetleri yönetmelikle sınırlandırılmıştır. Ancak organik SEO çalışmaları ve arama motoru rehber içerikleri yönetmelik kurallarına uyulduğu sürece serbesttir."
-      },
-      {
-        q: "Yurt dışından hasta getirmek için reklam vermek yasak mı?",
-        a: "Hayır. Uluslararası sağlık turizmi yetki belgesine sahip kuruluşlar, yabancı dilde ve Türkiye dışını hedefleyerek sponsorlu sağlık turizmi reklamı verebilir."
-      }
-    ],
-    officialSources: [
-      { title: "T.C. Sağlık Bakanlığı Tanıtım ve Bilgilendirme Yönetmeliği", url: "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html" },
-      { title: "Resmî Gazete Yönetmelik Eki", url: "https://resmigazete.gov.tr/eskiler/2025/11/20251112-2-1.pdf" }
-    ],
-    internalLinks: [
-      { title: "Doktor Reklam Ajansı", url: "/doktor-reklam-ajansi" },
-      { title: "Doktor Reklamı Nasıl Yapılır?", url: "/doktor-reklami-nasil-yapilir" }
     ]
   },
 
