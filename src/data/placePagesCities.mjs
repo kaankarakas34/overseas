@@ -1,5 +1,5 @@
 // İstanbul, Antalya, İzmir ve Ankara sayfalarının iki dildeki özgün metni.
-// Yetkili tesis sayıları Sağlık Bakanlığı PDF listelerindeki sıra numaralarından 24.12.2026'da sayıldı.
+// Yetkili tesis sayıları Sağlık Bakanlığı PDF listelerindeki (25.12.2026 tarihli) sıra numaralarından 27.12.2026'da sayıldı.
 // Yolcu sayıları DHMİ Kasım 2026 sonu tablosundandır (gelen ve giden, kesin olmayan veri).
 import { TURKIYE_EN, TURKIYE_TR } from './sourcedTables.mjs';
 
@@ -15,7 +15,7 @@ const DHMI_EN = ['DHMİ airport passenger statistics (Turkish)', DHMI];
 
 const IST_TR = {
   h1: 'İstanbul sağlık turizmi reklam ajansı ve klinik büyüme hizmetleri',
-  metaDesc: 'İstanbul sağlık turizmi reklam ajansı: 2.252 yetkili tesisin bulunduğu şehirde klinik seçilme nedeni, SEO, GEO, Google Ads, sosyal medya ve CRM planı.',
+  metaDesc: 'İstanbul sağlık turizmi reklam ajansı: 2.198 yetkili tesisin bulunduğu şehirde klinik seçilme nedeni, SEO, GEO, Google Ads, sosyal medya ve CRM planı.',
   overview: 'Overseas İstanbul’da çalışan bir sağlık turizmi reklam ajansıdır. Bu şehirde sorun görünmek değil, binlerce yetkili tesis arasında neden sizin seçileceğinizi anlatmaktır; reklamı, siteyi ve başvuru takibini bu cevabın etrafında kurarız.',
   faq: [
     { q: 'İstanbul’da yüz yüze görüşebilir miyiz?', a: 'Evet, ofisimiz Kağıthane Çeliktepe’de. İlk görüşme çevrim içi de olabilir, yüz yüze de; hangisini istediğinizi formda yazın.' },
@@ -48,15 +48,15 @@ const IST_TR = {
       id: 'istanbul-yetkili-tesis-sayisi',
       kicker: 'Şehrin verisi',
       title: 'İstanbul’da kaç yetkili sağlık tesisi var?',
-      text: ['Bakanlık listelerinde İstanbul için 2.252 tesis saydık. Yarısından çoğu muayenehane. Yani rakibiniz yalnızca büyük hastaneler değil, kendi adıyla tanıtım yapan hekimlerdir.'],
+      text: ['Bakanlık listelerinde İstanbul için 2.198 tesis saydık. Yarısından çoğu muayenehane. Yani rakibiniz yalnızca büyük hastaneler değil, kendi adıyla tanıtım yapan hekimlerdir.'],
       table: {
-        caption: 'Bakanlığın 25 Kasım 2026’da güncellediği sayfadaki listelerden 24 Aralık 2026’da sayıldı.',
+        caption: 'Bakanlığın 25 Aralık 2026’da güncellediği sayfadaki listelerden 27 Aralık 2026’da sayıldı.',
         head: ['Tesis türü', 'İstanbul’daki sayı', 'Pazarlama için anlamı'],
         rows: [
-          ['Muayenehane', '1.299', 'Hekim adı, uzmanlık ve hasta soruları öne çıkar'],
-          ['Diğer tesis', '727', 'Çoğu ağız ve diş sağlığı polikliniği; maliyet planı ve süre ayırt eder'],
-          ['Hastane', '152', 'Bölüm bölüm sayfa ve başvuru yönlendirmesi gerekir'],
-          ['Tıp merkezi', '74', 'Tek alanda derinleşen içerik işe yarar'],
+          ['Muayenehane', '1.257', 'Hekim adı, uzmanlık ve hasta soruları öne çıkar'],
+          ['Diğer tesis', '717', 'Çoğu ağız ve diş sağlığı polikliniği; maliyet planı ve süre ayırt eder'],
+          ['Hastane', '151', 'Bölüm bölüm sayfa ve başvuru yönlendirmesi gerekir'],
+          ['Tıp merkezi', '73', 'Tek alanda derinleşen içerik işe yarar'],
         ],
       },
       sources: [LIST_TR],
@@ -108,7 +108,7 @@ const IST_TR = {
 
 const IST_EN = {
   h1: 'Health tourism advertising agency in Istanbul',
-  metaDesc: 'Istanbul health tourism advertising agency: how a clinic stands out in a city with 2,252 authorised facilities, with SEO, GEO, Google Ads, social media and CRM.',
+  metaDesc: 'Istanbul health tourism advertising agency: how a clinic stands out in a city with 2,198 authorised facilities, with SEO, GEO, Google Ads, social media and CRM.',
   overview: 'Overseas is a health tourism advertising agency working in Istanbul. The problem here is not being visible; it is explaining why a patient should choose you among thousands of authorised facilities. We build ads, website and inquiry tracking around that answer.',
   faq: [
     { q: 'Can we meet in person in Istanbul?', a: 'Yes, our office is in Çeliktepe, Kağıthane. The first meeting can be online or in person; tell us in the form which you prefer.' },
@@ -141,15 +141,15 @@ const IST_EN = {
       id: 'istanbul-yetkili-tesis-sayisi',
       kicker: 'City data',
       title: 'How many authorised facilities are there in Istanbul?',
-      text: ['We counted 2,252 Istanbul facilities in the ministry’s lists. More than half are private practices. Your competitors are not only big hospitals but also doctors who promote themselves by name.'],
+      text: ['We counted 2,198 Istanbul facilities in the ministry’s lists. More than half are private practices. Your competitors are not only big hospitals but also doctors who promote themselves by name.'],
       table: {
-        caption: 'Counted on 24 December 2026 from the lists on the ministry page updated on 25 November 2026.',
+        caption: 'Counted on 27 December 2026 from the lists on the ministry page updated on 25 December 2026.',
         head: ['Facility type', 'Number in Istanbul', 'What it means for marketing'],
         rows: [
-          ['Private practice', '1,299', 'Doctor’s name, specialty and patient questions come first'],
-          ['Other facility', '727', 'Mostly dental clinics; cost plan and duration set them apart'],
-          ['Hospital', '152', 'Needs department pages and inquiry routing'],
-          ['Medical centre', '74', 'In-depth content on one field works well'],
+          ['Private practice', '1,257', 'Doctor’s name, specialty and patient questions come first'],
+          ['Other facility', '717', 'Mostly dental clinics; cost plan and duration set them apart'],
+          ['Hospital', '151', 'Needs department pages and inquiry routing'],
+          ['Medical centre', '73', 'In-depth content on one field works well'],
         ],
       },
       sources: [LIST_EN],
@@ -222,14 +222,14 @@ const ANT_TR = {
       id: 'antalya-yetkili-klinikler',
       kicker: 'Şehrin verisi',
       title: 'Antalya’da hangi klinikler sağlık turizmi yetkisi almış?',
-      text: ['Bakanlık listelerinde Antalya için 565 tesis saydık. 307 kaydın bulunduğu “diğer” grubunun büyük bölümü ağız ve diş sağlığı polikliniği. Bu yüzden şehirde en sıkışık alan diş tedavisidir.'],
+      text: ['Bakanlık listelerinde Antalya için 558 tesis saydık. 303 kaydın bulunduğu “diğer” grubunun büyük bölümü ağız ve diş sağlığı polikliniği. Bu yüzden şehirde en sıkışık alan diş tedavisidir.'],
       table: {
-        caption: '25 Kasım 2026’da güncellenen Bakanlık sayfasındaki dört listeden kendi sayımımız (24 Aralık 2026).',
+        caption: '25 Aralık 2026’da güncellenen Bakanlık sayfasındaki dört listeden kendi sayımımız (27 Aralık 2026).',
         head: ['Liste', 'Antalya kaydı', 'İlk iş'],
         rows: [
-          ['Diğer tesisler', '307', 'Benzer polikliniklerden ayrılan tek bir tedavi konusu seçmek'],
-          ['Muayenehaneler', '214', 'Hekimin kendi sayfasını ve belgelerini düzenlemek'],
-          ['Hastaneler', '34', 'Her branş için ayrı başvuru yolu açmak'],
+          ['Diğer tesisler', '303', 'Benzer polikliniklerden ayrılan tek bir tedavi konusu seçmek'],
+          ['Muayenehaneler', '212', 'Hekimin kendi sayfasını ve belgelerini düzenlemek'],
+          ['Hastaneler', '33', 'Her branş için ayrı başvuru yolu açmak'],
           ['Tıp merkezleri', '10', 'Yetki kapsamındaki işlemleri siteyle eşleştirmek'],
         ],
       },
@@ -304,14 +304,14 @@ const ANT_EN = {
       id: 'antalya-yetkili-klinikler',
       kicker: 'City data',
       title: 'Which clinics in Antalya are authorised for health tourism?',
-      text: ['We counted 565 Antalya facilities in the ministry’s lists. Most of the 307 entries in the “other” group are dental clinics, which makes dental care the most crowded field in the city.'],
+      text: ['We counted 558 Antalya facilities in the ministry’s lists. Most of the 303 entries in the “other” group are dental clinics, which makes dental care the most crowded field in the city.'],
       table: {
-        caption: 'Our own count (24 December 2026) of the four lists on the ministry page updated on 25 November 2026.',
+        caption: 'Our own count (27 December 2026) of the four lists on the ministry page updated on 25 December 2026.',
         head: ['List', 'Antalya entries', 'First job'],
         rows: [
-          ['Other facilities', '307', 'Pick one treatment topic that sets you apart from similar clinics'],
-          ['Private practices', '214', 'Put the doctor’s own page and certificates in order'],
-          ['Hospitals', '34', 'Open a separate inquiry route for each branch'],
+          ['Other facilities', '303', 'Pick one treatment topic that sets you apart from similar clinics'],
+          ['Private practices', '212', 'Put the doctor’s own page and certificates in order'],
+          ['Hospitals', '33', 'Open a separate inquiry route for each branch'],
           ['Medical centres', '10', 'Match the authorised procedures with the website'],
         ],
       },
@@ -364,7 +364,7 @@ const ANT_EN = {
 
 const IZM_TR = {
   h1: 'İzmir sağlık turizmi reklam ajansı ve dijital pazarlama',
-  metaDesc: 'İzmir sağlık turizmi reklam ajansı: 343 yetkili tesisli şehirde tek branşla başlayan plan, dış hat verisi, SEO, GEO, Google Ads ve başvuru raporu.',
+  metaDesc: 'İzmir sağlık turizmi reklam ajansı: 338 yetkili tesisli şehirde tek branşla başlayan plan, dış hat verisi, SEO, GEO, Google Ads ve başvuru raporu.',
   overview: 'İzmir’de yetkili tesis sayısı İstanbul’dan çok daha az. Bu, küçük bütçeyle bile tek bir branşta ve tek bir ülkede tanınmayı denemek için uygun bir başlangıçtır.',
   faq: [
     { q: 'İzmir’deki kliniğe geliyor musunuz?', a: 'Evet. Merkezimiz İstanbul’da, İzmir’deki kliniklere yerinde de hizmet veriyoruz. Düzenli rapor ve kısa görüşmeler çevrim içi yürür.' },
@@ -386,13 +386,13 @@ const IZM_TR = {
       id: 'izmir-ihtiyac-analizi',
       kicker: 'İhtiyaç analizi',
       title: 'İzmir’in yetkili sağlık tesisi dağılımı nasıl?',
-      text: ['Bakanlık listelerinde İzmir için toplam 343 tesis var. On iki tıp merkezinin bir bölümü göz merkezi, 125 “diğer” kaydın çoğu ise diş polikliniği.'],
+      text: ['Bakanlık listelerinde İzmir için toplam 338 tesis var. On iki tıp merkezinin bir bölümü göz merkezi, 124 “diğer” kaydın çoğu ise diş polikliniği.'],
       table: {
-        caption: 'Kaynak: Sağlık Bakanlığı’nın 25 Kasım 2026 güncellemeli listeleri. Sayım bize aittir, 24 Aralık 2026.',
+        caption: 'Kaynak: Sağlık Bakanlığı’nın 25 Aralık 2026 güncellemeli listeleri. Sayım bize aittir, 27 Aralık 2026.',
         head: ['Kuruluş', 'Kayıt', 'Önerilen odak'],
         rows: [
-          ['Hekim muayenehanesi', '160', 'Hekimin adıyla aranan bilgi ve tek işlem sayfası'],
-          ['Diğer sağlık tesisi', '125', 'Diş tedavisinde ziyaret planı ve yazılı teklif'],
+          ['Hekim muayenehanesi', '156', 'Hekimin adıyla aranan bilgi ve tek işlem sayfası'],
+          ['Diğer sağlık tesisi', '124', 'Diş tedavisinde ziyaret planı ve yazılı teklif'],
           ['Hastane', '46', 'Yabancı hasta biriminin iletişim akışı'],
           ['Tıp merkezi', '12', 'Göz gibi dar bir alanda ayrıntılı anlatım'],
         ],
@@ -443,7 +443,7 @@ const IZM_TR = {
 
 const IZM_EN = {
   h1: 'Health tourism advertising and digital marketing for Izmir clinics',
-  metaDesc: 'Health tourism advertising in Izmir: a plan that starts with one branch in a city with 343 authorised facilities, flight data, SEO, GEO, Google Ads and reports.',
+  metaDesc: 'Health tourism advertising in Izmir: a plan that starts with one branch in a city with 338 authorised facilities, flight data, SEO, GEO, Google Ads and reports.',
   overview: 'Izmir has far fewer authorised facilities than Istanbul. That makes it a good place to try becoming known in one branch and one country, even with a small budget.',
   faq: [
     { q: 'Do you visit clinics in Izmir?', a: 'Yes. We are based in Istanbul and also work on site with clinics in Izmir. Regular reports and short calls run online.' },
@@ -465,13 +465,13 @@ const IZM_EN = {
       id: 'izmir-ihtiyac-analizi',
       kicker: 'Needs analysis',
       title: 'What kinds of authorised facilities does Izmir have?',
-      text: ['The ministry’s lists contain 343 facilities for Izmir. Some of the twelve medical centres are eye centres, and most of the 125 “other” entries are dental clinics.'],
+      text: ['The ministry’s lists contain 338 facilities for Izmir. Some of the twelve medical centres are eye centres, and most of the 124 “other” entries are dental clinics.'],
       table: {
-        caption: 'Source: Ministry of Health lists updated on 25 November 2026. Counted by us on 24 December 2026.',
+        caption: 'Source: Ministry of Health lists updated on 25 December 2026. Counted by us on 27 December 2026.',
         head: ['Provider', 'Entries', 'Suggested focus'],
         rows: [
-          ['Doctor’s practice', '160', 'Information searched by the doctor’s name and one procedure page'],
-          ['Other health facility', '125', 'Visit plan and written quote for dental care'],
+          ['Doctor’s practice', '156', 'Information searched by the doctor’s name and one procedure page'],
+          ['Other health facility', '124', 'Visit plan and written quote for dental care'],
           ['Hospital', '46', 'Contact flow of the international patient unit'],
           ['Medical centre', '12', 'Detailed content in a narrow field such as eye care'],
         ],
@@ -545,15 +545,15 @@ const ANK_TR = {
       id: 'ankara-yetkili-hastane-sayisi',
       kicker: 'Şehrin verisi',
       title: 'Ankara’yı diğer şehirlerden ayıran ne?',
-      text: ['Yetkili listelerinde Ankara için 367 tesis saydık ve bunların 52’si hastane. Antalya’da toplam tesis daha çok olduğu hâlde hastane sayısı 34. Yani Ankara’da hastane ağırlığı daha yüksek.'],
+      text: ['Yetkili listelerinde Ankara için 334 tesis saydık ve bunların 52’si hastane. Antalya’da toplam tesis daha çok olduğu hâlde hastane sayısı 33. Yani Ankara’da hastane ağırlığı daha yüksek.'],
       table: {
-        caption: 'Hesap: Bakanlık listelerinden kendi sayımımız, 24 Aralık 2026. Oranlar yuvarlandı.',
+        caption: 'Hesap: Bakanlık listelerinden kendi sayımımız, 27 Aralık 2026. Oranlar yuvarlandı.',
         head: ['Tür', 'Ankara', 'Şehir içindeki pay', 'Kararı kim verir?'],
         rows: [
-          ['Muayenehane', '204', 'yüzde 56', 'Hekimin kendisi'],
-          ['Diğer', '95', 'yüzde 26', 'Poliklinik sahibi veya mesul müdür'],
-          ['Hastane', '52', 'yüzde 14', 'Yabancı hasta birimi, başhekimlik ve hukuk'],
-          ['Tıp merkezi', '16', 'yüzde 4', 'Merkez yönetimi'],
+          ['Muayenehane', '179', 'yüzde 54', 'Hekimin kendisi'],
+          ['Diğer', '88', 'yüzde 26', 'Poliklinik sahibi veya mesul müdür'],
+          ['Hastane', '52', 'yüzde 16', 'Yabancı hasta birimi, başhekimlik ve hukuk'],
+          ['Tıp merkezi', '15', 'yüzde 4', 'Merkez yönetimi'],
         ],
       },
       sources: [LIST_TR],
@@ -636,15 +636,15 @@ const ANK_EN = {
       id: 'ankara-yetkili-hastane-sayisi',
       kicker: 'City data',
       title: 'What makes Ankara different from other cities?',
-      text: ['We counted 367 Ankara facilities in the authorised lists, 52 of them hospitals. Antalya has more facilities in total but 34 hospitals, so hospitals carry more weight in Ankara.'],
+      text: ['We counted 334 Ankara facilities in the authorised lists, 52 of them hospitals. Antalya has more facilities in total but 33 hospitals, so hospitals carry more weight in Ankara.'],
       table: {
-        caption: 'Our own count of the ministry’s lists, 24 December 2026. Shares are rounded.',
+        caption: 'Our own count of the ministry’s lists, 27 December 2026. Shares are rounded.',
         head: ['Type', 'Ankara', 'Share within the city', 'Who decides?'],
         rows: [
-          ['Private practice', '204', '56 percent', 'The doctor'],
-          ['Other', '95', '26 percent', 'Clinic owner or responsible manager'],
-          ['Hospital', '52', '14 percent', 'International patient unit, chief physician and legal team'],
-          ['Medical centre', '16', '4 percent', 'Centre management'],
+          ['Private practice', '179', '54 percent', 'The doctor'],
+          ['Other', '88', '26 percent', 'Clinic owner or responsible manager'],
+          ['Hospital', '52', '16 percent', 'International patient unit, chief physician and legal team'],
+          ['Medical centre', '15', '4 percent', 'Centre management'],
         ],
       },
       sources: [LIST_EN],

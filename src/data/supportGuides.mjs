@@ -1,7 +1,7 @@
 // DENETIM-05 birinci partisi: şablonla yazılmış altı destek sayfasının iki dildeki tek kaynağı; healthTourismGuides.mjs listesi üzerinden yayınlanır.
 // Konu ayrımı: danismanlik işin kapsamı, danismanlik-sirketleri danışman seçimi, firmalari sektörde kimin ne yaptığı, istanbul şehir rehberi,
 // istanbul/firmalar İstanbul'da firma bulma ve kontrol, dis-fiyatlari diş teklifinin içeriği. Reklam ajansı seçimi /saglik-turizmi-ajansi sayfasınındır.
-// Dayanak: 26.04.2025 tarihli ve 32882 sayılı Resmî Gazete (yönetmelik), Bakanlık tesis listeleri (24.12.2026 sayımı), DHMİ Kasım 2026 tablosu,
+// Dayanak: 26.04.2025 tarihli ve 32882 sayılı Resmî Gazete (yönetmelik), Bakanlık tesis listeleri (27.12.2026 sayımı), DHMİ Kasım 2026 tablosu,
 // HealthTürkiye acente sayfası, NHS ve GDC sayfaları (27.12.2026'da okundu). Türkiye için kaynaklı diş fiyatı bulunamadı; rakam yazılmaz.
 
 const REGULATION = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm';
@@ -489,12 +489,12 @@ const ISTANBUL_GUIDE = {
     ...TR,
     serviceName: 'İstanbul sağlık turizmi rehberi',
     title: 'İstanbul Sağlık Turizmi Rehberi: Klinikler İçin',
-    description: 'İstanbul sağlık turizmi: 2.252 yetkili tesis, iki havalimanı ve yoğun rekabet. Klinikler için ulaşım, konaklama, kontrol günü ve öne çıkma planı.',
+    description: 'İstanbul sağlık turizmi: 2.198 yetkili tesis, iki havalimanı ve yoğun rekabet. Klinikler için ulaşım, konaklama, kontrol günü ve öne çıkma planı.',
     h1: 'İstanbul sağlık turizmi rehberi',
     lede: 'İstanbul’a ulaşmak kolaydır; bu, bütün klinikler için aynıdır. Farkı, hastanın şehirdeki günlerini ne kadar iyi planladığınız yaratır.',
     answer: {
       title: 'Kısa cevap',
-      text: 'İstanbul, Bakanlık listelerinde 2.252 yetkili sağlık tesisiyle sağlık turizminin en yoğun şehirlerinden biridir. Hasta için artısı uçuş ve seçenek çokluğu, eksisi trafik ve kararsızlıktır. Bir klinik burada fiyatla değil; kimin tedavi edeceğini, kaç gün kalınacağını ve kontrolün nasıl yapılacağını açık anlatarak ayrılır.',
+      text: 'İstanbul, Bakanlık listelerinde 2.198 yetkili sağlık tesisiyle sağlık turizminin en yoğun şehirlerinden biridir. Hasta için artısı uçuş ve seçenek çokluğu, eksisi trafik ve kararsızlıktır. Bir klinik burada fiyatla değil; kimin tedavi edeceğini, kaç gün kalınacağını ve kontrolün nasıl yapılacağını açık anlatarak ayrılır.',
     },
     sections: [
       {
@@ -503,12 +503,12 @@ const ISTANBUL_GUIDE = {
         table: {
           head: ['Gösterge', 'Rakam', 'Klinik için anlamı'],
           rows: [
-            ['Yetkili sağlık tesisi', '2.252', 'Hasta sizi binlerce seçenek arasında görür'],
-            ['Bunun içinde muayenehane', '1.299', 'Rakibiniz yalnız büyük hastaneler değildir'],
+            ['Yetkili sağlık tesisi', '2.198', 'Hasta sizi binlerce seçenek arasında görür'],
+            ['Bunun içinde muayenehane', '1.257', 'Rakibiniz yalnız büyük hastaneler değildir'],
             ['İki havalimanındaki dış hat yolcusu, Ocak–Kasım 2026', 'Yaklaşık 87,8 milyon', 'Ulaşım birçok ülkeden mümkündür; bu sayı hasta sayısı değildir'],
           ],
         },
-        outro: 'Tesisler Bakanlığın 25 Kasım 2026’da güncellediği listelerden 24 Aralık 2026’da sayıldı. Yolcu sayısı DHMİ’nin kesin olmayan verisidir. İstanbul’a tedavi için kaç kişinin geldiğini gösteren resmî bir rakam bulamadık.',
+        outro: 'Tesisler Bakanlığın 25 Aralık 2026’da güncellediği listelerden 27 Aralık 2026’da sayıldı. Yolcu sayısı DHMİ’nin kesin olmayan verisidir. İstanbul’a tedavi için kaç kişinin geldiğini gösteren resmî bir rakam bulamadık.',
       },
       {
         id: 'hasta-gunleri',
@@ -560,12 +560,12 @@ const ISTANBUL_GUIDE = {
     ...EN,
     serviceName: 'Istanbul health tourism guide',
     title: 'Istanbul Health Tourism: A Guide for Clinics',
-    description: 'Health tourism in Istanbul: 2,252 authorised facilities, two airports and strong competition. Planning the patient’s stay and standing out as a clinic.',
+    description: 'Health tourism in Istanbul: 2,198 authorised facilities, two airports and strong competition. Planning the patient’s stay and standing out as a clinic.',
     h1: 'Istanbul health tourism guide',
     lede: 'Istanbul is easy to reach, but that is true for every clinic in the city. What sets you apart is how well you plan the patient’s days here.',
     answer: {
       title: 'Short answer',
-      text: 'With 2,252 authorised facilities on the Ministry’s lists, Istanbul is one of the busiest cities for health tourism in Turkey. Patients gain flights and choice but face traffic and indecision. A clinic stands out here not on price but by saying clearly who will treat the patient, how long they will stay and how follow-up works.',
+      text: 'With 2,198 authorised facilities on the Ministry’s lists, Istanbul is one of the busiest cities for health tourism in Turkey. Patients gain flights and choice but face traffic and indecision. A clinic stands out here not on price but by saying clearly who will treat the patient, how long they will stay and how follow-up works.',
     },
     sections: [
       {
@@ -574,12 +574,12 @@ const ISTANBUL_GUIDE = {
         table: {
           head: ['Indicator', 'Figure', 'What it means for a clinic'],
           rows: [
-            ['Authorised facilities', '2,252', 'Patients see you among thousands of options'],
-            ['Of these, private practices', '1,299', 'Your competitors are not only large hospitals'],
+            ['Authorised facilities', '2,198', 'Patients see you among thousands of options'],
+            ['Of these, private practices', '1,257', 'Your competitors are not only large hospitals'],
             ['International passengers at the two airports, January–November 2026', 'About 87.8 million', 'Travel is possible from many countries; this is not a number of patients'],
           ],
         },
-        outro: 'We counted the facilities on 24 December 2026 from lists the Ministry updated on 25 November 2026. The passenger figure is provisional DHMİ data. We found no official figure for how many people come to Istanbul for treatment.',
+        outro: 'We counted the facilities on 27 December 2026 from lists the Ministry updated on 25 December 2026. The passenger figure is provisional DHMİ data. We found no official figure for how many people come to Istanbul for treatment.',
       },
       {
         id: 'hasta-gunleri',
@@ -649,15 +649,15 @@ const ISTANBUL_COMPANIES_GUIDE = {
         table: {
           head: ['Aradığınız', 'Liste', 'İstanbul için bilgi'],
           rows: [
-            ['Hastane', 'Bakanlık, yetkili hastaneler', '152 kayıt saydık'],
-            ['Tıp merkezi', 'Bakanlık, yetkili tıp merkezleri', '74 kayıt saydık'],
-            ['Muayenehane', 'Bakanlık, yetkili muayenehaneler', '1.299 kayıt saydık'],
-            ['Diş polikliniği ve diğerleri', 'Bakanlık, diğer sağlık tesisleri', '727 kayıt saydık'],
+            ['Hastane', 'Bakanlık, yetkili hastaneler', '151 kayıt saydık'],
+            ['Tıp merkezi', 'Bakanlık, yetkili tıp merkezleri', '73 kayıt saydık'],
+            ['Muayenehane', 'Bakanlık, yetkili muayenehaneler', '1.257 kayıt saydık'],
+            ['Diş polikliniği ve diğerleri', 'Bakanlık, diğer sağlık tesisleri', '717 kayıt saydık'],
             ['Aracı kuruluş', 'HealthTürkiye, acenteler', 'Şehir toplamını veren bir rakam bulamadık'],
             ['Reklam ajansı', 'Resmî liste yok', 'Yaptığı işe ve hesap düzenine bakılır'],
           ],
         },
-        outro: 'Sayılar, 25 Kasım 2026’da güncellenen Bakanlık listelerinden 24 Aralık 2026’da çıkarıldı. Güncel durum için listenin kendisine bakın.',
+        outro: 'Sayılar, 25 Aralık 2026’da güncellenen Bakanlık listelerinden 27 Aralık 2026’da çıkarıldı. Güncel durum için listenin kendisine bakın.',
       },
       {
         id: 'eleme',
@@ -720,15 +720,15 @@ const ISTANBUL_COMPANIES_GUIDE = {
         table: {
           head: ['Looking for', 'List', 'What we found for Istanbul'],
           rows: [
-            ['Hospital', 'Ministry, authorised hospitals', '152 records'],
-            ['Medical centre', 'Ministry, authorised medical centres', '74 records'],
-            ['Private practice', 'Ministry, authorised practices', '1,299 records'],
-            ['Dental clinics and others', 'Ministry, other facilities', '727 records'],
+            ['Hospital', 'Ministry, authorised hospitals', '151 records'],
+            ['Medical centre', 'Ministry, authorised medical centres', '73 records'],
+            ['Private practice', 'Ministry, authorised practices', '1,257 records'],
+            ['Dental clinics and others', 'Ministry, other facilities', '717 records'],
             ['Facilitator', 'HealthTürkiye, agencies', 'We found no published total for the city'],
             ['Marketing agency', 'No official list', 'Judge the work and how accounts are held'],
           ],
         },
-        outro: 'We counted these on 24 December 2026 from Ministry lists updated on 25 November 2026. Check the list itself for the current position.',
+        outro: 'We counted these on 27 December 2026 from Ministry lists updated on 25 December 2026. Check the list itself for the current position.',
       },
       {
         id: 'eleme',

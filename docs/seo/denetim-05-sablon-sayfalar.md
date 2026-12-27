@@ -17,3 +17,24 @@ Aynı 41 sayfanın geri kalanı da büyük ölçüde şablondur:
 - `/saglik-turizmi/dis-fiyatlari` sayfasındaki avro fiyat aralıklarının kaynağı yazılı değil.
 
 Öneri: sayfaları 5–8 adreslik partilerle denetlemek. Her biri için koru, yeniden yaz, birleştir veya kapat kararı kullanıcı onayına sunulur.
+
+## Partiler
+
+| Parti | Tarih | Sayfalar | Kaynak dosya |
+| --- | --- | --- | --- |
+| 1 | 27.12.2026 | Danışmanlık, danışmanlık şirketleri, firmalar, İstanbul rehberi, İstanbul firmaları, diş fiyatları | `src/data/supportGuides.mjs` |
+| 2 | 27.12.2026 | Ankara, Bursa, İzmir acentaları, İzmir pazarlama, fiyat listesi, Antalya klinik-acenta | `src/data/cityGuides.mjs` |
+
+Kalan şablon sayfa: 29. Adresler değişmedi, birleştirme yapılmadı.
+
+## Yetkili tesis sayıları
+
+Bakanlık listeleri 25.12.2026'da yenilendi. 27.12.2026'da sıra numaralarından yeniden sayıldı; numaralarda boşluk yok. Sitedeki eski sayılar değiştirildi.
+
+| Şehir | Hastane | Tıp merkezi | Muayenehane | Diğer | Toplam | Eski toplam |
+| --- | --- | --- | --- | --- | --- | --- |
+| İstanbul | 151 | 73 | 1.257 | 717 | 2.198 | 2.252 |
+| Antalya | 33 | 10 | 212 | 303 | 558 | 565 |
+| İzmir | 46 | 12 | 156 | 124 | 338 | 343 |
+| Ankara | 52 | 15 | 179 | 88 | 334 | 367 |
+| Bursa | 15 | 5 | 33 | 24 | 77 | yeni |
