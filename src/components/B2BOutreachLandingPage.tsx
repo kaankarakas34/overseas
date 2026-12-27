@@ -13,6 +13,7 @@ import confetti from 'canvas-confetti';
 import { sendLead } from '../lib/sendLead';
 import { FormError } from './ui/form-error';
 import { SEOHead } from './SEOHead';
+import { JsonLdSchema } from './JsonLdSchema';
 
 const LinkedInIcon: React.FC<{ className?: string }> = ({ className = "w-4 h-4 fill-current" }) => (
   <svg className={className} viewBox="0 0 24 24" fill="currentColor">
@@ -80,6 +81,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
         robots="index, follow"
         hasEnAlternate={false}
       />
+      <JsonLdSchema type="home" customTitle="B2B LinkedIn Outreach" customUrl="https://www.overseas.marketing/b2b-linkedin-outreach" />
 
       {/* Standalone Minimal Header */}
       <header className="sticky top-0 z-40 bg-[#0E1726]/90 backdrop-blur-md border-b border-slate-800">

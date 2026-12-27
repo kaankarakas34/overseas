@@ -123,7 +123,7 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onOpenConsultation }) =>
                 className="rounded-2xl bg-white border border-[#DDE2E8] overflow-hidden transition-all duration-200 shadow-xs"
               >
                 <button
-                  onClick={() => toggleAccordion(index)}
+                  type="button" aria-expanded={isOpen} onClick={() => toggleAccordion(index)}
                   className="w-full p-5 flex items-center justify-between gap-4 text-left hover:bg-[#F8FAFC] transition-colors cursor-pointer"
                 >
                   <div className="flex items-center gap-3">
@@ -141,11 +141,9 @@ export const FaqSection: React.FC<FaqSectionProps> = ({ onOpenConsultation }) =>
                   />
                 </button>
 
-                {isOpen && (
-                  <div className="px-5 pb-5 pt-1 text-xs sm:text-sm text-[#595F69] leading-relaxed border-t border-[#DDE2E8]/60 bg-white">
-                    {faq.answer}
-                  </div>
-                )}
+                <div hidden={!isOpen} className="px-5 pb-5 pt-1 text-xs sm:text-sm text-[#595F69] leading-relaxed border-t border-[#DDE2E8]/60 bg-white">
+                  {faq.answer}
+                </div>
               </div>
             );
           })}

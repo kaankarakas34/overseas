@@ -85,7 +85,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
       {
         '@type': 'ListItem',
         position: 3,
-        name: article.title,
+        name: article.h1,
         item: canonicalUrl
       }
     ]

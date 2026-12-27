@@ -746,17 +746,15 @@ export const DoctorBrandingPage: React.FC<DoctorBrandingPageProps> = ({
               return (
                 <div key={idx} className="bg-white rounded-2xl border border-[#DDE2E8] overflow-hidden transition-colors">
                   <button
-                    onClick={() => toggleFaq(idx)}
+                    type="button" aria-expanded={isOpen} onClick={() => toggleFaq(idx)}
                     className="w-full p-5 text-left flex items-center justify-between gap-4 font-['Inter_Tight'] font-bold text-sm sm:text-base text-[#222222] hover:text-[#446CB5] transition-colors cursor-pointer"
                   >
                     <span>{faq.q}</span>
                     {isOpen ? <ChevronUp className="w-5 h-5 text-[#446CB5] shrink-0" /> : <ChevronDown className="w-5 h-5 text-[#595F69] shrink-0" />}
                   </button>
-                  {isOpen && (
-                    <div className="px-5 pb-5 text-xs sm:text-sm text-[#595F69] leading-relaxed border-t border-[#DDE2E8]/40 pt-3 bg-[#F8FAFC]">
-                      {faq.a}
-                    </div>
-                  )}
+                  <div hidden={!isOpen} className="px-5 pb-5 text-xs sm:text-sm text-[#595F69] leading-relaxed border-t border-[#DDE2E8]/40 pt-3 bg-[#F8FAFC]">
+                    {faq.a}
+                  </div>
                 </div>
               );
             })}

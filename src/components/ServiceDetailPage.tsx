@@ -463,7 +463,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                   className="rounded-2xl bg-white border border-om-border overflow-hidden text-left"
                 >
                   <button
-                    onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                    type="button" aria-expanded={isOpen} onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
                     className="w-full p-5 flex items-center justify-between gap-4 text-left hover:bg-om-arctic transition-colors cursor-pointer"
                   >
                     <div className="flex items-center gap-2">
@@ -479,11 +479,9 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
                     <ChevronDown className={`w-4 h-4 text-om-blue transition-transform duration-200 shrink-0 ${isOpen ? 'rotate-180' : ''}`} />
                   </button>
 
-                  {isOpen && (
-                    <div className="px-5 pb-5 text-[16px] text-om-muted leading-relaxed border-t border-om-border/60 bg-white pt-2 pl-6">
-                      {item.a}
-                    </div>
-                  )}
+                  <div hidden={!isOpen} className="px-5 pb-5 text-[16px] text-om-muted leading-relaxed border-t border-om-border/60 bg-white pt-2 pl-6">
+                    {item.a}
+                  </div>
                 </div>
               );
             })}

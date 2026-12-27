@@ -4,6 +4,7 @@ import { PROFILE_LINKEDIN, PROFILE_PERSON_ID, PROFILE_TITLE } from '../data/kaan
 import { Helmet } from 'react-helmet-async';
 import { ServiceItem, BranchItem, MarketItem, CityItem } from '../data/masterPlanData';
 import { SERVICE_RELATIONS } from '../data/serviceRelations';
+import { useLanguage } from '../context/LanguageContext';
 
 export interface BreadcrumbItem {
   name: string;
@@ -27,6 +28,14 @@ const DOMAIN = 'https://www.overseas.marketing';
 // Kullanıcının 26.12.2026'da bildirdiği hizmet bölgesi; Hakkımızda metniyle aynı kalmalı.
 const SERVICE_AREA = ['TR', 'MX', 'TH', 'GB', 'PL', 'PA', 'CH', 'DE', 'CN'];
 
+// Sayfa yolunun İngilizcesi ekranda yazan adla aynıdır (TECH-08).
+const EN_NAMES: Record<string, string> = {
+  'Ana Sayfa': 'Home', Hizmetler: 'Services', 'Uzmanlık Alanları': 'Specialties', 'Hedef Ülkeler': 'Target Markets',
+  'İçerik & Marka': 'Content & Brand', 'Doktor Marka Yönetimi': 'Doctor Brand Management',
+  Hakkımızda: 'About Us', Yazarlar: 'Authors', 'Bilgi Merkezi': 'Knowledge Hub', 'Başarı Hikayeleri': 'Success Stories',
+  İletişim: 'Contact', 'Teklif Al': 'Get a Quote', Metodoloji: 'Methodology', Referanslar: 'References', Ekibimiz: 'Our Team',
+};
+
 export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
   type = 'home',
   service,
@@ -38,6 +47,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
   customUrl,
   customBreadcrumbs
 }) => {
+  const { isEn } = useLanguage();
   // 1. Organization & ProfessionalService Schema
   const organizationSchema = {
     ...organizationIdentity,
@@ -178,7 +188,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
         breadcrumbItems.push({
           '@type': 'ListItem',
           position: 3,
-          name: rel.parentHub.title,
+          name: isEn ? rel.parentHub.titleEn : rel.parentHub.title,
           item: `${DOMAIN}${rel.parentHub.url}`,
         });
         breadcrumbItems.push({
@@ -206,7 +216,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
         {
           '@type': 'ListItem',
           position: 3,
-          name: 'İçerik & Marka Yönetimi',
+          name: 'İçerik & Marka',
           item: `${DOMAIN}/hizmetler/icerik-marka-yonetimi`,
         },
         {
@@ -274,7 +284,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: breadcrumbItems,
+    itemListElement: isEn ? breadcrumbItems.map(item => ({ ...item, name: EN_NAMES[item.name] ?? item.name })) : breadcrumbItems,
   };
 
   return (

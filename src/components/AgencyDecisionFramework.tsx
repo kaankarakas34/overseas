@@ -843,7 +843,7 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
               className="rounded-2xl border border-[#DDE2E8] bg-white overflow-hidden transition-all shadow-xs"
             >
               <button
-                onClick={() => toggleFaq(idx)}
+                type="button" aria-expanded={activeFaq === idx} onClick={() => toggleFaq(idx)}
                 className="w-full py-4 px-6 text-left flex items-center justify-between gap-4 hover:bg-[#F8FAFC] transition-colors cursor-pointer"
               >
                 <span className="font-['Inter_Tight'] text-sm sm:text-base font-bold text-[#16202E]">
@@ -851,11 +851,9 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
                 </span>
                 <ChevronDown className={`w-4 h-4 text-[#446CB5] shrink-0 transition-transform duration-200 ${activeFaq === idx ? 'rotate-180' : ''}`} />
               </button>
-              {activeFaq === idx && (
-                <div className="px-6 pb-5 pt-1 text-xs sm:text-sm text-[#475569] leading-relaxed border-t border-[#EEF2F6]">
-                  {faq.a}
-                </div>
-              )}
+              <div hidden={activeFaq !== idx} className="px-6 pb-5 pt-1 text-xs sm:text-sm text-[#475569] leading-relaxed border-t border-[#EEF2F6]">
+                {faq.a}
+              </div>
             </div>
           ))}
         </div>

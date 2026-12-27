@@ -345,17 +345,15 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
               {branch.faq.map((f, index) => (
                 <div key={index} className="om-glass overflow-hidden">
                   <button
-                    onClick={() => setOpenFaqIndex(openFaqIndex === index ? null : index)}
+                    type="button" aria-expanded={openFaqIndex === index} onClick={() => setOpenFaqIndex(openFaqIndex === index ? null : index)}
                     className="flex w-full cursor-pointer items-center justify-between gap-4 p-5 text-left text-[17px] font-semibold text-om-navy sm:px-6"
                   >
                     <span>{f.q}</span>
                     <ChevronDown className={`w-4 h-4 text-om-blue transition-transform ${openFaqIndex === index ? 'rotate-180 text-om-blue' : ''}`} />
                   </button>
-                  {openFaqIndex === index && (
-                    <div className="px-5 pb-5 text-[17px] leading-[1.6] text-om-muted sm:px-6">
-                      {f.a}
-                    </div>
-                  )}
+                  <div hidden={openFaqIndex !== index} className="px-5 pb-5 text-[17px] leading-[1.6] text-om-muted sm:px-6">
+                    {f.a}
+                  </div>
                 </div>
               ))}
             </div>

@@ -91,7 +91,7 @@ export const EditorialPolicyPage: React.FC = () => {
       />
       <JsonLdSchema 
         type="service" 
-        customTitle="Yayın İlkeleri ve Editoryal Politika | Overseas Marketing"
+        customTitle={isEn ? 'Editorial Policy & Publishing Standards' : 'Yayın İlkeleri ve Editoryal Politika'}
         customUrl="https://www.overseas.marketing/yayin-ilkeleri"
       />
 
