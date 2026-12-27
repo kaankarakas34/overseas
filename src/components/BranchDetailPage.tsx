@@ -259,7 +259,7 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
                 : 'Yalnızca genel reklam kampanyaları yürütmek yerine; ilgili operasyonun fiyat algısı, cerrahın E-E-A-T otoritesi, vaka şeffaflığı ve hasta psikolojisine uygun dil ve görsel stratejileri inşa edilir.'}
             </p>
           </div>
-          <ServiceSections content={sourcedTable(slug, isEn)} />
+          <ServiceSections content={sourcedTable(isEn)} />
         </div>
       </section>
       )}

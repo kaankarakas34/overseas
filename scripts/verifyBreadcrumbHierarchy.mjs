@@ -80,11 +80,11 @@ assert(fs.existsSync(hairHtmlPath), 'dist/sac-ekimi-reklam-ajansi/index.html mev
 const hairHtml = fs.readFileSync(hairHtmlPath, 'utf8');
 assert(hairHtml.includes('"@type":"BreadcrumbList"') && hairHtml.includes('Uzmanlık Alanları'), 'Saç Ekimi statik HTML Uzmanlık Alanları kademeli BreadcrumbList içeriyor');
 
-// 6e. Pazar (İngiltere) 3 kademe (Hedef Pazarlar)
+// 6e. Pazar (İngiltere) 3 kademe (Hedef Ülkeler)
 const ukHtmlPath = path.resolve(distDir, 'ingiltere-saglik-turizmi-reklamlari/index.html');
 assert(fs.existsSync(ukHtmlPath), 'dist/ingiltere-saglik-turizmi-reklamlari/index.html mevcut');
 const ukHtml = fs.readFileSync(ukHtmlPath, 'utf8');
-assert(ukHtml.includes('"@type":"BreadcrumbList"') && ukHtml.includes('Hedef Pazarlar'), 'İngiltere statik HTML Hedef Pazarlar kademeli BreadcrumbList içeriyor');
+assert(/"@type":"BreadcrumbList".*?"position":2,"name":"Hedef Ülkeler".*?"position":3/.test(ukHtml), 'İngiltere statik HTML Hedef Ülkeler kademeli BreadcrumbList içeriyor');
 
 // 6f. Sözlük 3 kademe (Bilgi Merkezi)
 const dictHtmlPath = path.resolve(distDir, 'sozluk/index.html');

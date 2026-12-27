@@ -1,4 +1,3 @@
-import ukEvidence from '../data/ukMarketEvidence.json';
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Sparkles, Phone, Send, CheckCircle2, Globe2, ArrowRight, ShieldCheck } from 'lucide-react';
@@ -6,10 +5,8 @@ import confetti from 'canvas-confetti';
 import { MarketItem, MASTER_MARKETS } from '../data/masterPlanData';
 import { MASTER_MARKETS_EN } from '../i18n/masterPlanData.en';
 import { useLanguage } from '../context/LanguageContext';
-import { sourcedTable } from '../data/sourcedTables.mjs';
 import { placePage, withPlacePage } from '../data/placePages.mjs';
 import { PlacePageBody } from './PlacePageBody';
-import { ServiceSections } from './ServiceSections';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 
 interface MarketDetailPageProps {
@@ -45,8 +42,6 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
     window.scrollTo({ top: 0, behavior: 'smooth' });
     setFormSubmitted(false);
   }, [slug]);
-
-  const ukPlan = slug === 'ingiltere-saglik-turizmi-reklamlari' ? ukEvidence[isEn ? 'en' : 'tr'] : null;
 
   const handleFormSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -112,7 +107,7 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
                 {market.h1}
               </h1>
               <p className="mb-8 max-w-[62ch] text-[18px] leading-[1.6] text-om-muted sm:text-[20px]">
-                {ukPlan ? ukPlan.plan : market.overview || market.lead}
+                {market.overview || market.lead}
               </p>
 
               <div className="flex flex-wrap gap-4 mb-8">
@@ -216,21 +211,6 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
       </section>
 
       {ownPage && <PlacePageBody page={ownPage} isEn={isEn} onOpenConsultation={onOpenConsultation} />}
-
-      {/* İNGİLTERE PLANI */}
-      {ukPlan && <section className="py-12 text-left">
-        <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
-            <section id="uk-klinik-plani" className="om-glass space-y-5 p-6 text-[18px] leading-[1.6] text-om-muted sm:p-10">
-              <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">{ukPlan.heading}</h2>
-              <h3 className="text-[22px] font-semibold text-om-navy">{ukPlan.measureTitle}</h3><p>{ukPlan.measure}</p><p>{ukPlan.evidence}</p>
-              <ul className="list-disc pl-6">{ukEvidence.paths.map((path, i) => (
-                <li key={path}><Link className="font-semibold text-om-blue underline underline-offset-4" to={path}>{ukPlan.labels[i]}</Link></li>
-              ))}</ul>
-              <Link className="font-semibold text-om-blue underline underline-offset-4" to={isEn ? '/saglik-turizmi-google-ads?lang=en' : '/saglik-turizmi-google-ads'}>{ukPlan.cta}</Link>
-            </section>
-          <ServiceSections content={sourcedTable(slug, isEn)} />
-        </div>
-      </section>}
 
       {/* 3. OTHER MARKETS */}
       <section className="py-16 text-left">

@@ -80,7 +80,7 @@ export const TURKIYE_EN = {
   sources: [['USHAŞ: health tourism data (in Turkish; source: Turkish Statistical Institute)', USHAS]],
 };
 
-const UK_TR = {
+export const UK_TR = {
   id: 'ingiltere-tedavi-seyahati-verisi',
   kicker: 'Kaynaklı veri',
   title: 'İngiltere’den tedavi için en çok hangi ülkeye gidiliyor?',
@@ -100,7 +100,7 @@ const UK_TR = {
   sources: [['ONS: ülkelere göre tedavi amaçlı seyahatler, 2025 (İngilizce)', ONS]],
 };
 
-const UK_EN = {
+export const UK_EN = {
   id: 'ingiltere-tedavi-seyahati-verisi',
   kicker: 'Sourced data',
   title: 'Where do people from Great Britain travel for treatment?',
@@ -120,14 +120,5 @@ const UK_EN = {
   sources: [['ONS: visits abroad for medical treatment by country, 2025', ONS]],
 };
 
-/** Sayfa adresine göre gösterilecek kaynaklı tablo; ServiceSections ve serviceSectionsHtml ile aynı biçimdedir. */
-export function sourcedTable(slug, isEn = false) {
-  const section = slug === 'ingiltere-saglik-turizmi-reklamlari' ? (isEn ? UK_EN : UK_TR)
-    : (isEn ? AD_COSTS_EN : AD_COSTS_TR);
-  return { sections: [section] };
-}
-
-/** Statik HTML'e tablo eklenen adresler; özgün metni olan branşlar (branchPages.mjs) burada yer almaz (BranchDetailPage, MarketDetailPage ve CityDetailPage ile çizilenler). */
-export const SOURCED_TABLE_PATHS = [
-  '/ingiltere-saglik-turizmi-reklamlari',
-];
+/** Kendi metni olmayan branş sayfalarında gösterilen kaynaklı tablo; ServiceSections biçimindedir. İngiltere tablosu placePagesUk.mjs içinde kullanılır. */
+export const sourcedTable = (isEn = false) => ({ sections: [isEn ? AD_COSTS_EN : AD_COSTS_TR] });

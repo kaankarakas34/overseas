@@ -1,5 +1,7 @@
 // Almanya, Fransa ve Hollanda sayfalarının iki dildeki özgün metni.
 // Kaynağı olmayan sayı, vaat ve müşteri örneği yazılmaz.
+import { UK_PAGE } from './placePagesUk.mjs';
+
 const RULE = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
 const HWG = 'https://www.gesetze-im-internet.de/heilmwerbg/';
 const EVZ = 'https://www.evz.de/reisen-verkehr/gesundheit/kosmetische-behandlungen/checkliste.html';
@@ -490,6 +492,7 @@ const NL_EN = {
 };
 
 export const MARKET_PAGES = {
+  'ingiltere-saglik-turizmi-reklamlari': UK_PAGE,
   'almanya-saglik-turizmi-reklamlari': { tr: DE_TR, en: DE_EN },
   'fransa-saglik-turizmi-reklamlari': { tr: FR_TR, en: FR_EN },
   'hollanda-saglik-turizmi-reklamlari': { tr: NL_TR, en: NL_EN },

@@ -21,7 +21,6 @@ import { SOCIAL_MEDIA_TR } from '../src/data/socialMediaPage.mjs';
 import { CONTENT_PRODUCTION_TR } from '../src/data/contentProductionPage.mjs';
 import { GOOGLE_ADS_TR, LANDING_PAGE_TR, META_ADS_TR } from '../src/data/adChannelPages.mjs';
 import { BRANCH_PAGES } from '../src/data/branchPages.mjs';
-import { SOURCED_TABLE_PATHS, sourcedTable } from '../src/data/sourcedTables.mjs';
 import { PLACE_PAGES } from '../src/data/placePages.mjs';
 import { FOOTER_GROUPS, FOOTER_LEGAL } from '../src/data/footerLinks.mjs';
 import { PATIENT_ACQUISITION_TR } from '../src/data/patientAcquisitionPage.mjs';
@@ -46,7 +45,6 @@ import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 
 const navEscape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
-const ukEvidence = JSON.parse(fs.readFileSync(new URL('../src/data/ukMarketEvidence.json', import.meta.url), 'utf8'));
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
@@ -373,14 +371,7 @@ const ROUTES = [
     title: 'İngiltere Sağlık Turizmi Reklamları | UK Hasta Kazanımı',
     description: 'Londra, Manchester, Birmingham ve tüm Birleşik Krallık pazarında saç ekimi, diş ve estetik hastalarına ulaşma stratejisi.',
     h1: 'İngiltere Sağlık Turizmi Reklamları',
-    content: `
-      <section id="uk-klinik-plani">
-        <h2>${navEscape(ukEvidence.tr.heading)}</h2><p>${navEscape(ukEvidence.tr.plan)}</p>
-        <h3>${navEscape(ukEvidence.tr.measureTitle)}</h3><p>${navEscape(ukEvidence.tr.measure)}</p><p>${navEscape(ukEvidence.tr.evidence)}</p>
-        <ul>${ukEvidence.paths.map((path, i) => `<li><a href="${navEscape(path)}">${navEscape(ukEvidence.tr.labels[i])}</a></li>`).join('')}</ul>
-        <a href="/saglik-turizmi-google-ads">${navEscape(ukEvidence.tr.cta)}</a>
-      </section>
-    `
+    content: ''
   },
   {
     path: '/almanya-saglik-turizmi-reklamlari',
@@ -1000,13 +991,6 @@ for (const [slug, { tr }] of Object.entries({ ...BRANCH_PAGES, ...PLACE_PAGES })
   route.h1 = tr.h1;
   route.description = tr.metaDesc;
   route.content = `<p>${tr.overview}</p>${serviceSectionsHtml(tr)}<section><h2>Sıkça Sorulan Sorular</h2>${tr.faq.map(({ q, a }) => `<h3>${q}</h3><p>${a}</p>`).join('')}</section>`;
-}
-
-// Ortak metinli branşlardaki ve İngiltere sayfasındaki kaynaklı tablo statik metinde de bulunur.
-for (const path of SOURCED_TABLE_PATHS) {
-  const route = ROUTES.find(r => r.path === path);
-  if (!route) throw new Error(`Kaynaklı tablo için sayfa bulunamadı: ${path}`);
-  route.content += serviceSectionsHtml(sourcedTable(path.slice(1)));
 }
 
 // Kısa hizmet adresleri kendi metnini taşımaz; asıl sayfanın statik metnini gösterir.
