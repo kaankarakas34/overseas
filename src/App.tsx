@@ -267,7 +267,6 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/hastane-reklam-ajansi" element={<AgencyPageRoute topic="hospital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/blog/uluslararasi-hasta-departmani-nasil-kurulur" element={<PatientUnitGuideRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-ajansi" element={<AgencyPageRoute topic="guide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            <Route path="/saglik-turizmi-reklami-nasil-verilir" element={<HealthTourismSeoPage topic="adGuide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/klinik-reklam-ajansi" element={<AgencyPageRoute topic="clinic" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             {places.branches.filter((slug) => slug !== 'klinik-reklam-ajansi' && slug !== 'hastane-reklam-ajansi').map((slug) => (
               <Route

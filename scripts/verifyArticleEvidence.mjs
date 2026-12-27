@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { chromium } from '@playwright/test';
 import { HEALTH_TOURISM_GUIDE_PATHS } from '../src/data/healthTourismGuides.mjs';
+import { FIRST_PUBLISHED } from '../src/data/firstPublished.mjs';
 import { buildArticleSchema } from '../src/data/articleSchema.mjs';
 
 const base = new URL(process.argv[2]);
@@ -11,7 +12,7 @@ const articles = ['seoArticlesData', 'doctorArticlesData'].flatMap(name =>
 let checked = 0;
 for (const article of articles) {
   // These paths have a dedicated static page before the guide collection is loaded.
-  if (['/saglik-turizmi-reklami-nasil-verilir', '/doktorlar-icin-seo-ve-geo', '/doktorlar-icin-linkedin-pazarlamasi', '/doktor-pr-medya-tanitimi', '/doktorlar-icin-youtube-instagram-icerik-pazarlamasi', '/doktor-reklam-yonetmeligi', '/doktor-reklam-cezasi', '/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur', ...HEALTH_TOURISM_GUIDE_PATHS].includes(article.url)) continue;
+  if (['/doktorlar-icin-seo-ve-geo', '/doktorlar-icin-linkedin-pazarlamasi', '/doktor-pr-medya-tanitimi', '/doktorlar-icin-youtube-instagram-icerik-pazarlamasi', '/doktor-reklam-yonetmeligi', '/doktor-reklam-cezasi', '/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur', ...HEALTH_TOURISM_GUIDE_PATHS].includes(article.url)) continue;
   const html = fs.readFileSync('dist' + article.url + '/index.html', 'utf8');
   const schemas = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)]
     .map(match => JSON.parse(match[1])).filter(schema => schema['@type'] === 'Article');
@@ -47,19 +48,16 @@ try {
     assert.equal((await home.request.get(base.origin + new URL(identity.logo).pathname)).status(), 200);
     await home.close();
   }
-  for (const [url, date] of [
-    ['/antalya-saglik-turizmi/acentalari', '2026-10-19'],
-    ['/blog/turkiyede-saglik-turizmi', '2026-10-19'],
-    ['/antalya-saglik-turizmi', '2026-10-19'],
-  ]) {
+  // Eski yazı şablonunda tarihli sayfa kalmadı; açılmış sayfada tek Article ve doğru ilk yayın tarihi rehberlerden örneklenir.
+  for (const url of ['/antalya-saglik-turizmi/acentalari', '/blog/turkiyede-saglik-turizmi', '/doktor-reklam-yasagi']) {
     assert.equal((await page.goto(base.origin + url + '/')).status(), 200);
-    await page.getByText('Geri Dön', {exact:true}).waitFor();
+    await page.locator('#kisa-cevap').waitFor();
     await page.waitForFunction(() => !document.querySelector('script[data-prerender-schema]'));
     const schemas = await page.locator('script[type="application/ld+json"]').evaluateAll(tags =>
       tags.map(tag => JSON.parse(tag.textContent)).filter(schema => schema['@type'] === 'Article'));
     assert.equal(schemas.length, 1, url);
-    assert.equal(schemas[0].datePublished, date, url);
-    assert.ok(!('dateModified' in schemas[0]));
+    assert.ok(FIRST_PUBLISHED[url], url);
+    assert.ok(schemas[0].datePublished.startsWith(FIRST_PUBLISHED[url]), url);
   }
 } finally {
   await browser.close();

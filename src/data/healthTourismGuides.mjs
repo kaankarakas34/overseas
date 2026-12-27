@@ -30,6 +30,9 @@ import { DOCTOR_VISIBILITY_GUIDES } from './doctorVisibilityGuides.mjs';
 import { DOCTOR_RULE_GUIDES } from './doctorRuleGuides.mjs';
 import { DOCTOR_LAW_GUIDES } from './doctorLawGuides.mjs';
 import { DOCTOR_AD_HOW_TO_GUIDES } from './doctorAdHowToGuide.mjs';
+import { DOCTOR_AD_BAN_ANSWER } from './doctorAdBanAnswer.mjs';
+import { AD_HOWTO_GUIDES } from './adHowToGuide.mjs';
+import { PLACE_OVERVIEW_GUIDES } from './placeOverviewGuides.mjs';
 import { CHATGPT_AD_GUIDES } from './chatgptAdGuides.mjs';
 import { SOCIAL_CONTENT_GUIDES } from './socialContentGuides.mjs';
 import { AUTHORISATION_GUIDES } from './authorisationGuides.mjs';
@@ -268,7 +271,7 @@ const HOW_TO = {
           'Check the advertising rules of the target country as well.',
           'Raise the budget by people reached and moved to an appointment, not by the number of forms.',
         ],
-        outro: 'The set-up steps are in our [advertising guide](/saglik-turizmi-reklami-nasil-verilir) (in Turkish).',
+        outro: 'The set-up steps are in our [advertising guide](/saglik-turizmi-reklami-nasil-verilir).',
       },
       {
         id: 'a-dan-zye',
@@ -625,7 +628,7 @@ const FACILITATORS = {
   },
 };
 
-const GUIDES = [HOW_TO, AGENCIES, FACILITATORS, ...DOCTOR_AD_HOW_TO_GUIDES, ...CHATBOT_GUIDES, ...COST_GUIDES, ...PATIENT_FINDING_GUIDES, ...OFFICIAL_LIST_GUIDES, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...CITY_GUIDES, ...BASICS_GUIDES, ...FAIR_GUIDES, CAREER_GUIDE, ...MARKET_GUIDES, ...COUNTRY_GUIDES, REGULATION_GUIDE, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES];
+const GUIDES = [HOW_TO, AGENCIES, FACILITATORS, ...DOCTOR_AD_HOW_TO_GUIDES, DOCTOR_AD_BAN_ANSWER, ...AD_HOWTO_GUIDES, ...PLACE_OVERVIEW_GUIDES, ...CHATBOT_GUIDES, ...COST_GUIDES, ...PATIENT_FINDING_GUIDES, ...OFFICIAL_LIST_GUIDES, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...CITY_GUIDES, ...BASICS_GUIDES, ...FAIR_GUIDES, CAREER_GUIDE, ...MARKET_GUIDES, ...COUNTRY_GUIDES, REGULATION_GUIDE, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES];
 const RELATED = relatedPages(GUIDES);
 
 export const HEALTH_TOURISM_GUIDES = GUIDES.map(({ path, tr: turkish, en: english }) => ({

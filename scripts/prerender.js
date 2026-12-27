@@ -4,7 +4,6 @@ import { DICTIONARY_SOURCES, DICTIONARY_TERMS, dictionaryGuides } from '../src/d
 import { PROFILE_OTHER_LANGUAGE, PROFILE_PAGES, PROFILE_TRAIL, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
-import { AD_HOWTO_PAGE } from '../src/data/adHowToGuide.mjs';
 import { HEALTH_TOURISM_GUIDES, HEALTH_TOURISM_GUIDE_PATHS } from '../src/data/healthTourismGuides.mjs';
 import { PATIENT_DEPARTMENT_GUIDE } from '../src/data/patientDepartmentGuide.mjs';
 import { AGENCY_GUIDE_PAGE, guideArticleSchema, guideBreadcrumbSchema } from '../src/data/agencySelectionGuide.mjs';
@@ -151,15 +150,6 @@ const ROUTES = [
   })),
 
   // 2c. Sağlık Turizmi Reklamı Nasıl Verilir?
-  {
-    path: AD_HOWTO_PAGE.path,
-    title: AD_HOWTO_PAGE.title,
-    description: AD_HOWTO_PAGE.description,
-    h1: AD_HOWTO_PAGE.h1,
-    lastmod: AD_HOWTO_PAGE.updated,
-    schemas: [guideArticleSchema(AD_HOWTO_PAGE), guideBreadcrumbSchema(AD_HOWTO_PAGE)],
-    content: healthSeoPageHtml(AD_HOWTO_PAGE)
-  },
 
   // 3. Hizmetler (8 Hizmet)
   {

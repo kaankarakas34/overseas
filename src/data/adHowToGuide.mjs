@@ -1,13 +1,12 @@
-// /saglik-turizmi-reklami-nasil-verilir rehberinin tek kaynağı: React sayfası ve scripts/prerender.js buradan okur.
+// /saglik-turizmi-reklami-nasil-verilir rehberinin (CNT-06) iki dildeki tek kaynağı; healthTourismGuides.mjs listesi üzerinden yayınlanır.
 // "Nasıl verilir" ve "nasıl yapılır" sorularının tek sahibi bu sayfadır; hizmet anlatımı /hizmetler/performans-pazarlama sayfasınındır.
 // Mevzuat cümlelerinin dayanağı: 12.11.2025 tarihli ve 33075 sayılı Resmî Gazete'deki yönetmelik, madde 5, 7 ve 8.
 
-export const AD_HOWTO_PAGE = {
-  path: '/saglik-turizmi-reklami-nasil-verilir',
-  guide: true,
+const TR = {
+  guide: true, hasEnglish: true, lang: 'tr',
   serviceName: 'Sağlık turizmi reklamı verme',
   serviceCategory: 'Rehber',
-  updated: '2026-12-24',
+  updated: '2026-12-27',
   title: 'Sağlık Turizmi Reklamı Nasıl Verilir? Adım Adım Rehber',
   description: 'Sağlık turizmi reklamı nasıl yapılır? Yetki kontrolü, ülke seçimi, Google Ads ve Meta kurulumu, eşleme türleri, form soruları ve ölçüm adımları.',
   h1: 'Sağlık turizmi reklamı nasıl verilir?',
@@ -154,3 +153,157 @@ export const AD_HOWTO_PAGE = {
     button: 'Strateji görüşmesi planla',
   },
 };
+
+const EN = {
+  guide: true, hasEnglish: true, lang: 'en',
+  serviceName: 'Placing health tourism ads',
+  serviceCategory: 'Guide',
+  updated: '2026-12-27',
+  title: 'How to Advertise Health Tourism: Step-by-Step Guide',
+  description: 'How do you advertise health tourism? Authorisation check, country choice, Google Ads and Meta set-up, match types, form questions and measurement.',
+  h1: 'How do you advertise health tourism?',
+  lede: 'A practical guide for clinics and hospitals that accept patients from abroad. Follow the same order whether you run the ads yourself or work with an agency.',
+  answer: {
+    title: 'Short answer',
+    text: 'Health tourism ads from Turkey are placed by a health facility or facilitator with international health tourism authorisation, in a language other than Turkish and without targeting Turkey. First check the authorisation and country rules. Then choose one country and one treatment, set up the landing page and measurement, and start with a small budget. Increase it based on qualified enquiries, not on the number of enquiries.',
+  },
+  sections: [
+    {
+      id: 'sartlar',
+      title: 'What must be in place before you advertise?',
+      intro: 'Every row below must be complete before you open a campaign. If one is missing, solve it before spending money.',
+      table: {
+        head: ['Check', 'Ready when'],
+        rows: [
+          ['Authorisation', 'The facility’s or facilitator’s international health tourism authorisation is valid'],
+          ['Account and website', 'A separate account and website are used for promotion abroad'],
+          ['Language', 'The ad and landing page are in the target country’s language, not Turkish'],
+          ['Location', 'Turkey is not targeted and is added to excluded locations'],
+          ['Target country', 'Its health advertising rules have been read'],
+          ['Platform', 'Google’s or Meta’s health policy and required approvals have been checked'],
+          ['Text', 'No promised results, claims of superiority or patient thanks'],
+        ],
+      },
+      outro: 'The certificate process is in [health tourism authorisation](/saglik-turizmi-yetki-belgesi) and the rules are in [health tourism advertising law](/blog/saglik-turizmi-reklam-mevzuati-2026). This table is general information; show any text you are unsure about to your lawyer.',
+    },
+    {
+      id: 'strateji',
+      title: 'How do you plan a health tourism advertising strategy?',
+      intro: 'It starts with a one-page plan, before the campaign panel.',
+      steps: [
+        ['Choose one country and one treatment', 'With several countries in one campaign, differences in language, time and cost become mixed. Pick a language your team speaks and the treatment you explain best.'],
+        ['Write down the patient’s question', 'Do they want to know the price, how many days to stay or who performs the procedure? The ad and page must answer it.'],
+        ['Prepare the landing page', 'Bring the advertised treatment, doctor, facility, process and contact route together on one page. Do not send people to a general home page.'],
+        ['Set up measurement', 'Count form, WhatsApp and phone enquiries separately. Send a test enquiry and check that it is recorded.'],
+        ['Decide who replies', 'Write down who answers in which language and what happens outside working hours. If nobody can reply, do not open the ad.'],
+        ['Start with a small budget', 'The first period is for learning which searches and visuals work, not for patient numbers.'],
+      ],
+    },
+    {
+      id: 'platform',
+      title: 'Google Ads or Meta Ads?',
+      intro: 'If people search for your treatment in the target language, Google Ads is an easier start, because they have stated their need themselves. If they do not search, or you need to introduce the doctor, Meta Ads comes first.',
+      table: {
+        head: ['Question', 'Google Ads', 'Meta Ads'],
+        rows: [
+          ['What is the person doing?', 'Searching', 'Scrolling'],
+          ['What must you prepare?', 'Search terms, text, landing page', 'Short video, image, form or WhatsApp flow'],
+          ['Most common problem', 'Money spent on irrelevant searches', 'Many forms, few people reached'],
+          ['Look here first', 'Search terms report', 'How many enquirers were reached'],
+        ],
+      },
+      outro: 'You do not have to open both on day one. With a small budget, learn on one platform and add the other later.',
+    },
+    {
+      id: 'google-ads',
+      title: 'How do you set up a Google Ads campaign?',
+      intro: 'Single words such as “hair” or “dentist” also bring people looking for information, jobs or courses. Start with searches that name the treatment and place together, such as “hair transplant in Istanbul” or “dental implants Turkey”.',
+      table: {
+        head: ['Match type', 'Written as', 'What does it do?', 'When to use it'],
+        rows: [
+          ['Exact', '[dental implants turkey]', 'Shows for searches with the same meaning', 'At the start, if the budget is tight'],
+          ['Phrase', '"hair transplant in istanbul"', 'Also shows for longer searches that include this meaning', 'To find new search terms'],
+          ['Broad', 'hair transplant turkey', 'Shows for many searches it considers related', 'Once conversion tracking is stable'],
+          ['Negative', 'jobs, salary, course', 'Stops the ad showing for searches with these words', 'From day one'],
+        ],
+      },
+      outro: 'Check the search terms report often in the first week and add irrelevant words to the negative list. Do not copy lists blindly: excluding “cost” may lose people who are ready to decide. Details are in the [keyword and negative keyword guide](/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi). For set-up steps, see [Google Ads for health tourism](/blog/saglik-turizmi-icin-google-ads-nasil-yapilir).',
+    },
+    {
+      id: 'meta-ads',
+      title: 'How do you advertise health tourism on Meta?',
+      image: { name: 'aesthetic_case_visual', width: 1200, height: 896, alt: 'Aesthetic clinic team working on a treatment plan at a digital table', caption: 'Visuals that show the doctor and the process tell more than those that show only a result.' },
+      items: [
+        ['Targeting', 'Start with country, language and age range. Do not imply that the person has an illness or flaw; such texts may be rejected.'],
+        ['Image and video', 'A short video of a doctor answering one question is a good start. Use patient images only with written consent and where the rules allow it.'],
+        ['Do not upload patient lists', 'Uploading former patients’ phone numbers or e-mails to build similar audiences is a serious risk with health data. Do not do it without legal advice and explicit consent.'],
+        ['Form or WhatsApp', 'Forms give tidier records; WhatsApp starts the conversation faster. Whichever you choose, record the source of the enquiry.'],
+      ],
+      outro: 'For Instagram details, read [how to run Instagram ads](/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir).',
+    },
+    {
+      id: 'form',
+      title: 'What should the enquiry form ask?',
+      intro: 'A form is not the place for medical assessment. Ask only for what you need to reach the person.',
+      bullets: [
+        'Name, phone or WhatsApp number and country.',
+        'The treatment they are interested in.',
+        'Preferred language and time of day for a call.',
+        'Privacy notice and the necessary consent boxes.',
+        'Do not ask for X-rays, photos or medical history in the first form; the health team should collect them through a secure route.',
+      ],
+    },
+    {
+      id: 'butce-olcum',
+      title: 'Budget, CRM and conversion tracking',
+      intro: 'There is no single right budget. Work back from your capacity: how many patients can you accept, how many qualified enquiries does that take, and how much can you pay for each?',
+      table: {
+        head: ['Measure', 'How is it calculated?', 'What does it tell you?'],
+        rows: [
+          ['Cost per enquiry', 'Ad spend ÷ enquiries', 'Whether the ad attracts interest'],
+          ['Contact rate', 'People reached ÷ enquiries', 'How well the form and replies work'],
+          ['Cost per qualified enquiry', 'Ad spend ÷ qualified enquiries', 'Whether the money reaches the right people'],
+          ['Media cost per patient', 'Ad spend ÷ patients treated', 'The business result of the ads'],
+        ],
+      },
+      outro: 'To fill in this table, keep the source and latest status of each enquiry in one record. [Health tourism CRM software](/hizmetler/saglik-turizmi-crm-yazilimi) does this; a tidy spreadsheet also works at the start. Worked examples are in the [advertising budget guide](/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir).',
+    },
+    {
+      id: 'neden-calismiyor',
+      title: 'Why are health tourism ads not working?',
+      intro: 'Before looking for the problem in the ad panel, see where enquiries stop.',
+      table: {
+        head: ['What you see', 'Possible cause', 'First step'],
+        rows: [
+          ['The ad is not showing', 'Approval, policy or budget problem', 'Read the ad status and account alerts'],
+          ['Clicks but no enquiries', 'The page does not answer the question in the ad', 'Go through the page on a phone, in the target language'],
+          ['Enquiries but no contact', 'Wrong time, late reply or a careless form', 'Ask for a preferred time and send the first message in writing'],
+          ['Conversations but no patients', 'Price, trust or follow-up problem', 'Write down the reason for each lost enquiry'],
+        ],
+      },
+    },
+  ],
+  faqTitle: 'Frequently asked questions',
+  faq: [
+    ['Can you advertise health tourism without authorisation?', 'The regulation allows sponsored promotion abroad for authorised facilities and facilitators. If you have no certificate, complete that process first.'],
+    ['Can I show ads to foreigners living in Turkey?', 'The exception covers promotion that does not target Turkey. Even in another language, do not target Turkey, and take legal advice on this point.'],
+    ['How soon do ads bring results?', 'The first clicks come once the ad is approved. Seeing which enquiries become patients depends on how long people take to decide. In the first month, look at qualified enquiries, not patient numbers.'],
+    ['Should I run ads myself or use an agency?', 'If an employee knows the target language and can read reports weekly, you can run a small campaign yourself. With several countries or platforms, an agency makes it easier. In both cases, open the accounts in your organisation’s name.'],
+  ],
+  sourcesTitle: 'Sources',
+  sources: [
+    ['Official Gazette, 12 November 2025, no. 33075: Regulation on Promotion and Information in Health Services (Turkish)', 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm'],
+    ['Google Ads: healthcare and medicines policy', 'https://support.google.com/adspolicy/answer/176031'],
+  ],
+  related: {
+    title: 'If you would like us to do it',
+    text: 'See [performance marketing](/hizmetler/performans-pazarlama) for all platforms, [Google Ads management](/saglik-turizmi-google-ads) for search only, or [Meta ads](/saglik-turizmi-meta-reklamlari) for Instagram and Facebook.',
+  },
+  cta: {
+    title: 'Let’s plan your first campaign together',
+    text: 'Bring your target country, priority treatment and current ad report, if you have one.',
+    button: 'Plan a strategy call',
+  },
+};
+
+export const AD_HOWTO_GUIDES = [{ path: '/saglik-turizmi-reklami-nasil-verilir', tr: TR, en: EN }];

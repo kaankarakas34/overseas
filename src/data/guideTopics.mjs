@@ -40,7 +40,6 @@ const SERVICES = {
   '/hizmetler/sosyal-medya-yonetimi': ['Sosyal medya yönetimi hizmeti', 'Social media management service'],
   '/hizmetler/icerik-produksiyon': ['İçerik ve video prodüksiyonu', 'Content and video production'],
   '/hizmetler/icerik-marka-yonetimi': ['İçerik ve marka yönetimi', 'Content and brand management'],
-  '/doktor-reklam-yasagi': ['Doktor reklamı yasak mı?', 'Is doctor advertising banned?'],
   '/sozluk': ['Sağlık turizmi sözlüğü', 'Health tourism glossary'],
 };
 
@@ -48,6 +47,7 @@ const TOPICS = [
   // Kavram ve başlangıç
   [
     ['/saglik-turizmi/nedir', '/sozluk'],
+    ['/blog/turkiyede-saglik-turizmi', '/saglik-turizmi-dijital-pazarlama'],
     ['/saglik-turizmi/nasil-yapilir', '/uluslararasi-hasta-kazanimi'],
     ['/saglik-turizmi/sorular', '/sozluk'],
     ['/saglik-turizmi/cesitleri', '/goz-klinigi-reklam-ajansi'],
@@ -91,6 +91,8 @@ const TOPICS = [
     ['/blog/turkiyede-saglik-turizmi-merkezleri', '/istanbul-saglik-turizmi-reklam-ajansi'],
     ['/istanbul-saglik-turizmi', '/istanbul-saglik-turizmi-reklam-ajansi'],
     ['/istanbul-saglik-turizmi/firmalar', '/istanbul-saglik-turizmi-reklam-ajansi'],
+    ['/antalya-saglik-turizmi', '/antalya-saglik-turizmi-reklam-ajansi'],
+    ['/antalya-saglik-turizmi/acentalari', '/saglik-turizmi-araci-kurulus-pazarlama'],
     ['/antalya-saglik-turizmi/acenta-klinik', '/antalya-saglik-turizmi-reklam-ajansi'],
     ['/izmir-saglik-turizmi/pazarlama', '/izmir-saglik-turizmi-reklam-ajansi'],
     ['/izmir-saglik-turizmi/acentalari', '/izmir-saglik-turizmi-reklam-ajansi'],
@@ -117,6 +119,7 @@ const TOPICS = [
   // Reklam
   [
     ['/blog/saglik-turizmi-icin-google-ads-nasil-yapilir', '/saglik-turizmi-google-ads', '/hizmetler/performans-pazarlama'],
+    ['/saglik-turizmi-reklami-nasil-verilir', '/hizmetler/performans-pazarlama'],
     ['/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi', '/saglik-turizmi-google-ads'],
     ['/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir', '/saglik-turizmi-google-ads'],
     ['/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir', '/saglik-turizmi-meta-reklamlari'],
@@ -167,13 +170,14 @@ const TOPICS = [
   ],
   // Doktor: tanıtım kuralları
   [
-    ['/blog/doktor-reklam-yasagi-2026', '/doktor-reklam-ajansi', '/doktor-reklam-yasagi'],
+    ['/blog/doktor-reklam-yasagi-2026', '/doktor-reklam-ajansi'],
     ['/doktor-reklami-nasil-yapilir', '/doktor-reklam-ajansi', '/doktor-marka-yonetimi'],
-    ['/blog/doktor-google-ads-verebilir-mi', '/doktor-reklam-ajansi', '/doktor-reklam-yasagi'],
+    ['/blog/doktor-google-ads-verebilir-mi', '/doktor-reklam-ajansi'],
     ['/blog/doktor-instagram-reklami-verebilir-mi', '/doktor-reklam-ajansi'],
-    ['/blog/doktor-sosyal-medya-kurallari', '/doktor-marka-yonetimi', '/doktor-reklam-yasagi'],
+    ['/blog/doktor-sosyal-medya-kurallari', '/doktor-marka-yonetimi'],
     ['/blog/doktor-oncesi-sonrasi-fotograf', '/doktor-marka-yonetimi'],
     ['/blog/doktor-hasta-yorumu-paylasabilir-mi', '/doktor-marka-yonetimi'],
+    ['/doktor-reklam-yasagi', '/doktor-reklam-ajansi'],
     ['/blog/doktor-yurt-disina-reklam-verebilir-mi', '/doktor-reklam-ajansi'],
   ],
   // Doktor: görünürlük

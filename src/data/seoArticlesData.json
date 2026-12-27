@@ -5334,10 +5334,10 @@
     "slug": "antalya-saglik-turizmi",
     "url": "/antalya-saglik-turizmi",
     "category": "Bölgesel Strateji",
-    "title": "Antalya Sağlık Turizmi: Branşlar, Hedef Pazarlar ve Dijital Büyüme",
-    "h1": "Antalya Sağlık Turizmi: Branşlar, Hedef Pazarlar ve Dijital Büyüme",
-    "seoTitle": "Antalya Sağlık Turizmi 2026 | Branşlar ve Büyüme Rehberi | Overseas",
-    "metaDesc": "Antalya sağlık turizmi rehberi: Dental turizm, saç ekimi ve estetik klinikleri, İngiltere ve Avrupa hasta pazarları, çok dilli SEO, web sitesi ve ajans ayrımı.",
+    "title": "Antalya Sağlık Turizmi: Klinikler, Branşlar ve Pazar",
+    "h1": "Antalya sağlık turizmi: şehirde kim var, hasta ne arıyor?",
+    "seoTitle": "Antalya Sağlık Turizmi: Klinikler, Branşlar ve Pazar",
+    "metaDesc": "Antalya sağlık turizmi rehberi: 558 yetkili tesisin dağılımı, dental turizm ağırlığı, hedef ülke seçimi, sezon etkisi ve klinik için ilk adımlar.",
     "primaryKeyword": "antalya sağlık turizmi",
     "secondaryKeywords": [
       "sağlık turizmi antalya",
@@ -5347,73 +5347,15 @@
     ],
     "searchIntent": "Bölgesel Ekosistem ve B2B",
     "funnel": "MOFU",
-    "readTime": "11 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Antalya sağlık turizmi; güçlü uluslararası havalimanı uçuş hatları, yüksek kaliteli butik diş klinikleri, saç ekimi merkezleri ve tatil+tedavi konseptiyle Avrupa'nın en popüler medikal turizm merkezlerinden biridir. Özellikle İngiltere, Almanya ve Rusya pazarlarından gelen hastalar için diş implantı, all-on-4 ve estetik cerrahide lider konumdadır.",
-    "sections": [
-      {
-        "heading": "Antalya'nın Sağlık Turizmindeki Stratejik Konumu",
-        "paragraphs": [
-          "Antalya Havalimanı’nın Avrupa'nın yüzlerce şehrine direkt uçuş imkanı sunması, şehri sağlık turizminde benzersiz bir avantaja kavuşturmuştur.",
-          "Hastalar yalnızca tedavi olmaya değil; Akdeniz ikliminde stres atmaya, 5 yıldızlı otellerde dinlenmeye ve tedavi sonrası iyileşme sürecini tatil konforunda geçirmeye gelmektedir."
-        ]
-      },
-      {
-        "heading": "Öne Çıkan Branşlar: Dental Turizm ve Estetik Cerrahi",
-        "paragraphs": [
-          "Dental Turizm (Diş): Antalya dental turizmde dünya markasıdır. All-on-4, All-on-6, zirkonyum kaplama ve Hollywood Smile tedavilerinde İngiltere hastaları için 1 numaralı tercihtir.",
-          "Saç Ekimi ve Estetik: İklim avantajı ve konaklama paketleriyle kombine edilen saç ekimi ve rinoplasti operasyonları şehrin diğer güçlü lokomotifleridir."
-        ]
-      },
-      {
-        "heading": "Antalya Klinikleri İçin Çok Dilli Web, SEO ve CRM",
-        "paragraphs": [
-          "Antalya'daki yüzlerce klinik arasında sıyrılmak için yerel rekabet stratejisi kurulmalıdır. Çok dilli web sitesi, hızlı açılan mobil sayfalar ve WhatsApp üzerinden İngilizce/Almanca anlık yanıt veren CRM sistemleri dönüşüm oranını ikiye katlar."
-        ]
-      },
-      {
-        "heading": "Ajans, Acente ve Klinik Rollerinin Ayrımı",
-        "paragraphs": [
-          "Antalya'da başarı için roller net ayrılmalıdır: Klinik tıbbi hizmeti sunar; aracı acente otel ve transferi organize eder; Overseas Marketing gibi dijital reklam ajansları ise kliniğin uluslararası hasta kazanım sistemini kurar. Overseas kendisi acente değildir."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Antalya sağlık turizmi yapan klinikler nasıl doğrulanır?",
-        "a": "Sağlık Bakanlığı'nın HealthTürkiye resmî portalından kliniğin ruhsatı ve EK-3/A yetki belgesi sorgulanabilir."
-      },
-      {
-        "q": "Antalya diş klinikleri için en verimli hedef pazar neresidir?",
-        "a": "Doğrudan uçuş yoğunluğu ve NHS tedavi maliyetleri nedeniyle İngiltere (UK) açık ara en verimli pazardır; onu Almanya ve İrlanda izler."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Antalya İl Sağlık Müdürlüğü Sağlık Turizmi Birimi",
-        "url": "https://antalyaism.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye Onaylı Antalya Sağlık Tesisleri",
-        "url": "https://healthturkiye.gov.tr/"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Antalya Sağlık Turizmi Reklam Ajansı (Hizmet)",
-        "url": "/antalya-saglik-turizmi-reklam-ajansi"
-      },
-      {
-        "title": "Antalya Sağlık Turizmi Acentaları Rehberi",
-        "url": "/antalya-saglik-turizmi/acentalari"
-      },
-      {
-        "title": "Sağlık Turizmi Pazarlaması 2026",
-        "url": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir"
-      }
-    ]
+    "quickAnswer": "Antalya sağlık turizmi, yurt dışından planlı gelen hastaya şehirdeki yetki belgeli tesislerin verdiği hizmettir. Bakanlık listelerinde 558 tesis saydık; en kalabalık grupta diş poliklinikleri ağırlıkta. Tatil olanağı kararı kolaylaştırabilir, fakat tedavi planının yerine geçmez.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K062",
@@ -5540,10 +5482,10 @@
     "slug": "acentalari",
     "url": "/antalya-saglik-turizmi/acentalari",
     "category": "Acenta & Doğrulama",
-    "title": "Antalya Sağlık Turizmi Acentaları: Yetki Kontrolü ve Doğru Seçim",
-    "h1": "Antalya Sağlık Turizmi Acentaları: Yetki Kontrolü ve Doğru Seçim",
-    "seoTitle": "Antalya Sağlık Turizmi Acentaları 2026 | Yetki Kontrolü | Overseas",
-    "metaDesc": "Antalya sağlık turizmi acentaları yetki kontrolü nasıl yapılır? USHAŞ onaylı yetkili aracı kuruluşlar listesi, TÜRSAB sicil sorgulama ve klinik işbirliği kriterleri.",
+    "title": "Antalya Sağlık Turizmi Acentaları: Yetki Kontrolü",
+    "h1": "Antalya sağlık turizmi acentaları: yetki nasıl kontrol edilir?",
+    "seoTitle": "Antalya Sağlık Turizmi Acentaları: Yetki Kontrolü",
+    "metaDesc": "Antalya sağlık turizmi acentaları nasıl kontrol edilir? TÜRSAB ve USHAŞ belgesi farkı, HealthTürkiye sorgusu, sözleşme maddeleri ve belgesizde risk.",
     "primaryKeyword": "antalya sağlık turizmi acentaları",
     "secondaryKeywords": [
       "sağlık turizmi acentaları antalya",
@@ -5552,76 +5494,15 @@
     ],
     "searchIntent": "Liste ve Doğrulama Niyeti",
     "funnel": "MOFU",
-    "readTime": "9 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Antalya'da faaliyet gösteren sağlık turizmi acentaları; USHAŞ'ın verdiği Uluslararası Sağlık Turizmi Aracı Kuruluş Yetki Belgesi'ne sahip tüzel kişilerdir. Konaklama ve transferi ya kendi seyahat acentası belgesiyle ya da yetkili bir acentayla sunarlar. Bir acentanın yetkili olup olmadığı HealthTürkiye ve TÜRSAB resmî sorgulama ekranlarından doğrulanabilir.",
-    "sections": [
-      {
-        "heading": "Antalya'da Acenta Araştırırken Nelere Dikkat Edilmelidir?",
-        "paragraphs": [
-          "Antalya'da yabancı hasta operasyonu yürüten aracı kuruluşlarla çalışmak isteyen kliniklerin ve hastaların ilk kontrol etmesi gereken unsur yasal yetki belgeleridir.",
-          "Yetkisiz çalışan 'çantacı' veya merdiven altı komisyoncularla çalışmak, 2025 yönetmeliği uyarınca sağlık tesisinin de yetki belgesinin askıya alınmasına yol açabilir."
-        ]
-      },
-      {
-        "heading": "Resmî Yetki Doğrulaması Nasıl Yapılır?",
-        "paragraphs": [
-          "1. Adım: Acentanın TÜRSAB sicil numarası üzerinden www.tursab.org.tr adresinden seyahat acentası belgesi kontrol edilir; acenta değilse hangi yetkili acentayla çalıştığı sorulur.",
-          "2. Adım: HealthTürkiye portalından (healthturkiye.gov.tr) aracı kuruluş yetki belgesi numarası sorgulanır.",
-          "3. Adım: Acentanın tescilli şirket unvanı ile anlaşma yapılacak sözleşmedeki unvanın birebir aynı olduğu teyit edilir."
-        ]
-      },
-      {
-        "heading": "Klinikler İçin Aracı Kuruluş İş Birliği Değerlendirme Kriterleri",
-        "paragraphs": [
-          "Bir klinikle acenta arasında başarılı bir ortaklık kurulması için: Şeffaf hasta bilgilendirmesi, gerçekçi tedavi bütçeleri, 7/24 çağrı desteği ve profesyonel yabancı dil tercüme kapasitesi aranmalıdır."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Overseas Marketing bir sağlık turizmi acentası mıdır?",
-        "a": "Hayır. Overseas Marketing bir seyahat acentası veya sağlık aracı kuruluşu değildir. Yetkili klinik ve acentelere dijital pazarlama, reklam yönetimi, SEO ve CRM danışmanlığı verir."
-      },
-      {
-        "q": "Yetki belgesiz acentayla çalışan kliniğe ceza verilir mi?",
-        "a": "Evet. 2025 yönetmeliği uyarınca yetkisiz aracı kuruluşlarla anlaşma yapan sağlık tesislerine ağır idari para cezası ve faaliyet durdurma cezası uygulanır."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "HealthTürkiye Yetkili Aracı Kuruluşlar Listesi",
-        "url": "https://healthturkiye.gov.tr/certificated-health-service-providers"
-      },
-      {
-        "title": "TÜRSAB Acenta Arama Ekranı",
-        "url": "https://www.tursab.org.tr/"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Antalya Sağlık Turizmi Ekosistemi",
-        "url": "/antalya-saglik-turizmi"
-      },
-      {
-        "title": "Türkiye'de Sağlık Turizmi Yapan Acentalar",
-        "url": "/blog/turkiyede-saglik-turizmi-yapan-acentalar"
-      },
-      {
-        "title": "Aracı Kuruluş Yetki Belgesi Şartları",
-        "url": "/blog/saglik-turizmi-araci-kurulus-yetki-belgesi"
-      },
-      {
-        "title": "Aracı Kuruluşlar İçin Büyüme Ajansı",
-        "url": "/saglik-turizmi-araci-kurulus-pazarlama"
-      },
-      {
-        "title": "Antalya Sağlık Turizmi Reklam Ajansı",
-        "url": "/antalya-saglik-turizmi-reklam-ajansi"
-      }
-    ]
+    "quickAnswer": "Antalya’da sağlık turizmi acentası olarak çalışacak kuruluşun USHAŞ’tan aldığı aracı kuruluş yetki belgesi olmalıdır. TÜRSAB belgesi tek başına yetmez. Firmanın tam ticari unvanını HealthTürkiye’de arayın, belgenin kopyasını isteyin ve sözleşmedeki unvanla karşılaştırın.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K065",
@@ -8965,10 +8846,10 @@
     "slug": "turkiyede-saglik-turizmi",
     "url": "/blog/turkiyede-saglik-turizmi",
     "category": "Sektör & Destinasyon",
-    "title": "Türkiye'de Sağlık Turizmi 2026: Alanlar, Modeller ve Sektörün Yapısı",
-    "h1": "Türkiye'de Sağlık Turizmi 2026: Alanlar, Modeller ve Sektörün Yapısı",
-    "seoTitle": "Türkiye'de Sağlık Turizmi 2026 | Alanlar ve Sektör Rehberi | Overseas",
-    "metaDesc": "Türkiye'de sağlık turizmi rehberi: Dental, saç ekimi, estetik, göz ve onkoloji branşları, İstanbul ve Antalya ekosistemi, pazar dinamikleri ve büyüme modelleri.",
+    "title": "Türkiye’de Sağlık Turizmi: Kurumlar, Alanlar, Rakamlar",
+    "h1": "Türkiye’de sağlık turizmi nasıl işliyor?",
+    "seoTitle": "Türkiye’de Sağlık Turizmi: Kurumlar, Alanlar, Rakamlar",
+    "metaDesc": "Türkiye’de sağlık turizmi nasıl işliyor? Sağlık Bakanlığı, USHAŞ, klinik ve acentanın görevi, tedavi alanları, 2025 rakamları ve şehirlerin farkı.",
     "primaryKeyword": "türkiye'de sağlık turizmi",
     "secondaryKeywords": [
       "türkiye de sağlık turizmi yapılan yerler",
@@ -8977,82 +8858,15 @@
     ],
     "searchIntent": "Geniş Kapsamlı Sektör Analizi",
     "funnel": "TOFU",
-    "readTime": "12 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Türkiye'de sağlık turizmi; yüksek cerrahi uzmanlık, modern hastane altyapısı, uygun maliyet avantajı ve coğrafi erişilebilirlik sayesinde dünyanın en büyük uluslararası hasta destinasyonlarından biridir. Sektör temel olarak medikal cerrahi, dental turizm, saç ekimi, termal sağlık ve yaşlı/engelli turizmi olmak üzere 5 ana branş etrafında şekillenmektedir.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi Kavramı ve Mevzuat Kapsamı",
-        "paragraphs": [
-          "Uluslararası sağlık turizmi; ikamet ettiği ülkenin dışında sağlığını korumak, geliştirmek veya tedavi olmak amacıyla seyahat eden kişilerin aldığı tüm sağlık ve organizasyon hizmetlerini kapsar.",
-          "Türkiye'de bu faaliyetler 'Turistin Sağlığı' (tatil sırasında acil hastalanan turistlerin tedavisi) kavramından kesin olarak ayrılmıştır. Sağlık turizmi planlı, randevulu ve önceden organize edilmiş tedavi süreçlerini ifade eder."
-        ]
-      },
-      {
-        "heading": "Türkiye’de Sağlık Turizminin Başlıca Faaliyet Alanları",
-        "paragraphs": [
-          "1. Dental Turizm: İmplant, all-on-4, zirkonyum kaplama ve gülüş tasarımı. İngiltere ve Avrupa hastalarının en yoğun talep gösterdiği alandır.",
-          "2. Saç Ekimi: DHI ve Safir FUE teknikleriyle İstanbul ve Antalya dünya lideri konumundadır.",
-          "3. Estetik ve Plastik Cerrahi: Rinoplasti, meme estetiği, liposuction ve yüz gençleştirme operasyonları.",
-          "4. Obezite Cerrahisi: Tüp mide (sleeve gastrectomy) ve mide baypası operasyonlarında İngiltere pazarı öne çıkar.",
-          "5. İleri Tıp & Onkoloji: Organ nakli, kemik iliği, robotik cerrahi ve tüp bebek (IVF) tedavileri."
-        ]
-      },
-      {
-        "heading": "İstanbul, Antalya ve Diğer Destinasyonların Farklı İhtiyaçları",
-        "paragraphs": [
-          "İstanbul; ileri cerrahi branşlar, A Plus genel hastaneler ve saç ekimi merkezleriyle tüm yıl boyunca kesintisiz hasta çeken metropol niteliğindedir.",
-          "Antalya ise; direkt uçuş ağı ve tatil konseptiyle diş klinikleri, estetik cerrahi ve göz tedavilerinde yaz ve bahar aylarında zirve yapan bir destinasyondur.",
-          "İzmir butik klinik ve Ege yaşam tarzı avantajıyla; Ankara ise akademik hekim kadroları ve karmaşık cerrahilerle ayrışır."
-        ]
-      },
-      {
-        "heading": "Yurt Dışı Hastaya Dijital Erişim ve Dil Uyarlaması",
-        "paragraphs": [
-          "Türkiye'deki kliniklerin küresel rekabette öne çıkması için yalnızca kaliteli tedavi sunması yetmez; dijital kanallarda hedef ülkenin dilinde var olması şarttır. İngiltere, Almanya, Fransa ve Körfez ülkelerine yönelik çok dilli SEO, GEO ve performans kampanyaları kurulmalıdır."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık turizmi ile turistin sağlığı arasındaki fark nedir?",
-        "a": "Turistin sağlığı Türkiye'de tatil yaparken aniden hastalanan kişinin acil tedavisidir. Sağlık turizmi ise kişinin doğrudan tedavi amacıyla Türkiye'ye planlı olarak seyahat etmesidir."
-      },
-      {
-        "q": "Yabancı hastalar neden Türkiye'yi tercih ediyor?",
-        "a": "Yüksek hekim tecrübesi, modern teknolojik donanım, Avrupa ve Amerika'ya kıyasla %50-70 maliyet avantajı ve bekleme süresinin olmaması en önemli nedenlerdir."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Bakanlığı Uluslararası Sağlık Turizmi Dairesi",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "USHAŞ Türkiye Sağlık Turizmi Verileri",
-        "url": "https://www.ushas.gov.tr/"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Türkiye'de Sağlık Turizmi Merkezleri",
-        "url": "/blog/turkiyede-saglik-turizmi-merkezleri"
-      },
-      {
-        "title": "Antalya Sağlık Turizmi Ekosistemi",
-        "url": "/antalya-saglik-turizmi"
-      },
-      {
-        "title": "Türkiye'de Sağlık Turizmi Yapan Acentalar",
-        "url": "/blog/turkiyede-saglik-turizmi-yapan-acentalar"
-      },
-      {
-        "title": "Sağlık Turizmi Pazarlama Stratejisi 2026",
-        "url": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir"
-      }
-    ]
+    "quickAnswer": "Türkiye’de sağlık turizmi, yurt dışından tedavi için planlı gelen kişilere yetki belgeli sağlık tesislerinin verdiği hizmettir. Tesisin belgesini Sağlık Bakanlığı, aracı kuruluşun belgesini USHAŞ verir. USHAŞ verilerine göre 2025’te 1.398.580 kişi geldi ve yaklaşık 3,02 milyar dolar gelir elde edildi.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "B12-MERKEZ",
