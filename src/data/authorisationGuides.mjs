@@ -137,7 +137,7 @@ export const AUTHORISATION_GUIDES = [
       ],
       faq: [['EK-3 formunu nereden indirip doldururum?', 'Doldurmanız gerekmez. EK-3, size verilecek belgenin örneğidir.'], ['Başvuru elden mi yapılır?', 'Sağlık tesisi EKİP üzerinden başvurur. Aracı kuruluş USHAŞ’a başvurur; güncel teslim yolunu USHAŞ’tan öğrenin.'], ['Eski yönetmeliğin formları geçerli mi?', 'Hayır. 2017 yönetmeliği 26 Nisan 2025’te yürürlükten kalktı.']],
       sources: src('tr', 'annex', 'rule'),
-      related: { title: 'İlgili rehberler', text: `Başvurunun işleyişi [sağlık turizmi yetki belgesi](${CERT}) rehberinde. ${NOTE_TR}` }, cta: CTA_TR,
+      related: { title: 'İlgili rehberler', text: `Başvurunun bütün adımları [sağlık turizmi yetki belgesi nasıl alınır](${CERT}) rehberinde. ${NOTE_TR}` }, cta: CTA_TR,
     },
     en: {
       ...EN, path: FORMS, serviceName: 'Health tourism application documents',
@@ -155,7 +155,7 @@ export const AUTHORISATION_GUIDES = [
       ],
       faq: [['Where do I download and complete Annex 3?', 'You do not complete it. It is a sample of the certificate you will be given.'], ['Do we apply in person?', 'Health facilities apply through EKİP. Facilitators apply to USHAŞ; ask USHAŞ for the current way to submit.'], ['Are the old forms still valid?', 'No. The 2017 regulation was repealed on 26 April 2025.']],
       sources: src('en', 'annex', 'rule'),
-      related: { title: 'Related guides', text: `The process is described in the [authorisation certificate](${CERT}) guide. ${NOTE_EN}` }, cta: CTA_EN,
+      related: { title: 'Related guides', text: `Every step of the application is in [how to get the authorisation certificate](${CERT}). ${NOTE_EN}` }, cta: CTA_EN,
     },
   },
   {

@@ -372,7 +372,7 @@ const CENTRE_GUIDE = {
       ['Sağlık Bakanlığı: yetkili sağlık tesisleri listeleri', FACILITIES],
       ['Resmî Gazete 32882: Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik', RULE],
     ],
-    related: { title: 'Aracı mı arıyorsunuz?', text: `Yolculuğu bir kuruluşa bırakmak istiyorsanız [yetkili acentaları doğrulama](${AGENCY_LIST}) adımlarını okuyun.` },
+    related: { title: 'Aracı mı arıyorsunuz?', text: `Yolculuğu bir kuruluşa bırakmak istiyorsanız [yetkili acentaları doğrulama](${AGENCY_LIST}) adımlarını okuyun. Sektörün bütünü [Türkiye’de sağlık turizmi](/blog/turkiyede-saglik-turizmi) rehberinde.` },
     cta: { title: 'Şehrinizdeki yerinizi birlikte belirleyelim', text: 'Şehrinizi, tesis türünüzü ve öne çıkarmak istediğiniz tedaviyi getirin; hedef ülke ve sayfa planını konuşalım.', button: 'Strateji görüşmesi planla' },
   },
   en: {
@@ -461,7 +461,7 @@ const CENTRE_GUIDE = {
       ['Turkish Ministry of Health: lists of authorised facilities (Turkish)', FACILITIES],
       ['Official Gazette 32882: Regulation on International Health Tourism and Tourist Health (Turkish)', RULE],
     ],
-    related: { title: 'Looking for a facilitator?', text: `If you want an organisation to arrange the journey, read how to [verify authorised agencies](${AGENCY_LIST}).` },
+    related: { title: 'Looking for a facilitator?', text: `If you want an organisation to arrange the journey, read how to [verify authorised agencies](${AGENCY_LIST}). For the whole sector, see [health tourism in Turkey](/blog/turkiyede-saglik-turizmi).` },
     cta: { title: 'Let’s define your place in your city', text: 'Bring your city, type of facility and the treatment you want to promote, and we will discuss the target country and page plan.', button: 'Plan a strategy call' },
   },
 };
@@ -525,7 +525,7 @@ const AGENCY_LIST_GUIDE = {
           'Seçim ölçütü ve kontrol tarihi yazıyor mu?',
           'Hastane, reklam ajansı ve aracı kuruluş aynı listede karıştırılmış mı?',
         ],
-        outro: `Bu yüzden biz de isim vermiyoruz. Firma türlerini [sağlık turizmi firmaları](${COMPANIES}) sayfasında ayırdık.`,
+        outro: `Bu yüzden biz de isim vermiyoruz. Firma türlerini [sağlık turizmi firmaları](${COMPANIES}) sayfasında ayırdık. İzmir’de arıyorsanız [İzmir sağlık turizmi acentaları](/izmir-saglik-turizmi/acentalari) yazısına bakın.`,
       },
       {
         id: 'klinik',
@@ -620,7 +620,7 @@ const AGENCY_LIST_GUIDE = {
           'Does it state the criteria and the date of the check?',
           'Does it mix hospitals, advertising agencies and facilitators?',
         ],
-        outro: `That is why we name no companies either. We separate the types on the [health tourism companies](${COMPANIES}) page.`,
+        outro: `That is why we name no companies either. We separate the types on the [health tourism companies](${COMPANIES}) page. Looking in Izmir? See [Izmir health tourism agencies](/izmir-saglik-turizmi/acentalari).`,
       },
       {
         id: 'klinik',

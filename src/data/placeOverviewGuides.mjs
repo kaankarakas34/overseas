@@ -77,8 +77,9 @@ const TURKEY = {
         items: [
           ['İstanbul', 'Yetkili tesis sayısı en yüksek şehir. Rekabet de öyle; genel anlatım yerine tek tedaviyle öne çıkılır.'],
           ['Antalya', 'Diş poliklinikleri ağırlıktadır, tatil sezonu takvimi etkiler. [Antalya rehberi](/antalya-saglik-turizmi)'],
-          ['İzmir', 'Göz merkezleri ve küçük kliniklerin de bulunduğu bir şehir. Farkı ulaşım ve takip düzeni belirler.'],
-          ['Ankara', 'Büyük hastaneler öne çıkar; aktarmalı gelen hasta için ek plan gerekir.'],
+          ['İzmir', 'Göz merkezleri ve küçük kliniklerin de bulunduğu bir şehir. Farkı ulaşım ve takip düzeni belirler. [İzmir’de sağlık turizmi pazarlaması](/izmir-saglik-turizmi/pazarlama)'],
+          ['Ankara', 'Büyük hastaneler öne çıkar; aktarmalı gelen hasta için ek plan gerekir. [Ankara sağlık turizmi](/ankara-saglik-turizmi)'],
+          ['Bursa ve Konya', 'İki şehrin de ayrı rehberi var: [Bursa sağlık turizmi](/bursa-saglik-turizmi) ve [Konya sağlık turizmi derneği](/konya-saglik-turizmi-dernegi).'],
         ],
         outro: 'Şehirlerin tesis sayılarını ve nasıl saydığımızı [sağlık turizmi merkezleri](/blog/turkiyede-saglik-turizmi-merkezleri) rehberinde bulabilirsiniz.',
       },
@@ -178,8 +179,9 @@ const TURKEY = {
         items: [
           ['Istanbul', 'It has the most authorised facilities and the most competition. One treatment stands out better than a general message.'],
           ['Antalya', 'Dental polyclinics dominate, and the holiday season affects the calendar. [Antalya guide](/antalya-saglik-turizmi)'],
-          ['Izmir', 'A city with eye centres and smaller clinics. Access and follow-up make the difference.'],
-          ['Ankara', 'Large hospitals stand out; patients with connecting flights need extra planning.'],
+          ['Izmir', 'A city with eye centres and smaller clinics. Access and follow-up make the difference. [Health tourism marketing in Izmir](/izmir-saglik-turizmi/pazarlama)'],
+          ['Ankara', 'Large hospitals stand out; patients with connecting flights need extra planning. [Health tourism in Ankara](/ankara-saglik-turizmi)'],
+          ['Bursa and Konya', 'Each has its own guide: [health tourism in Bursa](/bursa-saglik-turizmi) and the [Konya health tourism association](/konya-saglik-turizmi-dernegi).'],
         ],
         outro: 'Facility numbers by city, and how we counted them, are in [health tourism centres](/blog/turkiyede-saglik-turizmi-merkezleri).',
       },

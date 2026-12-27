@@ -10,3 +10,7 @@ Tarih: 3 Aralık 2026. Linear: E4N-172. Başlangıç: GitHub main 8ff3c3b. Kapsa
 - Açık kapılar: Doğru www/domain Search Console mülkünde Google dizin durumu ve seçilen canonical doğrulaması yapılmadı. CSV'deki UNVERIFIED_GSC “indekste yok” anlamına gelmez; noindex yalnızca üretilen HTML'nin talimatıdır. Canlı başlangıç kontrolü yeni dalın üretime çıktığını göstermez. Yayın/Google indeks doğrulaması tamamlanana kadar bu kabul kriterleri açık kalır.
 
 Yeniden üretmek için: npm ci, npm run build, ardından node scripts/technicalUrlInventory.mjs > docs/seo/tech-01-url-inventory.csv. CSV stdout, özet stderr üzerinden çıkar. Rapor, önceki NAV-01 rol etiketlerini yeniden kullanır; sitemap, statik metadata ve rehber gövde kayıtlarını güncel dosyalardan okuyarak birleştirir.
+
+## 27.12.2026 güncellemesi
+
+Envanter yeniden üretildi: 262 adres, 186'sı site haritasında. `google_index_status` sütunu artık `tech-01-google-dizin.csv` dosyasındaki Search Console sonucunu taşıyor. `UNVERIFIED_GSC` yalnız site haritasında olmayan 76 adreste kaldı (yönlendirilen eski adresler, yasal sayfalar, noindex sayfalar). Denetimi yenilemek için önce o CSV güncellenir.

@@ -82,7 +82,7 @@ export const DOCTOR_RULE_GUIDES = [
             'Sağlık tesisi HealthTürkiye logosunu kullanır.',
             'Alan adı ruhsattaki unvan ve sahiplik adıyla uyumlu olur.',
           ],
-          outro: 'Kampanyanın nasıl kurulacağı [Google Ads rehberinde](' + G_GUIDE + ').',
+          outro: 'Kampanyanın nasıl kurulacağı [Google Ads rehberinde](' + G_GUIDE + '). Kurulumu bize bırakmak isteyen yetkili tesisler için kapsam [sağlık turizmi Google Ads](/saglik-turizmi-google-ads) sayfasında.',
         },
         {
           id: 'acik-reklam',
@@ -157,7 +157,7 @@ export const DOCTOR_RULE_GUIDES = [
             'The health facility uses the HealthTürkiye logo.',
             'The domain matches the title and owner name on the licence.',
           ],
-          outro: 'Our [Google Ads guide](' + G_GUIDE + ') explains how to set up the campaign.',
+          outro: 'Our [Google Ads guide](' + G_GUIDE + ') explains how to set up the campaign. For authorised facilities that want us to run it, see [health tourism Google Ads](/saglik-turizmi-google-ads).',
         },
         {
           id: 'acik-reklam',

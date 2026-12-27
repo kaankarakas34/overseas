@@ -406,7 +406,7 @@ const COMPANIES_GUIDE = {
       ['Reklam ajansının yetki belgesi olur mu?', 'Yalnız kuruma pazarlama hizmeti veriyorsa aracı kuruluş tanımına girmez. Hastaya organizasyon da sunuyorsa belge gerekir.'],
     ],
     sources: [REG_TR, FAC_TR, AG_TR],
-    related: { title: 'Bundan sonra', text: `İstanbul’da firma arıyorsanız [İstanbul rehberine](${ISTANBUL_COMPANIES}), reklam ajansı arıyorsanız [ajans seçme rehberine](${AGENCY}) geçin.` },
+    related: { title: 'Bundan sonra', text: `İstanbul’da firma arıyorsanız [İstanbul rehberine](${ISTANBUL_COMPANIES}), reklam ajansı arıyorsanız [ajans seçme rehberine](${AGENCY}) geçin. Önce danışmak isterseniz [sağlık turizmi danışmanlık şirketleri](/saglik-turizmi/danismanlik-sirketleri) yazısını okuyun.` },
     cta: { title: 'Aradığınız firma biz miyiz, birlikte bakalım', text: 'Klinik, hastane veya aracı kuruluşsanız ihtiyacınızı yazın. Bizim işimiz değilse hangi tür firmaya gitmeniz gerektiğini söyleriz.', button: 'Ön Görüşme Al' },
   },
   en: {
@@ -850,7 +850,7 @@ const DENTAL_PRICES_GUIDE = {
       ['Garanti ne anlama gelir?', 'Süresine, neyi kapsadığına ve hangi durumda geçersiz olduğuna bakın. Üreticinin malzeme garantisi ile kliniğin iş garantisi farklı şeylerdir.'],
     ],
     sources: [['NHS: diş tedavisi ücretleri (İngilizce)', NHS], ['GDC: yurt dışında diş tedavisi, hastalar için sorular (İngilizce)', GDC]],
-    related: { title: 'Bundan sonra', text: 'İngiltere’den hasta bekliyorsanız [İngiltere’de diş hastasına nasıl ulaşılır](/blog/ingilterede-dis-hastasina-nasil-ulasilir) yazısını okuyun. Bu sayfa tedavi önerisi değildir; kararı hekim ve hasta birlikte verir.' },
+    related: { title: 'Bundan sonra', text: 'İngiltere’den hasta bekliyorsanız [İngiltere’de diş hastasına nasıl ulaşılır](/blog/ingilterede-dis-hastasina-nasil-ulasilir) yazısını okuyun. Bu sayfa tedavi önerisi değildir; kararı hekim ve hasta birlikte verir. Klinik seçerken bakılacaklar [sağlık turizmi diş klinikleri](/saglik-turizmi/dis-klinikleri) rehberinde.' },
     cta: { title: 'Teklif metninizi birlikte düzenleyelim', text: 'Diş kliniğiyseniz kullandığınız teklif örneğini hasta bilgisi olmadan gönderin. Eksik kalemleri işaretleyelim.', button: 'Ön Görüşme Al' },
   },
   en: {
@@ -926,7 +926,7 @@ const DENTAL_PRICES_GUIDE = {
       ['What does a guarantee mean?', 'Check how long it lasts, what it covers and when it no longer applies. A manufacturer’s guarantee on materials differs from the clinic’s guarantee on its work.'],
     ],
     sources: [['NHS: how much dental treatment costs', NHS], ['GDC: going abroad for dental treatment', GDC]],
-    related: { title: 'What comes next', text: 'If you expect patients from the UK, read [how to reach dental patients in England](/blog/ingilterede-dis-hastasina-nasil-ulasilir). This page is not treatment advice; the dentist and patient decide together.' },
+    related: { title: 'What comes next', text: 'If you expect patients from the UK, read [how to reach dental patients in England](/blog/ingilterede-dis-hastasina-nasil-ulasilir). This page is not treatment advice; the dentist and patient decide together. What to check in a clinic is in [health tourism dental clinics](/saglik-turizmi/dis-klinikleri).' },
     cta: { title: 'Let us improve your quote template', text: 'If you run a dental clinic, send us a sample quote without patient details. We will mark the missing items.', button: 'Request a Consultation' },
   },
 };

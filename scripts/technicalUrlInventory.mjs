@@ -11,6 +11,9 @@ const doctor = JSON.parse(read('src/data/doctorArticlesData.json'));
 
 // NAV-01 supplies the editorial roles. Static output and sitemap are read afresh.
 const existing = JSON.parse(read('docs/seo/nav-01-inventory.json')).inventory;
+// Search Console URL Inspection results, one row per sitemap URL.
+const indexed = new Map(read('docs/seo/tech-01-google-dizin.csv').split(/\r?\n/).slice(1).filter(Boolean)
+  .map(line => [line.split(',')[0], line.match(/"([^"]*)"/)[1]]));
 const rows = new Map();
 function add(url, source, fields = {}) {
   const key = route(url);
@@ -66,7 +69,7 @@ console.log(columns.join(','));
 for (const row of ordered) {
   const role = row.role || (row.route.startsWith('/blog/') ? 'Older blog article / review needed' : 'Review needed');
   console.log([base + row.route, role, [...row.sources].join('; '), row.lang, Boolean(row.inSitemap), Boolean(row.staticHtml),
-    row.robots, row.canonical, 'UNVERIFIED_GSC', row.renderedTitle || row.title, row.titleH1, row.description, row.date].map(csv).join(','));
+    row.robots, row.canonical, indexed.get(row.route) ?? 'UNVERIFIED_GSC', row.renderedTitle || row.title, row.titleH1, row.description, row.date].map(csv).join(','));
 }
 const uniqueGuidePaths = new Set([...main, ...doctor].map(row => route(row.url)));
 const sourceLinks = new Set([...main, ...doctor].flatMap(row => (row.officialSources ?? []).map(source => source.url || source.href).filter(Boolean)));

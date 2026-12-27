@@ -97,3 +97,20 @@ Yöntem: site haritasındaki 186 sayfanın statik HTML'inde JSON-LD kayıtları 
 Neden: kapalı soru kutuları cevabı DOM'a hiç yazmıyordu. Artık cevap `hidden` ile sayfada durur, ekrandaki görünüm aynıdır. Testte iki istisna var: ilk basamak ("Ana Sayfa") logonun bağlantısıdır, son basamak sayfanın kısa adı olabilir.
 
 Canlı kontrol: 10 sayfa, iki dil, 375 ve 1280 px; soru kutuları açılıp kapanıyor, taşma ve hata yok (`22af082`). Açık: Google Zengin Sonuç testi çalıştırılmadı.
+
+## Google kanıtları (27.12.2026): TECH-01, TECH-03, TECH-05, TECH-08
+
+Kaynak: Search Console URL Denetimi, site haritasındaki 186 adres. Satır satır liste: `tech-01-google-dizin.csv`.
+
+- **Dizin:** 161 sayfa dizinde, 6 sayfa keşfedildi ama dizinde değil, 18 sayfayı Google bilmiyor, 1 sayfa başka adrese bağlı sayılıyor. Aynı gün sabah dizindeki sayfa 158'di. Beş sayfa için dizine ekleme istendi; üçü akşam dizindeydi.
+- **Canonical:** Google'ın adres seçtiği sayfalarda seçim bizimkiyle aynı. Tek fark `/saglik-turizmi-seo`; Google bu sayfayı en son 11.12.2026'da, canonical düzeltilmeden önce okumuş.
+- **Adres biçimleri:** 10 sayfa, http/https, www'lu/www'suz, sonda eğik çizgili/çizgisiz 76 deneme. Hepsi tek doğru adreste 200 ile bitiyor; en fazla 3 yönlendirme.
+- **Googlebot'un gördüğü HTML:** `/sac-ekimi-reklam-ajansi` ve `/uluslararasi-hasta-kazanimi` için "Taranan sayfa" açıldı. Başlık, H1, canonical ve ana metin (591 ve 765 kelime) var.
+- **Yapısal veri:** 160 sayfada sayfa yolu (breadcrumb) geçerli, uyarı veya hata yok. Google 30 sayfada eski taramadan kalan "veri kümesi" kaydı görüyor; bu kayıt güncel sitede yok. Bu rapor Article türünü ayrı göstermez.
+- **Zayıf bağlantılı sayfalar:** dokuz rehbere, az bağlantı alan ve çoğu dizinde olmayan sayfalara giden metin içi bağlantı eklendi (Türkçe ve İngilizce).
+
+## SORGU-03: yeni aramalar (27.12.2026)
+
+- Dönem 22–25.12.2026, 4 gün. En az 28 günlük veri yok; bu yüzden hiçbir sayfanın sırası veya hedefi değiştirilmedi.
+- 112 aramanın 55'i kelime evreninde var, 57'si yok. 57 aramanın 37'si öneri, 20'si marka, ilgisiz veya hizmet dışı: `sorgu-03-yeni-aramalar.csv`. Öneriler onay bekliyor.
+- Kelime evreninde onay bekleyen 833 aday ve 63 çakışma ayrı işaretli; bu çalışmada kullanılmadı.

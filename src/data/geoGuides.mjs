@@ -222,7 +222,7 @@ export const GEO_GUIDES = [
         ['Özel ChatGPT şeması', 'Google kendi yapay zekâ özellikleri için özel şema istemediğini yazar; ChatGPT için de böyle bir şart bilmiyoruz'],
         ['llms.txt ile görünürlük', 'Google kullanmadığını söyler; tek başına etkisini gösteren kanıt bilmiyoruz'],
       ] } },
-      { id: 'baslangic', title: 'Nereden başlanır?', intro: 'Üç müşteri sorusu seçin ve ChatGPT’de sorun. Sonra o soruların cevabını kendi sitenizde arayın. Cevap yoksa veya görselin içindeyse ilk iş budur.', outro: `Klasik arama ile ilişkisini [GEO ile SEO arasındaki fark](${GEO_SEO}) yazısında karşılaştırdık.` },
+      { id: 'baslangic', title: 'Nereden başlanır?', intro: 'Üç müşteri sorusu seçin ve ChatGPT’de sorun. Sonra o soruların cevabını kendi sitenizde arayın. Cevap yoksa veya görselin içindeyse ilk iş budur. ChatGPT’nin cevabı nereden kurduğunu [ChatGPT klinik önerilerini nasıl oluşturur](/blog/chatgpt-klinik-onerilerini-nasil-olusturur) yazısında anlattık.', outro: `Klasik arama ile ilişkisini [GEO ile SEO arasındaki fark](${GEO_SEO}) yazısında karşılaştırdık.` },
     ],
     faq: [
       ['ChatGPT SEO için ayrı bir site gerekir mi?', 'Hayır. Aynı sayfa hem insan hem arama motoru hem de yapay zekâ için açık olmalıdır.'],
@@ -257,7 +257,7 @@ export const GEO_GUIDES = [
         ['Special ChatGPT schema', 'Google says its AI features need no special schema; we know of no such requirement for ChatGPT either'],
         ['Visibility through llms.txt', 'Google says it does not use it; we know of no proof that it works alone'],
       ] } },
-      { id: 'baslangic', title: 'Where do you start?', intro: 'Choose three customer questions and ask ChatGPT. Then look for the answers on your own site. If they are missing or only in an image, begin there.', outro: `We compare this work with traditional search in [GEO and SEO: the difference](${GEO_SEO}).` },
+      { id: 'baslangic', title: 'Where do you start?', intro: 'Choose three customer questions and ask ChatGPT. Then look for the answers on your own site. If they are missing or only in an image, begin there. We explain where the answer comes from in [how ChatGPT forms clinic suggestions](/blog/chatgpt-klinik-onerilerini-nasil-olusturur).', outro: `We compare this work with traditional search in [GEO and SEO: the difference](${GEO_SEO}).` },
     ],
     faq: [
       ['Do we need a separate site for ChatGPT SEO?', 'No. The same page should be clear to people, search engines and AI tools.'],

@@ -110,7 +110,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
         ['Google: SEO başlangıç rehberi (İngilizce)', STARTER],
         RULE_TR,
       ],
-      related: { title: 'İlgili sayfalar', text: 'Bu işi bize bırakmak isterseniz kapsam [doktorlar için SEO ve GEO](/doktorlar-icin-seo-ve-geo) sayfasında.' },
+      related: { title: 'İlgili sayfalar', text: 'Bu işi bize bırakmak isterseniz kapsam [doktorlar için SEO ve GEO](/doktorlar-icin-seo-ve-geo) sayfasında. Basında yer alma tarafını [doktor PR ve medya tanıtımı](/doktor-pr-medya-tanitimi) sayfasında anlatıyoruz.' },
       cta: { title: 'Google’da neden çıkmadığınızı birlikte bulalım', text: 'Adınızı, uzmanlığınızı ve varsa site adresinizi yazın. İlk kontrolü birlikte yapalım.', button: 'Ön Görüşme Al' },
     },
     en: {
@@ -203,7 +203,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
         ['Google: SEO starter guide', STARTER],
         RULE_EN,
       ],
-      related: { title: 'Related pages', text: 'If you would rather leave this to us, see [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo).' },
+      related: { title: 'Related pages', text: 'If you would rather leave this to us, see [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo). Media coverage is on the [doctor PR](/doktor-pr-medya-tanitimi) page.' },
       cta: { title: 'Let us find out why you are not showing up', text: 'Tell us your name, your specialty and your website, if you have one. We will do the first check together.', button: 'Request a Consultation' },
     },
   },
