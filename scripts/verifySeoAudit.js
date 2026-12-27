@@ -25,9 +25,7 @@ function assert(condition, message) {
 console.log('--- 1. 14 Adet Hatalı Sayfanın Başlık, H1 ve Canonical Doğrulaması ---');
 const branchAndGeoChecks = [
   { path: 'dis-klinigi-reklam-ajansi', expectedH1: 'Diş Kliniği Reklam Ajansı', expectedCanonical: 'https://www.overseas.marketing/dis-klinigi-reklam-ajansi' },
-  { path: 'estetik-klinigi-reklam-ajansi', expectedH1: 'Estetik Kliniği Reklam Ajansı', expectedCanonical: 'https://www.overseas.marketing/estetik-klinigi-reklam-ajansi' },
   { path: 'plastik-cerrahi-reklam-ajansi', expectedH1: 'Plastik Cerrahi Reklam Ajansı', expectedCanonical: 'https://www.overseas.marketing/plastik-cerrahi-reklam-ajansi' },
-  { path: 'obezite-cerrahisi-reklam-ajansi', expectedH1: 'Obezite Cerrahisi Reklam Ajansı', expectedCanonical: 'https://www.overseas.marketing/obezite-cerrahisi-reklam-ajansi' },
   { path: 'tup-bebek-reklam-ajansi', expectedH1: 'Tüp Bebek (IVF) Reklam Ajansı', expectedCanonical: 'https://www.overseas.marketing/tup-bebek-reklam-ajansi' },
   { path: 'goz-klinigi-reklam-ajansi', expectedH1: 'Göz Kliniği Reklam Ajansı', expectedCanonical: 'https://www.overseas.marketing/goz-klinigi-reklam-ajansi' },
   { path: 'hastane-reklam-ajansi', expectedH1: 'Hastane Reklam Ajansı', expectedCanonical: 'https://www.overseas.marketing/hastane-reklam-ajansi' },

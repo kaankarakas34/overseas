@@ -2,7 +2,6 @@
   "categories": [
     {"id":"surgery","tr":"Cerrahi branşlar","en":"Surgical specialties"},
     {"id":"dental","tr":"Diş klinikleri","en":"Dental clinics"},
-    {"id":"aesthetic","tr":"Estetik ve dermatoloji","en":"Aesthetics and dermatology"},
     {"id":"specialized","tr":"Diğer uzmanlık alanları","en":"Other specialties"},
     {"id":"institutional","tr":"Kurumlar ve hekimler","en":"Institutions and physicians"}
   ],
@@ -10,15 +9,9 @@
     {"slug":"sac-ekimi-reklam-ajansi","category":"surgery","tr":"Saç ekimi merkezleri","en":"Hair transplant clinics","summary":{"tr":"Hedef dilde hizmet anlatımı, başvuru kanalları ve CRM üzerinden görüşme takibi.","en":"Service information in the target language, enquiry channels and consultation tracking in CRM."}},
     {"slug":"plastik-cerrahi-reklam-ajansi","category":"surgery","tr":"Plastik cerrahi klinikleri","en":"Plastic surgery clinics","summary":{"tr":"Hekim ve hizmet bilgilerinin doğrulanması, içerik planı ve başvurudan görüşmeye geçişin ölçümü.","en":"Verification of physician and service information, content planning and enquiry-to-consultation measurement."}},
     {"slug":"yuz-cerrahisi-reklam-ajansi","category":"surgery","tr":"Yüz cerrahisi klinikleri","en":"Facial surgery clinics","summary":{"tr":"Burun, yüz germe ve göz kapağı için ayrı ameliyat sayfaları, iyileşme takvimi ve başvuru takibi.","en":"Separate pages for rhinoplasty, facelift and eyelid surgery, recovery timelines and enquiry tracking."}},
-    {"slug":"obezite-cerrahisi-reklam-ajansi","category":"surgery","tr":"Obezite cerrahisi klinikleri","en":"Bariatric surgery clinics","summary":{"tr":"Hizmet kapsamını açıklayan içerik, ülke ve dil planlaması, başvuru kaynağı takibi.","en":"Content explaining service scope, country and language planning, and enquiry source tracking."}},
-    {"slug":"ortopedi-reklam-ajansi","category":"surgery","tr":"Ortopedi klinikleri","en":"Orthopaedic clinics","summary":{"tr":"Uzmanlık alanına göre içerik mimarisi, arama niyeti eşlemesi ve nitelikli başvuru ölçümü.","en":"Specialty-specific content architecture, search intent mapping and qualified enquiry measurement."}},
     {"slug":"goz-klinigi-reklam-ajansi","category":"surgery","tr":"Göz klinikleri","en":"Eye clinics","summary":{"tr":"Hedef dilde hizmet sayfaları, reklam mesajı ile sayfa uyumu ve görüşme kaynağı takibi.","en":"Service pages in the target language, ad-to-page message alignment and consultation source tracking."}},
     {"slug":"dis-klinigi-reklam-ajansi","category":"dental","tr":"Diş klinikleri","en":"Dental clinics","summary":{"tr":"Hizmet bazlı arama niyeti, çok dilli açılış sayfaları ve başvurudan randevuya dönüşüm takibi.","en":"Service-specific search intent, multilingual landing pages and enquiry-to-appointment tracking."}},
-    {"slug":"estetik-klinigi-reklam-ajansi","category":"aesthetic","tr":"Estetik klinikleri","en":"Aesthetic clinics","summary":{"tr":"Hizmet kapsamına göre içerik ve kreatif planı, kanal seçimi ve lead niteliği analizi.","en":"Content and creative planning by service scope, channel selection and lead quality analysis."}},
-    {"slug":"medikal-estetik-reklam-ajansi","category":"aesthetic","tr":"Medikal estetik klinikleri","en":"Medical aesthetics clinics","summary":{"tr":"Hizmet bilgisini açıklayan sayfalar, yayın öncesi iddia kontrolü ve kampanya ölçüm planı.","en":"Pages explaining service information, pre-publication claim review and campaign measurement planning."}},
-    {"slug":"dermatoloji-reklam-ajansi","category":"aesthetic","tr":"Dermatoloji klinikleri","en":"Dermatology clinics","summary":{"tr":"Uzmanlık içeriklerinin düzenlenmesi, hedef dilde görünürlük ve başvuru takibi.","en":"Organisation of specialty content, target-language visibility and enquiry tracking."}},
     {"slug":"tup-bebek-reklam-ajansi","category":"specialized","tr":"Tüp bebek (IVF) merkezleri","en":"IVF and fertility clinics","summary":{"tr":"Bilgilendirici içerik, hassas veri toplamayan ilk temas ve kurum ekibine yönlendirme akışı.","en":"Informational content, initial contact without collecting sensitive data, and routing to the facility team."}},
-    {"slug":"fizik-tedavi-reklam-ajansi","category":"specialized","tr":"Fizik tedavi merkezleri","en":"Physiotherapy centres","summary":{"tr":"Hizmet kapsamını anlatan sayfalar, hedef pazar araştırması ve CRM görüşme takibi.","en":"Pages describing service scope, target market research and CRM consultation tracking."}},
     {"slug":"hastane-reklam-ajansi","category":"institutional","tr":"Hastaneler","en":"Hospitals","summary":{"tr":"Çok branşlı site mimarisi, ülke bazlı iletişim ve departmanlar arası lead yönlendirme.","en":"Multi-specialty site architecture, country-specific communication and lead routing between departments."}},
     {"slug":"doktor-reklam-ajansi","category":"institutional","tr":"Hekimler","en":"Physicians","summary":{"tr":"Doğrulanabilir uzmanlık profili, içerik planlaması ve mevcut iletişim kanallarına yönlendirme.","en":"Verifiable professional profiles, content planning and routing to existing contact channels."}},
     {"slug":"klinik-reklam-ajansi","category":"institutional","tr":"Klinikler ve tıp merkezleri","en":"Clinics and medical centres","summary":{"tr":"Hedef pazar önceliği, reklam–SEO koordinasyonu ve satış ekibinin başvuru takibi.","en":"Target market prioritisation, paid search–SEO coordination and sales team enquiry tracking."}},
@@ -27,18 +20,94 @@
   "planningRows": [
     {"slug":"sac-ekimi-reklam-ajansi","question":{"tr":"Hangi dildeki başvurular görüşmeye dönüşüyor?","en":"Which enquiry languages lead to consultations?"},"input":{"tr":"Dil, kaynak sayfa ve CRM görüşme durumu","en":"Language, landing page and CRM consultation status"}},
     {"slug":"dis-klinigi-reklam-ajansi","question":{"tr":"Hangi hizmet sayfaları nitelikli talep getiriyor?","en":"Which service pages bring qualified enquiries?"},"input":{"tr":"Sorgu–sayfa eşlemesi ve randevu durumu","en":"Query-to-page mapping and appointment status"}},
-    {"slug":"obezite-cerrahisi-reklam-ajansi","question":{"tr":"Bilgi talebi ile görüşme talebi nasıl ayrılıyor?","en":"How are information and consultation requests separated?"},"input":{"tr":"Kurumun onayladığı içerik ve CRM aşaması","en":"Facility-approved content and CRM stage"}},
     {"slug":"plastik-cerrahi-reklam-ajansi","question":{"tr":"Hangi kanallar görüşmeye katkı sağlıyor?","en":"Which channels contribute to consultations?"},"input":{"tr":"İzinli içerik kaydı, kanal ve görüşme kaynağı","en":"Content permission records, channel and consultation source"}},
     {"slug":"tup-bebek-reklam-ajansi","question":{"tr":"İlk temas doğru kurum ekibine ulaşıyor mu?","en":"Does the first enquiry reach the right facility team?"},"input":{"tr":"Dil, iletişim tercihi ve yönlendirme durumu","en":"Language, contact preference and routing status"}},
     {"slug":"saglik-turizmi-araci-kurulus-pazarlama","question":{"tr":"Başvuru hangi tesise yönlendiriliyor?","en":"Which facility receives each enquiry?"},"input":{"tr":"Kurum rolü, hizmet kapsamı ve yönlendirme kaydı","en":"Organisation role, service scope and routing record"}}
   ],
+  "other": {
+    "title": {
+      "tr": "Ayrı sayfası olmayan branşlar",
+      "en": "Specialties without their own page"
+    },
+    "intro": {
+      "tr": "Bu branşlar için ayrı rehberimiz yok. Kliniğiniz bu listedeyse genel çalışma düzenini klinik reklam ajansı sayfasında okuyabilirsiniz.",
+      "en": "We do not have separate guides for these specialties. If your clinic is listed here, the clinic advertising page explains how we work."
+    },
+    "link": {
+      "url": "/klinik-reklam-ajansi",
+      "tr": "Klinik reklam ajansı sayfası",
+      "en": "Clinic advertising page"
+    },
+    "columns": {
+      "tr": [
+        "Branş",
+        "Reklam ve pazarlama",
+        "SEO, GEO ve sağlık turizmi"
+      ],
+      "en": [
+        "Specialty",
+        "Advertising and marketing",
+        "SEO, GEO and health tourism"
+      ]
+    },
+    "rows": [
+      {
+        "tr": [
+          "Obezite cerrahisi",
+          "Obezite cerrahisi reklam ajansı, bariatrik cerrahi pazarlama, tüp mide reklamları, yabancı bariatrik hasta bulma",
+          "Bariatrik cerrahi SEO, obezite cerrahisi GEO, obezite sağlık turizmi"
+        ],
+        "en": [
+          "Bariatric surgery",
+          "Bariatric surgery advertising agency, bariatric surgery marketing in Turkey",
+          "Bariatric surgery SEO and GEO, bariatric health tourism"
+        ]
+      },
+      {
+        "tr": [
+          "Ortopedi",
+          "Ortopedi reklam ajansı, ortopedi kliniği pazarlama, ortopedi cerrahı pazarlama, diz protezi reklamı, omurga cerrahisi pazarlama",
+          "Ortopedi kliniği SEO, ortopedi GEO, ortopedi sağlık turizmi, kalça protezi sağlık turizmi"
+        ],
+        "en": [
+          "Orthopaedics",
+          "Orthopaedics advertising agency, orthopaedic surgery marketing",
+          "Orthopaedic clinic SEO and GEO, orthopaedic health tourism"
+        ]
+      },
+      {
+        "tr": [
+          "Dermatoloji",
+          "Dermatoloji reklam ajansı, dermatolog pazarlama, dermatolog dijital iletişim, cilt kliniği reklamları, dermatolog hasta bulma",
+          "Dermatoloji SEO, dermatoloji GEO, dermatoloji sağlık turizmi"
+        ],
+        "en": [
+          "Dermatology",
+          "Dermatology advertising agency, skin clinic marketing",
+          "Dermatology SEO and GEO, dermatology health tourism"
+        ]
+      },
+      {
+        "tr": [
+          "Fizik tedavi",
+          "Fizik tedavi reklam ajansı, rehabilitasyon merkezi pazarlama, robotik fizik tedavi reklamı",
+          "Fizik tedavi SEO, FTR GEO, fizik tedavi sağlık turizmi, FTR sağlık turizmi"
+        ],
+        "en": [
+          "Physiotherapy",
+          "Physiotherapy advertising agency, rehabilitation centre marketing",
+          "Physiotherapy SEO and GEO, rehabilitation health tourism"
+        ]
+      }
+    ]
+  },
   "copy": {
     "tr": {
       "title":"Sağlık Turizmi Branşları ve Sektörler | Overseas",
-      "description":"Diş klinikleri, saç ekimi, plastik cerrahi, tüp bebek, obezite, göz ve hastaneler için özel sağlık turizmi pazarlama çözümleri ve 16 branş rehberi.",
+      "description":"Diş, saç ekimi, plastik cerrahi, tüp bebek ve göz klinikleri ile hastaneler için sağlık turizmi pazarlaması. Obezite, ortopedi ve diğer branşlar da listede.",
       "home":"Ana Sayfa","directory":"Uzmanlık Alanları",
       "h1":"Klinik branşlarına ve kurum türüne göre sağlık turizmi pazarlaması",
-      "intro":"Klinik sahibi, hastane yöneticisi ve uluslararası hasta departmanı için branşa göre reklam, SEO ve CRM planlaması. Mevcut 16 branş ve kurum rehberinden ihtiyacınıza uygun olanı seçin; hedef dil, hizmet kapsamı ve nitelikli başvuru ölçümünü birlikte değerlendirin.",
+      "intro":"Klinik sahibi, hastane yöneticisi ve uluslararası hasta departmanı için branşa göre reklam, SEO ve CRM planlaması. Mevcut 10 branş ve kurum rehberinden ihtiyacınıza uygun olanı seçin; hedef dil, hizmet kapsamı ve nitelikli başvuru ölçümünü birlikte değerlendirin.",
       "all":"Tüm alanlar","filterLabel":"Uzmanlık alanlarını filtrele","results":"rehber gösteriliyor",
       "directoryTitle":"Branş ve kurum rehberleri","detail":"Branş rehberini incele",
       "matrixTitle":"Branşa göre pazarlama planında hangi veriler gerekir?",
@@ -57,10 +126,10 @@
     },
     "en": {
       "title":"Healthcare Sectors & Clinical Specialties | Overseas Marketing",
-      "description":"Marketing, international SEO and CRM planning for clinics, hospitals and medical tourism intermediaries. Explore 16 specialty and organisation guides.",
+      "description":"Marketing, international SEO and CRM planning for clinics, hospitals and medical tourism intermediaries. Explore 10 specialty and organisation guides.",
       "home":"Home","directory":"Clinical Specialties",
       "h1":"Medical tourism marketing by clinical specialty and organisation type",
-      "intro":"Advertising, SEO and CRM planning for clinic owners, hospital managers and international patient teams. Choose from 16 specialty and organisation guides to explore target languages, service scope and qualified enquiry measurement.",
+      "intro":"Advertising, SEO and CRM planning for clinic owners, hospital managers and international patient teams. Choose from 10 specialty and organisation guides to explore target languages, service scope and qualified enquiry measurement.",
       "all":"All areas","filterLabel":"Filter specialty guides","results":"guides shown",
       "directoryTitle":"Specialty and organisation guides","detail":"Explore specialty guide",
       "matrixTitle":"What data informs a specialty marketing plan?",

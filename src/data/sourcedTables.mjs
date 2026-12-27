@@ -129,6 +129,5 @@ export function sourcedTable(slug, isEn = false) {
 
 /** Statik HTML'e tablo eklenen adresler; özgün metni olan branşlar (branchPages.mjs) burada yer almaz (BranchDetailPage, MarketDetailPage ve CityDetailPage ile çizilenler). */
 export const SOURCED_TABLE_PATHS = [
-  ...['estetik-klinigi', 'obezite-cerrahisi', 'dermatoloji', 'medikal-estetik', 'fizik-tedavi', 'ortopedi'].map((name) => `/${name}-reklam-ajansi`),
   '/ingiltere-saglik-turizmi-reklamlari',
 ];

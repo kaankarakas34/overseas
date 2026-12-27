@@ -111,10 +111,9 @@ const ROUTES = [
         <p>
           <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a> | 
           <a href="/dis-klinigi-reklam-ajansi">Diş Kliniği & Dental Turizm</a> | 
-          <a href="/estetik-klinigi-reklam-ajansi">Estetik Kliniği</a> | 
           <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a> | 
           <a href="/yuz-cerrahisi-reklam-ajansi">Yüz Cerrahisi</a> | 
-          <a href="/obezite-cerrahisi-reklam-ajansi">Obezite Cerrahisi</a> | 
+          <a href="/sektorler">Obezite Cerrahisi</a> | 
           <a href="/tup-bebek-reklam-ajansi">Tüp Bebek (IVF)</a> | 
           <a href="/goz-klinigi-reklam-ajansi">Göz Cerrahisi</a> | 
           <a href="/hastane-reklam-ajansi">A Plus Hastane</a> | 
@@ -177,7 +176,7 @@ const ROUTES = [
         <h3>Bağlı Alt Hizmetler ve Çapraz Çözümler</h3>
         <p><strong>Alt Hizmetler:</strong> <a href="/saglik-turizmi-google-ads">Google Ads Yönetimi</a> | <a href="/saglik-turizmi-meta-reklamlari">Meta Reklam Yönetimi</a></p>
         <p><strong>Kardeş Hizmet Merkezleri:</strong> <a href="/hizmetler/web-sitesi-landing-page">Web & Landing Page</a> | <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> | <a href="/hizmetler/icerik-marka-yonetimi">İçerik & Marka</a> | <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a></p>
-        <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Tüm Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/obezite-cerrahisi-reklam-ajansi">Obezite</a>, <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a>)</p>
+        <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Tüm Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/tup-bebek-reklam-ajansi">Tüp Bebek</a>, <a href="/plastik-cerrahi-reklam-ajansi">Plastik Cerrahi</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Tüm Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>, <a href="/fransa-saglik-turizmi-reklamlari">Fransa</a>)</p>
         <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-performans-pazarlama">Sağlık Turizmi Performans Pazarlama Kılavuzu</a> · <a href="/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir">Sağlık turizminde reklam bütçesi nasıl belirlenir?</a></p>
       </section>
@@ -220,7 +219,7 @@ const ROUTES = [
         <h3>Bağlı Alt Hizmetler ve Çapraz Çözümler</h3>
         <p><strong>Alt Hizmetler:</strong> <a href="/saglik-turizmi-landing-page">Sağlık Turizmi Landing Page</a></p>
         <p><strong>Kardeş Hizmet Merkezleri:</strong> <a href="/hizmetler/performans-pazarlama">Performans Pazarlama</a> | <a href="/hizmetler/crm-otomasyon">CRM & Otomasyon</a> | <a href="/hizmetler/uluslararasi-seo-hizmeti">Uluslararası SEO</a></p>
-        <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/obezite-cerrahisi-reklam-ajansi">Obezite</a>)</p>
+        <p><strong>Öncelikli Klinik Branşlar:</strong> <a href="/sektorler">Klinik Branşlar</a> (<a href="/dis-klinigi-reklam-ajansi">Diş</a>, <a href="/sac-ekimi-reklam-ajansi">Saç Ekimi</a>, <a href="/tup-bebek-reklam-ajansi">Tüp Bebek</a>)</p>
         <p><strong>Hedef Pazarlar:</strong> <a href="/ulkeler">Hedef Pazarlar</a> (<a href="/ingiltere-saglik-turizmi-reklamlari">İngiltere</a>, <a href="/almanya-saglik-turizmi-reklamlari">Almanya</a>)</p>
         <p><strong>İlgili Rehber:</strong> <a href="/blog/saglik-turizmi-landing-page-nasil-olmali">Sağlık turizmi landing page nasıl olmalı?</a></p>
       </section>
@@ -317,18 +316,6 @@ const ROUTES = [
     `
   },
   {
-    path: '/estetik-klinigi-reklam-ajansi',
-    title: 'Estetik Kliniği Reklam Ajansı | Medikal Estetik Pazarlaması',
-    description: 'Medikal estetik ve klinik uygulamaları için hedefe yönelik uluslararası reklam yönetimi ve hasta kazanımı.',
-    h1: 'Estetik Kliniği Reklam Ajansı',
-    content: `
-      <section>
-        <h2>Medikal Estetikte Güven ve Görünürlük</h2>
-        <p>Dolgu, botoks ve cilt tedavilerinde yabancı hastaların tercih ettiği klinik markasını inşa ediyoruz.</p>
-      </section>
-    `
-  },
-  {
     path: '/plastik-cerrahi-reklam-ajansi',
     title: 'Plastik Cerrahi Reklam Ajansı | Estetik Cerrahi Pazarlama',
     description: 'Rinoplasti, meme estetiği ve liposuction cerrahları için E-E-A-T uyumlu, yüksek bütçeli uluslararası reklam yönetimi.',
@@ -346,18 +333,6 @@ const ROUTES = [
     description: '',
     h1: '',
     content: '' // Metin BRANCH_PAGES içinden gelir.
-  },
-  {
-    path: '/obezite-cerrahisi-reklam-ajansi',
-    title: 'Obezite Cerrahisi Reklam Ajansı | Bariatrik Cerrahi Pazarlama',
-    description: 'Tüp mide ve gastrik bypass cerrahisi için İngiltere ve İrlanda hastalarına yönelik güven odaklı reklam yönetimi.',
-    h1: 'Obezite Cerrahisi Reklam Ajansı',
-    content: `
-      <section>
-        <h2>Bariatrik Cerrahide Yüksek Nitelikli Hasta Akışı</h2>
-        <p>İngiltere NHS bekleme sürelerini aşmak isteyen bariatrik cerrahi adaylarına yönelik şeffaf ve güvenli hasta süreci kurguluyoruz.</p>
-      </section>
-    `
   },
   {
     path: '/tup-bebek-reklam-ajansi',
@@ -719,54 +694,6 @@ const ROUTES = [
     h1: CLINIC_AD_PAGE.h1,
     lastmod: CLINIC_AD_PAGE.updated,
     content: healthSeoPageHtml(CLINIC_AD_PAGE)
-  },
-  {
-    path: '/dermatoloji-reklam-ajansi',
-    title: 'Dermatoloji Reklam Ajansı | Cilt Kliniği Dijital Pazarlama | Overseas',
-    description: 'Dermatoloji uzmanları ve cilt sağlığı klinikleri için akne, leke, lazer tedavileri ve medikal dermatolojide etik ve mevzuata uygun hasta kazanım yönetimi.',
-    h1: 'Dermatoloji Reklam Ajansı: Cilt Klinikleri İçin Hasta Kazanımı',
-    content: `
-      <section>
-        <h2>Dermatoloji ve Cilt Sağlığında E-E-A-T Odaklı Büyüme</h2>
-        <p>Akne, leke ve lazer tedavilerinde hekimin uzmanlığını ve bilimsel yetkinliğini öne çıkaran etik sağlık pazarlaması.</p>
-      </section>
-    `
-  },
-  {
-    path: '/medikal-estetik-reklam-ajansi',
-    title: 'Medikal Estetik Reklam Ajansı | Botoks & Dolgu Pazarlaması | Overseas',
-    description: 'Medikal estetik hekimleri için botoks, dolgu, gençlik aşısı ve ameliyatsız yüz germe işlemlerinde Meta reklamları ve hasta randevu yönetimi.',
-    h1: 'Medikal Estetik Reklam Ajansı: Ameliyatsız Tedavi Pazarlaması',
-    content: `
-      <section>
-        <h2>Medikal Estetikte Güven ve Doğal Sonuç Odaklı İletişim</h2>
-        <p>Instagram Reels ve TikTok video kreatifleri, tek tıkla WhatsApp randevu akışı ve hasta sadakat sistemleri.</p>
-      </section>
-    `
-  },
-  {
-    path: '/fizik-tedavi-reklam-ajansi',
-    title: 'Fizik Tedavi Reklam Ajansı | FTR Pazarlama & Hasta Edinimi | Overseas',
-    description: 'Robotik rehabilitasyon, nörolojik ve ortopedik fizik tedavi merkezleri için Avrupa, Körfez ve BDT ülkelerinden uzun dönemli hasta kazanımı.',
-    h1: 'Fizik Tedavi Reklam Ajansı: Rehabilitasyon Merkezleri İçin Pazarlama',
-    content: `
-      <section>
-        <h2>Robotik Rehabilitasyon ve FTR Sağlık Turizmi</h2>
-        <p>İnme, omurilik ve nörolojik rehabilitasyon gerektiren uluslararası hastalara yönelik teknoloji ve refakatçi odaklı hasta kurgusu.</p>
-      </section>
-    `
-  },
-  {
-    path: '/ortopedi-reklam-ajansi',
-    title: 'Ortopedi Reklam Ajansı | Ortopedik Cerrahi Pazarlaması | Overseas',
-    description: 'Robotik diz ve kalça protezi, omurga cerrahisi ve spor cerrahisinde İngiltere ve Avrupa hastalarına ulaşan performans ve SEO ajansı.',
-    h1: 'Ortopedi Reklam Ajansı: Eklem Protezi ve Cerrahi Hasta Kazanımı',
-    content: `
-      <section>
-        <h2>İngiltere NHS Bekleme Sürelerini Fırsata Dönüştüren Model</h2>
-        <p>Robotik diz ve kalça protezinde cerrah tecrübesini ve şeffaf iyileşme paketlerini öne çıkaran arama ağı reklamları.</p>
-      </section>
-    `
   },
   {
     path: '/saglik-turizmi-araci-kurulus-pazarlama',

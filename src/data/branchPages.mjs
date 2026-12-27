@@ -390,7 +390,7 @@ const PLASTIC_TR = {
       title: 'Plastik cerrahi reklam ajansı ne yapar?',
       text: [
         'Plastik cerrahi reklam ajansı, cerrahi kliniğin yurt dışında doğru hastaya ulaşmasını, hastanın ameliyatı ve riskini anlayarak başvurmasını ve başvurunun cerraha kadar takip edilmesini sağlar.',
-        'Ameliyat dışı uygulamalar bu sayfanın konusu değildir; onlar için [medikal estetik reklam ajansı](/medikal-estetik-reklam-ajansi) sayfasına bakın. Burun, yüz germe ve göz kapağı ameliyatlarını [yüz cerrahisi reklam ajansı](/yuz-cerrahisi-reklam-ajansi) sayfasında ayrıca anlattık.',
+        'Dolgu ve botoks gibi ameliyatsız uygulamaları aşağıda, [estetik kliniği ve medikal estetik](#estetik-klinigi-medikal-estetik) bölümünde ayrı ele aldık. Burun, yüz germe ve göz kapağı ameliyatlarını [yüz cerrahisi reklam ajansı](/yuz-cerrahisi-reklam-ajansi) sayfasında ayrıca anlattık.',
       ],
     },
     {
@@ -450,6 +450,25 @@ const PLASTIC_TR = {
       ],
     },
     {
+      id: 'estetik-klinigi-medikal-estetik',
+      kicker: 'Ameliyatsız estetik',
+      title: 'Estetik kliniği ve medikal estetik reklam ajansı ne yapar?',
+      text: [
+        'Estetik kliniği reklam ajansı, ameliyatsız uygulama düşünen kişinin doğru kliniğe ulaşmasını sağlar. Medikal estetik pazarlama ile cerrahi reklamı aynı kampanyaya koymayız; çünkü kişinin sorusu, riski ve kalış süresi farklıdır.',
+        'Yurt dışına dönük estetik merkezi reklamlarını yalnız sağlık turizmi yetkisi olan kurum için planlarız. Botoks dolgu reklamları reçeteli ürün adı ve görsel bakımından ülkeye göre değişen sınırlara tabi olabilir; metni hedef ülkenin kuralına göre kontrol ederiz.',
+        'Estetik hekim pazarlama başlığı altında hekimin kendi hesabı da varsa sınırları [doktor marka yönetimi](/doktor-marka-yonetimi) sayfasında okuyun. Estetik kliniği dijital pazarlama planının tamamı için [sağlık turizmi dijital pazarlama](/saglik-turizmi-dijital-pazarlama) sayfasına bakın.',
+      ],
+      table: {
+        head: ['İş', 'Ameliyatsız estetik', 'Estetik cerrahi'],
+        rows: [
+          ['Hastanın ilk sorusu', 'Kim uygular, ne kadar kalıcıdır?', 'Cerrah kim, nerede kalırım?'],
+          ['Medikal estetik SEO', 'Her uygulama için kısa ve ayrı sayfa', 'Her ameliyat için ayrıntılı sayfa'],
+          ['Estetik kliniği dijital iletişim', 'Uygulayan hekimi ve kontrol randevusunu anlatır', 'Ameliyatı, riski ve iyileşmeyi anlatır'],
+          ['Ameliyatsız estetik reklamı', 'Ayrı form ve bütçe', 'Cerrah görüşmesine giden form'],
+        ],
+      },
+    },
+    {
       id: 'cerrahi-maliyet',
       kicker: 'Bütçe',
       title: 'Cerrahi başvurunun maliyeti ne kadar?',
@@ -477,7 +496,7 @@ const PLASTIC_EN = {
       title: 'What does a plastic surgery advertising agency do?',
       text: [
         'It helps a surgical clinic reach the right patients abroad, makes sure they understand the operation and its risks before contacting you, and follows each inquiry until it reaches the surgeon.',
-        'Non-surgical treatments are not covered here; see [medical aesthetics advertising](/medikal-estetik-reklam-ajansi). Rhinoplasty, facelift and eyelid surgery have their own [facial surgery](/yuz-cerrahisi-reklam-ajansi) page.',
+        'Non-surgical treatments such as fillers and botox have their own [aesthetic clinics and medical aesthetics](#estetik-klinigi-medikal-estetik) section below. Rhinoplasty, facelift and eyelid surgery have their own [facial surgery](/yuz-cerrahisi-reklam-ajansi) page.',
       ],
     },
     {
@@ -534,6 +553,25 @@ const PLASTIC_EN = {
         'For SEO, each operation needs its own page reviewed by the surgeon: who may not be suitable, the risks and how recovery progresses. The order of sections is in our [cosmetic surgery page](/blog/estetik-ameliyat-sayfasi-nasil-olmali) guide. For GEO, the surgeon’s name, specialty and facility should be written the same way across sources. Our [GEO page](/saglik-turizmi-geo) explains how we measure it.',
         'Before-and-after images have separate rules on consent, photography and where they may appear. Read the [image rules](/blog/doktor-oncesi-sonrasi-fotograf) before publishing.',
       ],
+    },
+    {
+      id: 'estetik-klinigi-medikal-estetik',
+      kicker: 'Non-surgical aesthetics',
+      title: 'What does an advertising agency do for aesthetic clinics?',
+      text: [
+        'It helps people considering a non-surgical treatment find the right clinic. We do not put medical aesthetics marketing and surgical advertising in the same campaign, because the questions, risks and length of stay differ.',
+        'We plan advertising abroad only for facilities with health tourism authorisation. Botox and filler ads may face limits on prescription product names and images that vary by country, so we check the wording against the target country’s rules.',
+        'If the physician also has a personal account, read the limits under [doctor brand management](/doktor-marka-yonetimi). For the full plan, see [health tourism digital marketing](/saglik-turizmi-dijital-pazarlama).',
+      ],
+      table: {
+        head: ['Task', 'Non-surgical aesthetics', 'Cosmetic surgery'],
+        rows: [
+          ['First question', 'Who performs it and how long does it last?', 'Who is the surgeon and where do I stay?'],
+          ['Medical aesthetics SEO', 'A short, separate page for each treatment', 'A detailed page for each operation'],
+          ['Aesthetic clinic communication', 'Explains the physician and the check-up', 'Explains the operation, risks and recovery'],
+          ['Ads', 'Separate form and budget', 'A form that leads to a surgeon consultation'],
+        ],
+      },
     },
     {
       id: 'cerrahi-maliyet',

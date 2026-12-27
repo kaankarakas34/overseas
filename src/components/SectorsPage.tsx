@@ -99,6 +99,21 @@ export const SectorsPage = ({ onOpenConsultation }: SectorsPageProps) => {
         </div>
       </section>
 
+      <section className={section} aria-labelledby="other-specialties-title">
+        <h2 id="other-specialties-title" className={heading}>{hub.other.title[lang]}</h2>
+        <p className="text-base text-om-muted max-w-[70ch] leading-relaxed mb-6">{hub.other.intro[lang]}{' '}
+          <Link to={href(hub.other.link.url)} className={`font-semibold text-om-blue hover:underline underline-offset-4 ${focus}`}>{hub.other.link[lang]}</Link></p>
+        <div role="region" aria-labelledby="other-specialties-title" tabIndex={0} className={`overflow-x-auto om-glass ${focus}`}>
+          <table className="w-full min-w-[640px] text-left text-[16px]">
+            <caption className="sr-only">{hub.other.title[lang]}</caption>
+            <thead><tr className="bg-om-arctic">{hub.other.columns[lang].map(label => <th key={label} scope="col" className="px-5 py-4 font-semibold">{label}</th>)}</tr></thead>
+            <tbody>{hub.other.rows.map(row => <tr key={row.tr[0]} className="border-t border-om-border align-top">
+              <th scope="row" className="px-5 py-4 font-semibold">{row[lang][0]}</th><td className="px-5 py-4">{row[lang][1]}</td><td className="px-5 py-4 text-om-muted">{row[lang][2]}</td>
+            </tr>)}</tbody>
+          </table>
+        </div>
+      </section>
+
       <section className={section}>
         <div className="rounded-2xl bg-om-navy p-6 text-white sm:p-12">
           <h2 className="mb-4 text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-white text-balance">{copy.reviewTitle}</h2>

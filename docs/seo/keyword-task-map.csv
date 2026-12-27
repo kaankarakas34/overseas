@@ -281,15 +281,15 @@ plastik cerrahi GEO,B03,/plastik-cerrahi-reklam-ajansi,required,CNT-18
 plastik cerrahi SEO,B03,/plastik-cerrahi-reklam-ajansi,required,CNT-18
 plastik cerrahi reklam ajansı,B03,/plastik-cerrahi-reklam-ajansi,primary,CNT-18
 plastik cerrahi sağlık turizmi,B03,/plastik-cerrahi-reklam-ajansi,required,CNT-18
-estetik kliniği dijital iletişim,B04,/medikal-estetik-reklam-ajansi,required,CNT-18
-medikal estetik SEO,B04,/medikal-estetik-reklam-ajansi,required,CNT-18
-medikal estetik pazarlama,B04,/medikal-estetik-reklam-ajansi,required,CNT-18
-medikal estetik reklam ajansı,B04,/medikal-estetik-reklam-ajansi,primary,CNT-18
-bariatrik cerrahi SEO,B05,/obezite-cerrahisi-reklam-ajansi,required,CNT-19
-bariatrik cerrahi pazarlama,B05,/obezite-cerrahisi-reklam-ajansi,required,CNT-19
-obezite cerrahisi GEO,B05,/obezite-cerrahisi-reklam-ajansi,required,CNT-19
-obezite cerrahisi reklam ajansı,B05,/obezite-cerrahisi-reklam-ajansi,primary,CNT-19
-obezite sağlık turizmi,B05,/obezite-cerrahisi-reklam-ajansi,required,CNT-19
+estetik kliniği dijital iletişim,B04,/plastik-cerrahi-reklam-ajansi,required,CNT-18
+medikal estetik SEO,B04,/plastik-cerrahi-reklam-ajansi,required,CNT-18
+medikal estetik pazarlama,B04,/plastik-cerrahi-reklam-ajansi,required,CNT-18
+medikal estetik reklam ajansı,B04,/plastik-cerrahi-reklam-ajansi,required,CNT-18
+bariatrik cerrahi SEO,B05,/sektorler,required,CNT-19
+bariatrik cerrahi pazarlama,B05,/sektorler,required,CNT-19
+obezite cerrahisi GEO,B05,/sektorler,required,CNT-19
+obezite cerrahisi reklam ajansı,B05,/sektorler,required,CNT-19
+obezite sağlık turizmi,B05,/sektorler,required,CNT-19
 IVF GEO,B06,/tup-bebek-reklam-ajansi,required,CNT-20
 IVF pazarlama ajansı,B06,/tup-bebek-reklam-ajansi,required,CNT-20
 fertilite kliniği pazarlama,B06,/tup-bebek-reklam-ajansi,required,CNT-20
@@ -301,21 +301,21 @@ göz kliniği SEO,B07,/goz-klinigi-reklam-ajansi,required,CNT-30
 göz kliniği dijital pazarlama,B07,/goz-klinigi-reklam-ajansi,required,CNT-30
 göz kliniği reklam ajansı,B07,/goz-klinigi-reklam-ajansi,primary,CNT-30
 göz sağlık turizmi,B07,/goz-klinigi-reklam-ajansi,required,CNT-30
-ortopedi GEO,B08,/ortopedi-reklam-ajansi,required,CNT-30
-ortopedi kliniği SEO,B08,/ortopedi-reklam-ajansi,required,CNT-30
-ortopedi kliniği pazarlama,B08,/ortopedi-reklam-ajansi,required,CNT-30
-ortopedi reklam ajansı,B08,/ortopedi-reklam-ajansi,primary,CNT-30
-ortopedi sağlık turizmi,B08,/ortopedi-reklam-ajansi,required,CNT-30
-dermatolog dijital iletişim,B09,/dermatoloji-reklam-ajansi,required,CNT-30
-dermatoloji GEO,B09,/dermatoloji-reklam-ajansi,required,CNT-30
-dermatoloji SEO,B09,/dermatoloji-reklam-ajansi,required,CNT-30
-dermatoloji reklam ajansı,B09,/dermatoloji-reklam-ajansi,primary,CNT-30
-dermatoloji sağlık turizmi,B09,/dermatoloji-reklam-ajansi,required,CNT-30
-FTR GEO,B10,/fizik-tedavi-reklam-ajansi,required,CNT-30
-fizik tedavi SEO,B10,/fizik-tedavi-reklam-ajansi,required,CNT-30
-fizik tedavi reklam ajansı,B10,/fizik-tedavi-reklam-ajansi,primary,CNT-30
-fizik tedavi sağlık turizmi,B10,/fizik-tedavi-reklam-ajansi,required,CNT-30
-rehabilitasyon merkezi pazarlama,B10,/fizik-tedavi-reklam-ajansi,required,CNT-30
+ortopedi GEO,B08,/sektorler,required,CNT-30
+ortopedi kliniği SEO,B08,/sektorler,required,CNT-30
+ortopedi kliniği pazarlama,B08,/sektorler,required,CNT-30
+ortopedi reklam ajansı,B08,/sektorler,required,CNT-30
+ortopedi sağlık turizmi,B08,/sektorler,required,CNT-30
+dermatolog dijital iletişim,B09,/sektorler,required,CNT-30
+dermatoloji GEO,B09,/sektorler,required,CNT-30
+dermatoloji SEO,B09,/sektorler,required,CNT-30
+dermatoloji reklam ajansı,B09,/sektorler,required,CNT-30
+dermatoloji sağlık turizmi,B09,/sektorler,required,CNT-30
+FTR GEO,B10,/sektorler,required,CNT-30
+fizik tedavi SEO,B10,/sektorler,required,CNT-30
+fizik tedavi reklam ajansı,B10,/sektorler,required,CNT-30
+fizik tedavi sağlık turizmi,B10,/sektorler,required,CNT-30
+rehabilitasyon merkezi pazarlama,B10,/sektorler,required,CNT-30
 dental SEO,B11,/blog/dis-klinigi-seo-ve-geo-stratejisi,required,CNT-16
 diş kliniği ChatGPT görünürlüğü,B11,/blog/dis-klinigi-seo-ve-geo-stratejisi,required,CNT-16
 diş kliniği SEO ve GEO,B11,/blog/dis-klinigi-seo-ve-geo-stratejisi,primary,CNT-16

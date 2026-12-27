@@ -13,7 +13,7 @@ const SERVICES = {
   '/antalya-saglik-turizmi-reklam-ajansi': ['Antalya sağlık turizmi reklam ajansı', 'Health tourism advertising agency in Antalya'],
   '/dis-klinigi-reklam-ajansi': ['Diş kliniği reklam ajansı', 'Dental advertising agency'],
   '/sac-ekimi-reklam-ajansi': ['Saç ekimi reklam ajansı', 'Hair transplant advertising agency'],
-  '/estetik-klinigi-reklam-ajansi': ['Estetik kliniği reklam ajansı', 'Advertising agency for aesthetic clinics'],
+  '/plastik-cerrahi-reklam-ajansi': ['Plastik cerrahi reklam ajansı', 'Advertising agency for plastic surgery clinics'],
   '/yuz-cerrahisi-reklam-ajansi': ['Yüz cerrahisi reklam ajansı', 'Facial surgery advertising agency'],
   '/tup-bebek-reklam-ajansi': ['Tüp bebek reklam ajansı', 'IVF advertising agency'],
   '/goz-klinigi-reklam-ajansi': ['Göz kliniği reklam ajansı', 'Eye clinic advertising agency'],
@@ -109,7 +109,7 @@ const TOPICS = [
   [
     ['/blog/sac-ekimi-seo-ve-geo-stratejisi', '/sac-ekimi-reklam-ajansi'],
     ['/blog/ingiltere-sac-ekimi-reklam-stratejisi', '/sac-ekimi-reklam-ajansi'],
-    ['/blog/estetik-ameliyat-sayfasi-nasil-olmali', '/estetik-klinigi-reklam-ajansi', '/yuz-cerrahisi-reklam-ajansi'],
+    ['/blog/estetik-ameliyat-sayfasi-nasil-olmali', '/plastik-cerrahi-reklam-ajansi', '/yuz-cerrahisi-reklam-ajansi'],
     ['/blog/tup-bebek-hedef-ulke-arastirmasi', '/tup-bebek-reklam-ajansi'],
   ],
   // Reklam

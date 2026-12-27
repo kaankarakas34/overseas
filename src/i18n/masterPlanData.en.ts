@@ -366,35 +366,6 @@ export const MASTER_BRANCHES_EN: BranchItem[] = [
     ]
   },
   {
-    slug: 'estetik-klinigi-reklam-ajansi',
-    title: 'Aesthetic Clinic Advertising Agency',
-    badge: 'Medical Aesthetics & Dermatology',
-    seoTitle: 'Aesthetic Clinic Advertising Agency | Medical Aesthetic Marketing',
-    metaDesc: 'Targeted international advertising for aesthetic clinics: Botox, fillers, skin rejuvenation, and non-surgical body contouring.',
-    h1: 'Aesthetic Clinic Advertising Agency: Global Visibility',
-    lead: 'Build an international aesthetic brand that commands premium pricing and attracts discerning foreign medical tourists.',
-    heroStats: [
-      { value: '2.8x', label: 'ROAS Performance' },
-      { value: '24/7', label: 'AI Patient Intake' },
-      { value: 'E-E-A-T', label: 'Medical Authority' },
-      { value: 'Zero', label: 'Compliance Penalties' }
-    ],
-    painPoints: [
-      'Advertising policy restrictions on medical aesthetic treatments on Meta and Google.',
-      'Foreign patients demanding high trust and credentials before committing to medical aesthetic trips.'
-    ],
-    solutionSteps: [
-      'Policy-compliant ad creative frameworks highlighting physician expertise and safety protocols.',
-      'Multilingual aesthetic landing pages with integrated virtual skin consultation bookings.'
-    ],
-    faqs: [
-      {
-        q: 'How do you navigate strict Meta and Google health advertising rules?',
-        a: 'We structure ad copy and imagery strictly around medical expertise and approved health terminology, eliminating account ban risks.'
-      }
-    ]
-  },
-  {
     slug: 'plastik-cerrahi-reklam-ajansi',
     title: 'Plastic Surgery Advertising Agency',
     badge: 'Cosmetic & Reconstructive Surgery',
@@ -434,35 +405,6 @@ export const MASTER_BRANCHES_EN: BranchItem[] = [
     overview: 'Communication that clearly explains the surgeon, risks and recovery for facial operations.',
     highlights: [],
     faq: [],
-  },
-  {
-    slug: 'obezite-cerrahisi-reklam-ajansi',
-    title: 'Bariatric Surgery Advertising Agency',
-    badge: 'Bariatric & Metabolic Surgery',
-    seoTitle: 'Bariatric Surgery Advertising Agency | Weight Loss Surgery Marketing',
-    metaDesc: 'Performance marketing for gastric sleeve and gastric bypass surgeons targeting UK, Irish, and European patients overcoming long waiting lists.',
-    h1: 'Bariatric Surgery Advertising Agency: Patient Growth',
-    lead: 'Helping bariatric surgeons deliver life-changing weight loss treatments to patients in the UK and Ireland facing multi-year healthcare delays.',
-    heroStats: [
-      { value: '£3,200', label: 'Avg. Package Value' },
-      { value: '3-Year', label: 'NHS Waitlist Offset' },
-      { value: 'JCI', label: 'Hospital Standards' },
-      { value: '94%', label: 'Patient Satisfaction' }
-    ],
-    painPoints: [
-      'High medical anxiety regarding post-operative nutrition and travel safety.',
-      'Complex patient qualification requiring strict BMI and medical history screening.'
-    ],
-    solutionSteps: [
-      'Transparent multilingual guides on bariatric procedures and aftercare nutrition plans.',
-      'Automated BMI calculation funnels that instantly qualify surgical candidates.'
-    ],
-    faqs: [
-      {
-        q: 'How do you address patient anxiety regarding bariatric surgery abroad?',
-        a: 'We provide clear educational videos, verified hospital accreditation credentials, and structured aftercare dietitian support programs.'
-      }
-    ]
   },
   {
     slug: 'tup-bebek-reklam-ajansi',

@@ -369,14 +369,14 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
               </Link>
 
               <Link 
-                to="/obezite-cerrahisi-reklam-ajansi" 
+                to="/sektorler" 
                 className="p-3.5 rounded-2xl bg-[#F8FAFC] hover:bg-[#EEF3FB]/50 border border-[#E2E8F0] hover:border-[#446CB5]/40 transition-all group"
               >
                 <strong className="text-xs font-bold text-[#16202E] group-hover:text-[#446CB5] block">
                   {isEn ? "Bariatric / Obesity Surgery" : "Obezite & Bariatrik Cerrahi"}
                 </strong>
                 <span className="text-[11px] text-[#595F69] mt-1 block">
-                  {isEn ? "Tüp mide, BMI criteria, medical triage" : "Tüp mide, BMI kriterleri, ameliyat sonrası takip"}
+                  {isEn ? "Gastric sleeve, BMI criteria, medical triage" : "Tüp mide, BMI kriterleri, ameliyat sonrası takip"}
                 </span>
               </Link>
             </div>

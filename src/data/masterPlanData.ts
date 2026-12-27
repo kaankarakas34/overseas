@@ -1010,34 +1010,6 @@ export const MASTER_BRANCHES: BranchItem[] = [
     ]
   },
   {
-    id: 'estetik-klinigi-reklam-ajansi',
-    slug: 'estetik-klinigi-reklam-ajansi',
-    title: 'Estetik Kliniği Reklam Ajansı',
-    h1: 'Medikal Estetik Klinikleri İçin Reklam ve Dijital Marka Yönetimi',
-    seoTitle: 'Estetik Kliniği Reklam Ajansı | Medikal Estetik Pazarlama | Overseas',
-    metaDesc: 'Medikal estetik kliniklerine özel botoks, dolgu, cilt gençleştirme ve ameliyatsız estetik uygulamalarında dijital reklam ve marka yönetimi.',
-    shortDesc: 'Medikal estetik, ameliyatsız yüz gençleştirme ve medikal dermatoloji uygulamalarında nitelikli randevu akışı.',
-    heroBadge: 'Medikal Estetik Stratejisi',
-    overview: 'Medikal estetik hastaları estetik görünüm, güvenilirlik ve hekim tecrübesine öncelik verir. Video ağırlıklı kreatifler ve sosyal kanıtlarla dönüşümü artırıyoruz.',
-    highlights: [
-      'Instagram, Facebook ve TikTok odaklı estetik video reklam yönetimi',
-      'Lokasyon bazlı hedefleme ile yurt içi ve yurt dışı estetik hastaları',
-      'Hekim kişisel markalama ve klinik güven sinyallerini öne çıkarma',
-      'Medikal estetik yönetmeliklerine uygun reklam dili'
-    ],
-    deliverables: [
-      'Sosyal Medya Reklam Kurgusu',
-      'Hekim Tanıtım Prodüksiyon Stratejisi',
-      'Nitelikli Randevu Takip Modülü'
-    ],
-    keywordsCovered: [
-      'estetik kliniği reklam ajansı', 'medikal estetik reklam ajansı', 'estetik kliniği dijital pazarlama', 'estetik merkezi reklamları'
-    ],
-    faq: [
-      { q: 'Medikal estetik reklamlarında kısıtlamalar nasıl aşılır?', a: 'Platformların (Meta, Google) yayın politikalarına ve mevzuat kurallarına tam uyumlu, bilgilendirici ve güven veren kreatif dili kullanıyoruz.' }
-    ]
-  },
-  {
     id: 'plastik-cerrahi-reklam-ajansi',
     slug: 'plastik-cerrahi-reklam-ajansi',
     title: 'Plastik Cerrahi Reklam Ajansı',
@@ -1079,29 +1051,6 @@ export const MASTER_BRANCHES: BranchItem[] = [
     deliverables: ['Ameliyat sayfaları', 'Cerrah profili', 'Reklam ve başvuru takibi'],
     keywordsCovered: [],
     faq: []
-  },
-  {
-    id: 'obezite-cerrahisi-reklam-ajansi',
-    slug: 'obezite-cerrahisi-reklam-ajansi',
-    title: 'Obezite Cerrahisi Reklam Ajansı',
-    h1: 'Tüp Mide ve Bariatrik Cerrahi Klinikleri İçin Pazarlama Stratejisi',
-    seoTitle: 'Obezite Cerrahisi Reklam Ajansı | Bariatrik Pazarlama | Overseas',
-    metaDesc: 'Tüp mide (Sleeve Gastrectomy), gastric bypass ve bariatrik cerrahi operasyonlarında İngiltere ve İrlanda hastalarına ulaşan reklam ve SEO ajansı.',
-    shortDesc: 'Tüp mide, bariatrik cerrahi ve kilo verme operasyonlarında İngiltere ve Avrupa odaklı nitelikli hasta kazanımı.',
-    heroBadge: 'Bariatrik Cerrahi Uzmanlığı',
-    overview: 'Bariatrik cerrahide hastalar ameliyat öncesi BMI kriterleri, ameliyat ekibi ve beslenme desteği hakkında kapsamlı bilgi arar. Güven ve sağlık takibi odaklı pazarlama kurguluyoruz.',
-    highlights: [
-      'İngiltere NHS bekleme sürelerini analiz eden hedefli Google Ads kampanyaları',
-      'Bariatrik cerrahiye özel BMI hesaplayıcılı etkileşimli landing page\'ler',
-      'Diyetisyen ve psikolog destek paketlerini öne çıkaran reklam metinleri'
-    ],
-    deliverables: [
-      'Bariatrik Cerrahi Pazarlama Planı',
-      'BMI Odaklı Landing Page Kurgusu',
-      'İngiltere / İrlanda Odaklı PPC Kampanyaları'
-    ],
-    keywordsCovered: ['obezite cerrahisi reklam ajansı', 'tüp mide reklamları', 'bariatric surgery marketing Turkey', 'yabancı bariatrik hasta bulma'],
-    faq: [{ q: 'İngiltere bariatrik hastaları için en etkili kanal hangisidir?', a: 'NHS bekleme sürelerinden dolayı Google Ads Arama Ağı ve TikTok üzerindeki gerçek hasta değişim hikayeleri en yüksek dönüşümü sağlar.' }]
   },
   {
     id: 'tup-bebek-reklam-ajansi',
@@ -1199,94 +1148,6 @@ export const MASTER_BRANCHES: BranchItem[] = [
     faq: [
       { q: 'Klinik reklamlarında en çok yapılan hata nedir?', a: 'Yurt içi ve yurt dışı iletişimi aynı hesapta karıştırmaktır. Türkiye’deki hastaya ücretli sağlık reklamı yapılamaz.' },
       { q: 'Klinik randevu dönüşüm oranı nasıl artırılır?', a: 'Önce hangi başvurunun cevapsız kaldığı ölçülür. Kısa form, açık iletişim bilgisi ve zamanında geri dönüş kaybı azaltmaya yardımcı olur.' }
-    ]
-  },
-  {
-    id: 'dermatoloji-reklam-ajansi',
-    slug: 'dermatoloji-reklam-ajansi',
-    title: 'Dermatoloji Reklam Ajansı',
-    h1: 'Dermatoloji Uzmanları ve Cilt Klinikleri İçin Dijital Pazarlama ve Hasta Kazanımı',
-    seoTitle: 'Dermatoloji Reklam Ajansı | Cilt Kliniği Dijital Pazarlama | Overseas',
-    metaDesc: 'Dermatoloji uzmanları ve cilt sağlığı klinikleri için akne, leke, lazer tedavileri ve medikal dermatolojide etik ve mevzuata uygun hasta kazanım yönetimi.',
-    shortDesc: 'Klinik dermatoloji, lazer sistemleri ve medikal cilt tedavilerinde E-E-A-T uyumlu, güven odaklı hasta akışı.',
-    heroBadge: 'Dermatoloji ve Cilt Sağlığı',
-    overview: 'Dermatoloji hastaları cilt problemlerinde hekimin uzmanlığına, kullanılan lazer cihazlarının güvenilirliğine ve tedavi protokollerinin bilimsel temeline güvenir.',
-    highlights: [
-      'Dermatolog hekim profili ve bilimsel yetkinlik odaklı içerik mimarisi',
-      'Akne, leke tedavisi ve lazer dermatoloji için Google Arama Ağı kampanyaları',
-      'Sağlık Bakanlığı tanıtım yönetmeliğine tam uyumlu etik sosyal medya iletişimi',
-      'Hastaların tedavi öncesi ve sonrası beklentilerini yöneten bilgilendirme serileri'
-    ],
-    deliverables: ['Dermatoloji Dijital Pazarlama Planı', 'Google Ads Arama Kampanyası', 'E-E-A-T Uyumlu Web İçerikleri', 'Hasta İletişim Protokolü'],
-    keywordsCovered: ['dermatoloji reklam ajansı', 'dermatolog pazarlama', 'cilt kliniği reklamları', 'dermatoloji SEO', 'dermatolog hasta bulma'],
-    faq: [
-      { q: 'Dermatoloji reklamlarında mevzuat kısıtları nasıl yönetilir?', a: 'Tedavi vaadinde bulunmadan, tanı ve tedavi süreçlerini bilimsel kaynaklarla açıklayan, hasta haklarına ve mevzuata saygılı içerik dili kullanılır.' }
-    ]
-  },
-  {
-    id: 'medikal-estetik-reklam-ajansi',
-    slug: 'medikal-estetik-reklam-ajansi',
-    title: 'Medikal Estetik Reklam Ajansı',
-    h1: 'Medikal Estetik Hekimleri İçin Ameliyatsız Tedavi Pazarlaması ve İtibar Yönetimi',
-    seoTitle: 'Medikal Estetik Reklam Ajansı | Botoks & Dolgu Pazarlaması | Overseas',
-    metaDesc: 'Medikal estetik hekimleri için botoks, dolgu, gençlik aşısı ve ameliyatsız yüz germe işlemlerinde Meta reklamları ve hasta randevu yönetimi.',
-    shortDesc: 'Ameliyatsız yüz gençleştirme, dolgu ve mezoterapi uygulamalarında yüksek dönüşümlü hasta randevu kurgusu.',
-    heroBadge: 'Medikal Estetik Uzmanlığı',
-    overview: 'Medikal estetik dinamik, hızlı karar verilen ancak güven ihtiyacının en yüksek olduğu branşlardan biridir. Doğal sonuçlar ve hekim tekniği pazarlamanın kalbidir.',
-    highlights: [
-      'Instagram Reels ve TikTok için hekim uygulama ve hasta karşılama videoları',
-      'Yurt içi ve sağlık turizmi hastalarına yönelik segmentasyonlu Meta reklamları',
-      'Tek tıkla WhatsApp randevu ve konsültasyon otomasyonu',
-      'Düzenli gelen hastalar için hatırlatma ve takip kurguları'
-    ],
-    deliverables: ['Medikal Estetik Sosyal Medya Yönetimi', 'Meta Lead Reklamları', 'Kreatif Video Planlaması', 'WhatsApp Randevu Akışı'],
-    keywordsCovered: ['medikal estetik reklam ajansı', 'botoks dolgu reklamları', 'estetik hekim pazarlama', 'ameliyatsız estetik reklamı'],
-    faq: [
-      { q: 'Medikal estetikte hasta sadakati nasıl sağlanır?', a: 'Düzenli kontrol hatırlatmaları, işlem sonrası bakım protokolleri ve kişiselleştirilmiş CRM mesajları ile hastanın sürekliliği sağlanır.' }
-    ]
-  },
-  {
-    id: 'fizik-tedavi-reklam-ajansi',
-    slug: 'fizik-tedavi-reklam-ajansi',
-    title: 'Fizik Tedavi Reklam Ajansı',
-    h1: 'Fizik Tedavi ve Rehabilitasyon Merkezleri İçin Uluslararası Hasta Kazanımı',
-    seoTitle: 'Fizik Tedavi Reklam Ajansı | FTR Pazarlama & Hasta Edinimi | Overseas',
-    metaDesc: 'Robotik rehabilitasyon, nörolojik ve ortopedik fizik tedavi merkezleri için Avrupa, Körfez ve BDT ülkelerinden uzun dönemli hasta kazanımı.',
-    shortDesc: 'Robotik rehabilitasyon, felç sonrası tedavi ve omurga sağlığında uluslararası hasta kazanım modelleri.',
-    heroBadge: 'Fizik Tedavi & Rehabilitasyon',
-    overview: 'Fizik tedavi ve rehabilitasyonda hastalar uzun yatış süresi ve refakatçi konaklaması gibi unsurları değerlendirir. Kapsamlı rehabilitasyon paketleri ve cihaz gücü güveni sağlar.',
-    highlights: [
-      'Robotik yürüme cihazları (Lokomat vb.) ve ileri teknoloji ekipman tanıtımları',
-      'Körfez ülkeleri ve BDT pazarlarına yönelik çok dilli hasta edinme kampanyaları',
-      'Hasta refakatçileri için konaklama ve süreç rehberleri',
-      'Uluslararası sigorta ve kurumsal hasta birimi entegrasyonu'
-    ],
-    deliverables: ['FTR Uluslararası Pazarlama Stratejisi', 'Robotik Rehabilitasyon Landing Page', 'Çok Dilli Reklam Yönetimi', 'Hasta Karşılama Protokolü'],
-    keywordsCovered: ['fizik tedavi reklam ajansı', 'rehabilitasyon merkezi pazarlama', 'robotik fizik tedavi reklamı', 'FTR sağlık turizmi'],
-    faq: [
-      { q: 'Uluslararası fizik tedavi hastaları en çok hangi tedavileri arar?', a: 'İnme/felç sonrası nörolojik rehabilitasyon, omurilik yaralanmaları ve skolyoz gibi ileri düzey robotik tedavi gerektiren durumlar en yüksek talebi görür.' }
-    ]
-  },
-  {
-    id: 'ortopedi-reklam-ajansi',
-    slug: 'ortopedi-reklam-ajansi',
-    title: 'Ortopedi Reklam Ajansı',
-    h1: 'Ortopedi Cerrahları ve Eklem Sağlığı Merkezleri İçin Dijital Büyüme Ajansı',
-    seoTitle: 'Ortopedi Reklam Ajansı | Ortopedik Cerrahi Pazarlaması | Overseas',
-    metaDesc: 'Robotik diz ve kalça protezi, omurga cerrahisi ve spor cerrahisinde İngiltere ve Avrupa hastalarına ulaşan performans ve SEO ajansı.',
-    shortDesc: 'Robotik protez cerrahisi, artroskopik işlemler ve omurga cerrahisinde güven odaklı uluslararası hasta akışı.',
-    heroBadge: 'Ortopedik Cerrahi Uzmanlığı',
-    overview: 'Ortopedik cerrahi hastaları hareket kabiliyetini geri kazanmak ister. NHS ve Avrupa sağlık sistemlerindeki uzun protez bekleme süreleri Türkiye için büyük fırsattır.',
-    highlights: [
-      'İngiltere ve Avrupa bekleme sürelerini hedefleyen Google Ads Arama kampanyaları',
-      'Robotik cerrahi ve eklem protezlerinde cerrah tecrübesini anlatan vaka sayfaları',
-      'Ameliyat sonrası fizik tedavi ve rehabilitasyon süreçlerini içeren şeffaf paketler',
-      'Radyolojik görüntü (MR / Röntgen) değerlendirme ve online ön konsültasyon sistemi'
-    ],
-    deliverables: ['Ortopedi Cerrahi Reklam Kurgusu', 'İngiltere Hedefli Protez Landing Page', 'MR Değerlendirme CRM Entegrasyonu'],
-    keywordsCovered: ['ortopedi reklam ajansı', 'ortopedi cerrahı pazarlama', 'diz protezi reklamı', 'kalça protezi sağlık turizmi', 'omurga cerrahisi pazarlama'],
-    faq: [
-      { q: 'İngiltere hastaları ortopedi cerrahisi için neden Türkiye\'yi tercih ediyor?', a: 'NHS\'teki 12-18 ayı aşan protez bekleme süreleri ve Türkiye\'deki robotik cerrahi teknolojilerinin dünya standartlarında olması en belirleyici etkendir.' }
     ]
   },
   {

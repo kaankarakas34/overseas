@@ -50,3 +50,10 @@ Kendi değeri zayıf olan yalnız son gruptur. Öneri (kullanıcı onayı bekler
 | `/dermatoloji-reklam-ajansi`, `/fizik-tedavi-reklam-ajansi`, `/obezite-cerrahisi-reklam-ajansi`, `/ortopedi-reklam-ajansi` | `/sektorler` sayfasına yönlendir; branş adları orada geçsin, yeni metin yazma |
 | `/doktor-reklami-yasak-mi` | `/doktor-reklam-yasagi` ile birleştir (%23 ortak, aynı soru) |
 | `/blog/antalya-saglik-turizmi-danismanligi`, `/blog/antalya-saglik-turizmi-web-sitesi` | Antalya ajans sayfasıyla kapsamını ayır veya birleştir |
+
+### Uygulanan birleştirme (27.12.2026, kullanıcı onayladı)
+
+- `/estetik-klinigi-reklam-ajansi` ve `/medikal-estetik-reklam-ajansi` → `/plastik-cerrahi-reklam-ajansi` (yeni "Estetik kliniği ve medikal estetik" bölümü).
+- `/dermatoloji-reklam-ajansi`, `/fizik-tedavi-reklam-ajansi`, `/obezite-cerrahisi-reklam-ajansi`, `/ortopedi-reklam-ajansi` → `/sektorler` ("Ayrı sayfası olmayan branşlar" tablosu). `/tup-mide-reklam-ajansi` de doğrudan oraya gider.
+- Kapanan sayfaların hedef kelimeleri kalan iki sayfada tek tek arandı; `keyword-task-map.csv` yeni sahipleriyle güncellendi.
+- Doktor yasağı ve Antalya önerileri uygulanmadı.
