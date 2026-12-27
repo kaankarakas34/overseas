@@ -58,7 +58,7 @@ export const GEO_GUIDES = [
     lede: 'ChatGPT’de yer satın alınmaz ve kimse sıra garantisi veremez. Kliniğiniz için yapabileceğiniz işler ise bellidir.',
     answer: { title: 'Kısa cevap', text: 'Kliniğinizin ChatGPT aramasında çıkabilmesi için önce OAI-SearchBot sitenize girebilmelidir. Sonra klinik adı, adres, hekim ve tedavi bilgisi her yerde aynı olmalı, hastanın sorusu sayfada açıkça cevaplanmalıdır. OpenAI, bunlar tamam olsa da yerleşimin garanti olmadığını söyler.' },
     sections: [
-      { id: 'adimlar', title: 'Klinik için altı adım', steps: [
+      { id: 'adimlar', title: 'Klinik için altı adım', outro: 'Kliniğin tek bir kurum olarak tanınması için [klinik entity SEO](/blog/klinik-entity-seo-nedir) yazısına bakın.', steps: [
         ['Tarayıcı iznini kontrol edin', 'robots.txt dosyasında ve güvenlik duvarında OAI-SearchBot engellenmesin.'],
         ['Kurum bilgisini eşitleyin', 'Ad, adres, telefon ve yetki bilgisi sitede, haritada ve sosyal hesaplarda aynı olsun.'],
         ['Hekim sayfalarını tamamlayın', 'Her hekimin uzmanlığı, eğitimi ve çalıştığı kurum açıkça yazsın.'],
@@ -72,13 +72,13 @@ export const GEO_GUIDES = [
         ['Tüp bebekte kimlerle görüşeceğim?', 'Ekip sayfası', 'Yalnız kurucu hekim var'],
         ['Göz ameliyatından sonra kontrol nasıl olur?', 'Takip sayfası', 'Dönüş sonrası anlatılmıyor'],
       ] }, outro: 'Bu bilgiler hastanın işine de yarar. Yalnız yapay zekâ için yazılmış ayrı bir metne ihtiyacınız yoktur.' },
-      { id: 'yapilmayacak', title: 'Nelerden uzak durmalısınız?', bullets: [
+      { id: 'yapilmayacak', title: 'Nelerden uzak durmalısınız?', outro: 'Araç adınızı hiç bilmiyorsa [ChatGPT markamı neden tanımıyor](/blog/chatgpt-markami-neden-tanimiyor) yazısındaki kontrollerle başlayın.', bullets: [
         '“ChatGPT’de birinci sıra” satan tekliflerden',
         'Uydurma hasta yorumu, ödül ve başarı oranından',
         'Aynı metnin ülke adı değiştirilmiş onlarca kopyasından',
         'Hastanın adını veya sağlık bilgisini yapay zekâ araçlarına yazmaktan',
       ] },
-      { id: 'kontrol', title: 'Sonucu nasıl izlersiniz?', intro: 'Her ay aynı on soruyu yeni bir sohbette sorun. Kliniğin geçip geçmediğini, bilginin doğru olup olmadığını ve hangi sayfanın kaynak gösterildiğini yazın.', outro: `Ölçüm tablosunu [yapay zekâ görünürlük analizi](${AUDIT}) rehberinde bulabilirsiniz.` },
+      { id: 'kontrol', title: 'Sonucu nasıl izlersiniz?', intro: 'Her ay aynı on soruyu yeni bir sohbette sorun. Kliniğin geçip geçmediğini, bilginin doğru olup olmadığını ve hangi sayfanın kaynak gösterildiğini yazın.', outro: `Ölçüm tablosunu [yapay zekâ görünürlük analizi](${AUDIT}) rehberinde bulabilirsiniz. Aynı kontrolü [Perplexity](/blog/perplexityde-klinik-nasil-gorunur) ve [Gemini](/blog/geminide-klinik-nasil-gorunur) için de yapın.` },
     ],
     faq: [
       ['Kliniğimi ChatGPT’ye kaydedebilir miyim?', 'Organik yanıtlarda çıkmayı sağlayan bir klinik kayıt formu bilmiyoruz. ChatGPT bilgiyi web aramasından ve iş ortaklarının verilerinden alabilir. Kendi siteniz ve işletme kayıtlarınız bu yüzden önemlidir.'],
@@ -95,7 +95,7 @@ export const GEO_GUIDES = [
     lede: 'You cannot buy a place in ChatGPT’s answers, and nobody can guarantee a position. What your clinic can do, though, is clear.',
     answer: { title: 'Short answer', text: 'To be eligible for ChatGPT search, your site must first be open to OAI-SearchBot. Your clinic’s name, address, doctors and treatments should then be the same everywhere, and your pages should answer patients’ questions clearly. Even then, OpenAI says placement is not guaranteed.' },
     sections: [
-      { id: 'adimlar', title: 'Six steps for clinics', steps: [
+      { id: 'adimlar', title: 'Six steps for clinics', outro: 'To have the clinic recognised as one organisation, see [entity SEO for clinics](/blog/klinik-entity-seo-nedir).', steps: [
         ['Check crawler access', 'Make sure robots.txt and your firewall do not block OAI-SearchBot.'],
         ['Match your details', 'Use the same name, address, phone and authorisation details on your site, maps and social accounts.'],
         ['Complete the doctor pages', 'State each doctor’s specialty, education and workplace.'],
@@ -109,13 +109,13 @@ export const GEO_GUIDES = [
         ['Who will I meet during IVF?', 'Team page', 'Only the founder is shown'],
         ['How do check-ups work after eye surgery?', 'Follow-up page', 'Nothing about the time after returning home'],
       ] }, outro: 'This information helps patients too. You do not need separate text written only for AI.' },
-      { id: 'yapilmayacak', title: 'What should you avoid?', bullets: [
+      { id: 'yapilmayacak', title: 'What should you avoid?', outro: 'If the tool does not know your name at all, start with [why ChatGPT does not recognise your brand](/blog/chatgpt-markami-neden-tanimiyor).', bullets: [
         'Offers that sell “first place in ChatGPT”',
         'Invented reviews, awards and success rates',
         'Dozens of copies of one text with a different country name',
         'Typing patients’ names or health information into AI tools',
       ] },
-      { id: 'kontrol', title: 'How do you follow the results?', intro: 'Ask the same ten questions in a new chat each month. Note whether the clinic appears, whether the information is correct and which page is cited.', outro: `You will find a table for this in our [AI visibility analysis guide](${AUDIT}).` },
+      { id: 'kontrol', title: 'How do you follow the results?', intro: 'Ask the same ten questions in a new chat each month. Note whether the clinic appears, whether the information is correct and which page is cited.', outro: `You will find a table for this in our [AI visibility analysis guide](${AUDIT}). Repeat the check for [Perplexity](/blog/perplexityde-klinik-nasil-gorunur) and [Gemini](/blog/geminide-klinik-nasil-gorunur).` },
     ],
     faq: [
       ['Can I register my clinic with ChatGPT?', 'We know of no clinic registration form that places you in organic answers. ChatGPT can use web search and partners’ data, which is why your own site and business listings matter.'],
@@ -283,14 +283,14 @@ export const GEO_GUIDES = [
         ['Veri', 'Search Console', 'Soru kaydı ve platform raporları'],
         ['Belirsizlik', 'Sıra değişebilir', 'Aynı soruda yanıt da değişebilir'],
       ] } },
-      { id: 'ortak', title: 'Hangi işler ikisine de yarar?', bullets: [
+      { id: 'ortak', title: 'Hangi işler ikisine de yarar?', outro: 'Yalnız ChatGPT tarafını merak ediyorsanız [ChatGPT SEO nedir](/blog/chatgpt-seo-nedir) yazısını okuyun.', bullets: [
         'Sayfanın açılması ve taranabilmesi',
         'Soruya kısa ve doğrudan cevap',
         'Gerçek yazar, tarih ve kaynak',
         'Doğru kurum ve iletişim bilgisi',
         'Başka yerde bulunmayan özgün bilgi',
       ] },
-      { id: 'hangisi', title: 'Hangisinden başlamalısınız?', table: { head: ['Durumunuz', 'İlk iş'], rows: [
+      { id: 'hangisi', title: 'Hangisinden başlamalısınız?', outro: 'Karar vermeden önce bugünkü durumu [yapay zekâ görünürlük analizi](/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir) ile görün.', table: { head: ['Durumunuz', 'İlk iş'], rows: [
         ['Site yeni, sayfalar dizinde değil', 'SEO temeli'],
         ['Google’dan ziyaret var, yapay zekâ yanlış anlatıyor', 'Bilgi düzeltme ve GEO ölçümü'],
         ['Marka biliniyor, sorular cevapsız', 'Cevap veren sayfalar'],
@@ -324,14 +324,14 @@ export const GEO_GUIDES = [
         ['Data', 'Search Console', 'Question records and platform reports'],
         ['Uncertainty', 'Positions can change', 'Answers to the same question can change too'],
       ] } },
-      { id: 'ortak', title: 'Which tasks help both?', bullets: [
+      { id: 'ortak', title: 'Which tasks help both?', outro: 'If you only want the ChatGPT side, read [what ChatGPT SEO is](/blog/chatgpt-seo-nedir).', bullets: [
         'A page that opens and can be crawled',
         'A short, direct answer to the question',
         'A real author, date and sources',
         'Correct company and contact details',
         'Original information not found elsewhere',
       ] },
-      { id: 'hangisi', title: 'Which should you start with?', table: { head: ['Your situation', 'First task'], rows: [
+      { id: 'hangisi', title: 'Which should you start with?', outro: 'Before deciding, check where you stand with an [AI visibility analysis](/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir).', table: { head: ['Your situation', 'First task'], rows: [
         ['New site, pages not indexed', 'SEO foundation'],
         ['Visits from Google, but AI gets you wrong', 'Correct the information and measure GEO'],
         ['Known brand, unanswered questions', 'Pages that answer them'],
@@ -570,7 +570,7 @@ export const GEO_GUIDES = [
     lede: 'Aynı ad ve soyadla çalışan iki hekim varsa arama motoru hangisinin siz olduğunuzu nasıl anlar? Entity SEO bu soruyla ilgilenir.',
     answer: { title: 'Kısa cevap', text: 'Doktor entity SEO, bir hekimin adı, uzmanlığı, çalıştığı kurum ve yayınlarının internette aynı kişiye bağlanmasını sağlayan düzenleme işidir. Merkezinde tek ve güncel bir hekim profili bulunur. Diğer kayıtlar bu profille aynı bilgiyi verir. Bir unvan veya ün kazandırmaz; karışıklığı azaltır.' },
     sections: [
-      { id: 'profil', title: 'Hekim profil sayfasında ne olmalı?', table: { head: ['Bilgi', 'Nasıl yazılır?', 'Dayanak'], rows: [
+      { id: 'profil', title: 'Hekim profil sayfasında ne olmalı?', outro: 'Bu bilgileri kodla işaretlemeyi [schema markup](/blog/schema-markup-ai-gorunurlugunu-etkiler-mi) yazısında anlattık.', table: { head: ['Bilgi', 'Nasıl yazılır?', 'Dayanak'], rows: [
         ['Ad ve unvan', 'Resmî belgedeki gibi, her yerde aynı', 'Diploma ve uzmanlık belgesi'],
         ['Uzmanlık', 'Tescilli uzmanlık adı', 'Uzmanlık belgesi'],
         ['Kurum', 'Bugün çalıştığı yer ve bağlantısı', 'Kurumun hekim listesi'],
@@ -602,7 +602,7 @@ export const GEO_GUIDES = [
     lede: 'If two doctors share a name, how does a search engine know which one is you? Entity SEO deals with this question.',
     answer: { title: 'Short answer', text: 'Entity SEO for doctors makes sure that a doctor’s name, specialty, workplace and publications are connected to the same person online. At its centre is one current profile, and other records give the same information. It does not create a title or fame; it reduces confusion.' },
     sections: [
-      { id: 'profil', title: 'What belongs on a doctor’s profile page?', table: { head: ['Information', 'How to write it', 'Evidence'], rows: [
+      { id: 'profil', title: 'What belongs on a doctor’s profile page?', outro: 'Marking these details up in code is covered in our [schema markup](/blog/schema-markup-ai-gorunurlugunu-etkiler-mi) article.', table: { head: ['Information', 'How to write it', 'Evidence'], rows: [
         ['Name and title', 'As on official documents, the same everywhere', 'Diploma and specialty certificate'],
         ['Specialty', 'The registered name', 'Specialty certificate'],
         ['Workplace', 'Current place, with a link', 'The clinic’s list of doctors'],
@@ -722,7 +722,7 @@ export const GEO_GUIDES = [
         ['Rehber yazısı', 'Article', 'Gerçek yazar ve tarih'],
         ['Hekim sayfası', 'Person veya Physician', 'Yalnız belgeli uzmanlık'],
         ['Sayfa yolu', 'BreadcrumbList', 'Menüdeki sırayla aynı'],
-      ] }, outro: 'Bir türün schema.org’da bulunması, Google’ın onun için özel bir sonuç gösterdiği anlamına gelmez.' },
+      ] }, outro: 'Bir türün schema.org’da bulunması, Google’ın onun için özel bir sonuç gösterdiği anlamına gelmez. Hekim sayfasında bulunması gereken bilgiler [doktor entity SEO](/blog/doktor-entity-seo-nedir) yazısındadır.' },
       { id: 'hatalar', title: 'Sık yapılan hatalar', bullets: [
         'Sayfada görünmeyen soru ve cevabı koda yazmak',
         'Uydurma yıldız puanı eklemek',
@@ -762,7 +762,7 @@ export const GEO_GUIDES = [
         ['Guide', 'Article', 'Real author and date'],
         ['Doctor page', 'Person or Physician', 'Only documented specialties'],
         ['Page path', 'BreadcrumbList', 'Same order as the menu'],
-      ] }, outro: 'A type may exist on schema.org without Google showing a special result for it.' },
+      ] }, outro: 'A type may exist on schema.org without Google showing a special result for it. What a physician page should contain is in [entity SEO for doctors](/blog/doktor-entity-seo-nedir).' },
       { id: 'hatalar', title: 'Common mistakes', bullets: [
         'Adding questions and answers to the code that are not on the page',
         'Inventing star ratings',
@@ -799,8 +799,8 @@ export const GEO_GUIDES = [
         ['Web araması', 'Güncel sayfalar, çoğu zaman bağlantıyla', 'Sayfayı düzeltmek ve taranabilir tutmak'],
         ['İşletme ve harita verisi', 'Adres, telefon, saat', 'Kayıtları güncellemek'],
         ['Kişinin sohbeti ve hafızası', 'Her kişide farklı', 'Ölçümde yeni ve hafızasız sohbet kullanmak'],
-      ] }, outro: 'Araçlar hangi katmanı ne oranda kullandığını açıklamaz. Bu tablo, kontrol sırası için bir yol haritasıdır.' },
-      { id: 'yanlis', title: 'Yanlış bilginin kaynağı nasıl bulunur?', steps: [
+      ] }, outro: 'Araçlar hangi katmanı ne oranda kullandığını açıklamaz. Bu tablo, kontrol sırası için bir yol haritasıdır. Bu bilginin öneriye nasıl dönüştüğü [ChatGPT klinikleri nasıl öneriyor](/blog/chatgpt-klinik-onerilerini-nasil-olusturur) yazısında.' },
+      { id: 'yanlis', title: 'Yanlış bilginin kaynağı nasıl bulunur?', outro: 'Kurum bilgilerini tek kimlikte toplamayı [klinik entity SEO](/blog/klinik-entity-seo-nedir) yazısında anlattık.', steps: [
         ['Cümleyi kaydedin', 'Aracı, tarihi, soruyu ve yanlış cümleyi yazın.'],
         ['Bağlantıyı açın', 'Kaynak gösterildiyse bilgi orada var mı?'],
         ['Aynı cümleyi aratın', 'Eski site, PDF, dizin ve haberleri kontrol edin.'],
@@ -808,7 +808,7 @@ export const GEO_GUIDES = [
         ['Diğer siteye yazın', 'Yanlış cümleyi ve resmî kaynağı kısa bir mesajla gönderin.'],
         ['Yeniden sorun', 'Birkaç hafta sonra aynı soruyla kontrol edin.'],
       ] },
-      { id: 'doktor', title: 'Doktor bilgisinde en sık nereler unutulur?', bullets: [
+      { id: 'doktor', title: 'Doktor bilgisinde en sık nereler unutulur?', outro: 'Hekim için adımlar [doktor entity SEO](/blog/doktor-entity-seo-nedir) yazısındadır.', bullets: [
         'Eski kliniğin hekim listesi',
         'Kongre programı ve özgeçmiş PDF’leri',
         'Randevu ve sağlık portalları',
@@ -837,8 +837,8 @@ export const GEO_GUIDES = [
         ['Web search', 'Current pages, often with links', 'Correct the page and keep it open to crawlers'],
         ['Business and map data', 'Address, phone, opening hours', 'Update the records'],
         ['The person’s chat and memory', 'Different for everyone', 'Measure in a new chat without memory'],
-      ] }, outro: 'The tools do not disclose how much they use each source. The table simply shows an order for checking.' },
-      { id: 'yanlis', title: 'How do you trace wrong information?', steps: [
+      ] }, outro: 'The tools do not disclose how much they use each source. The table simply shows an order for checking. How this turns into a suggestion is explained in [how ChatGPT recommends clinics](/blog/chatgpt-klinik-onerilerini-nasil-olusturur).' },
+      { id: 'yanlis', title: 'How do you trace wrong information?', outro: 'Bringing the clinic’s details together is covered in [entity SEO for clinics](/blog/klinik-entity-seo-nedir).', steps: [
         ['Record the sentence', 'Note the tool, date, question and wrong sentence.'],
         ['Open the link', 'If a source is shown, does it say this?'],
         ['Search for the sentence', 'Check old sites, PDFs, directories and news.'],
@@ -846,7 +846,7 @@ export const GEO_GUIDES = [
         ['Write to the other site', 'Send the wrong sentence and the official source in a short message.'],
         ['Ask again', 'Check with the same question a few weeks later.'],
       ] },
-      { id: 'doktor', title: 'Which records about doctors are often forgotten?', bullets: [
+      { id: 'doktor', title: 'Which records about doctors are often forgotten?', outro: 'The steps for physicians are in [entity SEO for doctors](/blog/doktor-entity-seo-nedir).', bullets: [
         'The former clinic’s list of doctors',
         'Conference programmes and CVs in PDF',
         'Appointment and health portals',

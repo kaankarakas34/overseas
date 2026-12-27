@@ -36,7 +36,7 @@ export const DOCTOR_AD_TR = {
           ['Anlatım', 'Riskleri de söyleyen açık bilgi', '“En iyi”, “garantili”, “ağrısız” gibi vaatler'],
         ],
       },
-      outro: 'Sağlık tesislerine açılıştan sonraki ilk bir ay için ayrı bir sponsorlu tanıtım izni vardır; ayrıntısı [muayenehane rehberinde](/blog/muayenehane-dijital-kimlik-yonetimi). Kuralların tamamı için [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026), ihlalin sonucu için [doktor reklam cezası](/doktor-reklam-cezasi) sayfasına bakın.',
+      outro: 'Sağlık tesislerine açılıştan sonraki ilk bir ay için ayrı bir sponsorlu tanıtım izni vardır; ayrıntısı [muayenehane rehberinde](/blog/muayenehane-dijital-kimlik-yonetimi). Kuralların tamamı için [doktor reklam yasağı](/blog/doktor-reklam-yasagi-2026), ihlalin sonucu için [doktor reklam cezası](/doktor-reklam-cezasi) sayfasına bakın. Kanal bazında cevaplar için [doktorlar Google Ads verebilir mi](/blog/doktor-google-ads-verebilir-mi) ve [doktor Instagram reklamı](/blog/doktor-instagram-reklami-verebilir-mi) yazılarına bakın.',
     },
     {
       id: 'hekim-tesis',
@@ -157,7 +157,7 @@ export const DOCTOR_AD_EN = {
           ['Wording', 'Clear information that also states the risks', 'Promises such as “best”, “guaranteed” or “painless”'],
         ],
       },
-      outro: 'Health facilities have a separate permission for sponsored promotion in the first month after opening; see our [practice guide](/blog/muayenehane-dijital-kimlik-yonetimi). Full details are on the [advertising ban](/blog/doktor-reklam-yasagi-2026) and [penalties](/doktor-reklam-cezasi) pages.',
+      outro: 'Health facilities have a separate permission for sponsored promotion in the first month after opening; see our [practice guide](/blog/muayenehane-dijital-kimlik-yonetimi). Full details are on the [advertising ban](/blog/doktor-reklam-yasagi-2026) and [penalties](/doktor-reklam-cezasi) pages. For answers by channel, see [Google Ads for doctors](/blog/doktor-google-ads-verebilir-mi) and [Instagram ads for doctors](/blog/doktor-instagram-reklami-verebilir-mi).',
     },
     {
       id: 'hekim-tesis',

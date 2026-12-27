@@ -105,7 +105,7 @@ const SITE_GUIDE = {
       },
       {
         id: 'teknik',
-        title: 'Teknik olarak ne kontrol edilir?',
+        title: 'Teknik olarak ne kontrol edilir?', outro: 'Site yayında ama aramada çıkmıyorsa [doktor Google’da nasıl görünür](/blog/reklam-vermeden-doktor-googleda-nasil-gorunur) yazısına bakın.',
         steps: [
           ['Telefonda açın', 'Adres, telefon ve hasta kabul saatleri büyütmeden okunsun.'],
           ['Alan adını kendi adınıza alın', 'Ajans değişse de alan adı, barındırma ve ölçüm hesapları sizde kalsın.'],
@@ -210,7 +210,7 @@ const SITE_GUIDE = {
       },
       {
         id: 'teknik',
-        title: 'What should you check technically?',
+        title: 'What should you check technically?', outro: 'If the site is live but does not appear in search, see [how doctors appear on Google](/blog/reklam-vermeden-doktor-googleda-nasil-gorunur).',
         steps: [
           ['Open it on a phone', 'The address, phone number and consultation hours should be readable without zooming.'],
           ['Register the domain in your own name', 'Keep the domain, hosting and analytics accounts, even if you change agency.'],
@@ -509,7 +509,7 @@ const AUDIT_GUIDE = {
           ['Cevabı ve kaynağı kaydedin', 'Yanlış cümlenin hangi sayfadan geldiğini bulun; düzeltilecek yer orasıdır.'],
           ['Tek cevaba güvenmeyin', 'Aynı soru farklı günlerde farklı cevap verebilir. Soruyu birkaç kez tekrarlayın.'],
         ],
-        outro: `Soru listesi ve puanlama yöntemi [yapay zekâ görünürlük analizi](${AI}) rehberindedir.`,
+        outro: `Soru listesi ve puanlama yöntemi [yapay zekâ görünürlük analizi](${AI}) rehberindedir. Adınız hiç geçmiyorsa [doktor ChatGPT’de nasıl görünür](/blog/doktor-chatgptde-nasil-gorunur) yazısındaki adımlara geçin.`,
       },
       {
         id: 'duzeltme',
@@ -618,7 +618,7 @@ const AUDIT_GUIDE = {
           ['Save the answer and its source', 'Find the page a wrong sentence came from; that is the place to correct.'],
           ['Do not rely on one answer', 'The same question may get a different answer on another day. Ask it several times.'],
         ],
-        outro: `Our [AI visibility analysis](${AI}) guide has a list of questions and a scoring method.`,
+        outro: `Our [AI visibility analysis](${AI}) guide has a list of questions and a scoring method. If your name does not come up at all, follow [how doctors appear in ChatGPT](/blog/doktor-chatgptde-nasil-gorunur).`,
       },
       {
         id: 'duzeltme',

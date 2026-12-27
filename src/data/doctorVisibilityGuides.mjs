@@ -69,7 +69,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
             ['Tedavi sayfaları', 'Kimler için değerlendirilir, riskleri nelerdir, süreç nasıl ilerler? Yalnız kendi alanınızda.'],
             ['İletişim', 'Adres, harita, kabul saatleri. Telefon numarası dokununca aramalı.'],
           ],
-          outro: 'Aynı metni ilçe adlarını değiştirerek çoğaltmayın. Tek ve iyi yazılmış bir sayfa, birbirinin aynı on sayfadan daha yararlıdır.',
+          outro: 'Aynı metni ilçe adlarını değiştirerek çoğaltmayın. Tek ve iyi yazılmış bir sayfa, birbirinin aynı on sayfadan daha yararlıdır. Siteyi bizim hazırlamamızı isterseniz [doktor web sitesi tasarımı](/doktor-web-sitesi-tasarimi) sayfasına bakın.',
         },
         {
           id: 'yasak',
@@ -162,7 +162,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
             ['Treatment pages', 'Who is it considered for, what are the risks and how does it proceed? Only within your own field.'],
             ['Contact', 'Address, map and consultation hours. Tapping the phone number should start a call.'],
           ],
-          outro: 'Do not copy the same text with different district names. One well-written page is more useful than ten identical ones.',
+          outro: 'Do not copy the same text with different district names. One well-written page is more useful than ten identical ones. If you want us to prepare the site, see [website design for doctors](/doktor-web-sitesi-tasarimi).',
         },
         {
           id: 'yasak',

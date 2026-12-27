@@ -33,7 +33,7 @@ export const DIGITAL_MARKETING_PAGE = {
     },
     {
       id: 'strateji',
-      title: 'Sağlık turizmi pazarlama stratejisi nasıl kurulur?',
+      title: 'Sağlık turizmi pazarlama stratejisi nasıl kurulur?', outro: 'Kampanya yerine yalnız yol haritası arıyorsanız [uluslararası hasta kazanımı](/uluslararasi-hasta-kazanimi) sayfasına bakın.',
       intro: 'Strateji, neyi yapmayacağınızı da söyleyen kısa bir karar belgesidir. Biz onu dört adımda çıkarırız.',
       steps: [
         ['Kapasiteyi yazarız', 'Haftada kaç yabancı hasta kabul edebileceğinizi, hangi dillerde konuşabildiğinizi ve hangi branşta güçlü olduğunuzu öğreniriz. Pazarlama hedefi bu sınırın üstünde olamaz.'],
@@ -61,7 +61,7 @@ export const DIGITAL_MARKETING_PAGE = {
     },
     {
       id: 'kanallar',
-      title: 'Dijital pazarlama kanallarının rolleri',
+      title: 'Dijital pazarlama kanallarının rolleri', outro: 'Kanalların uygulama sırası [yurt dışından hasta nasıl bulunur](/blog/yurt-disindan-hasta-nasil-bulunur) rehberinde.',
       intro: 'Sağlık turizmi pazarlama ajansı ile çalışırken en çok burada zaman kaybedilir: her kanaldan aynı sonuç beklenir. Oysa görevleri farklıdır.',
       items: [
         ['Arama reklamı', 'Tedaviyi şimdi arayan kişiye ulaşır. Bütçe durunca görünürlük de durur.'],
@@ -73,7 +73,7 @@ export const DIGITAL_MARKETING_PAGE = {
     },
     {
       id: 'sistem',
-      title: 'Sağlık turizmi dijital dönüşüm sistemi',
+      title: 'Sağlık turizmi dijital dönüşüm sistemi', outro: 'Kayıt tarafının kurulumu [sağlık turizmi CRM nasıl kurulur](/blog/saglik-turizmi-crm-nasil-kurulur) rehberindedir.',
       intro: 'Hasta edinim sistemi dediğimiz şey tek bir yazılım değildir. İlk tıklamadan tedaviye kadar her başvurunun aynı kayıtta izlenmesidir.',
       image: { name: 'crm_ai_dashboard', width: 1200, height: 670, alt: 'Ülkelere göre başvuruları, aday hunisini ve kanal dağılımını gösteren örnek sağlık turizmi CRM paneli', caption: 'Temsilî panel görselidir, müşteri verisi içermez.' },
       items: [

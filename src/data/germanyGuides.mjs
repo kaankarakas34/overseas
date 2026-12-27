@@ -469,7 +469,7 @@ const SEO_GUIDE = {
             ['Türkçe sitede /de/', 'Yönetimi en kolay', 'Reklam verilecekse ayrı site veya hesap şartını hukukçunuzla netleştirin'],
           ],
         },
-        outro: 'Avusturya ve İsviçre için ayrı içeriğiniz yoksa hreflang değeri olarak yalnız “de” yeterlidir. “de-DE” de geçerlidir; bölge kodunu gerçekten o ülkeye özel sayfanız olduğunda kullanın.',
+        outro: 'Avusturya ve İsviçre için ayrı içeriğiniz yoksa hreflang değeri olarak yalnız “de” yeterlidir. “de-DE” de geçerlidir; bölge kodunu gerçekten o ülkeye özel sayfanız olduğunda kullanın. Etiketlerin kontrolü [sağlık sitelerinde hreflang ve canonical](/blog/saglik-sitelerinde-hreflang-canonical) rehberinde.',
       },
       {
         id: 'almanca-sayfa',
@@ -566,7 +566,7 @@ const SEO_GUIDE = {
             ['/de/ on the Turkish site', 'Easiest to manage', 'If you plan to advertise, clarify the separate site or account condition with your lawyer'],
           ],
         },
-        outro: 'If you have no separate content for Austria and Switzerland, the hreflang value “de” is enough. “de-DE” is also valid; use region codes only for pages made for that country.',
+        outro: 'If you have no separate content for Austria and Switzerland, the hreflang value “de” is enough. “de-DE” is also valid; use region codes only for pages made for that country. Checking the tags is covered in [hreflang and canonical on health sites](/blog/saglik-sitelerinde-hreflang-canonical).',
       },
       {
         id: 'almanca-sayfa',

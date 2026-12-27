@@ -447,7 +447,7 @@ const COUNTRY_GUIDE = {
     sections: [
       {
         id: 'olcutler',
-        title: 'Hangi beş ölçüte bakılır?',
+        title: 'Hangi beş ölçüte bakılır?', outro: 'Konuya yeni başlıyorsanız önce [yurt dışı SEO nedir](/blog/yurtdisi-seo-nedir) yazısını okuyun.',
         table: {
           head: ['Ölçüt', 'Sorulacak soru', 'Nereden bakılır?'],
           rows: [
@@ -541,7 +541,7 @@ const COUNTRY_GUIDE = {
     sections: [
       {
         id: 'olcutler',
-        title: 'Which five criteria matter?',
+        title: 'Which five criteria matter?', outro: 'If the topic is new to you, first read [what international SEO is](/blog/yurtdisi-seo-nedir).',
         table: {
           head: ['Criterion', 'Question to ask', 'Where to look'],
           rows: [

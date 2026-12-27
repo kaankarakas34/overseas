@@ -502,7 +502,7 @@ const LANGUAGE_GUIDE = {
           'Her dil sürümünün canonical etiketi kendi adresini göstersin; hepsi Türkçe sayfayı göstermesin.',
           'Ziyaretçiyi konumuna veya tarayıcı diline göre otomatik yönlendirmeyin. Dil seçimini görünür bir bağlantıyla kişiye bırakın.',
         ],
-        outro: `Karşılığı olmayan sayfaya hreflang eklemeyin. Arama tarafını bizim yönetmemizi isterseniz [uluslararası SEO](${SEO_SERVICE}) sayfasına bakın.`,
+        outro: `Karşılığı olmayan sayfaya hreflang eklemeyin. Arama tarafını bizim yönetmemizi isterseniz [uluslararası SEO](${SEO_SERVICE}) sayfasına bakın. Sık hatalar ve kontrol sırası [sağlık sitelerinde hreflang ve canonical](/blog/saglik-sitelerinde-hreflang-canonical) rehberinde.`,
       },
     ],
     faq: [
@@ -593,7 +593,7 @@ const LANGUAGE_GUIDE = {
           'The canonical tag of each version should point to its own address, not to the Turkish page.',
           'Do not redirect visitors automatically by location or browser language. Let people choose with a visible link.',
         ],
-        outro: `Do not add hreflang to pages without an equivalent. If you would like us to manage search, see [international SEO](${SEO_SERVICE}).`,
+        outro: `Do not add hreflang to pages without an equivalent. If you would like us to manage search, see [international SEO](${SEO_SERVICE}). Common errors and the checking order are in [hreflang and canonical on health sites](/blog/saglik-sitelerinde-hreflang-canonical).`,
       },
     ],
     faq: [

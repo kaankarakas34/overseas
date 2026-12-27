@@ -35,7 +35,7 @@ export const HEALTH_AD_PAGE = {
     },
     {
       id: 'hizmetler',
-      title: 'Size uygun çalışma hangisi?',
+      title: 'Size uygun çalışma hangisi?', outro: 'Klinik sahibiyseniz [klinik reklam ajansı](/klinik-reklam-ajansi) sayfası size daha yakındır. Yalnız hesap yönetimi arıyorsanız [sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi) sayfasına geçin.',
       items: [
         ['Hekimseniz', 'Uzmanlığınızın Google’da ve yapay zekâ yanıtlarında doğru görünmesi için çalışırız. Kapsamı [doktor reklam ajansı](/doktor-reklam-ajansi) sayfasında bulabilirsiniz.'],
         ['Hastaneyseniz', 'Birden çok branşın sayfasını, hekim profilini ve dil sürümünü tek düzende toplarız. Ayrıntısı [hastane reklam ajansı](/hastane-reklam-ajansi) sayfasındadır.'],

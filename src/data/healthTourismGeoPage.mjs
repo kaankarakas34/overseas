@@ -29,11 +29,11 @@ export const HEALTH_GEO_PAGE = {
           ['Ameliyattan sonra sorun yaşarsam ne olur?', 'Takip, iletişim ve kontrol düzeni', 'Tedavi sonrası bilgi sayfası'],
         ],
       },
-      outro: 'Bu tablodaki sorular örnektir. Çalışmaya başlarken soruları hedef ülkenize, dilinize ve tedavinize göre birlikte yazarız.',
+      outro: 'Bu tablodaki sorular örnektir. Çalışmaya başlarken soruları hedef ülkenize, dilinize ve tedavinize göre birlikte yazarız. Araçların farklarını [Perplexity’de klinik görünürlüğü](/blog/perplexityde-klinik-nasil-gorunur), [Gemini’de klinik görünürlüğü](/blog/geminide-klinik-nasil-gorunur) ve [Google AI Overviews](/blog/google-ai-overviews-saglik-turizmini-nasil-degistiriyor) yazılarında anlattık.',
     },
     {
       id: 'kapsam',
-      title: 'Klinik GEO danışmanlığının kapsamı',
+      title: 'Klinik GEO danışmanlığının kapsamı', outro: 'Kliniğin adının başka sitelerde nasıl geçtiğini [marka bahsi](/blog/saglik-markalari-icin-brand-mention-stratejisi) yazısında ele aldık.',
       items: [
         ['Mevcut yanıtların tespiti', 'Belirlenen soruları ChatGPT, Gemini, Perplexity ve Google’da sorar; kliniğinizin geçip geçmediğini, hangi bilginin yanlış olduğunu ve hangi sitenin kaynak gösterildiğini kaydederiz.'],
         ['Kurum ve hekim bilgisi', 'Klinik adı, adres, hekim uzmanlığı ve yetki bilgisini sitenin her yerinde aynı hale getiririz. Bu bilginin neden belirleyici olduğunu [klinik entity SEO](/blog/klinik-entity-seo-nedir) yazısında anlattık.'],
@@ -80,7 +80,7 @@ export const HEALTH_GEO_PAGE = {
           ['Nitelikli başvuru', 'Kliniğin CRM kaydı', 'Gelen kişinin tedaviye uygun olup olmadığını'],
         ],
       },
-      outro: 'Her hasta bağlantıya tıklamaz; bazıları kliniğin adını sonradan Google’da arar. Bu nedenle ziyaret sayısı tek başına GEO’nun etkisini göstermez.',
+      outro: 'Her hasta bağlantıya tıklamaz; bazıları kliniğin adını sonradan Google’da arar. Bu nedenle ziyaret sayısı tek başına GEO’nun etkisini göstermez. Bugünkü durumunuzu [yapay zekâ görünürlük testi](/saglik-turizmi-yapay-zeka-gorunurluk-testi) ile görebilirsiniz.',
     },
     {
       id: 'sinirlar',

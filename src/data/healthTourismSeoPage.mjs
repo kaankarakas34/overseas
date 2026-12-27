@@ -29,11 +29,11 @@ export const HEALTH_SEO_PAGE = {
           ['Eve dönünce ne olacak?', 'aftercare following surgery abroad', 'Takip süreci ve iletişim bilgisi'],
         ],
       },
-      outro: 'Kelime araştırmasını bu sorulara göre gruplarız. Aynı soruya iki sayfa açmayız; sayfalar birbiriyle yarışınca Google’ın hangisini göstereceği belirsizleşir.',
+      outro: 'Kelime araştırmasını bu sorulara göre gruplarız. Aynı soruya iki sayfa açmayız; sayfalar birbiriyle yarışınca Google’ın hangisini göstereceği belirsizleşir. Yabancı dilde aramanın temeli [yurt dışı SEO nedir](/blog/yurtdisi-seo-nedir) yazısındadır.',
     },
     {
       id: 'kapsam',
-      title: 'Klinik SEO çalışmasının kapsamı',
+      title: 'Klinik SEO çalışmasının kapsamı', outro: 'Branşa göre örnekler: [saç ekimi SEO ve GEO](/blog/sac-ekimi-seo-ve-geo-stratejisi) ile [diş kliniği SEO ve GEO](/blog/dis-klinigi-seo-ve-geo-stratejisi).',
       items: [
         ['Tedavi ve branş sayfaları', 'Her tedavinin süreç, uygunluk, risk, iyileşme ve fiyat unsurlarını tek sayfada toplarız. Tıbbi bilgiyi kliniğin hekimi onaylar. Diş alanındaki yaklaşımımızı [diş kliniği reklam ajansı](/dis-klinigi-reklam-ajansi) sayfasında görebilirsiniz.'],
         ['Çok dilli site yapısı', 'Her dil için ayrı adres kurar, dil sürümlerini hreflang ile eşleştiririz. Metni kelime kelime çevirmek yerine o ülkedeki hastanın kullandığı ifadeyi buluruz. Yapıyı [çok dilli web sitesi rehberinde](/saglik-turizmi/cok-dilli-web-sitesi) anlattık.'],

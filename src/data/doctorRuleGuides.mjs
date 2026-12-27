@@ -532,7 +532,7 @@ export const DOCTOR_RULE_GUIDES = [
         },
         {
           id: 'hekim-yolu',
-          title: 'Hekim reklam vermeden yabancı hastaya nasıl ulaşır?',
+          title: 'Hekim reklam vermeden yabancı hastaya nasıl ulaşır?', outro: 'Türkiye’deki hastaya dönük kurallar ayrıdır: [doktorlar Google Ads verebilir mi](/blog/doktor-google-ads-verebilir-mi) ve [doktor Instagram reklamı](/blog/doktor-instagram-reklami-verebilir-mi).',
           items: [
             ['Tesisin sayfası', 'Uzmanlık, konuştuğunuz diller ve yayınlar hedef dilde tamamlanır.'],
             ['Mesleki ağ', 'Yabancı meslektaşlarla [LinkedIn](/doktorlar-icin-linkedin-pazarlamasi) ve kongrelerde iletişim kurulur.'],
@@ -606,7 +606,7 @@ export const DOCTOR_RULE_GUIDES = [
         },
         {
           id: 'hekim-yolu',
-          title: 'How can a doctor reach patients abroad without ads?',
+          title: 'How can a doctor reach patients abroad without ads?', outro: 'Rules for patients in Türkiye are separate: see [Google Ads for doctors](/blog/doktor-google-ads-verebilir-mi) and [Instagram ads for doctors](/blog/doktor-instagram-reklami-verebilir-mi).',
           items: [
             ['The facility’s page', 'Complete your specialty, languages and publications in the patient’s language.'],
             ['Professional network', 'Meet colleagues abroad on [LinkedIn](/doktorlar-icin-linkedin-pazarlamasi) and at congresses.'],

@@ -273,7 +273,7 @@ export const SOCIAL_CONTENT_GUIDES = [
         },
         {
           id: 'akis',
-          title: 'Bir içerik yayına nasıl hazırlanır?',
+          title: 'Bir içerik yayına nasıl hazırlanır?', outro: 'Çekim ve montaj desteği için [içerik prodüksiyon](/hizmetler/icerik-produksiyon) sayfasına bakın.',
           steps: [
             ['Soruyu yazın', 'Hastanın kullandığı kelimelerle, tek cümle.'],
             ['Kaynağı bulun', 'Kılavuz, hakemli çalışma veya resmî sağlık kurumu.'],
@@ -360,7 +360,7 @@ export const SOCIAL_CONTENT_GUIDES = [
         },
         {
           id: 'akis',
-          title: 'How does a post get ready to publish?',
+          title: 'How does a post get ready to publish?', outro: 'For filming and editing support, see [content production](/hizmetler/icerik-produksiyon).',
           steps: [
             ['Write the question', 'One sentence, in the patient’s own words.'],
             ['Find the source', 'A guideline, a peer-reviewed study or an official health body.'],

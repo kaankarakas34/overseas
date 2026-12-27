@@ -52,7 +52,7 @@ export const DOCTOR_BRAND_TR = {
         ['Nasıl anlatıyorsunuz?', 'Muayenedeki konuşma biçiminizi dinler, metinleri ona yaklaştırırız. Hasta karşısında başka biriyle karşılaşmamalı.'],
         ['Neyi söylemeyeceksiniz?', 'Fiyat, üstünlük, sonuç vaadi ve hasta mahremiyeti için baştan yazılı bir sınır koyarız.'],
       ],
-      outro: 'Doktor markalaşma danışmanlığında bu metin hazır olmadan tasarıma ve paylaşıma geçmeyiz. Biyografi örneği [doktor web sitesi rehberinde](/blog/doktor-web-sitesi-nasil-olmali).',
+      outro: 'Doktor markalaşma danışmanlığında bu metin hazır olmadan tasarıma ve paylaşıma geçmeyiz. Biyografi örneği [doktor web sitesi rehberinde](/blog/doktor-web-sitesi-nasil-olmali). Tanıtım yasağı içinde nasıl kurulacağını [doktor kişisel markası](/blog/doktor-kisisel-marka-reklam-yasagi) yazısında anlattık.',
     },
     {
       id: 'mevzuat',
@@ -79,7 +79,7 @@ export const DOCTOR_BRAND_TR = {
         ['SEO', 'Google’ın bu sayfaları bulmasını ve adınızla uzmanlığınızı eşleştirmesini kolaylaştırır.'],
         ['GEO', 'ChatGPT ve Gemini gibi araçların doğru kaynağa ulaşıp ulaşmadığına bakar. Yanlış cevabın hangi sayfadan geldiğini bulmaya çalışırız.'],
       ],
-      outro: 'Bu iki çalışmanın ayrıntısı [doktorlar için SEO ve GEO](/doktorlar-icin-seo-ve-geo) sayfasındadır.',
+      outro: 'Bu iki çalışmanın ayrıntısı [doktorlar için SEO ve GEO](/doktorlar-icin-seo-ve-geo) sayfasındadır. Tek tek adımlar için [doktor ChatGPT’de nasıl görünür](/blog/doktor-chatgptde-nasil-gorunur) ve [doktor entity SEO](/blog/doktor-entity-seo-nedir) yazılarını okuyun.',
     },
     {
       id: 'sosyal-medya',
@@ -118,7 +118,7 @@ export const DOCTOR_BRAND_TR = {
           ['Hekim ayrılırsa', 'Kendi sitesi ve hesabı onda kalır', 'Kurum sayfası güncellenir'],
         ],
       },
-      outro: 'Sağlık turizminde ikisi aynı bilgiyi göstermelidir. Yabancı hastaya yönelik çalışma, yetkili kurumun kanallarında yürür; kurallar [yurt dışına reklam](/blog/doktor-yurt-disina-reklam-verebilir-mi) yazısında.',
+      outro: 'Sağlık turizminde ikisi aynı bilgiyi göstermelidir. Yabancı hastaya yönelik çalışma, yetkili kurumun kanallarında yürür; kurallar [yurt dışına reklam](/blog/doktor-yurt-disina-reklam-verebilir-mi) yazısında. Kurumun kendi tanıtımı [sağlık reklam ajansı](/saglik-reklam-ajansi) sayfasındadır.',
     },
     {
       id: 'olcum',
@@ -196,7 +196,7 @@ export const DOCTOR_BRAND_EN = {
         ['How do you explain things?', 'We listen to how you speak to patients and keep the text close to it. Patients should not meet a different person in the consulting room.'],
         ['What will you not say?', 'We agree written limits on prices, superiority claims, promised results and patient privacy from the start.'],
       ],
-      outro: 'We do not move on to design or posting until this text is ready. Our [doctor website guide](/blog/doktor-web-sitesi-nasil-olmali) has a biography example.',
+      outro: 'We do not move on to design or posting until this text is ready. Our [doctor website guide](/blog/doktor-web-sitesi-nasil-olmali) has a biography example. We explain how to build it within the ban in [personal branding for doctors](/blog/doktor-kisisel-marka-reklam-yasagi).',
     },
     {
       id: 'mevzuat',
@@ -223,7 +223,7 @@ export const DOCTOR_BRAND_EN = {
         ['SEO', 'Helps Google find these pages and connect your name with your specialty.'],
         ['GEO', 'Checks whether tools such as ChatGPT and Gemini reach the right source. When an answer is wrong, we try to find the page it came from.'],
       ],
-      outro: 'Both are explained on our [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo) page.',
+      outro: 'Both are explained on our [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo) page. For the steps, read [how doctors appear in ChatGPT](/blog/doktor-chatgptde-nasil-gorunur) and [entity SEO for doctors](/blog/doktor-entity-seo-nedir).',
     },
     {
       id: 'sosyal-medya',
@@ -262,7 +262,7 @@ export const DOCTOR_BRAND_EN = {
           ['If the doctor leaves', 'Keeps their own website and account', 'Updates its page'],
         ],
       },
-      outro: 'In medical tourism, both should show the same facts. Work aimed at foreign patients runs through the authorised facility’s channels; the rules are in our article on [advertising abroad](/blog/doktor-yurt-disina-reklam-verebilir-mi).',
+      outro: 'In medical tourism, both should show the same facts. Work aimed at foreign patients runs through the authorised facility’s channels; the rules are in our article on [advertising abroad](/blog/doktor-yurt-disina-reklam-verebilir-mi). Promotion for the facility itself is on our [healthcare advertising](/saglik-reklam-ajansi) page.',
     },
     {
       id: 'olcum',

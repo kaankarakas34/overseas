@@ -283,7 +283,7 @@ export const DOCTOR_LAW_GUIDES = [
             ['Hedef ülkenin hukuku', 'Örneğin Almanya’da sağlık reklamına özel yasa vardır.'],
             ['Platform politikası', 'Google ve Meta’nın sağlık kuralları. Değişebilir; kampanyadan önce yeniden okunur.'],
           ],
-          outro: 'Uygulama adımları [sağlık turizmi reklamı nasıl verilir](' + HOWTO + ') sayfasında.',
+          outro: 'Uygulama adımları [sağlık turizmi reklamı nasıl verilir](' + HOWTO + ') sayfasında. Kanal kanal cevaplar: [doktorlar için Google Ads](/blog/doktor-google-ads-verebilir-mi), [doktorlar için Instagram reklamı](/blog/doktor-instagram-reklami-verebilir-mi) ve [sağlık turizminde ChatGPT reklamı](/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi).',
         },
         {
           id: 'kontrol',
@@ -383,7 +383,7 @@ export const DOCTOR_LAW_GUIDES = [
             ['The target country’s law', 'Germany, for example, has its own law on health advertising.'],
             ['Platform policy', 'The health rules of Google and Meta. They can change, so read them again before each campaign.'],
           ],
-          outro: 'The practical steps are in [how to advertise health tourism](' + HOWTO + ').',
+          outro: 'The practical steps are in [how to advertise health tourism](' + HOWTO + '). Answers by channel: [Google Ads for doctors](/blog/doktor-google-ads-verebilir-mi), [Instagram ads for doctors](/blog/doktor-instagram-reklami-verebilir-mi) and [ChatGPT ads in health tourism](/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi).',
         },
         {
           id: 'kontrol',
@@ -482,7 +482,7 @@ export const DOCTOR_LAW_GUIDES = [
             ['Cevapları yazın', 'Uzmanlık alanınızda, kaynağıyla ve risklerini söyleyerek.'],
             ['Tarih koyun', 'Sitede son güncelleme tarihi ve editör iletişimi bulunsun.'],
           ],
-          outro: 'Google ve yapay zekâ cevaplarında bulunmak için reklam şart değildir: [doktorlar için SEO ve GEO](/doktorlar-icin-seo-ve-geo).',
+          outro: 'Google ve yapay zekâ cevaplarında bulunmak için reklam şart değildir: [doktorlar için SEO ve GEO](/doktorlar-icin-seo-ve-geo). Kısa cevap için [doktor reklamı yasak mı](/doktor-reklam-yasagi), on adımlık liste için [doktor reklamı nasıl yapılır](/doktor-reklami-nasil-yapilir) sayfasına bakın.',
         },
       ],
       faq: [
@@ -565,7 +565,7 @@ export const DOCTOR_LAW_GUIDES = [
             ['Write the answers', 'Within your specialty, with sources and the risks.'],
             ['Add dates', 'Show the last update and contact details for the site’s editor.'],
           ],
-          outro: 'You do not need ads to appear on Google and in AI answers: [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo).',
+          outro: 'You do not need ads to appear on Google and in AI answers: [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo). In Turkish, we also have a [short answer on the ban](/doktor-reklam-yasagi) and a [ten-step list](/doktor-reklami-nasil-yapilir).',
         },
       ],
       faq: [
