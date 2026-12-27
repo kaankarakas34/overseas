@@ -82,3 +82,18 @@ Yöntem: aynı betiğin topladığı JSON-LD blokları; sözdizimi, tür, zorunl
 - Kaldırılan: dayanağı olmayan `priceRange` ve kuruluş profili olmayan kod deposu bağlantısı.
 - Eksik: rehberlerin ilk yayın tarihi (`datePublished`) ve yapılandırılmış veride görsel yok. Tarih uydurulmadı; `dateModified` var.
 - Sınır: yapılandırılmış veri sıralama veya yapay zekâ yanıtında yer alma garantisi vermez.
+
+## TECH-08: yapısal veri ve görünen içerik (27.12.2026)
+
+Yöntem: site haritasındaki 186 sayfanın statik HTML'inde JSON-LD kayıtları görünen metinle karşılaştırıldı (`node scripts/verifySchemaVisible.mjs`, derlemeden sonra çalışır).
+
+| Bulgu | Önce | Sonra |
+|---|---|---|
+| FAQPage cevabı sayfa HTML'inde yok | 85 | 0 |
+| BreadcrumbList olmayan sayfa (ana sayfa hariç) | 1 (`/b2b-linkedin-outreach`) | 0 |
+| Yol adı görünen başlıktan farklı | 4 | 1 (`/hizmetler/geo-generative-engine-optimization`, menüdeki kısa ad; bilinçli) |
+| İngilizce sayfada Türkçe yol basamağı | hizmet, branş, pazar, şehir ve kurumsal sayfalar | yalnız İngilizcesi olmayan makaleler |
+
+Neden: kapalı soru kutuları cevabı DOM'a hiç yazmıyordu. Artık cevap `hidden` ile sayfada durur, ekrandaki görünüm aynıdır. Testte iki istisna var: ilk basamak ("Ana Sayfa") logonun bağlantısıdır, son basamak sayfanın kısa adı olabilir.
+
+Canlı kontrol: 10 sayfa, iki dil, 375 ve 1280 px; soru kutuları açılıp kapanıyor, taşma ve hata yok (`22af082`). Açık: Google Zengin Sonuç testi çalıştırılmadı.
