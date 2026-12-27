@@ -213,7 +213,7 @@ export const DOCTOR_AD_EN = {
           ['Which article do you rely on?', 'They should be able to show it in the regulation'],
         ],
       },
-      outro: 'More detail in Turkish: [is doctor advertising banned](/doktor-reklam-yasagi), [the regulation article by article](/doktor-reklam-yonetmeligi) and [the steps that are allowed](/doktor-reklami-nasil-yapilir).',
+      outro: 'More detail: [the regulation article by article](/doktor-reklam-yonetmeligi) and [the steps that are allowed](/doktor-reklami-nasil-yapilir). In Turkish: [is doctor advertising banned](/doktor-reklam-yasagi).',
     },
     {
       id: 'hazirlik',

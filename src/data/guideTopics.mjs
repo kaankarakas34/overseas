@@ -168,6 +168,7 @@ const TOPICS = [
   // Doktor: tanıtım kuralları
   [
     ['/blog/doktor-reklam-yasagi-2026', '/doktor-reklam-ajansi', '/doktor-reklam-yasagi'],
+    ['/doktor-reklami-nasil-yapilir', '/doktor-reklam-ajansi', '/doktor-marka-yonetimi'],
     ['/blog/doktor-google-ads-verebilir-mi', '/doktor-reklam-ajansi', '/doktor-reklam-yasagi'],
     ['/blog/doktor-instagram-reklami-verebilir-mi', '/doktor-reklam-ajansi'],
     ['/blog/doktor-sosyal-medya-kurallari', '/doktor-marka-yonetimi', '/doktor-reklam-yasagi'],

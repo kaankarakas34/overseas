@@ -565,7 +565,7 @@ export const DOCTOR_LAW_GUIDES = [
             ['Write the answers', 'Within your specialty, with sources and the risks.'],
             ['Add dates', 'Show the last update and contact details for the site’s editor.'],
           ],
-          outro: 'You do not need ads to appear on Google and in AI answers: [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo). In Turkish, we also have a [short answer on the ban](/doktor-reklam-yasagi) and a [ten-step list](/doktor-reklami-nasil-yapilir).',
+          outro: 'You do not need ads to appear on Google and in AI answers: [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo). For the order of work, see our [ten-step list](/doktor-reklami-nasil-yapilir). In Turkish, we also have a [short answer on the ban](/doktor-reklam-yasagi).',
         },
       ],
       faq: [
