@@ -371,7 +371,7 @@ const AGENCIES = {
       },
     ],
     faq: [
-      ['Seyahat acentası sağlık turizmi yapabilir mi?', 'USHAŞ’tan aracı kuruluş yetki belgesi alırsa yapabilir. Seyahat acentası belgesi tek başına yetmez.'],
+      ['Sağlık turizmi acentesi mi, acentası mı?', 'İki yazım da aynı işi anlatır; “sağlık turizmi acenteleri” diye arayanlar da bu işletmeleri kasteder. Mevzuattaki ad aracı kuruluştur.'], ['Seyahat acentası sağlık turizmi yapabilir mi?', 'USHAŞ’tan aracı kuruluş yetki belgesi alırsa yapabilir. Seyahat acentası belgesi tek başına yetmez.'],
       ['Acenta hastaya hekim önerebilir mi?', 'Yetkili tesisleri tanıtabilir, tıbbi uygunluğa karar veremez. Tedavi önerisi hekimindir.'],
       ['Acenta kendi kliniğini işletebilir mi?', 'Aracı kuruluş belgesi tedavi yetkisi vermez. Tedavi için ruhsatlı ve ayrıca yetki belgeli bir sağlık tesisi gerekir.'],
       ['Belge ne zaman iptal edilir?', 'Örneğin kuruluş son bir yıl hiç faaliyet göstermezse ya da değerlendirmede ikinci kontrolden sonra da yeterli bulunmazsa (madde 9 ve 16).'],

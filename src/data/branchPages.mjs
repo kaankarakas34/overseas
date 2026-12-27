@@ -21,7 +21,8 @@ const DENTAL_TR = {
   faq: [
     { q: 'Diş kliniği SEO hizmeti reklamdan ayrı alınabilir mi?', a: 'Evet. SEO çalışmasında tedavi sayfaları, hekim bilgisi ve hedef dildeki sorular ele alınır; reklam bütçesi gerekmez. Yakın dönemde başvuru bekliyorsanız reklamla birlikte planlamak daha uygundur.' },
     { q: 'Röntgen görmeden fiyat vermeli miyiz?', a: 'Kesin plan ve fiyat vermeyin. İngiltere’nin diş hekimliği kurumu GDC, hastaya tedavi planı ve maliyet verilmeden önce bir diş hekiminin değerlendirme yapması gerektiğini söylüyor. İlk yanıtta sürecin nasıl işlediğini ve hangi görüntünün gerektiğini anlatmak yeterlidir.' },
-    { q: 'Diş kliniği reklama hangi tedaviyle başlamalı?', a: 'Ekibinizin sık yaptığı, seyahat planı net olan ve hedef dilde anlatabildiğiniz tek bir tedaviyle. Bütün tedavileri aynı anda açmak bütçeyi böler ve hangi sayfanın işe yaradığını gizler.' },
+    { q: 'Dental reklam Türkiye’deki hastaya gösterilebilir mi?', a: 'Hayır. Türkiye’deki kişilerde talep oluşturmaya yönelik sağlık reklamı yasaktır. Yetki belgeli klinik, dental reklamı yurt dışına ve Türkçe dışındaki dillerde verebilir.' },
+      { q: 'Diş kliniği reklama hangi tedaviyle başlamalı?', a: 'Ekibinizin sık yaptığı, seyahat planı net olan ve hedef dilde anlatabildiğiniz tek bir tedaviyle. Bütün tedavileri aynı anda açmak bütçeyi böler ve hangi sayfanın işe yaradığını gizler.' },
     { q: 'Kendi diş hekimi hesabımdan reklam verebilir miyim?', a: 'Hekimin kişisel hesabı ile sağlık turizmi yetki belgesi olan kliniğin yurt dışı hesabı aynı kurallara bağlı değildir. Önce belgenizi ve hesabın kime ait olduğunu kontrol ederiz.' },
   ],
   cta: 'Diş kliniğiniz için plan isteyin',
@@ -200,7 +201,8 @@ const HAIR_TR = {
   metaDesc: 'Saç ekimi reklam ajansı seçerken: hastanın hekime sorduğu sorular, reklamda kaçınılacak sözler, fotoğrafla ön değerlendirme ve başvuru takibi.',
   overview: 'Saç ekiminde klinikler birbirine çok benzeyen paketler anlatıyor. Hastanın asıl sorusu ise ameliyatı kimin yapacağı. Reklamı ve sayfaları fiyat yarışına değil, bu sorunun açık cevabına kurarız.',
   faq: [
-    { q: 'Saç ekimi SEO hizmeti neleri kapsar?', a: 'Hedef dilde yöntem, iyileşme ve kalış süresi sayfalarını, operasyonu kimin yaptığını anlatan hekim sayfasını ve teknik düzeltmeleri kapsar. Hangi sayfanın önce yazılacağını gelen başvurulardaki sorulara bakarak seçeriz.' },
+    { q: 'Saç ekim merkezi dijital pazarlama çalışmasına nereden başlamalı?', a: 'Tek ülke, tek dil ve ameliyatı kimin yaptığını açıkça yazan bir sayfayla. Sonra başvuru takibi kurulur, reklam en son açılır.' },
+      { q: 'Saç ekimi SEO hizmeti neleri kapsar?', a: 'Hedef dilde yöntem, iyileşme ve kalış süresi sayfalarını, operasyonu kimin yaptığını anlatan hekim sayfasını ve teknik düzeltmeleri kapsar. Hangi sayfanın önce yazılacağını gelen başvurulardaki sorulara bakarak seçeriz.' },
     { q: 'Reklamda greft sayısı söylemek doğru mu?', a: 'Herkese aynı sayıyı söylemek doğru değildir. Sayı, hekimin değerlendirmesinden sonra kişiye göre belirlenir. Reklamda sayı vaadi yerine değerlendirmenin nasıl yapıldığını anlatmak daha güvenlidir.' },
     { q: 'DHI ve FUE için ayrı kampanya açmalı mıyız?', a: 'Yalnız ikisini de uyguluyorsanız ve hedef ülkede ikisi de aranıyorsa. Yöntemi sayfada hekim karşılaştırır; reklam bir yöntemin diğerinden üstün olduğunu söylemez.' },
     { q: 'Saç ekimi başvuruları neden randevuya dönmüyor?', a: 'En sık baktığımız üç yer şunlar: başvurunun geç yanıtlanması, hekim değerlendirmesinden önce fiyat gönderilmesi ve hastanın dilinde yanıt verilememesi. Önce son başvurularınızı okur, hangisi olduğunu buluruz.' },
@@ -289,7 +291,8 @@ const HAIR_EN = {
   metaDesc: 'Choosing a hair transplant advertising agency: what patients ask the surgeon, claims to avoid in ads, photo assessment and inquiry tracking.',
   overview: 'Hair transplant clinics often describe very similar packages, while the patient’s real question is who will perform the surgery. We build ads and pages around a clear answer instead of a price race.',
   faq: [
-    { q: 'What does hair transplant SEO include?', a: 'Pages in the target language on methods, recovery and length of stay, a physician page that explains who performs the operation, and technical fixes. We choose the first page from the questions in your inquiries.' },
+    { q: 'Where should a hair transplant centre start with digital marketing?', a: 'With one country, one language and a page that says clearly who performs the surgery. Then set up inquiry tracking, and start ads last.' },
+      { q: 'What does hair transplant SEO include?', a: 'Pages in the target language on methods, recovery and length of stay, a physician page that explains who performs the operation, and technical fixes. We choose the first page from the questions in your inquiries.' },
     { q: 'Should an ad promise a graft number?', a: 'Not the same number for everyone. It is set for each person after a physician’s assessment. Explaining how that assessment works is safer than promising a figure.' },
     { q: 'Do DHI and FUE need separate campaigns?', a: 'Only if you offer both and people in the target country search for both. The physician compares the methods on the page; the ad does not claim that one is superior.' },
     { q: 'Why do hair transplant inquiries not become bookings?', a: 'We check three things first: slow replies, prices sent before a physician’s assessment and no reply in the patient’s language. We read your recent inquiries to see which applies.' },

@@ -34,6 +34,10 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
         a: 'Our scope encompasses end-to-end strategy, target market research, ad creative production, multilingual copy, conversion tracking, CRM integration, and ongoing lead quality optimization.'
       },
       {
+        q: 'How does a healthcare performance marketing agency work?',
+        a: 'It ties spending to results: suitable inquiries, appointments and patients who arrive. We move the budget between campaigns by those numbers. Ads run only for authorised institutions and only abroad.'
+      },
+      {
         q: 'Which healthcare institutions do you partner with?',
         a: 'Mainly dental clinics, hair transplant centres, aesthetic clinics and hospitals that are authorised to accept international patients.'
       },
@@ -187,6 +191,7 @@ export const MASTER_SERVICES_EN: ServiceItem[] = [
     subChannels: ['Web Forms', 'WhatsApp Business', 'Meta Lead Ads', 'Phone Records', 'Reporting'],
     faq: [
       { q: 'Which channels can be connected to the CRM?', a: 'Usually the web form, WhatsApp Business, Meta lead forms and call records. Whether a channel connects directly or through a connector depends on your system. After setup we send a test inquiry from every channel to check that it is recorded correctly.' },
+      { q: 'How is a healthcare CRM different from a general CRM?', a: 'A general CRM follows sales steps. A healthcare setup also covers the patient’s language, the physician’s assessment, travel and follow-up dates, and limits who can see health data.' },
       { q: 'Do we have to replace our current CRM?', a: 'No. We review your current system first. If it covers your stages, permissions and connections, improving it may be enough.' },
       { q: 'What determines the price?', a: 'The number of users and branches, the channels to connect, old records to move and any custom screens. We list setup, licence and maintenance costs separately in the quote.' },
       { q: 'Can we message all our old inquiries?', a: 'Only people who agreed to receive messages, and only within the rules of the channel. We do not send bulk messages to lists without clear permission.' },

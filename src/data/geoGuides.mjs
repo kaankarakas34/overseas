@@ -225,7 +225,7 @@ export const GEO_GUIDES = [
       { id: 'baslangic', title: 'Nereden başlanır?', intro: 'Üç müşteri sorusu seçin ve ChatGPT’de sorun. Sonra o soruların cevabını kendi sitenizde arayın. Cevap yoksa veya görselin içindeyse ilk iş budur. ChatGPT’nin cevabı nereden kurduğunu [ChatGPT klinik önerilerini nasıl oluşturur](/blog/chatgpt-klinik-onerilerini-nasil-olusturur) yazısında anlattık.', outro: `Klasik arama ile ilişkisini [GEO ile SEO arasındaki fark](${GEO_SEO}) yazısında karşılaştırdık.` },
     ],
     faq: [
-      ['ChatGPT SEO için ayrı bir site gerekir mi?', 'Hayır. Aynı sayfa hem insan hem arama motoru hem de yapay zekâ için açık olmalıdır.'],
+      ['ChatGPT için SEO, Google için yapılandan farklı mı?', 'Temeli aynıdır: açılan, okunabilen ve soruya açık cevap veren sayfa. Farkı, OAI-SearchBot erişiminin ayrıca kontrol edilmesi ve sonucun aynı sorular yeniden sorularak ölçülmesidir.'], ['ChatGPT SEO için ayrı bir site gerekir mi?', 'Hayır. Aynı sayfa hem insan hem arama motoru hem de yapay zekâ için açık olmalıdır.'],
       ['GPTBot’u engellersek ChatGPT aramasından çıkar mıyız?', 'OpenAI iki ayarın birbirinden bağımsız olduğunu yazar. Arama için belirleyici olan OAI-SearchBot iznidir.'],
       ['Küçük bir klinik de yapabilir mi?', 'Evet. Doğru iletişim bilgisi, tam hekim sayfası ve beş iyi cevap iyi bir başlangıçtır.'],
     ],
@@ -260,7 +260,7 @@ export const GEO_GUIDES = [
       { id: 'baslangic', title: 'Where do you start?', intro: 'Choose three customer questions and ask ChatGPT. Then look for the answers on your own site. If they are missing or only in an image, begin there. We explain where the answer comes from in [how ChatGPT forms clinic suggestions](/blog/chatgpt-klinik-onerilerini-nasil-olusturur).', outro: `We compare this work with traditional search in [GEO and SEO: the difference](${GEO_SEO}).` },
     ],
     faq: [
-      ['Do we need a separate site for ChatGPT SEO?', 'No. The same page should be clear to people, search engines and AI tools.'],
+      ['Is SEO for ChatGPT different from SEO for Google?', 'The foundation is the same: a page that loads, can be read and answers the question clearly. The difference is that you also check OAI-SearchBot access and measure by asking the same questions again.'], ['Do we need a separate site for ChatGPT SEO?', 'No. The same page should be clear to people, search engines and AI tools.'],
       ['Does blocking GPTBot remove us from ChatGPT search?', 'OpenAI says the two settings are independent. Access for OAI-SearchBot is what matters for search.'],
       ['Can a small clinic do this?', 'Yes. Correct contact details, complete doctor pages and five good answers are a sound start.'],
     ],
@@ -303,7 +303,7 @@ export const GEO_GUIDES = [
       ] },
     ],
     faq: [
-      ['GEO, SEO’nun yerini alır mı?', 'Hayır. SEO temeli olmayan bir sayfa Google’ın yapay zekâ yanıtlarına da giremez.'],
+      ['GEO SEO ne demek?', 'İki işin birlikte yürütüldüğünü anlatmak için kullanılan bir ifadedir. Buradaki GEO, coğrafya veya yerel arama değil, Generative Engine Optimization’dır: yapay zekâ yanıtlarında doğru anlatılma çalışması.'], ['GEO, SEO’nun yerini alır mı?', 'Hayır. SEO temeli olmayan bir sayfa Google’ın yapay zekâ yanıtlarına da giremez.'],
       ['İki ayrı ajans gerekir mi?', 'Şart değil. İki iş aynı sayfaları değiştirdiği için tek planla yürütmek çelişkiyi azaltır.'],
       ['GEO ile AEO aynı şey mi?', 'Çok yakındır. AEO doğrudan cevap sonuçları, GEO ise üretken yapay zekâ yanıtları için kullanılır. Günlük iş büyük ölçüde aynıdır.'],
     ],
@@ -344,7 +344,7 @@ export const GEO_GUIDES = [
       ] },
     ],
     faq: [
-      ['Will GEO replace SEO?', 'No. A page without an SEO foundation cannot appear in Google’s AI answers either.'],
+      ['What does “GEO SEO” mean?', 'People use it when the two are done together. Here GEO is not geography or local search but Generative Engine Optimization: the work of being described correctly in AI answers.'], ['Will GEO replace SEO?', 'No. A page without an SEO foundation cannot appear in Google’s AI answers either.'],
       ['Do we need two agencies?', 'Not necessarily. Both tasks change the same pages, so one plan reduces contradictions.'],
       ['Are GEO and AEO the same?', 'They are very close. AEO refers to direct answer results and GEO to generative AI answers. The daily work is largely the same.'],
     ],

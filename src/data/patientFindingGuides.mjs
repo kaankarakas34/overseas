@@ -165,7 +165,7 @@ const ABROAD_GUIDE = {
       },
     ],
     faq: [
-      ['Yurt dışından hasta bulmak için yalnızca reklam yeterli mi?', 'Hayır. Reklam ilgiyi getirir. Sayfa soruyu cevaplamıyor ve ekip kendi dilinde dönmüyorsa başvuru hastaya dönüşmez.'],
+      ['Yurt dışından hasta nasıl getirilir?', 'Başvuruyu bulmak ilk adımdır. Ardından hekim ön değerlendirme yapar, yazılı teklif verilir, randevu ve yolculuk planlanır. Bunun için kliniğin sağlık turizmi yetki belgesi olmalı. Konaklama ve transfer gibi aracılık işlerini ise yetkili aracı kuruluş yürütür.'], ['Yurt dışından hasta bulmak için yalnızca reklam yeterli mi?', 'Hayır. Reklam ilgiyi getirir. Sayfa soruyu cevaplamıyor ve ekip kendi dilinde dönmüyorsa başvuru hastaya dönüşmez.'],
       ['Hangi ülkeyle başlanmalı?', 'Ekibinizin dilini konuştuğu ve daha önce hasta aldığınız ülke en güvenli başlangıçtır. Böyle bir kayıt yoksa tek ülkede küçük bir deneme yapın.'],
       ['SEO mu, reklam mı önce yapılmalı?', 'Hızlı veri için reklam, kalıcı görünürlük için SEO gerekir. Bütçe azsa önce iyi bir tedavi sayfası hazırlayın; ikisi de o sayfayı kullanır.'],
       ['ChatGPT’de görünmek hasta getirmeyi garanti eder mi?', 'Hayır. Görünmek de garanti edilemez. Doğru ve tutarlı bilgi, aracın kliniğinizi yanlış anlatma olasılığını azaltır.'],
@@ -297,7 +297,7 @@ const ABROAD_GUIDE = {
       },
     ],
     faq: [
-      ['Is advertising enough to find patients abroad?', 'No. Ads bring interest. If the page does not answer the question and nobody replies in the patient’s language, the enquiry does not become a patient.'],
+      ['How do you bring patients from abroad to the clinic?', 'Finding the enquiry is the first step. A doctor then makes an initial assessment, you send a written quote, and the appointment and trip are planned. The clinic needs a health tourism certificate. An authorised facilitator handles services such as accommodation and transfer.'], ['Is advertising enough to find patients abroad?', 'No. Ads bring interest. If the page does not answer the question and nobody replies in the patient’s language, the enquiry does not become a patient.'],
       ['Which country should we start with?', 'The safest start is a country whose language your team speaks and from which you have already had patients. Without such records, run a small test in one country.'],
       ['Should SEO or ads come first?', 'Ads give fast data, SEO gives lasting visibility. With a small budget, prepare a good treatment page first; both will use it.'],
       ['Does appearing in ChatGPT guarantee patients?', 'No, and appearing cannot be guaranteed either. Correct, consistent information makes it less likely that the tool describes your clinic wrongly.'],
@@ -860,7 +860,7 @@ const DIGITAL_GUIDE = {
       },
     ],
     faq: [
-      ['Sağlık turizmi dijital pazarlamasında ne kadar sürede sonuç alınır?', 'Reklamdan başvuru organik aramaya göre daha erken gelebilir. SEO ve GEO’da süre siteye, rekabete ve dile bağlıdır; kesin tarih verilemez. İlk raporda başvurunun niteliğine bakın.'],
+      ['Sağlık turizminde pazarlama yalnız dijital mi olmalı?', 'Hayır. Fuar ve acente ilişkileri de pazarlamanın parçasıdır. Ama bu yollardan gelen kişi de adınızı internette arayabilir; bu yüzden site ve başvuru takibi her durumda gerekir.'], ['Sağlık turizmi dijital pazarlamasında ne kadar sürede sonuç alınır?', 'Reklamdan başvuru organik aramaya göre daha erken gelebilir. SEO ve GEO’da süre siteye, rekabete ve dile bağlıdır; kesin tarih verilemez. İlk raporda başvurunun niteliğine bakın.'],
       ['Dijital pazarlama ajansı neleri üstlenir?', `Strateji, sayfa, reklam, SEO, GEO, ölçüm ve rapor. Tıbbi onay, hasta değerlendirmesi ve teklif kurumda kalır. Bizim kapsamımız [sağlık turizmi dijital pazarlama](${SERVICE}) sayfasında.`],
       ['Küçük klinik dört temelin hepsini kurmalı mı?', 'Evet, ama küçük ölçekte. Bir tablo, bir tedavi sayfası, bir ülkede reklam ve ayda birkaç iyi içerik yeterli bir başlangıçtır.'],
       ['Sosyal medya bu dört temelin neresinde?', 'Hem organik hem ücretli kullanılır. Kliniği ve hekimi tanıtır; başvuru yine sayfaya ve CRM’e bağlanmalıdır.'],
@@ -970,7 +970,7 @@ const DIGITAL_GUIDE = {
       },
     ],
     faq: [
-      ['How long does digital marketing for health tourism take to work?', 'Ads can bring enquiries earlier than organic search. For SEO and GEO the time depends on site, competition and language, so no date can be given. In the first report, look at enquiry quality.'],
+      ['Should health tourism marketing be digital only?', 'No. Fairs and agency relationships are part of marketing too. People who come through them may still search your name, so you need a website and enquiry tracking either way.'], ['How long does digital marketing for health tourism take to work?', 'Ads can bring enquiries earlier than organic search. For SEO and GEO the time depends on site, competition and language, so no date can be given. In the first report, look at enquiry quality.'],
       ['What does a digital marketing agency take on?', `Strategy, pages, ads, SEO, GEO, tracking and reports. Medical approval, patient assessment and quotes stay with the clinic. Our scope is on the [health tourism digital marketing](${SERVICE}) page.`],
       ['Does a small clinic need all four foundations?', 'Yes, but on a small scale. A spreadsheet, one treatment page, ads in one country and a few good articles a month are a sufficient start.'],
       ['Where does social media fit?', 'It is used both organically and with paid ads. It introduces the clinic and doctor, and enquiries should still lead to the page and the CRM.'],

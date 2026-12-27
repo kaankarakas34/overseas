@@ -113,6 +113,10 @@ export const MASTER_SERVICES: ServiceItem[] = [
         a: 'Hekimin kim olduğunu, tesisin yetkili olup olmadığını, fiyata neyin dahil olduğunu ve tedaviden sonra kiminle görüşeceğini öğrenmek ister. Bu bilgileri kendi dilinde bulması kararını kolaylaştırır.'
       },
       {
+        q: 'Yabancı hasta reklamları tek başına yeterli mi?',
+        a: 'Hayır. Reklam kişiyi sayfanıza getirir. Kendi dilinde bilgi bulamaz veya hızlı cevap alamazsa başvuru hastaya dönüşmez. Reklamı, sayfayı ve yanıt düzenini birlikte kurarız.'
+      },
+      {
         q: 'Hasta kazanım sürecinde CRM neden gerekir?',
         a: 'Yurt dışında tedavi kararı bir günde verilmez. CRM, kimin yanıt, kimin teklif beklediğini gösterir; kayıt tutulmazsa bu kişiler unutulur ve hangi reklamın hasta getirdiği anlaşılmaz.'
       }
@@ -281,6 +285,10 @@ export const MASTER_SERVICES: ServiceItem[] = [
       {
         q: 'Reklama başladıktan ne kadar sonra hasta gelir?',
         a: 'Kesin bir gün veremeyiz. Reklam yayına girince başvuru gelmeye başlayabilir, ama hastanın karar vermesi, belgelerini göndermesi ve seyahatini planlaması ayrı zaman ister. Bu süre tedaviye ve ülkeye göre değişir. İlk haftalarda hasta sayısına değil, doğru ülkeden ve doğru tedavi için başvuru gelip gelmediğine bakarız.'
+      },
+      {
+        q: 'Sağlık sektörü performans pazarlama ajansı nasıl çalışır?',
+        a: 'Her harcamayı bir sonuca bağlar: uygun başvuru, randevu ve tedaviye gelen hasta. Bütçeyi bu sayılara göre kampanyalar arasında dağıtırız. Reklamlar yalnız yetki belgeli kurumlar için ve yurt dışına yönelik yayımlanır.'
       },
       {
         q: 'Reklam hesapları kime ait olur?',
@@ -472,6 +480,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
     subChannels: ['Web Formu', 'WhatsApp Business', 'Meta Lead Ads', 'Telefon Kaydı', 'Raporlama'],
     faq: [
       { q: 'Sağlık turizmi CRM entegrasyonu hangi kanalları kapsar?', a: 'Genellikle web formu, WhatsApp Business, Meta form reklamları ve telefon kaydı bağlanır. Hangisinin doğrudan, hangisinin ara yazılımla bağlanacağı kullandığınız sisteme göre değişir. Bağlantıdan sonra her kanaldan bir deneme başvurusu göndererek kaydın doğru düştüğünü kontrol ederiz.' },
+      { q: 'Sağlık CRM ile genel CRM arasında ne fark var?', a: 'Genel CRM satış adımlarını izler. Sağlık CRM düzeninde hastanın dili, hekim değerlendirmesi, seyahat ve kontrol tarihi gibi aşamalar da yer alır; sağlık verisini kimin görebileceği ayrıca sınırlanır.' },
       { q: 'Kullandığımız CRM’i değiştirmek zorunda mıyız?', a: 'Hayır. Önce mevcut sisteminizi inceleriz. Aşama, yetki ve bağlantı ihtiyacınızı karşılıyorsa onu düzenlemek yeterli olabilir.' },
       { q: 'Sağlık turizmi CRM yazılımı fiyatı neye göre değişir?', a: 'Kullanıcı ve şube sayısı, bağlanacak kanallar, taşınacak eski kayıtlar ve özel ekran ihtiyacı fiyatı belirler. Kurulum, lisans ve bakım bedelini teklifte ayrı yazarız.' },
       { q: 'Eski başvurulara toplu mesaj gönderebilir miyiz?', a: 'Yalnız mesaj almaya izin vermiş kişilere ve kanalın kurallarına uyarak. İzni belli olmayan listelere toplu gönderim yapmayız.' },
@@ -608,6 +617,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
     ],
     subChannels: ['Google Arama', 'YouTube', 'Performance Max', 'Display Remarketing'],
     faq: [
+      { q: 'Sağlık turizmi Ads ajansı ne yapar?', a: 'Hedef ülkedeki aramaları seçer, reklamı ve açılış sayfasını hazırlar, ilgisiz aramaları çıkarır ve başvurunun CRM kaydına kadar izlenmesini sağlar. Yetki belgesi ve ülke kuralı reklamdan önce kontrol edilir.' },
       { q: 'Hesabın askıya alınmayacağını garanti eder misiniz?', a: 'Hayır, bunu hiçbir ajans garanti edemez. Onay gereken konuları, yasak terimleri ve açılış sayfasını yayından önce kontrol ederek riski azaltırız.' },
       { q: 'Başvuru başına maliyet ne olur?', a: 'Hedef ülke, tedavi, rekabet ve açılış sayfası belirler. Bunları görmeden rakam vermeyiz; ilk test döneminden sonra gerçek veriyle konuşuruz.' },
       { q: 'Hesap kimin adına açılır?', a: 'Kurumunuzun adına açılır. Çalışma bitince hesap ve geçmiş veri sizde kalır.' }

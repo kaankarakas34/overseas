@@ -101,7 +101,7 @@ export const DOCTOR_RULE_GUIDES = [
         },
       ],
       faq: [
-        ['Yalnız adımla çıkan bir reklam verebilir miyim?', 'Hayır. Ücretli sonuç, anahtar kelime kendi adınız olsa da ücretli öne çıkmadır.'],
+        ['Doktorlar için Google Ads tamamen kapalı mı?', 'Türkiye’deki hastaya yönelik reklam için evet. Yetki belgeli sağlık tesisi ise yurt dışına, Türkçe dışındaki dillerde ve ek şartlarla reklam verebilir.'], ['Yalnız adımla çıkan bir reklam verebilir miyim?', 'Hayır. Ücretli sonuç, anahtar kelime kendi adınız olsa da ücretli öne çıkmadır.'],
         ['Reklamı ajans verirse sorumluluk kimde?', 'Yönetmelik reklamın yaptırılmasını da yasaklar. Ajans kullanmak hekimin sorumluluğunu kaldırmaz.'],
         ['İngilizce reklamı Türkiye’de gösterebilir miyim?', 'Hayır. Türkiye’de yaşayan kişilerde talep oluşturmak, dil yabancı olsa da yasaktır.'],
         ['Yetkili tesis reklamda indirim yazabilir mi?', 'Yönetmelik, yurt dışına yönelik tanıtımda indirim, kampanya ve rekabetçi fiyat duyurusuna izin verir. Hedef ülkenin kuralı ayrıca kontrol edilmelidir.'],
@@ -176,7 +176,7 @@ export const DOCTOR_RULE_GUIDES = [
         },
       ],
       faq: [
-        ['Can I run an ad that shows only for my name?', 'No. A paid result is paid promotion even when the keyword is your own name.'],
+        ['Is Google Ads completely closed to doctors?', 'For patients in Turkey, yes. An authorised health facility can advertise abroad, in languages other than Turkish and under further conditions.'], ['Can I run an ad that shows only for my name?', 'No. A paid result is paid promotion even when the keyword is your own name.'],
         ['Who is responsible if an agency runs the ad?', 'The regulation also bans having advertising done for you. Using an agency does not remove the doctor’s responsibility.'],
         ['Can I show an ad in English within Turkey?', 'No. Creating demand among people living in Turkey is banned, whatever the language.'],
         ['Can an authorised facility mention a discount?', 'The regulation allows discounts, campaigns and competitive prices in promotion aimed abroad. Check the target country’s rules separately.'],
@@ -247,7 +247,7 @@ export const DOCTOR_RULE_GUIDES = [
         },
       ],
       faq: [
-        ['Mavi tik almak reklam mıdır?', 'Yönetmelikte ücretli doğrulama rozeti adıyla geçmez. Paket daha fazla görünürlük de vaat ediyorsa ücretli öne çıkma sayılabilir; almadan önce avukatınıza sorun.'],
+        ['Doktor Instagram reklamı yerine ne yapabilir?', 'Ücretsiz hesabında uzmanlık alanıyla ilgili bilgi paylaşabilir. Gönderiyi ücretle öne çıkaramaz.'], ['Doktorlar için Meta reklam yasağı Facebook’ta da geçerli mi?', 'Evet. Yasak platforma göre değişmez; Meta’nın Facebook ve Instagram’daki ücretli yayınlarının ikisi de reklamdır.'], ['Mavi tik almak reklam mıdır?', 'Yönetmelikte ücretli doğrulama rozeti adıyla geçmez. Paket daha fazla görünürlük de vaat ediyorsa ücretli öne çıkma sayılabilir; almadan önce avukatınıza sorun.'],
         ['Hastam beni etiketlerse sorun olur mu?', 'Hastanın kendi paylaşımı ile sizin onu yeniden paylaşmanız farklıdır. Teşekkür içeriğini kendi hesabınıza taşımayın.'],
         ['Reels de aynı kurala mı bağlı?', 'Evet. Biçim değişse de içerik ve ücretli yayın kuralı değişmez.'],
         ['Klinik hesabı hekimi öne çıkarabilir mi?', 'Hekimin uzmanlığı ve unvanı yazılabilir. “En iyi”, “öncü” gibi üstünlük ifadeleri kullanılamaz.'],
@@ -315,7 +315,7 @@ export const DOCTOR_RULE_GUIDES = [
         },
       ],
       faq: [
-        ['Is the blue tick advertising?', 'The regulation does not mention paid verification by name. If the package also promises more visibility, it may count as paid promotion; ask your lawyer before you buy it.'],
+        ['Do the same rules cover Meta ads on Facebook?', 'Yes. The ban does not depend on the platform. Paid posts on both Facebook and Instagram are advertising.'], ['Is the blue tick advertising?', 'The regulation does not mention paid verification by name. If the package also promises more visibility, it may count as paid promotion; ask your lawyer before you buy it.'],
         ['Is it a problem if a patient tags me?', 'A patient’s own post is different from you sharing it again. Do not move thank-you content to your account.'],
         ['Do Reels follow the same rule?', 'Yes. The format changes, but the rules on content and paid promotion do not.'],
         ['Can a clinic’s account feature a doctor?', 'It can state the doctor’s specialty and title. It cannot use claims of superiority such as “best” or “leading”.'],

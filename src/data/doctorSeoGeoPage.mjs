@@ -123,7 +123,7 @@ export const DOCTOR_SEO_TR = {
     ['Yapay zekâ beni hastalara önerir mi?', 'Bunu kimse garanti edemez. Cevabı araç oluşturur ve aynı soruya farklı günlerde farklı cevap verebilir. Doğru ve ulaşılabilir bilgi, hatalı anlatılma riskini azaltır.'],
     ['Hastanede çalışıyorum, kendi sitem yoksa SEO yapılabilir mi?', 'Kurumun izniyle hastane sitesindeki hekim sayfanız tamamlanabilir. Google kaydı ve mesleki profiller de düzeltilebilir. Kendi sitenizin farkı, kurum değiştirdiğinizde sizde kalmasıdır.'],
     ['Yazıları yapay zekâ yazabilir mi?', 'Taslakta yardımcı olabilir. Tıbbi doğruluk hekimin kontrolünden geçmeden yayımlanmamalıdır; hatalı sağlık bilgisi hem hastaya hem size zarar verir.'],
-    ['Doktor SEO fiyatı neye göre belirlenir?', 'Sitenin durumuna, yazılacak sayfa sayısına, dil sayısına ve ölçülecek araçlara göre. Teklifte teslim edilecek işlerin tek tek yazmasını isteyin.'],
+    ['Doktor SEO uzmanı seçerken ne sormalıyım?', 'Hangi sayfaları düzelteceğini, tıbbi metni kimin onaylayacağını ve sonucu hangi raporla göstereceğini sorun. Birinci sıra sözü verenden uzak durun; sıralamayı Google belirler. Sağlık tanıtımı kurallarını bildiğinden de emin olun.'], ['Doktor SEO fiyatı neye göre belirlenir?', 'Sitenin durumuna, yazılacak sayfa sayısına, dil sayısına ve ölçülecek araçlara göre. Teklifte teslim edilecek işlerin tek tek yazmasını isteyin.'],
   ],
   sourcesTitle: 'Kaynaklar',
   sources: [
@@ -252,7 +252,7 @@ export const DOCTOR_SEO_EN = {
     ['Will AI tools recommend me to patients?', 'Nobody can guarantee that. The tool writes the answer and may give a different one on another day. Correct, accessible information lowers the risk of being described wrongly.'],
     ['I work at a hospital and have no website. Can you still help?', 'With the hospital’s permission, your doctor page on its site can be completed. Your Google listing and professional profiles can be corrected too. The advantage of your own site is that you keep it if you move.'],
     ['Can AI write the articles?', 'It can help with a draft. Nothing medical should go live until the doctor has checked it; wrong health information harms both patients and you.'],
-    ['What affects the cost?', 'The state of the website, the number of pages and languages, and the tools to be measured. Ask for a quote that lists each item you will receive.'],
+    ['What should I ask a doctor SEO specialist?', 'Ask which pages they will improve, who approves the medical text and which report will show the result. Avoid anyone who promises first place; Google decides the rankings. Make sure they also know the rules on promoting healthcare.'], ['What affects the cost?', 'The state of the website, the number of pages and languages, and the tools to be measured. Ask for a quote that lists each item you will receive.'],
   ],
   sourcesTitle: 'Sources',
   sources: [

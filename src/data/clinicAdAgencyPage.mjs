@@ -80,7 +80,7 @@ export const CLINIC_AD_PAGE = {
   ],
   faqTitle: 'Sık sorulan sorular',
   faq: [
-    ['Poliklinik reklam ajansı ayrı bir hizmet mi?', 'Kurallar klinikle aynıdır, düzen biraz farklıdır. Poliklinikte birden çok branş olduğu için önce hangi branşın öne çıkacağı seçilir. Her branşın sayfası, hekimi ve başvuru sorumlusu ayrı yazılır.'],
+    ['Klinik pazarlama ile klinik reklamı aynı şey mi?', 'Hayır. Reklam, pazarlamanın yalnız ücretli kısmıdır. Klinik pazarlama; siteyi, Google kaydını, bilgilendirici içeriği ve başvuru takibini de kapsar. Türkiye’deki hasta için bu ücretsiz kanallar kullanılır.'], ['Poliklinik reklam ajansı ayrı bir hizmet mi?', 'Kurallar klinikle aynıdır, düzen biraz farklıdır. Poliklinikte birden çok branş olduğu için önce hangi branşın öne çıkacağı seçilir. Her branşın sayfası, hekimi ve başvuru sorumlusu ayrı yazılır.'],
     ['Klinik Instagram’da sponsorlu gönderi çıkabilir mi?', 'Türkiye’deki kişileri hedefleyerek çıkamaz. Yeni açılan tesisler için ilk bir aylık istisna bulunur. Yetki belgeli klinik, yurt dışına yönelik ayrı hesabından Türkçe dışındaki dillerde sponsorlu içerik yayınlayabilir ve otomatik hedef kitleyi kapatmak zorundadır.'],
     ['Google Haritalar’da görünmek reklam sayılır mı?', 'Yönetmelik, ücretli ve öne çıkmaya yönelik olmamak şartıyla arama motorlarında kayıt yaptırılmasına izin verir. Profildeki bilgilerin de tanıtım kurallarına uyması gerekir.'],
     ['Küçük bir klinik nereden başlamalı?', 'Önce adres, saat, hekim ve tedavi bilgisini sitede ve Google’da doğru hale getirmek gerekir. Ardından gelen başvuruların cevapsız kalmadığından emin olunur. Bu ikisi tamamlanmadan yeni içerik üretmek çoğu zaman erken olur.'],

@@ -365,7 +365,7 @@ const CENTRE_GUIDE = {
     faq: [
       ['Sağlık turizmi merkezi resmî bir unvan mı?', 'Hayır. Ayrı bir ruhsat türü değildir. Yetki belgesi olan hastane, tıp merkezi, poliklinik veya muayenehane için günlük dilde kullanılır.'],
       ['En çok sağlık turisti hangi ile geliyor?', 'İl bazında hasta sayısını gösteren güncel bir resmî rakam bulamadık. En çok yetkili tesis İstanbul’da; saydığımız şehirler içinde ikinci sırada Antalya var.'],
-      ['Yetkili tesis listesi nerede?', 'Sağlık Bakanlığı’nın sağlık turizmi sayfasında, tesis türüne göre ayrılmış hâlde. Bağlantı aşağıdaki kaynaklarda.'],
+      ['Sağlık turizmi yetki belgesi olan kurumlar nerede listelenir?', 'Sağlık Bakanlığı’nın sağlık turizmi sayfasında, tesis türüne göre ayrılmış hâlde. Bağlantı aşağıdaki kaynaklarda.'],
       ['Overseas hastaya klinik öneriyor mu?', 'Hayır. Biz klinik ve hastanelere reklam hizmeti veririz; hasta yönlendirmeyiz.'],
     ],
     sources: [
@@ -549,7 +549,7 @@ const AGENCY_LIST_GUIDE = {
       },
     ],
     faq: [
-      ['Türkiye’de kaç yetkili sağlık turizmi acentası var?', 'Güncel toplamı veren resmî bir metin bulamadığımız için sayı yazmıyoruz. HealthTürkiye’deki liste anlık durumu gösterir.'],
+      ['Yurt dışından hasta getiren acenteler nasıl bulunur?', 'HealthTürkiye’deki yetkili aracı kuruluş listesinden başlayın. Çalıştıkları ülkeyi, dili ve tedaviyi sorun, sonra şirket unvanını belgeyle karşılaştırın.'], ['Türkiye’de kaç yetkili sağlık turizmi acentası var?', 'Güncel toplamı veren resmî bir metin bulamadığımız için sayı yazmıyoruz. HealthTürkiye’deki liste anlık durumu gösterir.'],
       ['Listede olmak acentanın iyi olduğunu gösterir mi?', 'Hayır, yalnız yetkili olduğunu gösterir. Hizmeti; yazılı teklif, sorumlu kişi, şikâyet yolu ve önceki iş birlikleriyle değerlendirin.'],
       ['Yurt dışındaki bir acenta Türkiye’ye hasta gönderebilir mi?', 'Aracı kuruluşun yaptığı işler için yetki belgesi aranır. Yurt dışından gelen teklifi imzalamadan önce avukatınıza gösterin.'],
       ['Hasta acenta olmadan doğrudan kliniğe başvurabilir mi?', 'Evet. Yetkili sağlık tesisi doğrudan başvuran hastayı kabul edebilir.'],
