@@ -6,7 +6,7 @@ export const GEO_AGENCY_PAGE = {
   path: '/hizmetler/geo-generative-engine-optimization',
   serviceName: 'GEO (Generative Engine Optimization)',
   serviceCategory: 'GEO ve yapay zekâ görünürlüğü',
-  updated: '2026-12-23',
+  updated: '2026-12-27',
   hasEnglish: true,
   title: 'GEO Ajansı | Yapay Zekâ Arama Optimizasyonu | Overseas',
   description: 'GEO danışmanlığı: ChatGPT, Gemini, Perplexity ve Google yapay zekâ yanıtlarında markanızı ölçer, erişim ve içerik eksiklerini giderir, sonucu raporlarız.',
@@ -29,6 +29,22 @@ export const GEO_AGENCY_PAGE = {
         ['Düzeltme listesi', 'Yanlış bilgi, eksik cevap ve çelişen sayfalar; etkisine ve zorluğuna göre sıralanmış.'],
         ['Karşılaştırma raporu', 'Aynı soruların yeniden ölçümü. Değişmeyen ve kötüleşen sonuçlar da raporda yer alır.'],
       ],
+    },
+    {
+      id: 'ornek-sorular',
+      title: 'Yapay zekâya hangi soruları sorarız?',
+      intro: 'Tek bir soru markanızın durumunu göstermez. Soruları beş gruba ayırır, her gruptan ayrı sonuç çıkarırız. Aşağıdaki örneklerde diş kliniği kullandık; sizin listeniz kendi hizmetinize ve pazarınıza göre yazılır.',
+      table: {
+        head: ['Soru grubu', 'Örnek soru', 'Yanıtta neye bakarız'],
+        rows: [
+          ['Keşif', 'İstanbul’da yurt dışından hasta kabul eden diş klinikleri hangileri?', 'Marka, adı sorulmadan listeye giriyor mu?'],
+          ['Seçim', 'Yurt dışında implant yaptırırken klinik nasıl seçilir?', 'Yanıt hangi siteleri kaynak alıyor?'],
+          ['Marka', '[Klinik adı] nerede, hangi tedavileri yapıyor?', 'Adres, hizmet ve hekim bilgisi doğru mu?'],
+          ['Karşılaştırma', '[Klinik adı] ile benzer klinikler arasında ne fark var?', 'Fark gerçek bir bilgiye mi dayanıyor?'],
+          ['Pazar dili', 'Which dental clinics in Istanbul treat patients from the UK?', 'İngilizce yanıt Türkçe yanıtla aynı bilgiyi veriyor mu?'],
+        ],
+      },
+      outro: 'Marka adı geçen sorularda çıkmak daha kolaydır. Bu yüzden marka adı geçen ve geçmeyen soruların oranını hiçbir raporda birleştirmeyiz.',
     },
     {
       id: 'tarayicilar',
@@ -71,6 +87,36 @@ export const GEO_AGENCY_PAGE = {
         ],
       },
       outro: 'Örnek hesap: 40 sorunun 10’unda marka geçiyorsa anılma oranı %25’tir. Bu 10 yanıtın 8’i doğruysa doğruluk oranı %80 olur. Sayılar yalnızca hesabı göstermek içindir.',
+    },
+    {
+      id: 'olcum-kurallari',
+      title: 'İki ölçümü karşılaştırabilmek için neyi sabit tutarız?',
+      intro: 'Sorunun bir kelimesi bile değişirse aradaki farkın nereden geldiği anlaşılmaz. Bu altı kuralı ilk ölçümde yazar, sonraki ölçümlerde değiştirmeyiz.',
+      items: [
+        ['Soru metni', 'Sorular kelimesi kelimesine saklanır. Yeni soru eklenirse eski listeden ayrı raporlanır.'],
+        ['Oturum', 'Her soru yeni bir sohbette sorulur. Önceki soru sonrakinin yanıtını etkilemez.'],
+        ['Araç ve hesap', 'Aracın adı, hesabın açık olup olmadığı ve biliniyorsa model yazılır. Araçların sonuçları tek ortalamada toplanmaz.'],
+        ['Ülke ve dil', 'Sorunun hangi ülkeden ve hangi dilde sorulduğu kaydedilir. Türkiye’den alınan yanıtı Almanya’daki hastanın yanıtı gibi sunmayız.'],
+        ['Kayıt', 'Yanıtın metni, tarihi ve görünen kaynak adresleri saklanır. Raporda gördüğünüz her sayının kaydını isteyebilirsiniz.'],
+        ['Ölçülemeyen soru', 'Araç giriş ister veya yanıt vermezse o soru “ölçülemedi” diye yazılır, “çıkmadı” sayılmaz.'],
+      ],
+      outro: 'Tek ölçüm eğilim göstermez. Bir değişikliğin kalıcı olduğunu söylemeden önce sonraki ölçümde de görünmesini bekleriz.',
+    },
+    {
+      id: 'bulgudan-ise',
+      title: 'Ölçümden sonra hangi iş yapılır?',
+      intro: 'Rapor bir puanla bitmez. Her bulgunun karşısına yapılacak iş ve o işin nasıl kontrol edileceği yazılır.',
+      table: {
+        head: ['Bulgu', 'Yapılacak iş', 'Nasıl kontrol edilir'],
+        rows: [
+          ['Tarayıcı siteye giremiyor', 'robots.txt, güvenlik duvarı ve sunucu kuralı düzeltilir', 'Sayfa aynı tarayıcı kuralıyla yeniden denenir'],
+          ['Adres veya hizmet yanlış anlatılıyor', 'Yanlış bilginin kaynağı bulunur; sitede ve profillerde düzeltilir', 'Aynı marka sorusu yeniden sorulur'],
+          ['Marka tanınıyor, site kaynak gösterilmiyor', 'Sorunun cevabı tek bir sayfada, başta ve kaynaklı yazılır', 'Yanıtın gösterdiği adreslere bakılır'],
+          ['Marka adı sorulmadan hiç geçmiyor', 'Hizmet, şehir ve uzmanlık aynı sayfada açıkça bağlanır; kaynak gösterilen siteler incelenir', 'Keşif soruları sonraki ölçümde tekrarlanır'],
+          ['İki dilde farklı bilgi çıkıyor', 'Dil sürümleri karşılaştırılır, eksik çeviri tamamlanır', 'Soru iki dilde yeniden sorulur'],
+        ],
+      },
+      outro: 'Soru listesini ve kayıt tablosunu kendiniz denemek isterseniz [yapay zekâ görünürlük analizi](/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir) rehberi adımları gösterir.',
     },
     {
       id: 'geo-kanit',
