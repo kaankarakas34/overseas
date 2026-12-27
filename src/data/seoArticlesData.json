@@ -429,14 +429,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
-      },
-      {
-        "title": "A’dan Z’ye Sağlık Turizmi Rehberi",
-        "url": "/saglik-turizmi/a-dan-zye-rehber"
       }
     ]
   },
@@ -466,242 +458,6 @@
     "faqs": [],
     "officialSources": [],
     "internalLinks": []
-  },
-  {
-    "id": "K003",
-    "slug": "saglik-turizmi-baslangic-rehberi",
-    "url": "/saglik-turizmi/baslangic-rehberi",
-    "category": "Temel kavramlar ve sektör",
-    "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-    "h1": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-    "seoTitle": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi. sağlık turizmi yapmak istiyorum hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
-    "primaryKeyword": "sağlık turizmi yapmak istiyorum",
-    "secondaryKeywords": [
-      "sağlık turizmi yapmak",
-      "sağlık turizmi için gerekli belgeler",
-      "sağlık turizmi yapmak için gerekli şartlar"
-    ],
-    "searchIntent": "Bilgilendirici",
-    "funnel": "MOFU",
-    "readTime": "6-8 dk okuma",
-    "publishedDate": "2026",
-    "author": "Overseas Marketing",
-    "reviewer": "",
-    "quickAnswer": "Sağlık turizmine başlamak isteyen klinik ve hekimlerin izlemesi gereken sıralı yol haritası; yetki belgesi şartlarını sağlamak, hedef branş ve ülke odağını belirlemek, çok dilli landing page ve WhatsApp CRM sistemini kurmak ve Ticaret Bakanlığı teşviklerinden yararlanmaktır.",
-    "sections": [
-      {
-        "heading": "Kuruluş Türüne Göre Sıralı Başlangıç Adımları",
-        "subheading": "Muayenehane, Klinik ve Hastaneler İçin Yol Haritası",
-        "paragraphs": [
-          "Sağlık turizmine giriş yaparken en sık yapılan hata doğrudan reklama bütçe ayırmaktır. Oysa operasyonel hazırlık ve mevzuat gereksinimleri tamamlanmadan gelen yabancı hasta adayları dönüştürülemez.",
-          "İlk adım yasal yetkilendirmedir: Sağlık tesisi, en az bir çalışanının yabancı dili belgeli olan <a href=\"/blog/uluslararasi-hasta-departmani-nasil-kurulur\">bir uluslararası sağlık turizmi birimi</a> kurmalı ve Sağlık Bakanlığı yetki belgesini almalıdır."
-        ],
-        "bulletPoints": [
-          "Adım 1: Sağlık Bakanlığı Uluslararası Sağlık Turizmi Yetki Belgesi Başvurusu.",
-          "Adım 2: İngiltere, Almanya veya Körfez ülkeleri arasından branşa uygun birincil hedef pazarın seçimi.",
-          "Adım 3: Yabancı hastanın ana dilinde güven veren, hekim otoritesini (E-E-A-T) öne çıkaran web sitesi.",
-          "Adım 4: Gece ve hafta sonu gelen lead’leri kaybetmeyen WhatsApp & CRM takip sistemi kurulumu.",
-          "Adım 5: Ticaret Bakanlığı 5448 sayılı Döviz Kazandırıcı Hizmet Teşviklerine başvuru."
-        ]
-      },
-      {
-        "heading": "Kuruluş Türlerine Göre Karar Matrisi",
-        "subheading": "Hangi Yapı Hangi İhtiyaçlarla Başlamalı?",
-        "paragraphs": [
-          "Kuruluşunuzun ölçeğine göre başlangıç bütçesi, personel ihtiyacı ve yetkilendirme modeli değişiklik gösterir:"
-        ],
-        "table": {
-          "headers": [
-            "Kuruluş Türü",
-            "Zorunlu Asgari Şart",
-            "Önerilen İlk Pazar",
-            "Kritik Başarı Faktörü"
-          ],
-          "rows": [
-            [
-              "Muayenehane / Hekim",
-              "Kendi adına yetki belgesi; aracı kuruluşla çalışmak bunun yerine geçmez",
-              "İngiltere / Avrupa (Niş branş)",
-              "Doktor marka otoritesi & vaka sunumu"
-            ],
-            [
-              "Diş / Saç Kliniği",
-              "Klinik yetki belgesi, yabancı dili belgeli en az bir çalışan",
-              "İngiltere / İrlanda / Almanya",
-              "Hızlı WhatsApp karşılama & şeffaf fiyat"
-            ],
-            [
-              "A Plus Hastane",
-              "Yetki belgesi, TÜSKA akreditasyonu ve sağlık turizmi birimi",
-              "Balkanlar / Körfez / Avrupa",
-              "Kompleks cerrahi branş gücü & sigorta anlaşmaları"
-            ],
-            [
-              "Aracı Kuruluş",
-              "USHAŞ yetki belgesi, iki yabancı dilde 7/24 çağrı altyapısı",
-              "Tüm hedef ülkeler",
-              "B2B acente ağı ve kapsamlı refakat paketi"
-            ]
-          ]
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi yapmak istiyorum ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Reklama yetki belgesinden önce başlanabilir mi?",
-        "a": "Yurt dışına yönelik sponsorlu tanıtım için önce yetki belgesi gerekir. Beklerken tedavi sayfalarını, başvuru kaydını ve cevap verecek ekibi hazırlayabilirsiniz."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye ana sayfa",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",
-        "url": "/saglik-turizmi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
-        "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "A’dan Z’ye Sağlık Turizmi Rehberi",
-        "url": "/saglik-turizmi/a-dan-zye-rehber"
-      }
-    ]
-  },
-  {
-    "id": "K004",
-    "slug": "saglik-turizmi-a-dan-zye-rehber",
-    "url": "/saglik-turizmi/a-dan-zye-rehber",
-    "category": "Temel kavramlar ve sektör",
-    "title": "A’dan Z’ye Sağlık Turizmi Rehberi",
-    "h1": "A’dan Z’ye Sağlık Turizmi Rehberi",
-    "seoTitle": "A’dan Z’ye Sağlık Turizmi Rehberi | Overseas Marketing",
-    "metaDesc": "A’dan Z’ye Sağlık Turizmi Rehberi. a dan z ye sağlık turizmi hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
-    "primaryKeyword": "a dan z ye sağlık turizmi",
-    "secondaryKeywords": [
-      "sağlık turizmi nedir",
-      "sağlık turizmi nasıl yapılır",
-      "medikal sağlık turizmi",
-      "dental sağlık turizmi"
-    ],
-    "searchIntent": "Bilgilendirici",
-    "funnel": "TOFU",
-    "readTime": "6-8 dk okuma",
-    "publishedDate": "2026",
-    "author": "Overseas Marketing",
-    "reviewer": "",
-    "quickAnswer": "A’dan Z’ye Sağlık Turizmi Rehberi, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; a dan z ye sağlık turizmi konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "A’dan Z’ye Sağlık Turizmi Rehberi Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "A’dan Z’ye Sağlık Turizmi Rehberi, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle a dan z ye sağlık turizmi alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "a dan z ye sağlık turizmi kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "A’dan Z’ye Sağlık Turizmi Rehberi sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "A’dan Z’ye Sağlık Turizmi Rehberi konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "a dan z ye sağlık turizmi ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Sağlık turizminde ilk hangi iki karar verilir?",
-        "a": "Hangi tedaviyi sunacağınız ve hangi ülkeden başlayacağınız. Dil, site, ekip ve reklam bu iki karara göre seçilir."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye ana sayfa",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Nedir? Kapsamı, Türleri ve İşleyişi",
-        "url": "/saglik-turizmi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
-        "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
-      }
-    ]
   },
   {
     "id": "K005",
@@ -812,10 +568,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
       }
     ]
   },
@@ -928,10 +680,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
       }
     ]
   },
@@ -1044,10 +792,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
       }
     ]
   },
@@ -1160,10 +904,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
       }
     ]
   },
@@ -1276,10 +1016,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
       }
     ]
   },
@@ -1392,10 +1128,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
       }
     ]
   },
@@ -1508,10 +1240,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
       }
     ]
   },
@@ -1624,250 +1352,6 @@
       {
         "title": "Sağlık Turizmi Nasıl Yapılır? Başlangıçtan Hasta Kabulüne Süreç",
         "url": "/saglik-turizmi/nasil-yapilir"
-      },
-      {
-        "title": "Sağlık Turizmi Yapmak İsteyenler İçin Başlangıç Rehberi",
-        "url": "/saglik-turizmi/baslangic-rehberi"
-      }
-    ]
-  },
-  {
-    "id": "K013",
-    "slug": "saglik-turizmi-isletmeciligi-nedir",
-    "url": "/saglik-turizmi-isletmeciligi/nedir",
-    "category": "İşletmecilik, acenta ve danışmanlık",
-    "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-    "h1": "Sağlık Turizmi İşletmeciliği Nedir?",
-    "seoTitle": "Sağlık Turizmi İşletmeciliği Nedir? | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi İşletmeciliği Nedir?. sağlık turizmi işletmeciliği nedir hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
-    "primaryKeyword": "sağlık turizmi işletmeciliği nedir",
-    "secondaryKeywords": [
-      "sağlık turizmi işletmeciliği",
-      "sağlık turizmi işletmeciliği ne iş yapar",
-      "sağlık turizmi maaşları"
-    ],
-    "searchIntent": "Bilgilendirici",
-    "funnel": "TOFU",
-    "readTime": "6-8 dk okuma",
-    "publishedDate": "2026",
-    "author": "Overseas Marketing",
-    "reviewer": "",
-    "quickAnswer": "Sağlık Turizmi İşletmeciliği Nedir?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi işletmeciliği nedir konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi İşletmeciliği Nedir? Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "Sağlık Turizmi İşletmeciliği Nedir?, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle sağlık turizmi işletmeciliği nedir alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "sağlık turizmi işletmeciliği nedir kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "Sağlık Turizmi İşletmeciliği Nedir? sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi İşletmeciliği Nedir? konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi işletmeciliği nedir ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Sağlık turizmi işletmeciliği hekimlik eğitimi verir mi?",
-        "a": "Hayır. Bölüm işletme, iletişim ve operasyon tarafıyla ilgilidir. Tıbbi değerlendirme yapma yetkisi vermez."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye yetkili acentalar",
-        "url": "https://healthturkiye.gov.tr/tr/agency"
-      },
-      {
-        "title": "Yetkili sağlık tesisleri",
-        "url": "https://shgmturizmdb.saglik.gov.tr/TR-76664/yetkili-saglik-tesisleri.html"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
-        "url": "/saglik-turizmi-isletmeciligi"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Maaşları",
-        "url": "/saglik-turizmi-isletmeciligi/maaslari"
-      }
-    ]
-  },
-  {
-    "id": "K014",
-    "slug": "saglik-turizmi-isletmeciligi-ne-is-yapar",
-    "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar",
-    "category": "İşletmecilik, acenta ve danışmanlık",
-    "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-    "h1": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-    "seoTitle": "Sağlık Turizmi İşletmeciliği Ne İş Yapar? | Overseas Marketing",
-    "metaDesc": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?. sağlık turizmi işletmeciliği ne iş yapar hakkında 2026 güncel mevzuatı, süreç analizleri, resmi başvuru kriterleri ve uzman stratejileri.",
-    "primaryKeyword": "sağlık turizmi işletmeciliği ne iş yapar",
-    "secondaryKeywords": [
-      "sağlık turizmi işletmeciliği",
-      "sağlık turizmi iş ilanları",
-      "sağlık turizmi maaşları"
-    ],
-    "searchIntent": "Bilgilendirici",
-    "funnel": "TOFU",
-    "readTime": "6-8 dk okuma",
-    "publishedDate": "2026",
-    "author": "Overseas Marketing",
-    "reviewer": "",
-    "quickAnswer": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?, uluslararası sağlık turizmi sektöründe faaliyet gösteren klinik, hastane, aracı kurum ve hekimler için kritik bir konudur. Bu rehber; sağlık turizmi işletmeciliği ne iş yapar konusundaki yasal gereklilikleri, uygulama adımlarını ve dijital hasta kazanımı dinamiklerini en güncel veriler ışığında sunar.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi İşletmeciliği Ne İş Yapar? Genel Bakış ve Kapsamı",
-        "subheading": "2026 Mevzuat ve Pazar Standartları",
-        "paragraphs": [
-          "Sağlık Turizmi İşletmeciliği Ne İş Yapar?, sağlık turizmi ekosisteminde hem hizmet sunucuları (hastaneler ve klinikler) hem de hizmet arayan uluslararası hastalar açısından temel bir dinamiktir.",
-          "Türkiye, sahip olduğu güçlü hekim kadrosu, modern teknolojik altyapısı ve akredite sağlık tesisleriyle sağlık turizmi işletmeciliği ne iş yapar alanında küresel ölçekte lider destinasyonlardan biridir. Bu süreçte doğru bilgilendirme ve şeffaf hasta iletişimi esastır."
-        ],
-        "bulletPoints": [
-          "sağlık turizmi işletmeciliği ne iş yapar kapsamında sunulan hizmetlerin uluslararası standartlara (JCI, TEMOS, SKS) uygunluğu.",
-          "Yabancı hasta adaylarının kendi ana dillerinde doğru bilgilendirilmesi ve E-E-A-T güven ilkeleri.",
-          "Mevzuata uygun, kanıtsız garanti içermeyen profesyonel bilgilendirme ve şeffaf süreç yönetimi."
-        ]
-      },
-      {
-        "heading": "Süreç ve Uygulama Kriterleri",
-        "paragraphs": [
-          "Sağlık Turizmi İşletmeciliği Ne İş Yapar? sürecinde kurumsal başarı elde etmek için operasyonel, hukuki ve dijital pazarlama adımlarının entegre biçimde yürütülmesi gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Süreç Adımı",
-            "Temel Gereksinim",
-            "Beklenen Çıktı"
-          ],
-          "rows": [
-            [
-              "Stratejik Planlama",
-              "Hedef pazar & branş analizi",
-              "Doğru hasta profili belirleme"
-            ],
-            [
-              "Yasal Uygunluk",
-              "Sağlık Bakanlığı & ilgili mevzuat",
-              "Yetkili ve güvenli hizmet sunumu"
-            ],
-            [
-              "Dijital Entegrasyon",
-              "Çok dilli web & CRM altyapısı",
-              "Hızlı ve nitelikli hasta karşılama"
-            ],
-            [
-              "Hasta Deneyimi",
-              "Uçtan uca refakat & takip",
-              "Yüksek hasta memnuniyeti ve tavsiye"
-            ]
-          ]
-        },
-        "callout": {
-          "title": "Mevzuat ve Kalite Notu",
-          "text": "Sağlık turizmi kapsamındaki tüm faaliyetler T.C. Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü ve ilgili resmî yönetmelik hükümleri doğrultusunda yürütülmelidir.",
-          "type": "info"
-        }
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık Turizmi İşletmeciliği Ne İş Yapar? konusunda dikkat edilmesi gereken en önemli husus nedir?",
-        "a": "En önemli husus, tüm süreçlerin T.C. Sağlık Bakanlığı mevzuatına, uluslararası hasta haklarına ve etik tanıtım kurallarına tam uyumlu olarak yürütülmesidir."
-      },
-      {
-        "q": "sağlık turizmi işletmeciliği ne iş yapar ile ilgili resmi bilgilere nereden ulaşılabilir?",
-        "a": "Sağlık Turizmi Daire Başkanlığı (shgmturizmdb.saglik.gov.tr) ve Türkiye'nin resmî sağlık portalı HealthTürkiye (healthturkiye.gov.tr) üzerinden doğrulanmış verilere ulaşılabilir."
-      },
-      {
-        "q": "Hasta koordinatörü ile satış temsilcisi aynı iş mi?",
-        "a": "Değildir. Satış temsilcisi başvuruyu görüşmeye taşır; koordinatör randevu, belge, seyahat ve kontrol adımlarını izler. Küçük kliniklerde ikisini bir kişi yapabilir."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Turizmi Daire Başkanlığı",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      },
-      {
-        "title": "HealthTürkiye yetkili acentalar",
-        "url": "https://healthturkiye.gov.tr/tr/agency"
-      },
-      {
-        "title": "Yetkili sağlık tesisleri",
-        "url": "https://shgmturizmdb.saglik.gov.tr/TR-76664/yetkili-saglik-tesisleri.html"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
-        "url": "/saglik-turizmi-isletmeciligi"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Maaşları",
-        "url": "/saglik-turizmi-isletmeciligi/maaslari"
       }
     ]
   },
@@ -1978,14 +1462,6 @@
     ],
     "internalLinks": [
       {
-        "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
         "title": "Sağlık Turizmi İşletmeciliği Maaşları",
         "url": "/saglik-turizmi-isletmeciligi/maaslari"
       }
@@ -2095,14 +1571,6 @@
     "internalLinks": [
       {
         "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
         "url": "/saglik-turizmi-isletmeciligi"
       }
     ]
@@ -2211,14 +1679,6 @@
     "internalLinks": [
       {
         "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
         "url": "/saglik-turizmi-isletmeciligi"
       }
     ]
@@ -2384,14 +1844,6 @@
     "internalLinks": [
       {
         "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
         "url": "/saglik-turizmi-isletmeciligi"
       }
     ]
@@ -2504,14 +1956,6 @@
       },
       {
         "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
         "url": "/saglik-turizmi-isletmeciligi"
       }
     ]
@@ -2651,14 +2095,6 @@
     "internalLinks": [
       {
         "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
         "url": "/saglik-turizmi-isletmeciligi"
       }
     ]
@@ -2771,14 +2207,6 @@
     "internalLinks": [
       {
         "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
         "url": "/saglik-turizmi-isletmeciligi"
       }
     ]
@@ -2891,14 +2319,6 @@
     "internalLinks": [
       {
         "title": "Sağlık Turizmi İşletmeciliği Nedir?",
-        "url": "/saglik-turizmi-isletmeciligi/nedir"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Ne İş Yapar?",
-        "url": "/saglik-turizmi-isletmeciligi/ne-is-yapar"
-      },
-      {
-        "title": "Sağlık Turizmi İşletmeciliği Bölümü ve Kariyer Olanakları",
         "url": "/saglik-turizmi-isletmeciligi"
       }
     ]

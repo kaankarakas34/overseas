@@ -48,7 +48,7 @@ export const REGULATION_GUIDE = {
       },
       {
         id: 'tesis',
-        title: 'Sağlık tesisi neleri yerine getirmeli?',
+        title: 'Sağlık turizmi yapan kurumların bilmesi gerekenler',
         items: [
           ['Akreditasyon veya sertifika', 'Hastane, tıp merkezi, tıbbi laboratuvar ve diyaliz merkezi TÜSKA akreditasyonu, diğer tesisler Bakanlık sertifikası alır. Metindeki son tarih 31 Aralık 2026’dır.'],
           ['Sağlık turizmi birimi', 'Hasta kabulünden taburculuğa, faturadan tercümanlığa kadar işleri yürütür. En az bir çalışanın yabancı dili belgeli olmalıdır.'],
@@ -120,7 +120,7 @@ export const REGULATION_GUIDE = {
       ['Resmî Gazete 32882: Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik', REGULATION],
       ['Lexpera: yönetmeliğin güncel metni ve Danıştay notu', CONSOLIDATED],
     ],
-    related: { title: 'Bundan sonra', text: `Kapsama kimin girdiğini örneklerle görmek için [sağlık turizmi nedir](${WHAT}) sayfasına bakın.` },
+    related: { title: 'Bundan sonra', text: `Kapsama kimin girdiğini örneklerle görmek için [sağlık turizmi nedir](${WHAT}) sayfasına, hasta hakları ve sorumluluk için [sağlık turizmi hukuku](/saglik-turizmi-hukuku) rehberine bakın.` },
     cta: { title: 'Sitenizi bu kurallarla karşılaştıralım', text: 'İnternet sitenizi ve kurum türünüzü yazın. Unvan, dil ve belge alanlarını birlikte kontrol edelim.', button: 'Ön Görüşme Al' },
   },
   en: {

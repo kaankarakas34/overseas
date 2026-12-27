@@ -14,6 +14,7 @@ import { AGENCY_PRICING_GUIDES } from './agencyPricingGuide.mjs';
 import { BASICS_GUIDES } from './basicsGuides.mjs';
 import { REGULATION_GUIDE } from './regulationGuides.mjs';
 import { MARKET_GUIDES } from './marketGuides.mjs';
+import { CAREER_GUIDE } from './careerGuide.mjs';
 import { CITY_GUIDES } from './cityGuides.mjs';
 import { SUPPORT_GUIDES } from './supportGuides.mjs';
 import { WHATSAPP_GUIDES } from './whatsappGuides.mjs';
@@ -62,6 +63,21 @@ const HOW_TO = {
       text: 'Önce yetki belgesi alınır. Ardından kurumda bir uluslararası sağlık turizmi birimi kurulur ve HealthTürkiye portalı kullanılmaya başlanır. Her başvurunun aynı yoldan geçtiği yazılı bir akış hazırlanır, reklam en son açılır. Belgesiz hasta kabul etmek faaliyetin durdurulmasına ve para cezasına yol açar.',
     },
     sections: [
+      {
+        id: 'baslangic',
+        title: 'Sağlık turizmi yapmak istiyorum: nereden başlamalıyım?',
+        intro: 'Bu başlangıç rehberi iki kararla açılır: hangi tedavi ve hangi ülke? İkisi belli olmadan alınan site, reklam ve personel çoğu zaman yeniden yapılır.',
+        table: {
+          head: ['Sağlık turizmi yapmak için gerekli şart', 'Neden önce gelir?'],
+          rows: [
+            ['Ruhsat veya faaliyet izni', 'Yetki belgesi başvurusunun temelidir'],
+            ['Yetki belgesi', 'Belgesiz yurt dışından hasta kabul edilemez'],
+            ['Yabancı dil bilen çalışan', 'Dil bilgisi belgeli olmalıdır; başvuruyu da bu kişi cevaplar'],
+            ['Tek tedavi ve tek ülke', 'Sayfa, fiyat ve takip buna göre yazılır'],
+          ],
+        },
+        outro: 'Türkiye’de gerekli belgelerin tam listesi [yetki belgesi](/saglik-turizmi-yetki-belgesi) sayfasında, ülke seçimi [hedef ülke](/blog/uluslararasi-seo-hedef-ulke-secimi) rehberinde.',
+      },
       {
         id: 'model',
         title: 'Hangi yoldan ilerleyeceksiniz?',
@@ -127,8 +143,23 @@ const HOW_TO = {
         ],
         outro: 'Kurulum adımları [sağlık turizmi reklamı nasıl verilir](/saglik-turizmi-reklami-nasil-verilir) rehberindedir.',
       },
+      {
+        id: 'a-dan-zye',
+        title: 'A’dan Z’ye sağlık turizmi rehberi: hangi soru hangi sayfada?',
+        bullets: [
+          'Tanım ve kapsam: [sağlık turizmi nedir](/saglik-turizmi/nedir)',
+          'Türler: [sağlık turizmi çeşitleri](/saglik-turizmi/cesitleri)',
+          'Ameliyat ve tedavi: [medikal sağlık turizmi](/saglik-turizmi/medikal)',
+          'Diş: [dental sağlık turizmi](/saglik-turizmi/dental)',
+          'Kurallar: [sağlık turizmi yönetmeliği](/uluslararasi-saglik-turizmi-yonetmeligi)',
+          'Destekler: [sağlık turizmi teşvikleri](/saglik-turizmi-tesvikleri)',
+          'Rakamlar: [Türkiye’ye gelen sağlık turisti sayısı](/saglik-turizmi/gelen-turist-sayisi)',
+          'Ekip ve meslek: [sağlık turizmi işletmeciliği](/saglik-turizmi-isletmeciligi)',
+        ],
+      },
     ],
     faq: [
+      ['Reklama yetki belgesinden önce başlanabilir mi?', 'Yurt dışından hasta çağıran bir reklam için önce belgeyi bekleyin. Bu sürede site, dil ve cevap metinlerini hazırlayabilirsiniz.'],
       ['Muayenehane sağlık turizmi yapabilir mi?', 'Yetki belgesi alırsa evet. Başvuru listesinde muayenehaneler için ruhsat yerine uygunluk belgesi sunulabileceği yazar.'],
       ['Hastayı mutlaka aracı kuruluş mu getirmeli?', 'Hayır. Yetki belgeli sağlık tesisi, doğrudan başvuran uluslararası hastayı kabul edebilir (madde 6/1-ç).'],
       ['Yetki belgesi başka bir şirkete devredilebilir mi?', 'Hayır. Yönetmelik belgenin devredilemeyeceğini açıkça yazar (madde 5/5).'],
@@ -151,6 +182,21 @@ const HOW_TO = {
       text: 'First comes the authorisation certificate. Then the facility sets up an international health tourism unit and starts using the HealthTürkiye portal. Every enquiry follows one written process, and advertising starts last. Accepting patients without the certificate can stop the activity and lead to a fine.',
     },
     sections: [
+      {
+        id: 'baslangic',
+        title: 'I want to start health tourism: where do I begin?',
+        intro: 'This starter guide opens with two decisions: which treatment and which country? Websites, ads and staff chosen before that often have to be redone.',
+        table: {
+          head: ['Requirement', 'Why it comes first'],
+          rows: [
+            ['Licence or operating permit', 'The application for authorisation is based on it'],
+            ['Authorisation', 'Patients from abroad cannot be accepted without it'],
+            ['Staff who speak a foreign language', 'The language must be documented, and this person answers inquiries'],
+            ['One treatment and one country', 'Pages, prices and follow-up depend on them'],
+          ],
+        },
+        outro: 'See the full document list in our [authorisation guide](/saglik-turizmi-yetki-belgesi) and choose a country with the [target country](/blog/uluslararasi-seo-hedef-ulke-secimi) guide.',
+      },
       {
         id: 'model',
         title: 'Which route is yours?',
@@ -216,8 +262,23 @@ const HOW_TO = {
         ],
         outro: 'The set-up steps are in our [advertising guide](/saglik-turizmi-reklami-nasil-verilir) (in Turkish).',
       },
+      {
+        id: 'a-dan-zye',
+        title: 'Health tourism from A to Z: which page answers what?',
+        bullets: [
+          'Definition and scope: [what health tourism is](/saglik-turizmi/nedir)',
+          'Types: [types of health tourism](/saglik-turizmi/cesitleri)',
+          'Surgery and treatment: [medical tourism](/saglik-turizmi/medikal)',
+          'Teeth: [dental tourism](/saglik-turizmi/dental)',
+          'Rules: [the health tourism regulation](/uluslararasi-saglik-turizmi-yonetmeligi)',
+          'Support: [government incentives](/saglik-turizmi-tesvikleri)',
+          'Figures: [health tourists visiting Turkey](/saglik-turizmi/gelen-turist-sayisi)',
+          'Team and careers: [health tourism management](/saglik-turizmi-isletmeciligi)',
+        ],
+      },
     ],
     faq: [
+      ['Can advertising start before the authorisation?', 'Wait for the certificate before running ads that invite patients from abroad. Use the time to prepare the website, languages and replies.'],
       ['Can a private practice do health tourism?', 'Yes, with the certificate. The application list lets a practice submit its certificate of conformity in place of a licence.'],
       ['Must patients come through a facilitator?', 'No. An authorised facility may accept international patients who apply directly (Article 6/1-ç).'],
       ['Can the certificate be transferred to another company?', 'No. The regulation states that it is not transferable (Article 5/5).'],
@@ -556,7 +617,7 @@ const FACILITATORS = {
   },
 };
 
-export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...CITY_GUIDES, ...BASICS_GUIDES, ...MARKET_GUIDES, REGULATION_GUIDE, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
+export const HEALTH_TOURISM_GUIDES = [HOW_TO, AGENCIES, FACILITATORS, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...CITY_GUIDES, ...BASICS_GUIDES, CAREER_GUIDE, ...MARKET_GUIDES, REGULATION_GUIDE, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES].map(({ path, tr: turkish, en: english }) => ({
   path,
   tr: { path, ...turkish },
   en: { path, ...english },

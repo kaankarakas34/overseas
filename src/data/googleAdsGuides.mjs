@@ -131,6 +131,8 @@ const SETUP_GUIDE = {
       },
     ],
     faq: [
+      ['Sağlık turizmi pazarlamasında Google Ads kullanımı ne zaman doğru?', 'Kişi tedaviyi zaten arıyorsa. Henüz aramayan kitle için başka kanallar daha uygundur; kanalların tamamını [sağlık turizmi reklamı nasıl verilir](/saglik-turizmi-reklami-nasil-verilir) rehberinde karşılaştırdık.'],
+      ['Google Ads’te Türkiye’deki kişiler hedeflenebilir mi?', 'Yurt dışı tanıtımı için hayır. Kampanyada Türkiye’yi hariç tutun ve yalnız hedef ülkede bulunan kişileri seçin.'],
       ['Performans Maksimum (PMax) kampanyaları sağlık turizminde kullanılır mı?', 'Yeterli negatif kelime kontrolü ve hasta hedefleme hassasiyeti sunmadığı için başlangıçta önerilmez. Temel arama ağı (Search) oturduktan sonra remarketing amacıyla sınırlı kullanılabilir.'],
       ['Google Ads için kaç kelimeyle başlamalıyım?', 'Belirli bir sayı yoktur. Bir tedaviyi ve Türkiye’yi birlikte anlatan küçük bir grupla başlayın, listeyi arama terimleri raporuna göre büyütün.'],
       ['Reklamı ana sayfaya yönlendirebilir miyim?', 'Önermeyiz. İmplant arayan kişi ana sayfada aradığını yeniden bulmak zorunda kalır. Reklamdaki tedaviyi anlatan, aynı dildeki sayfaya yönlendirin.'],
@@ -244,6 +246,8 @@ const SETUP_GUIDE = {
       },
     ],
     faq: [
+      ['When does Google Ads suit health tourism marketing?', 'When people are already searching for the treatment. Other channels suit audiences who are not searching yet.'],
+      ['Can ads target people in Turkey?', 'Not for promotion aimed abroad. Exclude Turkey and choose only people located in the target country.'],
       ['Can Performance Max be used in medical tourism?', 'We do not recommend it at the start, because it does not offer enough control over negative keywords and patient targeting. Once the core Search campaigns are established, it can be used in a limited way for remarketing.'],
       ['How many keywords should I start with?', 'There is no set number. Start with a small group that names both the treatment and Türkiye, then grow the list from the search terms report.'],
       ['Can I send ads to my homepage?', 'We advise against it. Someone looking for implants would have to search again on your homepage. Send them to a page about that treatment in the same language.'],

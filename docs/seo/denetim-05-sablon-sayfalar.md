@@ -27,7 +27,7 @@ Aynı 41 sayfanın geri kalanı da büyük ölçüde şablondur:
 | 3 | 27.12.2026 | Sağlık turizmi nedir, çeşitleri, medikal, dental, diş hastasının yolculuğu, termal | `src/data/basicsGuides.mjs` |
 | 4 | 27.12.2026 | Gelen turist sayısı, istatistikler, dünyada, acenta ile aracı kuruluş farkı, seyahat acentaları, hukuk | `src/data/marketGuides.mjs` |
 
-Kalan şablon sayfa: 14. Yazılan sayfaların adresi değişmedi.
+Kalan şablon sayfa: 9. Yazılan sayfaların adresi değişmedi.
 
 ## Birleştirmeler (27.12.2026, kullanıcı onayladı)
 
@@ -35,6 +35,10 @@ Kalan şablon sayfa: 14. Yazılan sayfaların adresi değişmedi.
 | --- | --- |
 | `/saglik-turizmi-yonetmeligi` | `/uluslararasi-saglik-turizmi-yonetmeligi` (`src/data/regulationGuides.mjs` ile baştan yazıldı) |
 | `/saglik-turizmi/google-ads` | `/blog/saglik-turizmi-icin-google-ads-nasil-yapilir` |
+| `/saglik-turizmi-isletmeciligi/nedir`, `/saglik-turizmi-isletmeciligi/ne-is-yapar` | `/saglik-turizmi-isletmeciligi` (`src/data/careerGuide.mjs` ile baştan yazıldı) |
+| `/saglik-turizmi/baslangic-rehberi`, `/saglik-turizmi/a-dan-zye-rehber` | `/saglik-turizmi/nasil-yapilir` (iki yeni bölüm eklendi) |
+
+Kullanıcı kuralı: birleştirirken kapanan sayfanın hedef kelimeleri kaybolmaz; kalan sayfada başlık, alt başlık veya soru olarak geçer. Kapanan altı sayfanın ana ve ikincil kelimeleri 27.12.2026'da tek tek kontrol edildi ve `keyword-task-map.csv` dosyasına yeni sahipleriyle işlendi.
 
 Yönetmelik sayfası Resmî Gazete metnine ve Lexpera'daki güncel metne dayanır. Güncel metinde Danıştay 10. Dairesinin 6/3'teki "komplikasyon ve" ibaresi için yürütmeyi durdurma notu var (25.12.2025, E. 2025/3198). 31.12.2026 akreditasyon ve sertifika tarihinin uzatıldığına dair kayıt bulunmadı; yılbaşından sonra yeniden bakılacak.
 

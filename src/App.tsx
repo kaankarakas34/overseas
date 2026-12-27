@@ -228,6 +228,10 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/saglik-turizmi/seo-geo-stratejisi" element={<Navigate to="/blog/geo-ile-seo-arasindaki-fark" replace />} />
             <Route path="/saglik-turizmi-yonetmeligi" element={<Navigate to="/uluslararasi-saglik-turizmi-yonetmeligi" replace />} />
             <Route path="/saglik-turizmi/google-ads" element={<Navigate to="/blog/saglik-turizmi-icin-google-ads-nasil-yapilir" replace />} />
+            <Route path="/saglik-turizmi-isletmeciligi/nedir" element={<Navigate to="/saglik-turizmi-isletmeciligi" replace />} />
+            <Route path="/saglik-turizmi-isletmeciligi/ne-is-yapar" element={<Navigate to="/saglik-turizmi-isletmeciligi" replace />} />
+            <Route path="/saglik-turizmi/baslangic-rehberi" element={<Navigate to="/saglik-turizmi/nasil-yapilir" replace />} />
+            <Route path="/saglik-turizmi/a-dan-zye-rehber" element={<Navigate to="/saglik-turizmi/nasil-yapilir" replace />} />
             <Route path="/almanya-saglik-turizmi" element={<Navigate to="/blog/almanyadan-turkiyeye-hasta-nasil-getirilir" replace />} />
             <Route path="/saglik-turizmi-reklam" element={<Navigate to="/saglik-turizmi-reklami-nasil-verilir" replace />} />
             <Route path="/saglik-turizmi-dijital-pazarlama" element={<HealthTourismSeoRoute topic="digital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
