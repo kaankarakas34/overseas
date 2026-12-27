@@ -29,7 +29,7 @@ export const SpecialtiesSection: React.FC<SpecialtiesSectionProps> = ({ onOpenCo
           leadType: 'Implants, All-on-4, Hollywood Smile, Zirconia',
           strategy: 'Google Ads Search campaigns targeting NHS waiting times and prohibitive private UK dental costs, paired with 3D digital smile design landing pages.',
           crmFlow: 'Automated panoramic X-ray intake, virtual doctor video consultation booking, and instant GBP/EUR itemized proposal generation.',
-          stats: '68% Consultation Acceptance'
+          stats: ''
         },
         {
           id: 'aesthetic',
@@ -71,7 +71,7 @@ export const SpecialtiesSection: React.FC<SpecialtiesSectionProps> = ({ onOpenCo
           leadType: 'İmplant, All-on-4, Hollywood Smile, Zirkonyum',
           strategy: 'İngiltere ve Avrupa hastasının maliyet ve randevu bekleme sorununu hedefleyen Google Ads arama kampanyaları + 3D dijital gülüş planlama landing page\'leri.',
           crmFlow: 'Panoramik röntgen talep otomasyonu, hekim video konsültasyon randevusu ve sterlin/euro fiyat şablonları.',
-          stats: '%68 İlk Görüşme Dönüşümü'
+          stats: ''
         },
         {
           id: 'aesthetic',
@@ -228,14 +228,14 @@ export const SpecialtiesSection: React.FC<SpecialtiesSectionProps> = ({ onOpenCo
                 <ShieldCheck className="w-6 h-6" />
               </div>
 
-              <div>
+              {current.stats && <div>
                 <div className="text-xs font-bold uppercase tracking-wider text-[#60A5FA]">
                   {isEn ? 'Verified Performance Metric' : 'Kanıtlanmış Performans Göstergesi'}
                 </div>
                 <div className="font-['Inter_Tight'] text-3xl sm:text-4xl font-extrabold text-white mt-1">
                   {current.stats}
                 </div>
-              </div>
+              </div>}
 
               <p className="text-xs text-slate-300 leading-relaxed">
                 {isEn
