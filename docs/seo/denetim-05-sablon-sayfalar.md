@@ -26,7 +26,16 @@ Aynı 41 sayfanın geri kalanı da büyük ölçüde şablondur:
 | 2 | 27.12.2026 | Ankara, Bursa, İzmir acentaları, İzmir pazarlama, fiyat listesi, Antalya klinik-acenta | `src/data/cityGuides.mjs` |
 | 3 | 27.12.2026 | Sağlık turizmi nedir, çeşitleri, medikal, dental, diş hastasının yolculuğu, termal | `src/data/basicsGuides.mjs` |
 
-Kalan şablon sayfa: 23. Adresler değişmedi, birleştirme yapılmadı.
+Kalan şablon sayfa: 20. Yazılan sayfaların adresi değişmedi.
+
+## Birleştirmeler (27.12.2026, kullanıcı onayladı)
+
+| Kapanan adres | Yönlendiği sayfa |
+| --- | --- |
+| `/saglik-turizmi-yonetmeligi` | `/uluslararasi-saglik-turizmi-yonetmeligi` (`src/data/regulationGuides.mjs` ile baştan yazıldı) |
+| `/saglik-turizmi/google-ads` | `/blog/saglik-turizmi-icin-google-ads-nasil-yapilir` |
+
+Yönetmelik sayfası Resmî Gazete metnine ve Lexpera'daki güncel metne dayanır. Güncel metinde Danıştay 10. Dairesinin 6/3'teki "komplikasyon ve" ibaresi için yürütmeyi durdurma notu var (25.12.2025, E. 2025/3198). 31.12.2026 akreditasyon ve sertifika tarihinin uzatıldığına dair kayıt bulunmadı; yılbaşından sonra yeniden bakılacak.
 
 ## Yetkili tesis sayıları
 
