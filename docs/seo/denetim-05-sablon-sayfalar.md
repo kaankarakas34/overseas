@@ -24,8 +24,9 @@ Aynı 41 sayfanın geri kalanı da büyük ölçüde şablondur:
 | --- | --- | --- | --- |
 | 1 | 27.12.2026 | Danışmanlık, danışmanlık şirketleri, firmalar, İstanbul rehberi, İstanbul firmaları, diş fiyatları | `src/data/supportGuides.mjs` |
 | 2 | 27.12.2026 | Ankara, Bursa, İzmir acentaları, İzmir pazarlama, fiyat listesi, Antalya klinik-acenta | `src/data/cityGuides.mjs` |
+| 3 | 27.12.2026 | Sağlık turizmi nedir, çeşitleri, medikal, dental, diş hastasının yolculuğu, termal | `src/data/basicsGuides.mjs` |
 
-Kalan şablon sayfa: 29. Adresler değişmedi, birleştirme yapılmadı.
+Kalan şablon sayfa: 23. Adresler değişmedi, birleştirme yapılmadı.
 
 ## Yetkili tesis sayıları
 

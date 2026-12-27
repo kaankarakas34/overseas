@@ -50,7 +50,7 @@ try {
   for (const [url, date] of [
     ['/blog/saglik-turizmi-pazarlamasi-nasil-yapilir', '2026-10-19'],
     ['/blog/yurt-disindan-hasta-nasil-bulunur', '2026-10-09'],
-    ['/saglik-turizmi/nedir', undefined],
+    ['/saglik-turizmi/sorular', undefined],
   ]) {
     assert.equal((await page.goto(base.origin + url + '/')).status(), 200);
     await page.getByText('Geri Dön', {exact:true}).waitFor();
