@@ -20,6 +20,16 @@ export const PROFILE_PAGES = {
 };
 
 const domain = 'https://www.overseas.marketing';
+
+// Görünen sayfa yolu, BreadcrumbList verisi ve statik HTML aynı basamakları kullanır.
+export const PROFILE_TRAIL = {
+  tr: [{ name: 'Ana Sayfa', to: '/' }, { name: 'Hakkımızda', to: '/hakkimizda' }],
+  en: [{ name: 'Home', to: '/' }, { name: 'About Us', to: '/hakkimizda' }]
+};
+export const PROFILE_OTHER_LANGUAGE = {
+  tr: { language: 'en', to: PROFILE_PAGES.en.path, label: 'Read this profile in English' },
+  en: { language: 'tr', to: PROFILE_PAGES.tr.path, label: 'Bu profili Türkçe okuyun' }
+};
 export const PROFILE_URLS = {
   tr: domain + PROFILE_PAGES.tr.path,
   en: domain + PROFILE_PAGES.en.path
@@ -76,13 +86,13 @@ export function buildProfileSchema(language, organizationIdentity) {
         '@type': 'BreadcrumbList',
         '@id': breadcrumbId,
         itemListElement: [
-          {
+          ...PROFILE_TRAIL[language].map((item, index) => ({
             '@type': 'ListItem',
-            position: 1,
-            name: language === 'en' ? 'Home' : 'Ana Sayfa',
-            item: domain
-          },
-          { '@type': 'ListItem', position: 2, name: 'Kaan Karakaş', item: url }
+            position: index + 1,
+            name: item.name,
+            item: item.to === '/' ? domain : domain + item.to
+          })),
+          { '@type': 'ListItem', position: PROFILE_TRAIL[language].length + 1, name: 'Kaan Karakaş', item: url }
         ]
       }
     ]

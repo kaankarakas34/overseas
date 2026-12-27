@@ -1,7 +1,7 @@
 import { serviceDirectoryRoutes } from './serviceDirectoryRoutes.mjs';
 import fs from 'fs';
 import { DICTIONARY_SOURCES, DICTIONARY_TERMS, dictionaryGuides } from '../src/data/dictionaryTerms.mjs';
-import { PROFILE_PAGES, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
+import { PROFILE_OTHER_LANGUAGE, PROFILE_PAGES, PROFILE_TRAIL, PROFILE_URLS, buildProfileSchema } from '../src/data/kaanProfile.mjs';
 import { specialtiesHub, specialtiesHubHtml } from './specialtiesHubHtml.mjs';
 import { marketsHub, marketsHubHtml } from './marketsHubHtml.mjs';
 import { AD_HOWTO_PAGE } from '../src/data/adHowToGuide.mjs';
@@ -1170,10 +1170,12 @@ for (const route of ROUTES) {
       <main>
         <article class="author-profile" lang="${route.language}">
           <header class="author-profile__intro">
+            <nav aria-label="Breadcrumb">${PROFILE_TRAIL[route.language].map(item => `<a href="${item.to}">${navEscape(item.name)}</a>`).join(' / ')}</nav>
             <h1>${navEscape(route.h1)}</h1>
             <p>${navEscape(route.subtitle)}</p>
           </header>
           <div class="author-profile__content">${route.content}</div>
+          <div class="author-profile__content"><p><a href="${PROFILE_OTHER_LANGUAGE[route.language].to}" lang="${PROFILE_OTHER_LANGUAGE[route.language].language}" hreflang="${PROFILE_OTHER_LANGUAGE[route.language].language}">${PROFILE_OTHER_LANGUAGE[route.language].label}</a></p></div>
         </article>
       </main>
       ` : page && !hasOwnBody(route) ? `

@@ -29,11 +29,10 @@ assert(jsonLdContent.includes('rel.parentHub'), 'Alt hizmetlerde 4 kademeli brea
 assert(jsonLdContent.includes("'doctor-branding'"), 'Doktor Marka Yönetimi için 4 kademeli breadcrumb desteği mevcut');
 assert(jsonLdContent.includes('customBreadcrumbs'), 'customBreadcrumbs desteği mevcut');
 
-// 2. DoctorAdvertisingAgencyPage.tsx kontrolleri
-const doctorAdPath = path.resolve(rootDir, 'src/components/DoctorAdvertisingAgencyPage.tsx');
-const doctorAdContent = fs.readFileSync(doctorAdPath, 'utf8');
-assert(doctorAdContent.includes('"name": "Uzmanlık Alanları"'), 'DoctorAdvertisingAgencyPage JSON-LD Uzmanlık Alanları içeriyor');
-assert(doctorAdContent.includes('to="/sektorler"'), 'DoctorAdvertisingAgencyPage görsel breadcrumb /sektorler linki içeriyor');
+// 2. Doktor Reklam Ajansı: görünen sayfa yolu ile BreadcrumbList aynı üst basamağı göstermeli
+const doctorAdHtml = fs.readFileSync(path.resolve(rootDir, 'dist/doktor-reklam-ajansi/index.html'), 'utf8');
+assert(/"position":2,"name":"Hizmetler","item":"[^"]*\/hizmetler"/.test(doctorAdHtml), 'Doktor Reklam Ajansı BreadcrumbList Hizmetler basamağını içeriyor');
+assert(/<nav><a href="\/">Ana Sayfa<\/a><span>\/<\/span> <a href="\/hizmetler">Hizmetler<\/a><\/nav>/.test(doctorAdHtml), 'Doktor Reklam Ajansı görünen sayfa yolu Hizmetler bağlantısını içeriyor');
 
 // 3. ServicesDirectoryPage.tsx kontrolleri
 const servicesDirPath = path.resolve(rootDir, 'src/components/ServicesDirectoryPage.tsx');
