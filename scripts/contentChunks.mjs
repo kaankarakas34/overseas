@@ -26,7 +26,13 @@ export async function loadContent(root = process.cwd()) {
   HEALTH_TOURISM_GUIDES.forEach(({ path: url, tr, en }) => add(url, 'guide', { tr, en }));
   articles.forEach(article => add(article.url, 'article', article));
   json('doctorArticlesData.json').forEach(article => add(article.url, 'article', article));
-  return { pages, cards: articles.map(article => Object.fromEntries(CARD_FIELDS.map(key => [key, article[key]]))) };
+  // Makalenin yerine rehber yayınlanıyorsa kart da rehberin güncel başlığını ve özetini gösterir.
+  const card = article => {
+    const guide = pages.get(article.url)?.kind === 'guide' ? pages.get(article.url).data.tr : null;
+    const fresh = guide && { title: guide.title, h1: guide.h1, metaDesc: guide.description, quickAnswer: guide.answer.text };
+    return Object.fromEntries(CARD_FIELDS.map(key => [key, fresh?.[key] ?? article[key]]));
+  };
+  return { pages, cards: articles.map(card) };
 }
 
 const asModule = data => `export default JSON.parse(${JSON.stringify(JSON.stringify(data))});`;

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, Sparkles, Phone, Send, CheckCircle2, MapPin, ArrowRight, ShieldCheck } from 'lucide-react';
+import { Sparkles, Phone, Send, CheckCircle2, MapPin, ArrowRight, ShieldCheck } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { CityItem, MASTER_CITIES } from '../data/masterPlanData';
 import { MASTER_CITIES_EN } from '../i18n/masterPlanData.en';
@@ -8,18 +8,16 @@ import { useLanguage } from '../context/LanguageContext';
 import { placePage, withPlacePage } from '../data/placePages.mjs';
 import { PlacePageBody } from './PlacePageBody';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
-import { SheenPillButton } from './ui/sheen-pill-button';
+import { Breadcrumbs } from './ui/breadcrumbs';
 
 interface CityDetailPageProps {
   slug: string;
-  onBackToHome: () => void;
   onSelectCity: (slug: string) => void;
   onOpenConsultation: () => void;
 }
 
 export const CityDetailPage: React.FC<CityDetailPageProps> = ({
   slug,
-  onBackToHome,
   onSelectCity,
   onOpenConsultation
 }) => {
@@ -86,11 +84,10 @@ export const CityDetailPage: React.FC<CityDetailPageProps> = ({
 
         <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
           <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
-            <SheenPillButton
-              onClick={onBackToHome}
-            >
-              <ArrowLeft className="w-4 h-4 mr-2" /> {isEn ? 'Back to Home' : 'Ana Sayfaya Dön'}
-            </SheenPillButton>
+            <Breadcrumbs
+              items={[{ name: isEn ? 'Home' : 'Ana Sayfa', to: '/' }, { name: isEn ? 'Services' : 'Hizmetler', to: '/hizmetler' }]}
+              current={city.title}
+            />
             <span className="inline-flex items-center gap-1.5 rounded-full border border-om-glacier bg-om-arctic px-4 py-1.5 text-[15px] font-semibold text-om-blue">
               <MapPin className="w-3.5 h-3.5" /> {city.cityName} {isEn ? 'Location Strategy' : 'Lokasyon Analizi'}
             </span>

@@ -191,7 +191,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
         
         {/* Top Breadcrumb & Back button */}
         <div className="flex items-center justify-between border-b border-om-border pb-4">
-          <nav className="flex items-center gap-2 text-[15px] font-semibold text-om-muted flex-wrap">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-[15px] font-semibold text-om-muted flex-wrap">
             <Link 
               to="/"
               className="hover:text-om-blue transition-colors"

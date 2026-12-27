@@ -6826,6 +6826,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "internalLinks": [
       {
+        "title": "Ankara Sağlık Turizmi Reklam Ajansı",
+        "url": "/ankara-saglik-turizmi-reklam-ajansi"
+      },
+      {
         "title": "İstanbul Sağlık Turizmi Rehberi",
         "url": "/istanbul-saglik-turizmi"
       },
@@ -7297,6 +7301,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
       }
     ],
     "internalLinks": [
+      {
+        "title": "İzmir Sağlık Turizmi Reklam Ajansı",
+        "url": "/izmir-saglik-turizmi-reklam-ajansi"
+      },
       {
         "title": "İstanbul Sağlık Turizmi Rehberi",
         "url": "/istanbul-saglik-turizmi"

@@ -2,6 +2,7 @@
   "tr": {
     "heading": "İngiltere kampanyası için klinik yöneticisinin çalışma planı",
     "plan": "Pilot için bir branş, bir İngilizce açılış sayfası ve bir hedef bölge seçin. Diş ve saç ekimi sorgularını ayrı reklam gruplarında tutun. Teklifi sterlin cinsinden, dahil olan ve olmayan kalemlerle açıklayın. İngiltere yerel saatine göre başvuruların hangi ekip tarafından karşılanacağını belirleyin.",
+    "measureTitle": "Kampanya performansı nasıl ölçülür?",
     "measure": "Haftalık kontrolde reklam harcamasını GBP olarak, teyit edilen başvuru ve nitelikli görüşmeleri ayrı sayın. Önceki dönemle karşılaştırırken bölgeyi, branşı ve dönüşüm tanımını sabit tutun. Bu sayfa için doğrulanmış bir kampanya CPL veya hasta artışı yayımlanmamıştır.",
     "evidence": "İngiltere rehberlerimiz 26 Aralık 2026’da NHS, GDC ve İngiliz reklam denetim kurumunun (ASA) yayınlarına göre yenilendi. Hastanın sorularını, reklam kurallarını ve kampanya kurulumunu anlatır.",
     "labels": ["İngiltere için Google Ads rehberi", "İngiltere’den hasta kazanma rehberi", "İngiltere’den diş hastası rehberi", "İngiltere için saç ekimi reklam stratejisi"],
@@ -10,6 +11,7 @@
   "en": {
     "heading": "A UK campaign plan for clinic managers",
     "plan": "Start with one specialty, one English landing page and one target region. Separate dental and hair transplant searches into different ad groups. Quote in pounds and list what is included and excluded. Assign enquiries to a team covering UK local hours.",
+    "measureTitle": "How is campaign performance measured?",
     "measure": "Review weekly spend in GBP, confirmed enquiries and qualified consultations separately. Keep the region, specialty and conversion definition consistent when comparing periods. We have not published a verified CPL or patient growth figure for this page.",
     "evidence": "We updated our UK guides on 26 December 2026 using publications by the NHS, the GDC and the Advertising Standards Authority (ASA). They cover patient questions, advertising rules and campaign setup.",
     "labels": ["UK Google Ads guide", "UK patient acquisition guide", "Reaching UK dental patients", "Hair transplant advertising in the UK"],

@@ -21,6 +21,7 @@ import type { SeoArticleItem } from '../data/seoArticlesData';
 import { NOINDEX_URLS } from '../data/noindexUrls.mjs';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
+import { Breadcrumbs } from './ui/breadcrumbs';
 import { SheenPillButton } from './ui/sheen-pill-button';
 import { Helmet } from 'react-helmet-async';
 
@@ -112,15 +113,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
         
         {/* Top Breadcrumbs & Back Button */}
         <div className="flex flex-wrap items-center justify-between gap-4 mb-8 text-[15px] text-om-muted">
-          <nav className="flex items-center gap-2 overflow-x-auto whitespace-nowrap">
-            <Link to="/" className="hover:text-om-blue transition-colors font-medium">
-              Ana Sayfa
-            </Link>
-            <span>/</span>
-            <span className="text-om-blue font-medium">Sağlık Turizmi Rehberi</span>
-            <span>/</span>
-            <span className="text-om-blue truncate max-w-[200px]">{article.title}</span>
-          </nav>
+          <Breadcrumbs items={[{ name: 'Ana Sayfa', to: '/' }, { name: 'Sağlık Turizmi Rehberi', to: '/blog' }]} />
 
           <SheenPillButton
             onClick={() => navigate(-1)}

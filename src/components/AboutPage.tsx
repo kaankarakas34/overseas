@@ -108,6 +108,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation }) => {
             ? "We serve clinics in Istanbul and Antalya. We also work online with clinics in Mexico, Thailand, the United Kingdom, Poland, Panama, Switzerland, Germany and China."
             : "İstanbul ve Antalya’daki kliniklere hizmet veriyoruz. Meksika, Tayland, İngiltere, Polonya, Panama, İsviçre, Almanya ve Çin’deki kliniklerle de çevrim içi çalışırız."}
         </p>
+        <p className="mt-4 text-lg text-[#595F69] max-w-3xl leading-relaxed">
+          {isEn ? (
+            <>See how we work with <Link to="/istanbul-saglik-turizmi-reklam-ajansi" className="font-semibold text-[#446CB5] underline underline-offset-4">clinics in Istanbul</Link>, meet <Link to="/en/kaan-karakas" className="font-semibold text-[#446CB5] underline underline-offset-4">Kaan Karakaş</Link> and read our <Link to="/yayin-ilkeleri" className="font-semibold text-[#446CB5] underline underline-offset-4">editorial policy</Link>.</>
+          ) : (
+            <><Link to="/istanbul-saglik-turizmi-reklam-ajansi" className="font-semibold text-[#446CB5] underline underline-offset-4">İstanbul’daki kliniklerle nasıl çalıştığımızı</Link> görebilir, <Link to="/ekip/kaan-karakas" className="font-semibold text-[#446CB5] underline underline-offset-4">Kaan Karakaş’ı</Link> tanıyabilir ve <Link to="/yayin-ilkeleri" className="font-semibold text-[#446CB5] underline underline-offset-4">yayın ilkelerimizi</Link> okuyabilirsiniz.</>
+          )}
+        </p>
       </section>
 
       {/* Explicit Regulatory / Entity Distinction Box */}

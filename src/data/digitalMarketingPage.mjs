@@ -14,7 +14,7 @@ export const DIGITAL_MARKETING_PAGE = {
   lede: 'Hangi ülkeye, hangi branşla ve hangi kanaldan gideceğinize birlikte karar veririz. Sonra reklamı, siteyi, aramayı ve başvuru takibini aynı plana bağlayıp yürütürüz.',
   answer: {
     title: 'Sağlık turizmi dijital pazarlama ajansı ne yapar?',
-    text: 'Sağlık turizmi dijital pazarlama ajansı, yurt dışından hasta kabul eden kurumun bütün dijital kanallarını tek hedefe göre yönetir. Pazar ve branş seçimi, web sitesi, arama görünürlüğü, reklam, içerik ve başvuru takibi bu işin parçalarıdır. Overseas bu çalışmayı İstanbul’dan yürütür. Yalnız reklam kampanyasına ihtiyacınız varsa [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) hizmeti yeterlidir.',
+    text: 'Sağlık turizmi dijital pazarlama ajansı, yurt dışından hasta kabul eden kurumun bütün dijital kanallarını tek hedefe göre yönetir. Pazar ve branş seçimi, web sitesi, arama görünürlüğü, reklam, içerik ve başvuru takibi bu işin parçalarıdır. Overseas bu çalışmayı [İstanbul’daki ofisinden](/istanbul-saglik-turizmi-reklam-ajansi) yürütür. Yalnız reklam kampanyasına ihtiyacınız varsa [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) hizmeti yeterlidir.',
   },
   sections: [
     {

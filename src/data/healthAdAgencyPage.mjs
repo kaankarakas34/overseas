@@ -91,7 +91,7 @@ export const HEALTH_AD_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Yurt dışına yönelik tanıtımın kurallarını [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) rehberinde okuyabilirsiniz.',
+    text: 'Yurt dışına yönelik tanıtımın kurallarını [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) rehberinde okuyabilirsiniz. Şehirdeki rekabeti ve ofisimizi [İstanbul sağlık turizmi reklam ajansı](/istanbul-saglik-turizmi-reklam-ajansi) sayfasında anlattık.',
   },
   cta: {
     title: 'Kurumunuz için hangi iletişim mümkün, birlikte bakalım',

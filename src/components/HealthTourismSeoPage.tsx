@@ -15,7 +15,9 @@ import { PATIENT_DEPARTMENT_GUIDE, PATIENT_DEPARTMENT_GUIDE_EN } from '../data/p
 import type { ServiceItem } from '../data/masterPlanData';
 import { JsonLdSchema } from './JsonLdSchema';
 import { SEOHead } from './SEOHead';
+import { SERVICE_RELATIONS } from '../data/serviceRelations';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
+import { Breadcrumbs } from './ui/breadcrumbs';
 import { SiteImage } from './ui/site-image';
 
 const H2 = 'text-[28px] font-semibold leading-[1.15] text-[var(--om-navy)] sm:text-[38px] text-balance';
@@ -68,6 +70,13 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
     shortDesc: page.description,
     category: page.serviceCategory,
   } as unknown as ServiceItem;
+  const hub = SERVICE_RELATIONS[service.id]?.parentHub;
+  const trail = [
+    { name: lang === 'en' ? 'Home' : 'Ana Sayfa', to: '/' },
+    ...('guide' in page
+      ? [{ name: lang === 'en' ? 'Knowledge Center' : 'Bilgi Merkezi', to: '/blog' }]
+      : [{ name: lang === 'en' ? 'Services' : 'Hizmetler', to: '/hizmetler' }, ...(hub ? [{ name: lang === 'en' ? hub.titleEn : hub.title, to: hub.url }] : [])]),
+  ];
 
   return (
     <div className="om-page  pb-20 pt-32 sm:pt-40" lang={lang}>
@@ -83,6 +92,7 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
       )}
 
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
+        <Breadcrumbs items={trail} className="mb-6" />
         <header className="max-w-[900px]">
           <h1 className="text-[36px] font-semibold leading-[1.08] text-[var(--om-navy)] sm:text-[56px] text-balance">{page.h1}</h1>
           <p className="mt-6 max-w-[720px] text-[18px] leading-[1.65] text-[var(--om-muted)] sm:text-[20px]">{page.lede}</p>

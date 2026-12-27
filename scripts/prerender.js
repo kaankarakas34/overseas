@@ -398,7 +398,7 @@ const ROUTES = [
     content: `
       <section id="uk-klinik-plani">
         <h2>${navEscape(ukEvidence.tr.heading)}</h2><p>${navEscape(ukEvidence.tr.plan)}</p>
-        <p>${navEscape(ukEvidence.tr.measure)}</p><p>${navEscape(ukEvidence.tr.evidence)}</p>
+        <h3>${navEscape(ukEvidence.tr.measureTitle)}</h3><p>${navEscape(ukEvidence.tr.measure)}</p><p>${navEscape(ukEvidence.tr.evidence)}</p>
         <ul>${ukEvidence.paths.map((path, i) => `<li><a href="${navEscape(path)}">${navEscape(ukEvidence.tr.labels[i])}</a></li>`).join('')}</ul>
         <a href="/saglik-turizmi-google-ads">${navEscape(ukEvidence.tr.cta)}</a>
       </section>
@@ -1170,6 +1170,14 @@ const hasOwnBody = route => contentPages.has(route.path) || route.schemas || ['/
 // Sayfa yüklenene kadar görünen metnin biçimi; React sayfayı çizince #root içeriğiyle birlikte kalkar.
 const STATIC_STYLE = '<style>#root>main h1{font-size:32px;line-height:1.2;font-weight:700;color:#16202E;margin:0 0 16px}#root>main h2{font-size:24px;line-height:1.3;font-weight:700;color:#16202E;margin:28px 0 10px}#root>main h3{font-size:18px;line-height:1.4;font-weight:600;color:#16202E;margin:18px 0 6px}#root>main p,#root>main ul,#root>main ol,#root>main table{margin:0 0 12px}#root>main ul{list-style:disc;padding-left:20px}#root>main ol{list-style:decimal;padding-left:20px}#root>main td,#root>main th{padding:6px 12px 6px 0;text-align:left;vertical-align:top}</style>';
 
+// Görünen sayfa yolu: basamaklar sayfanın kendi BreadcrumbList verisinden gelir (NAV-08).
+const breadcrumbHtml = page => {
+  const list = (page?.schemas ?? []).map(json => JSON.parse(json)).find(schema => schema['@type'] === 'BreadcrumbList')?.itemListElement ?? [];
+  const parents = list.slice(0, -1);
+  if (!parents.length) return '';
+  return `<nav aria-label="Breadcrumb">${parents.map(({ name, item }) => `<a href="${navEscape(item.replace(BASE_DOMAIN, '') || '/')}">${navEscape(name)}</a>`).join(' / ')}</nav>`;
+};
+
 const renderedPages = new Map(await Promise.all(ROUTES.filter(route => !route.isAuthorProfile)
   .map(async route => [route.path, await readPage(route)])));
 
@@ -1278,6 +1286,7 @@ for (const route of ROUTES) {
       </main>
       ` : `
       <main style="max-width: 1200px; margin: 0 auto; padding: 40px 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+        ${breadcrumbHtml(page)}
         <h1 style="font-size: 32px; color: #16202E; margin-bottom: 16px; line-height: 1.2;">${route.h1}</h1>
         <p style="font-size: 16px; color: #595F69; line-height: 1.6; margin-bottom: 24px;">${route.description}</p>
         <div style="margin-top: 24px; line-height: 1.6; color: #222222;">

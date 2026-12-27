@@ -71,7 +71,6 @@ export const CityPageWrapper: React.FC<{ slug?: string; onOpenConsultation: () =
       )}
       <CityDetailPage
         slug={activeSlug}
-        onBackToHome={() => navigate('/')}
         onSelectCity={(slug) => navigate(`/${slug}`)}
         onOpenConsultation={onOpenConsultation}
       />

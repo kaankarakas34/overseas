@@ -109,7 +109,7 @@ export const AGENCY_GUIDE_PAGE = {
     {
       id: 'overseas',
       title: 'Overseas bu tabloda nerede duruyor?',
-      intro: 'Bu rehberi bir ajans olarak yazdık, bu yüzden tarafımızı açıkça belirtelim. Overseas, İstanbul’da çalışan bir [sağlık turizmi reklam ajansı](/). Aracı kuruluş değiliz: hasta kabul etmeyiz, konaklama ve transfer satmayız.',
+      intro: 'Bu rehberi bir ajans olarak yazdık, bu yüzden tarafımızı açıkça belirtelim. Overseas, [İstanbul’da çalışan](/istanbul-saglik-turizmi-reklam-ajansi) bir [sağlık turizmi reklam ajansı](/). Aracı kuruluş değiliz: hasta kabul etmeyiz, konaklama ve transfer satmayız.',
       outro: 'Reklam hesapları kurumunuzun adına açılır ve hasta sayısı garantisi vermeyiz. Kampanya tarafında ne yaptığımızı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama), bütün kanalların birlikte planlanmasını [sağlık turizmi dijital pazarlama](/saglik-turizmi-dijital-pazarlama) sayfasında görebilirsiniz. Yukarıdaki 15 soruyu bize de sorun.',
     },
   ],

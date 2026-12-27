@@ -236,7 +236,7 @@ export const JsonLdSchema: React.FC<JsonLdSchemaProps> = ({
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Hedef Pazarlar',
+          name: 'Hedef Ülkeler',
           item: `${DOMAIN}/ulkeler`,
         },
         {

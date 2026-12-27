@@ -92,7 +92,7 @@ export const CLINIC_AD_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Yurt dışına yönelik tanıtımın kurallarını [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) rehberinde okuyabilirsiniz.',
+    text: 'Yurt dışına yönelik tanıtımın kurallarını [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) rehberinde okuyabilirsiniz. Kliniğiniz İstanbul’daysa [İstanbul’daki klinikler için çalışmamıza](/istanbul-saglik-turizmi-reklam-ajansi) bakın.',
   },
   cta: {
     title: 'Kliniğinizin ilk üç işini birlikte seçelim',

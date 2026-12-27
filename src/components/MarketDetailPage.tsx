@@ -222,7 +222,7 @@ export const MarketDetailPage: React.FC<MarketDetailPageProps> = ({
         <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
             <section id="uk-klinik-plani" className="om-glass space-y-5 p-6 text-[18px] leading-[1.6] text-om-muted sm:p-10">
               <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.12] text-om-navy text-balance">{ukPlan.heading}</h2>
-              <p>{ukPlan.measure}</p><p>{ukPlan.evidence}</p>
+              <h3 className="text-[22px] font-semibold text-om-navy">{ukPlan.measureTitle}</h3><p>{ukPlan.measure}</p><p>{ukPlan.evidence}</p>
               <ul className="list-disc pl-6">{ukEvidence.paths.map((path, i) => (
                 <li key={path}><Link className="font-semibold text-om-blue underline underline-offset-4" to={path}>{ukPlan.labels[i]}</Link></li>
               ))}</ul>
