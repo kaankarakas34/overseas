@@ -11,7 +11,7 @@ export const FOOTER_GROUPS = [
       ['/hizmetler/performans-pazarlama', 'Performans Pazarlama', 'Performance Marketing'],
       ['/hizmetler/uluslararasi-seo-hizmeti', 'Uluslararası SEO', 'International SEO'],
       ['/hizmetler/geo-generative-engine-optimization', 'GEO & AI Görünürlüğü', 'GEO & AI Visibility'],
-      ['/hizmetler/web-sitesi-landing-page', 'Web & Landing Page', 'Web & Landing Page'],
+      ['/hizmetler/web-sitesi-landing-page', 'Web & Landing Page', 'Web & Landing Pages'],
       ['/hizmetler/crm-otomasyon', 'CRM & Otomasyon', 'CRM & Automation'],
       ['/hizmetler/icerik-marka-yonetimi', 'İçerik & Marka', 'Content & Brand'],
     ],
@@ -32,7 +32,7 @@ export const FOOTER_GROUPS = [
   {
     title: ['Rehber', 'Guides'],
     links: [
-      ['/blog', 'Rehber & Bilgi Merkezi', 'Knowledge Center'],
+      ['/blog', 'Rehber & Bilgi Merkezi', 'Guides & Knowledge Hub'],
       ['/sozluk', 'Sağlık Turizmi Sözlüğü', 'Health Tourism Glossary'],
       ['/saglik-turizmi-ajansi', 'Sağlık Turizmi Ajansı Seçimi', 'Choosing an Agency'],
       ['/saglik-turizmi-yetki-belgesi', 'Yetki Belgesi', 'Authorisation Certificate'],
@@ -50,7 +50,7 @@ export const FOOTER_GROUPS = [
       ['/referanslar', 'Referanslar', 'References'],
       ['/basari-hikayeleri', 'Başarı Hikayeleri', 'Case Studies'],
       ['/iletisim', 'İletişim', 'Contact'],
-      ['/teklif-al', 'Teklif Al', 'Get a Quote'],
+      ['/teklif-al', 'Teklif Al', 'Request a Proposal'],
     ],
   },
 ];
