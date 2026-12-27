@@ -4,6 +4,7 @@
 import { FIRST_PUBLISHED } from './firstPublished.mjs';
 export const AGENCY_GUIDE_PAGE = {
   path: '/saglik-turizmi-ajansi',
+  hasEnglish: true,
   guide: true,
   serviceName: 'Sağlık turizmi ajansı seçimi',
   serviceCategory: 'Rehber',

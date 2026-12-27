@@ -3,6 +3,7 @@
 
 export const CLINIC_AD_PAGE = {
   path: '/klinik-reklam-ajansi',
+  hasEnglish: true,
   serviceName: 'Klinik Reklam Ajansı',
   serviceCategory: 'Klinik dijital pazarlama',
   updated: '2026-12-23',

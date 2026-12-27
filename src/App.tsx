@@ -22,6 +22,7 @@ const CityPageWrapper = lazy(() => import('./routes/PlaceRoutes').then(m => ({ d
 const ConsultationModal = lazy(() => import('./components/ConsultationModal').then(m => ({ default: m.ConsultationModal })));
 const DoctorAdvertisingAgencyPage = lazy(() => import('./components/DoctorAdvertisingAgencyPage').then(m => ({ default: m.DoctorAdvertisingAgencyPage })));
 const B2BOutreachLandingPage = lazy(() => import('./components/B2BOutreachLandingPage').then(m => ({ default: m.B2BOutreachLandingPage })));
+const AgencyPagesEn = lazy(() => import('./components/AgencyPagesEn').then(m => ({ default: m.AgencyPagesEn })));
 const HealthTourismSeoPage = lazy(() => import('./components/HealthTourismSeoPage').then(m => ({ default: m.HealthTourismSeoPage })));
 const HealthcareGeoLandingPage = lazy(() => import('./components/HealthcareGeoLandingPage').then(m => ({ default: m.HealthcareGeoLandingPage })));
 
@@ -59,10 +60,16 @@ const PageLoadingFallback = () => {
 };
 
 // Türkçe sayfaların kendi içeriği vardır; İngilizce sürüm yazılana kadar İngilizce ziyaretçi ilgili genel hizmeti görür.
-const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', ad: 'performans-pazarlama', geoAgency: 'geo-generative-engine-optimization', digital: 'saglik-turizmi-dijital-pazarlama' };
+const EN_SERVICE = { seo: 'uluslararasi-seo-hizmeti', geo: 'geo-generative-engine-optimization', geoAgency: 'geo-generative-engine-optimization', digital: 'saglik-turizmi-dijital-pazarlama' };
 const PatientUnitGuideRoute: React.FC<{ onOpenConsultation: () => void }> = ({ onOpenConsultation }) => {
   const { isEn } = useLanguage();
   return <HealthTourismSeoPage topic={isEn ? 'patientUnitEn' : 'patientUnit'} onOpenConsultation={onOpenConsultation} />;
+};
+
+const AgencyPageRoute: React.FC<{ topic: 'ad' | 'clinic' | 'hospital' | 'guide'; onOpenConsultation: () => void }> = ({ topic, onOpenConsultation }) => {
+  const { isEn } = useLanguage();
+  const Page = isEn ? AgencyPagesEn : HealthTourismSeoPage;
+  return <Page key={topic} topic={topic} onOpenConsultation={onOpenConsultation} />;
 };
 
 const HealthTourismSeoRoute: React.FC<{ topic?: keyof typeof EN_SERVICE; onOpenConsultation: () => void }> = ({ topic = 'seo', onOpenConsultation }) => {
@@ -239,7 +246,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/saglik-turizmi-reklam" element={<Navigate to="/saglik-turizmi-reklami-nasil-verilir" replace />} />
             <Route path="/saglik-turizmi-dijital-pazarlama" element={<HealthTourismSeoRoute topic="digital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/uluslararasi-hasta-kazanimi" element={<ServicePageWrapper serviceIdProp="uluslararasi-hasta-kazanimi" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            <Route path="/saglik-reklam-ajansi" element={<HealthTourismSeoRoute topic="ad" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/saglik-reklam-ajansi" element={<AgencyPageRoute topic="ad" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-seo" element={<HealthTourismSeoRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-geo" element={<HealthTourismSeoRoute topic="geo" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-yapay-zeka-gorunurluk-testi" element={<HealthcareGeoLandingPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
@@ -257,11 +264,11 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
 
             {/* Branch Routes */}
             {/* Kendi metni olan sayfalar; İngilizce sürümleri yok, her iki dilde Türkçe metin gösterilir. */}
-            <Route path="/hastane-reklam-ajansi" element={<HealthTourismSeoPage topic="hospital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/hastane-reklam-ajansi" element={<AgencyPageRoute topic="hospital" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/blog/uluslararasi-hasta-departmani-nasil-kurulur" element={<PatientUnitGuideRoute onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            <Route path="/saglik-turizmi-ajansi" element={<HealthTourismSeoPage topic="guide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/saglik-turizmi-ajansi" element={<AgencyPageRoute topic="guide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-reklami-nasil-verilir" element={<HealthTourismSeoPage topic="adGuide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            <Route path="/klinik-reklam-ajansi" element={<HealthTourismSeoPage topic="clinic" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
+            <Route path="/klinik-reklam-ajansi" element={<AgencyPageRoute topic="clinic" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             {places.branches.filter((slug) => slug !== 'klinik-reklam-ajansi' && slug !== 'hastane-reklam-ajansi').map((slug) => (
               <Route
                 key={slug}

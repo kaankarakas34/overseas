@@ -5,6 +5,7 @@
 
 export const HEALTH_AD_PAGE = {
   path: '/saglik-reklam-ajansi',
+  hasEnglish: true,
   serviceName: 'Sağlık Reklam Ajansı',
   serviceCategory: 'Sağlık iletişimi ve reklam',
   updated: '2026-12-23',

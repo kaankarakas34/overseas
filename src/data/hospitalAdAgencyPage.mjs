@@ -3,6 +3,7 @@
 
 export const HOSPITAL_AD_PAGE = {
   path: '/hastane-reklam-ajansi',
+  hasEnglish: true,
   serviceName: 'Hastane Reklam Ajansı',
   serviceCategory: 'Hastane dijital pazarlama',
   updated: '2026-12-23',
