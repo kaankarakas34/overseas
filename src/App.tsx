@@ -2,11 +2,10 @@ import React, { useState, useEffect, Suspense, lazy, use } from 'react';
 import { Navigate, Routes, Route, useNavigate, useLocation } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
-import { faq as homeFaq } from './components/home/homeContent';
 import { WhatsAppFloatingButton } from './components/WhatsAppFloatingButton';
 import { SEOHead } from './components/SEOHead';
 import { JsonLdSchema } from './components/JsonLdSchema';
-import { MASTER_BRANCHES, MASTER_MARKETS, MASTER_CITIES } from './data/masterPlanData';
+import places from 'virtual:place-slugs';
 import { useLanguage } from './context/LanguageContext';
 import { ContentPage } from './components/ContentPage';
 import { getServicePath } from './routes/servicePath';
@@ -92,7 +91,8 @@ const HomePage: React.FC<{
           : "Sağlık turizmi kuruluşları için dijital reklam, SEO, GEO, marka yönetimi, CRM ve satış sistemleri. Overseas Marketing ile büyüme ihtiyaçlarınızı değerlendirin."}
         canonicalUrl="https://www.overseas.marketing/"
       />
-      <JsonLdSchema type="home" faqs={isEn ? undefined : homeFaq.items.map(({ q, a }) => ({ q, a }))} />
+      {/* Türkçe sayfanın schema'sı, soruları da içerdiği için GlassHome içindedir. */}
+      {isEn && <JsonLdSchema type="home" />}
 
       {/* Redesign V2 (glass). English keeps the previous homepage until its copy is ready. */}
       {!isEn ? <GlassHome onOpenConsultation={onOpenConsultation} /> : <EnglishHome
@@ -262,29 +262,29 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/saglik-turizmi-ajansi" element={<HealthTourismSeoPage topic="guide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/saglik-turizmi-reklami-nasil-verilir" element={<HealthTourismSeoPage topic="adGuide" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/klinik-reklam-ajansi" element={<HealthTourismSeoPage topic="clinic" onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
-            {MASTER_BRANCHES.filter((b) => b.slug !== 'klinik-reklam-ajansi' && b.slug !== 'hastane-reklam-ajansi').map((b) => (
+            {places.branches.filter((slug) => slug !== 'klinik-reklam-ajansi' && slug !== 'hastane-reklam-ajansi').map((slug) => (
               <Route
-                key={b.slug}
-                path={`/${b.slug}`}
-                element={<BranchPageWrapper slug={b.slug} onOpenConsultation={() => setIsConsultationModalOpen(true)} />}
+                key={slug}
+                path={`/${slug}`}
+                element={<BranchPageWrapper slug={slug} onOpenConsultation={() => setIsConsultationModalOpen(true)} />}
               />
             ))}
 
             {/* Market Routes */}
-            {MASTER_MARKETS.map((m) => (
+            {places.markets.map((slug) => (
               <Route
-                key={m.slug}
-                path={`/${m.slug}`}
-                element={<MarketPageWrapper slug={m.slug} onOpenConsultation={() => setIsConsultationModalOpen(true)} />}
+                key={slug}
+                path={`/${slug}`}
+                element={<MarketPageWrapper slug={slug} onOpenConsultation={() => setIsConsultationModalOpen(true)} />}
               />
             ))}
 
             {/* City Routes */}
-            {MASTER_CITIES.map((c) => (
+            {places.cities.map((slug) => (
               <Route
-                key={c.slug}
-                path={`/${c.slug}`}
-                element={<CityPageWrapper slug={c.slug} onOpenConsultation={() => setIsConsultationModalOpen(true)} />}
+                key={slug}
+                path={`/${slug}`}
+                element={<CityPageWrapper slug={slug} onOpenConsultation={() => setIsConsultationModalOpen(true)} />}
               />
             ))}
 

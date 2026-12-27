@@ -2,14 +2,17 @@
 // Önceden bütün metinler tek JavaScript dosyasındaydı ve her ziyaretçi hepsini indiriyordu.
 // virtual:content-routes  → adres → { kind, load } listesi (yalnız adresler)
 // virtual:content/<adres> → o adresin metni
+// virtual:place-slugs     → branş, pazar ve şehir adresleri (metinler ana dosyaya girmesin diye)
 // virtual:article-cards   → blog listelerinin kullandığı kısa alanlar
 import fs from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
+import ts from 'typescript';
 
 const ROUTES = 'virtual:content-routes';
 const ENTRY = 'virtual:content/';
 const CARDS = 'virtual:article-cards';
+const SLUGS = 'virtual:place-slugs';
 const CARD_FIELDS = ['id', 'url', 'category', 'title', 'h1', 'metaDesc', 'primaryKeyword', 'funnel', 'readTime', 'quickAnswer'];
 // App.tsx içinde kendi rotası olan adresler
 const OWN_ROUTES = ['/saglik-turizmi-ajansi', '/blog/uluslararasi-hasta-departmani-nasil-kurulur', '/saglik-turizmi-reklami-nasil-verilir'];
@@ -44,19 +47,29 @@ export async function loadContent(root = process.cwd()) {
   return { pages, cards: [...articles, ...added].filter(article => !moved.has(article.url)).map(card) };
 }
 
+export async function loadPlaceSlugs(root = process.cwd()) {
+  const source = fs.readFileSync(path.resolve(root, 'src/data/masterPlanData.ts'), 'utf8');
+  const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 } });
+  const data = await import(`data:text/javascript;base64,${Buffer.from(outputText).toString('base64')}`);
+  const slugs = list => list.map(item => item.slug);
+  return { branches: slugs(data.MASTER_BRANCHES), markets: slugs(data.MASTER_MARKETS), cities: slugs(data.MASTER_CITIES) };
+}
+
 const asModule = data => `export default JSON.parse(${JSON.stringify(JSON.stringify(data))});`;
 
 export function contentChunks() {
   let content;
+  let places;
   let root;
   let dev;
   return {
     name: 'overseas-content-chunks',
     configResolved(config) { root = config.root; dev = config.command === 'serve'; },
-    async buildStart() { content = await loadContent(root); },
-    resolveId(id) { if (id === ROUTES || id === CARDS || id.startsWith(ENTRY)) return `\0${id}`; },
+    async buildStart() { [content, places] = await Promise.all([loadContent(root), loadPlaceSlugs(root)]); },
+    resolveId(id) { if (id === ROUTES || id === CARDS || id === SLUGS || id.startsWith(ENTRY)) return `\0${id}`; },
     load(id) {
       if (id === `\0${CARDS}`) return asModule(content.cards);
+      if (id === `\0${SLUGS}`) return asModule(places);
       if (id === `\0${ROUTES}`) {
         const rows = [...content.pages].map(([url, { kind }]) =>
           `${JSON.stringify(url)}: { kind: ${JSON.stringify(kind)}, load: () => import(${JSON.stringify(ENTRY + url.slice(1))}) }`);

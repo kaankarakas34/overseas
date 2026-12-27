@@ -1060,7 +1060,8 @@ const hasOwnBody = route => contentPages.has(route.path) || route.schemas || ['/
   || BRANCH_PAGES[route.path.slice(1)] || PLACE_PAGES[route.path.slice(1)];
 
 // Sayfa yüklenene kadar görünen metnin biçimi; React sayfayı çizince #root içeriğiyle birlikte kalkar.
-const STATIC_STYLE = '<style>#root>main h1{font-size:32px;line-height:1.2;font-weight:700;color:#16202E;margin:0 0 16px}#root>main h2{font-size:24px;line-height:1.3;font-weight:700;color:#16202E;margin:28px 0 10px}#root>main h3{font-size:18px;line-height:1.4;font-weight:600;color:#16202E;margin:18px 0 6px}#root>main p,#root>main ul,#root>main ol,#root>main table{margin:0 0 12px}#root>main ul{list-style:disc;padding-left:20px}#root>main ol{list-style:decimal;padding-left:20px}#root>main td,#root>main th{padding:6px 12px 6px 0;text-align:left;vertical-align:top}</style>';
+// Puntolar asıl sayfayla aynı: metin yer değiştirirken sıçramaz ve en büyük içerik ilk çizimde sayılır.
+const STATIC_STYLE = '<style>#root>main h1{font-size:clamp(40px,5vw,68px);line-height:1.2;font-weight:700;color:#16202E;margin:0 0 16px}#root>main h2{font-size:24px;line-height:1.3;font-weight:700;color:#16202E;margin:28px 0 10px}#root>main h3{font-size:18px;line-height:1.4;font-weight:600;color:#16202E;margin:18px 0 6px}#root>main p,#root>main ul,#root>main ol,#root>main table{margin:0 0 12px}#root>main ul{list-style:disc;padding-left:20px}#root>main ol{list-style:decimal;padding-left:20px}#root>main td,#root>main th{padding:6px 12px 6px 0;text-align:left;vertical-align:top}#root>main p{font-size:18px;line-height:1.75}</style>';
 
 // Görünen sayfa yolu: basamaklar sayfanın kendi BreadcrumbList verisinden gelir (NAV-08).
 const breadcrumbHtml = page => {
@@ -1179,14 +1180,14 @@ for (const route of ROUTES) {
         </article>
       </main>
       ` : page && !hasOwnBody(route) ? `
-      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 20px; line-height: 1.6; color: #222222; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 16px; line-height: 1.6; color: #222222; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
         ${page.body}
       </main>
       ` : `
-      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 16px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
         ${breadcrumbHtml(page)}
-        <h1 style="font-size: 32px; color: #16202E; margin-bottom: 16px; line-height: 1.2;">${route.h1}</h1>
-        <p style="font-size: 16px; color: #595F69; line-height: 1.6; margin-bottom: 24px;">${route.description}</p>
+        <h1>${route.h1}</h1>
+        <p style="color: #595F69; margin-bottom: 24px;">${route.description}</p>
         <div style="margin-top: 24px; line-height: 1.6; color: #222222;">
           ${route.article ? `<p>Hazırlayan: ${navEscape(route.article.author)}${route.article.reviewer ? ` · İnceleyen: ${navEscape(route.article.reviewer)}` : ''} · Yayın: ${navEscape(route.article.publishedDate)}</p>` : ''}
           ${route.content}

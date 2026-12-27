@@ -9,3 +9,8 @@ declare module 'virtual:article-cards' {
   const cards: (Card & { en?: EnCard })[];
   export default cards;
 }
+
+declare module 'virtual:place-slugs' {
+  const places: { branches: string[]; markets: string[]; cities: string[] };
+  export default places;
+}

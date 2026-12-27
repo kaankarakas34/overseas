@@ -704,6 +704,11 @@ export function FlagGlobe({
 
     const frame = (now: number) => {
       raf = 0;
+      // Kendi kendine yavaş dönerken saniyede 30 kare yeter; sürüklerken her kare çizilir.
+      if (last && now - last < 30 && !s.dragging && Math.abs(s.velocity) <= 1e-4 && s.size === renderedSize && s.onScreen && !document.hidden) {
+        raf = requestAnimationFrame(frame);
+        return;
+      }
       const dt = last ? Math.min((now - last) / 1000, 0.1) : 0;
       last = now;
       if (!s.dragging) {

@@ -19,6 +19,22 @@ Yöntem: Lighthouse 13.9.1, mobil laboratuvar profili, yerel sunucu, headless Ch
 - Eksik: gerçek kullanıcı verisi (CrUX) ve INP yok; PageSpeed API kota hatası (429) verdi.
 - Geri alma: `33b888d` ve `9e225f2` birlikte geri alınır.
 
+### İkinci hız turu (27 Aralık 2026)
+
+Yöntem: Lighthouse 13.9.1, mobil, `--throttling-method=devtools` (yavaş ağ ve işlemci gerçekten uygulanır), yerel sunucu, headless Chromium, reklam ve ölçüm betikleri kapalı. Eski ve yeni sürüm dönüşümlü üçer kez; değerler ortanca. Yöntem farklı olduğu için yukarıdaki tabloyla karşılaştırılmaz.
+
+| Sayfa | Puan (önce → sonra) | LCP (sn) | CLS | TBT (ms) | Aktarılan (KB) |
+|---|---|---|---|---|---|
+| / | 60 → 67 | 2,4 → 2,0 | 0,000 → 0,000 | 3981 → 1634 | 717 → 691 |
+| /saglik-turizmi-google-ads | 54 → 75 | 5,2 → 2,1 | 0,002 → 0,014 | 1067 → 796 | 573 → 572 |
+| /ingiltere-saglik-turizmi-reklamlari | 59 → 75 | 6,0 → 2,3 | 0,017 → 0,001 | 580 → 670 | 509 → 509 |
+| /blog/ingiltere-sac-ekimi-reklam-stratejisi | 57 → 70 | 4,6 → 2,2 | 0,015 → 0,015 | 1128 → 1228 | 501 → 471 |
+
+- Yapılan: Google yazı tipi listesi ilk çizimi bekletmiyor; branş, pazar ve şehir metinleri ana dosyadan çıktı (gzip 154 → 113 KB); küre ekrana yaklaşınca yükleniyor ve kendi kendine dönerken saniyede en çok yaklaşık 30 kare çiziyor; ana sayfadaki iki vaka görselinin küçük WebP sürümü kullanılıyor; statik metnin puntosu asıl sayfayla eşitlendi.
+- Varsayılan (simulate) modda FCP dört sayfada 1,5 → 0,9 sn, ama LCP belirgin değişmedi ve bir sayfada ölçüm 1,7 ile 4,7 sn arasında oynadı. Bu modda dosyalar gecikmesiz indiği için statik metin sayılmadan yerini asıl sayfaya bırakıyor.
+- Sınır: ölçüm ekran kartı olmadan yapıldı; cam efektleri ve küre TBT'yi yükseltir. Header ve menü değiştirilmedi. Gerçek kullanıcı verisi (CrUX) ve INP hâlâ yok.
+- Geri alma: "perf: mobil açılışı hızlandır" commit'i tek başına geri alınabilir.
+
 ## TECH-05 · Ham ve işlenmiş HTML
 
 Yöntem: `scripts/auditRenderParity.mjs`. Sitemap'teki her adres bir kez JavaScript kapalı, bir kez açık okunur. Googlebot mobil kullanıcı adı kullanılır, Türkçe sürüm denetlenir.

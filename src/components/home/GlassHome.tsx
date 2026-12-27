@@ -1,7 +1,8 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { GlowButton } from '@/components/ui/glow-button';
 import { ArcticBackdrop } from '@/components/ui/arctic-backdrop';
+import { JsonLdSchema } from '../JsonLdSchema';
 import { SheenPillLink } from '@/components/ui/sheen-pill-button';
 import { ArrowRight, ArrowUpRight, Check, Plus } from 'lucide-react';
 import {
@@ -10,6 +11,39 @@ import {
 
 // Overseas brand kit v1.0: Arctic Blue Medical Growth Editorial, light glass.
 const HeroGlobe = lazy(() => import('./HeroGlobe'));
+
+const globePlace = <div aria-hidden="true" className="mx-auto aspect-square w-[min(580px,100%)]" />;
+
+// Küre sayfanın açılışını bekletmesin: ekrana yaklaşınca ve tarayıcı boşa çıkınca yüklenir. Yeri baştan ayrıldığı için sayfa kaymaz.
+const DeferredGlobe: React.FC = () => {
+  const place = useRef<HTMLDivElement>(null);
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    if (!place.current) return;
+    let cancel = () => {};
+    const whenIdle = () => {
+      if ('requestIdleCallback' in window) {
+        const id = window.requestIdleCallback(() => setShow(true), { timeout: 2000 });
+        cancel = () => window.cancelIdleCallback(id);
+      } else {
+        const id = setTimeout(() => setShow(true), 300);
+        cancel = () => clearTimeout(id);
+      }
+    };
+    const observer = new IntersectionObserver(entries => {
+      if (!entries.some(entry => entry.isIntersecting)) return;
+      observer.disconnect();
+      if (document.readyState === 'complete') whenIdle();
+      else {
+        window.addEventListener('load', whenIdle, { once: true });
+        cancel = () => window.removeEventListener('load', whenIdle);
+      }
+    }, { rootMargin: '200px' });
+    observer.observe(place.current);
+    return () => { observer.disconnect(); cancel(); };
+  }, []);
+  return <div ref={place}>{show ? <Suspense fallback={globePlace}><HeroGlobe /></Suspense> : globePlace}</div>;
+};
 
 interface GlassHomeProps {
   onOpenConsultation: () => void;
@@ -51,6 +85,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
 
   return (
     <div className="om-page overflow-x-clip">
+      <JsonLdSchema type="home" faqs={faq.items.map(({ q, a }) => ({ q, a }))} />
       {/* Fixed arctic ground the glass refracts */}
       <ArcticBackdrop />
       {/* 01 — Hero: globe left, message right */}
@@ -59,9 +94,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
           <div className="om-enter order-2 lg:order-1 lg:col-span-6" style={{ animationDelay: '120ms' }}>
             <div className="relative mx-auto max-w-[580px]">
               <div aria-hidden="true" className="absolute inset-[8%] rounded-full bg-om-glacier/50 blur-3xl" />
-              <Suspense fallback={<div aria-hidden="true" className="mx-auto aspect-square w-[min(580px,100%)]" />}>
-                <HeroGlobe />
-              </Suspense>
+              <DeferredGlobe />
             </div>
           </div>
 
@@ -164,7 +197,7 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
             {cases.items.map((item) => (
               <article key={item.id} className="om-glass om-lift group relative flex flex-col overflow-hidden">
                 <div className="aspect-[16/10] overflow-hidden">
-                  <img src={item.image} alt="" loading="lazy" decoding="async" width={800} height={500} className="om-zoom h-full w-full object-cover" />
+                  <img src={item.image} srcSet={item.image.endsWith('-1200.webp') ? `${item.image.replace('-1200.webp', '-640.webp')} 640w, ${item.image} 1200w` : undefined} sizes="(max-width: 767px) 100vw, 640px" alt="" loading="lazy" decoding="async" width={800} height={500} className="om-zoom h-full w-full object-cover" />
                 </div>
                 <div className="flex flex-1 flex-col gap-4 p-7">
                   <div className="space-y-1">

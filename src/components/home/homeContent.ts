@@ -91,7 +91,7 @@ export const cases = {
       sector: 'Diş kliniği',
       market: 'Birleşik Krallık',
       summary: 'Google UK arama niyetine göre yerelleştirilmiş medikal SEO ve İngiliz hastaların fiyat tereddütlerini gideren Sterlin bazlı paket sayfaları.',
-      image: '/images/dental_case_visual.jpg',
+      image: '/images/dental_case_visual-1200.webp',
     },
     {
       id: 'metropolmed',
@@ -99,7 +99,7 @@ export const cases = {
       sector: 'Saç ekimi ve plastik cerrahi',
       market: 'İngiltere, İtalya, İspanya, DACH',
       summary: 'Ameliyathane şeffaflığını yansıtan video prodüksiyonu ve çok dilli, filtreli başvuru formlarıyla kurgulanan satış hunisi.',
-      image: '/images/aesthetic_case_visual.jpg',
+      image: '/images/aesthetic_case_visual-1200.webp',
     },
     {
       id: 'fertijin',
