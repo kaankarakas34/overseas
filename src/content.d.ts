@@ -5,6 +5,7 @@ declare module 'virtual:content-routes' {
 declare module 'virtual:article-cards' {
   type Card = Pick<import('./data/seoArticlesData').SeoArticleItem,
     'id' | 'url' | 'category' | 'title' | 'h1' | 'metaDesc' | 'primaryKeyword' | 'funnel' | 'readTime' | 'quickAnswer'>;
-  const cards: Card[];
+  type EnCard = Pick<Card, 'title' | 'h1' | 'metaDesc' | 'quickAnswer' | 'primaryKeyword'>;
+  const cards: (Card & { en?: EnCard })[];
   export default cards;
 }

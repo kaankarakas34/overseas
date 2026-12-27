@@ -1,5 +1,6 @@
 import React from 'react';
 import { Award } from 'lucide-react';
+import { useLanguage } from '../context/LanguageContext';
 
 export const REFERENCE_LOGOS = [
   { id: '1', src: '/referanslar/1-663cc1a6a52c1.webp', alt: 'Referans Klinik 1' },
@@ -19,6 +20,7 @@ export const REFERENCE_LOGOS = [
 ];
 
 export const ReferencesLogos: React.FC = () => {
+  const { isEn } = useLanguage();
   return (
     <section id="referanslar" className="py-16 lg:py-24 bg-[#F8FAFC] border-b border-[#DDE2E8] text-left">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
@@ -27,13 +29,13 @@ export const ReferencesLogos: React.FC = () => {
         <div className="max-w-3xl space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#446CB5]/20 text-xs font-semibold text-[#446CB5] shadow-xs">
             <Award className="w-3.5 h-3.5 text-[#446CB5]" />
-            <span>Sağlık Kuruluşu Referanslarımız</span>
+            <span>{isEn ? 'Healthcare References' : 'Sağlık Kuruluşu Referanslarımız'}</span>
           </div>
           <h2 className="font-['Inter_Tight'] text-3xl sm:text-4xl font-extrabold text-[#222222] tracking-tight">
-            Birlikte büyüdüğümüz <span className="text-[#446CB5]">sağlık markaları</span>
+            {isEn ? <>Healthcare brands <span className="text-[#446CB5]">we have grown with</span></> : <>Birlikte büyüdüğümüz <span className="text-[#446CB5]">sağlık markaları</span></>}
           </h2>
           <p className="text-sm sm:text-base text-[#595F69]">
-            Uluslararası pazarlarda hasta edinimi, CRM ve dijital görünürlük operasyonlarını yürüttüğümüz kliniğe özel referanslarımız.
+            {isEn ? 'Clinics we have worked with on international patient acquisition, CRM and digital visibility.' : 'Uluslararası pazarlarda hasta edinimi, CRM ve dijital görünürlük operasyonlarını yürüttüğümüz kliniğe özel referanslarımız.'}
           </p>
         </div>
 

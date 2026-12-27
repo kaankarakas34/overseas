@@ -27,7 +27,7 @@ Aynı 41 sayfanın geri kalanı da büyük ölçüde şablondur:
 | 3 | 27.12.2026 | Sağlık turizmi nedir, çeşitleri, medikal, dental, diş hastasının yolculuğu, termal | `src/data/basicsGuides.mjs` |
 | 4 | 27.12.2026 | Gelen turist sayısı, istatistikler, dünyada, acenta ile aracı kuruluş farkı, seyahat acentaları, hukuk | `src/data/marketGuides.mjs` |
 
-Kalan şablon sayfa: 2 (`/amerika-saglik-turizmi`, `/hollanda-saglik-turizmi`; yurt dışı işi en sonda). Yazılan sayfaların adresi değişmedi.
+Kalan şablon sayfa: 0. Yazılan sayfaların adresi değişmedi.
 
 ## Birleştirmeler (27.12.2026, kullanıcı onayladı)
 
@@ -65,3 +65,7 @@ Bakanlık listeleri 25.12.2026'da yenilendi. 27.12.2026'da sıra numaralarından
 ## Fuar sayfasının bakımı
 
 `src/data/fairGuides.mjs` 27.12.2026'da yazıldı (fuar, Konya, sorular, diş klinikleri). Fuar tarihleri Nisan 2027'de yeniden kontrol edilir; tarihi geçen satır silinir. HESTOUREX, BUSAT ve Antalya Turizm Fuarı siteleri 27.12.2026'da açılmadı; bu yüzden Antalya için 2027 tarihi yazılmadı.
+
+## Son parti: Amerika ve Hollanda (27.12.2026)
+
+`src/data/countryGuides.mjs` iki rehberi Türkçe ve İngilizce taşır. Rehberler pazarı anlatır; Hollanda'da reklam kurulumu `/hollanda-saglik-turizmi-reklamlari` sayfasındadır. Kaynaklar: CDC, Medicare, Google Ads, Rijksoverheid, Nederland Wereldwijd, Your Europe. Türkiye'ye gelen Amerikalı ve Hollandalı hasta sayısı için güvenilir kaynak bulunmadı; sayı yazılmadı.

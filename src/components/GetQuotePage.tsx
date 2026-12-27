@@ -212,11 +212,11 @@ export const GetQuotePage: React.FC = () => {
                     onChange={(e) => setFormData({ ...formData, targetCountry: e.target.value })}
                     className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                   >
-                    <option value="İngiltere (UK)">İngiltere (UK)</option>
-                    <option value="Almanya (DACH)">Almanya, Avusturya, İsviçre</option>
-                    <option value="Fransa & Belçika">Fransa & Belçika</option>
-                    <option value="Hollanda & Benelüks">Hollanda & Benelüks</option>
-                    <option value="Körfez / Orta Doğu">Körfez / Orta Doğu</option>
+                    <option value="İngiltere (UK)">{isEn ? 'United Kingdom' : 'İngiltere (UK)'}</option>
+                    <option value="Almanya (DACH)">{isEn ? 'Germany, Austria & Switzerland' : 'Almanya, Avusturya, İsviçre'}</option>
+                    <option value="Fransa & Belçika">{isEn ? 'France & Belgium' : 'Fransa & Belçika'}</option>
+                    <option value="Hollanda & Benelüks">{isEn ? 'Netherlands & Benelux' : 'Hollanda & Benelüks'}</option>
+                    <option value="Körfez / Orta Doğu">{isEn ? 'Gulf / Middle East' : 'Körfez / Orta Doğu'}</option>
                     <option value="Çoklu Ülke">{isEn ? "Multiple Target Markets" : "Birden Fazla Ülke"}</option>
                   </select>
                 </div>

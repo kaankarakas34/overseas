@@ -1,6 +1,7 @@
 // /saglik-turizmi-ajansi rehberinin tek kaynağı: React sayfası ve scripts/prerender.js aynı metni buradan okur.
 // Aracı kuruluş cümlelerinin dayanağı: 26.04.2025 tarihli Resmî Gazete'deki yönetmelik, madde 4, 5, 6 ve 13.
 
+import { FIRST_PUBLISHED } from './firstPublished.mjs';
 export const AGENCY_GUIDE_PAGE = {
   path: '/saglik-turizmi-ajansi',
   guide: true,
@@ -146,6 +147,7 @@ export const guideArticleSchema = page => ({
   headline: page.h1,
   description: page.description,
   inLanguage: page.lang ?? 'tr',
+  datePublished: FIRST_PUBLISHED[page.path],
   dateModified: page.updated,
   mainEntityOfPage: `https://www.overseas.marketing${page.path}`,
   author: { '@type': 'Organization', '@id': 'https://www.overseas.marketing/#organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },

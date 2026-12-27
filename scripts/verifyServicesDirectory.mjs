@@ -8,8 +8,8 @@ assert.equal(families.length,6);
 for(const route of serviceDirectoryRoutes){
  const html=fs.readFileSync(`dist${route.path}/index.html`,'utf8');
  assert.equal((html.match(/<h1\b/g)||[]).length,1,route.path+' single H1');
- assert.ok(html.includes(route.h1),route.path+' H1');
- assert.ok(html.includes(route.title),route.path+' title');
+ assert.ok(html.includes(escape(route.h1)),route.path+' H1');
+ assert.ok(html.includes(escape(route.title)),route.path+' title');
  assert.ok(html.includes(`<meta data-rh="true" name="description" content="${route.description}"`),route.path+' description');
  assert.ok(html.includes(`rel="canonical" href="https://www.overseas.marketing${route.path}"`),route.path+' self canonical');
  assert.ok(!html.includes('content="noindex'),route.path+' indexable');
@@ -18,7 +18,7 @@ for(const route of serviceDirectoryRoutes){
 }
 const directory=fs.readFileSync('dist/hizmetler/index.html','utf8');
 for(const family of families){
- assert.ok(directory.includes(`data-service-family="${family.id}"`));
+ // data-* işaretleri statik gövdeden atıldığı için aileyi bağlantısı ve ihtiyaç metniyle doğrula.
  assert.ok(directory.includes(`href="${family.url}"`));
  assert.ok(directory.includes(escape(family.need.tr)));
  assert.ok(fs.existsSync(`dist${family.url}/index.html`),'Hub has a real generated page: '+family.url);

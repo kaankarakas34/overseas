@@ -12,7 +12,7 @@ import {
   Cpu,
   FileCheck
 } from 'lucide-react';
-import ARTICLE_CARDS from 'virtual:article-cards';
+import { cardsFor } from '../data/articleCards';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { JsonLdSchema } from './JsonLdSchema';
@@ -36,7 +36,7 @@ export const BlogIndexPage: React.FC = () => {
   ];
 
   // Filter non-academic, high-value articles
-  const cleanArticles = ARTICLE_CARDS.filter(a => 
+  const cleanArticles = cardsFor(isEn).filter(a => 
     !a.url.includes('taban-puanlari') && 
     !a.url.includes('dgs') && 
     !a.url.includes('slayt') && 
@@ -100,7 +100,7 @@ export const BlogIndexPage: React.FC = () => {
           <Search className="pointer-events-none z-10 w-5 h-5 text-om-muted absolute left-4 top-1/2 -translate-y-1/2" />
           <input
             type="text"
-            placeholder={isEn ? "Search across 70+ healthcare guides (e.g. yetki belgesi, Google Ads, SEO)..." : "70+ rehber içinde arama yapın (ör. yetki belgesi, teşvikler, Google Ads)..."}
+            placeholder={isEn ? `Search ${cleanArticles.length} healthcare guides (e.g. authorisation, Google Ads, SEO)...` : `${cleanArticles.length} rehber içinde arama yapın (ör. yetki belgesi, teşvikler, Google Ads)...`}
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             className="om-glass w-full pl-12 pr-4 py-3.5 focus:border-om-blue focus:outline-none text-[17px]"
@@ -138,10 +138,10 @@ export const BlogIndexPage: React.FC = () => {
               <div>
                 <div className="flex items-center gap-2 mb-3">
                   <span className="px-2.5 py-1 rounded-md bg-om-arctic text-om-blue text-[14px] font-semibold">
-                    {art.category || "Rehber"}
+                    {art.label}
                   </span>
                   <span className="text-[15px] text-om-muted font-medium">
-                    {art.readTime || "6 dk okuma"}
+                    {art.readTime}
                   </span>
                 </div>
 

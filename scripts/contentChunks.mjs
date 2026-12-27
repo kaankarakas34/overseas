@@ -27,10 +27,12 @@ export async function loadContent(root = process.cwd()) {
   articles.forEach(article => add(article.url, 'article', article));
   json('doctorArticlesData.json').forEach(article => add(article.url, 'article', article));
   // Makalenin yerine rehber yayınlanıyorsa kart da rehberin güncel başlığını ve özetini gösterir.
+  const texts = guide => ({ title: guide.title.replace(/ \| Overseas.*$/, ''), h1: guide.h1, metaDesc: guide.description, quickAnswer: guide.answer.text });
   const card = article => {
     const guide = pages.get(article.url)?.kind === 'guide' ? pages.get(article.url).data.tr : null;
-    const fresh = guide && { title: guide.title, h1: guide.h1, metaDesc: guide.description, quickAnswer: guide.answer.text };
-    return Object.fromEntries(CARD_FIELDS.map(key => [key, fresh?.[key] ?? article[key]]));
+    const fresh = guide && texts(guide);
+    const en = guide && pages.get(article.url).data.en;
+    return { ...Object.fromEntries(CARD_FIELDS.map(key => [key, fresh?.[key] ?? article[key]])), ...(en && { en: { ...texts(en), primaryKeyword: en.serviceName } }) };
   };
   // Kalıcı yönlendirilen adresin kartı listede durmaz; okur doğrudan kalan sayfaya gider.
   const { redirects } = JSON.parse(fs.readFileSync(path.resolve(root, 'vercel.json'), 'utf8'));

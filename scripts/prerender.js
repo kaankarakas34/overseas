@@ -1121,6 +1121,7 @@ async function readPage(route) {
     title: first(/<title[^>]*>([^<]+)<\/title>/, 'başlık'),
     description: first(/<meta[^>]*name="description"[^>]*content="([^"]+)"/, 'açıklama'),
     robots: first(/<meta[^>]*name="robots"[^>]*content="([^"]+)"/, 'robots'),
+    alternates: [...html.matchAll(/<link[^>]*rel="alternate"[^>]*hreflang="([^"]+)"[^>]*href="([^"]+)"/gi)].map(m => [m[1], m[2]]),
     canonical: first(/<link[^>]*rel="canonical"[^>]*href="([^"]+)"/, 'canonical'),
     schemas: [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.stringify(JSON.parse(m[1])).replaceAll('<', '\\u003c')),
     body: dropEmpty(plainMarkup(html.slice(html.indexOf('<main'), html.lastIndexOf('</main>')))),
@@ -1208,6 +1209,10 @@ for (const route of ROUTES) {
   );
 
   pageHtml = pageHtml.replace('</head>', () => `${pagePreloads(route)}</head>`);
+
+  // Dil sürümü bağlantıları sayfanın kendi SEOHead çıktısından gelir (TECH-14).
+  const alternateTags = (page?.alternates ?? []).map(([lang, url]) => `<link data-rh="true" rel="alternate" hreflang="${lang}" href="${url}" />\n`).join('');
+  pageHtml = pageHtml.replace('</head>', () => `${alternateTags}</head>`);
 
   const schemaTags = (page?.schemas ?? []).map(json => `<script data-prerender-schema type="application/ld+json">${json}</script>\n`).join('');
   pageHtml = pageHtml.replace('</head>', () => `${schemaTags}</head>`);

@@ -9,7 +9,7 @@ import {
   Sparkles,
   ChevronDown
 } from 'lucide-react';
-import ARTICLE_CARDS from 'virtual:article-cards';
+import { cardsFor } from '../data/articleCards';
 import { useLanguage } from '../context/LanguageContext';
 
 interface BlogSectionProps {
@@ -48,9 +48,11 @@ export const BlogSection: React.FC<BlogSectionProps> = () => {
         { id: 'Ülke pazarları', label: 'Ülke pazarları' }
       ];
 
+  const cards = useMemo(() => cardsFor(isEn), [isEn]);
+
   // Filter logic
   const filteredArticles = useMemo(() => {
-    return ARTICLE_CARDS.filter((art) => {
+    return cards.filter((art) => {
       const matchesCat = activeCategory === 'all' || art.category.toLowerCase() === activeCategory.toLowerCase();
       const matchesFunnel = activeFunnel === 'all' || art.funnel === activeFunnel;
       const q = searchQuery.toLowerCase().trim();
@@ -62,7 +64,7 @@ export const BlogSection: React.FC<BlogSectionProps> = () => {
 
       return matchesCat && matchesFunnel && matchesSearch;
     });
-  }, [searchQuery, activeCategory, activeFunnel]);
+  }, [cards, searchQuery, activeCategory, activeFunnel]);
 
   const displayedArticles = filteredArticles.slice(0, visibleCount);
 
@@ -86,8 +88,8 @@ export const BlogSection: React.FC<BlogSectionProps> = () => {
             </h2>
             <p className="text-sm sm:text-base text-[#595F69]">
               {isEn
-                ? '86 comprehensive guides covering accreditation rules, government incentives, international ad strategies, and target market analyses.'
-                : 'Sağlık Bakanlığı ve Ticaret Bakanlığı mevzuatına uygun, yetki belgesi şartları, teşvik modelleri ve dijital büyüme stratejilerini içeren 86 kapsamlı kaynak.'}
+                ? `${cards.length} guides covering accreditation rules, government incentives, international ad strategies, and target market analyses.`
+                : `Sağlık Bakanlığı ve Ticaret Bakanlığı mevzuatına uygun, yetki belgesi şartları, teşvik modelleri ve dijital büyüme stratejilerini içeren ${cards.length} kaynak.`}
             </p>
           </div>
 
@@ -184,7 +186,7 @@ export const BlogSection: React.FC<BlogSectionProps> = () => {
                   {/* Category & Funnel Badges */}
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-[#EEF3FB] text-[#446CB5] truncate max-w-[180px]">
-                      {art.category}
+                      {art.label}
                     </span>
                     <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md ${
                       art.funnel === 'BOFU' ? 'bg-amber-100 text-amber-800' : art.funnel === 'MOFU' ? 'bg-blue-100 text-blue-800' : 'bg-slate-100 text-slate-700'

@@ -84,7 +84,7 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
       definition: isEn 
         ? "Number of times ads are displayed to high-intent users in target countries (UK, DACH, GCC)."
         : "Hedef ülkelerdeki (İngiltere, DACH, Körfez) yüksek niyetli kullanıcılara reklamın kaç kez gösterildiği.",
-      tool: "Google Ads & Meta Ads Paneli",
+      tool: isEn ? "Google Ads & Meta Ads" : "Google Ads & Meta Ads Paneli",
       status: isEn ? "Tracked Continuously" : "Düzenli Ölçüyoruz",
       statusColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
       responsibility: isEn ? "Overseas Marketing Agency" : "Overseas Marketing (Ajans)"
@@ -97,47 +97,47 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
       tool: "GA4, Meta Pixel & CRM Webhook",
       status: isEn ? "Tracked Continuously" : "Düzenli Ölçüyoruz",
       statusColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
-      responsibility: isEn ? "Overseas Marketing (Altyapı)" : "Overseas Marketing (Altyapı)"
+      responsibility: isEn ? "Overseas Marketing (Infrastructure)" : "Overseas Marketing (Altyapı)"
     },
     {
       stage: isEn ? "3. Answered Inquiries" : "3. Yanıtlanan Başvuru",
       definition: isEn 
         ? "Leads contacted by the sales team or AI triage within the critical 5-15 minute response window."
         : "Gelen başvurunun satış ekibi veya AI asistanı tarafından ilk 5-15 dakika içinde ana dilinde karşılanması.",
-      tool: "WhatsApp Business API & Özel CRM",
+      tool: isEn ? "WhatsApp Business API & Custom CRM" : "WhatsApp Business API & Özel CRM",
       status: isEn ? "Tracked Continuously" : "Düzenli Ölçüyoruz",
       statusColor: "bg-emerald-50 text-emerald-700 border-emerald-200",
-      responsibility: isEn ? "Ajans CRM + Klinik Satış Ekibi" : "Ajans CRM + Klinik Satış Ekibi"
+      responsibility: isEn ? "Agency CRM + Clinic Sales Team" : "Ajans CRM + Klinik Satış Ekibi"
     },
     {
       stage: isEn ? "4. Clinical Evaluation" : "4. Klinik Değerlendirme",
       definition: isEn 
         ? "Inquiries who provide medical photos, X-rays, or history for doctor review and medical feasibility."
         : "Fotoğraf, röntgen veya epikrizini gönderip hekim tarafından tıbbi tedavi planı hazırlanan hasta adayları.",
-      tool: "Özel Sağlık CRM Hasta Kartı",
+      tool: isEn ? "Healthcare CRM Patient Record" : "Özel Sağlık CRM Hasta Kartı",
       status: isEn ? "Tracked with Clinic Input" : "Klinik Verisiyle Ölçüyoruz",
       statusColor: "bg-blue-50 text-blue-700 border-blue-200",
-      responsibility: isEn ? "Klinik Hekim & Satış Danışmanı" : "Klinik Hekim & Satış Danışmanı"
+      responsibility: isEn ? "Clinic Doctor & Sales Advisor" : "Klinik Hekim & Satış Danışmanı"
     },
     {
       stage: isEn ? "5. Appointment / Deposit" : "5. Randevu & Tedavi Onayı",
       definition: isEn 
         ? "Patients who approve the treatment quote, set a flight date, or secure a booking deposit."
         : "Tedavi teklifini onaylayan, uçak biletini alan veya rezervasyon depozitosunu yatıran hasta.",
-      tool: "CRM Finans & Randevu Modülü",
+      tool: isEn ? "CRM Finance & Appointment Module" : "CRM Finans & Randevu Modülü",
       status: isEn ? "Measurable upon Data Sharing" : "Veri Paylaşılırsa Ölçebiliriz",
       statusColor: "bg-amber-50 text-amber-800 border-amber-200",
-      responsibility: isEn ? "Klinik Koordinatörü + Ortak CRM" : "Klinik Koordinatörü + Ortak CRM"
+      responsibility: isEn ? "Clinic Coordinator + Shared CRM" : "Klinik Koordinatörü + Ortak CRM"
     },
     {
       stage: isEn ? "6. Arrived Patient (Admission)" : "6. Gelen Hasta (Klinik Kabul)",
       definition: isEn 
         ? "Patient physically arrives at the clinic in Turkey, begins treatment, and completes payment."
         : "Hastanın Türkiye'ye gelip kliniğe kabul edilmesi, operasyonun başlaması ve faturanın kesilmesi.",
-      tool: "Klinik ERP / Sağlık Bilgi Sistemi",
+      tool: isEn ? "Clinic ERP / Health Information System" : "Klinik ERP / Sağlık Bilgi Sistemi",
       status: isEn ? "Measurable upon Data Sharing" : "Veri Paylaşılırsa Ölçebiliriz",
       statusColor: "bg-amber-50 text-amber-800 border-amber-200",
-      responsibility: isEn ? "Klinik Yönetimi (ROI Hesaplama)" : "Klinik Yönetimi (ROI Hesaplama)"
+      responsibility: isEn ? "Clinic Management (ROI)" : "Klinik Yönetimi (ROI Hesaplama)"
     }
   ];
 
@@ -559,7 +559,7 @@ export const AgencyDecisionFramework: React.FC<AgencyDecisionFrameworkProps> = (
                 <Database className="w-5 h-5 text-[#446CB5]" />
               </div>
               <h3 className="font-['Inter_Tight'] text-lg font-bold text-[#16202E]">
-                WhatsApp & Özel CRM
+                {isEn ? "WhatsApp & Custom CRM" : "WhatsApp & Özel CRM"}
               </h3>
               <p className="text-xs text-[#595F69] leading-relaxed">
                 {isEn

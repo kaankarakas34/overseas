@@ -207,11 +207,11 @@ export const ContactPage: React.FC = () => {
                       onChange={(e) => setFormData({ ...formData, targetMarket: e.target.value })}
                       className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
                     >
-                      <option value="İngiltere (UK)">İngiltere (UK & Ireland)</option>
-                      <option value="Almanya (DACH)">Almanya (Almanya, Avusturya, İsviçre)</option>
-                      <option value="Fransa">Fransa & Belçika</option>
-                      <option value="Hollanda">Hollanda & Benelüks</option>
-                      <option value="Körfez / Orta Doğu">Körfez / Orta Doğu (BAE, Suudi vb.)</option>
+                      <option value="İngiltere (UK)">{isEn ? 'UK & Ireland' : 'İngiltere (UK & Ireland)'}</option>
+                      <option value="Almanya (DACH)">{isEn ? 'Germany, Austria & Switzerland' : 'Almanya (Almanya, Avusturya, İsviçre)'}</option>
+                      <option value="Fransa">{isEn ? 'France & Belgium' : 'Fransa & Belçika'}</option>
+                      <option value="Hollanda">{isEn ? 'Netherlands & Benelux' : 'Hollanda & Benelüks'}</option>
+                      <option value="Körfez / Orta Doğu">{isEn ? 'Gulf / Middle East (UAE, Saudi Arabia)' : 'Körfez / Orta Doğu (BAE, Suudi vb.)'}</option>
                       <option value="Diğer">{isEn ? "Other International" : "Diğer Ülkeler"}</option>
                     </select>
                   </div>
@@ -305,7 +305,7 @@ export const ContactPage: React.FC = () => {
                   <div>
                     <div className="text-[15px] text-om-muted">{isEn ? "Hours" : "Çalışma Saatleri"}</div>
                     <div className="font-medium text-om-navy">
-                      Pazartesi – Cuma: 09:00 – 19:00 (Yabancı Hasta AI Karşılama 7/24 Aktiftir)
+                      {isEn ? 'Monday – Friday: 09:00 – 19:00 (AI intake for international patients runs 24/7)' : 'Pazartesi – Cuma: 09:00 – 19:00 (Yabancı Hasta AI Karşılama 7/24 Aktiftir)'}
                     </div>
                   </div>
                 </div>

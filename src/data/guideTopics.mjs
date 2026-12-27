@@ -25,6 +25,7 @@ const SERVICES = {
   '/saglik-turizmi-meta-reklamlari': ['Sağlık turizmi Meta reklamları', 'Meta ads for health tourism'],
   '/hizmetler/performans-pazarlama': ['Performans pazarlama hizmeti', 'Performance marketing service'],
   '/almanya-saglik-turizmi-reklamlari': ['Almanya sağlık turizmi reklamları', 'Health tourism advertising in Germany'],
+  '/hollanda-saglik-turizmi-reklamlari': ['Hollanda sağlık turizmi reklamları', 'Health tourism advertising in the Netherlands'],
   '/ingiltere-saglik-turizmi-reklamlari': ['İngiltere sağlık turizmi reklamları', 'Health tourism advertising in the UK'],
   '/saglik-turizmi-seo': ['Sağlık turizmi SEO hizmeti', 'Health tourism SEO service'],
   '/hizmetler/uluslararasi-seo-hizmeti': ['Uluslararası SEO hizmeti', 'International SEO service'],
@@ -130,6 +131,8 @@ const TOPICS = [
     ['/blog/almanyada-turkce-ve-almanca-saglik-reklami', '/almanya-saglik-turizmi-reklamlari'],
     ['/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir', '/ingiltere-saglik-turizmi-reklamlari'],
     ['/blog/ingiltere-saglik-turizmi-google-ads-rehberi', '/ingiltere-saglik-turizmi-reklamlari'],
+    ['/hollanda-saglik-turizmi', '/hollanda-saglik-turizmi-reklamlari'],
+    ['/amerika-saglik-turizmi', '/saglik-turizmi-google-ads'],
   ],
   // SEO ve web sitesi
   [
