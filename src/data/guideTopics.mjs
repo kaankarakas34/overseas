@@ -183,7 +183,10 @@ const TOPICS = [
     ['/blog/saglik-turizmi-crm-nasil-kurulur', '/hizmetler/saglik-turizmi-crm-yazilimi', '/hizmetler/crm-otomasyon'],
     ['/blog/saglik-turizminde-lead-kalitesi', '/hizmetler/saglik-turizmi-crm-yazilimi'],
     ['/blog/saglik-turizmi-nitelikli-lead-olcumu', '/hizmetler/saglik-turizmi-crm-yazilimi'],
+    ['/blog/saglik-turizminde-hasta-kazanma-maliyeti', '/hizmetler/performans-pazarlama'],
+    ['/blog/saglik-turizmi-performans-pazarlama', '/hizmetler/performans-pazarlama'],
     ['/blog/saglik-turizmi-whatsapp-otomasyonu', '/hizmetler/yapay-zeka-otomasyon', '/hizmetler/crm-otomasyon'],
+    ['/blog/saglik-turizminde-chatbot', '/hizmetler/yapay-zeka-otomasyon'],
     ['/saglik-turizmi-fiyat-listesi', '/uluslararasi-hasta-kazanimi'],
   ],
   // Sosyal medya ve marka

@@ -8664,10 +8664,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizminde-hasta-kazanma-maliyeti",
     "url": "/blog/saglik-turizminde-hasta-kazanma-maliyeti",
     "category": "Pazarlama Ekonomisi & CAC",
-    "title": "Sağlık Turizminde Hasta Kazanma Maliyeti Nasıl Hesaplanır? CPL ve CAC Rehberi",
-    "h1": "Sağlık Turizminde Hasta Kazanma Maliyeti Nasıl Hesaplanır? CPL ve CAC Rehberi",
-    "seoTitle": "Sağlık Turizminde Hasta Kazanma Maliyeti: CPL ve CAC | Overseas Marketing",
-    "metaDesc": "Sağlık turizminde hasta kazanma maliyetini CPL ve CAC ayrımıyla hesaplayın. Örnek huni, bütçe dağılımı ve CRM raporlamasını inceleyin.",
+    "title": "Sağlık Turizminde Hasta Kazanma Maliyeti: CPL ve CAC",
+    "h1": "Sağlık turizminde hasta kazanma maliyeti nasıl hesaplanır?",
+    "seoTitle": "Sağlık Turizminde Hasta Kazanma Maliyeti: CPL ve CAC",
+    "metaDesc": "Hasta kazanma maliyeti nasıl hesaplanır? CPL, CPQL ve tam CAC farkı, örnek hasta hunisi, ortak giderlerin dağıtımı, hedef CAC ve kohort takibi.",
     "primaryKeyword": "sağlık turizmi hasta kazanma maliyeti",
     "secondaryKeywords": [
       "sağlık turizmi CPL",
@@ -8678,386 +8678,15 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Hesaplama + bütçe kararı",
     "funnel": "BOFU",
-    "readTime": "15 dk okuma",
-    "publishedDate": "9 Ekim 2026",
+    "readTime": "4 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Sağlık turizminde hasta kazanma maliyeti yalnızca reklam bütçesinin gelen form sayısına bölünmesiyle hesaplanmaz. Medya CPL (başvuru maliyeti), Medya CPQL (nitelikli başvuru maliyeti) ve Tam CAC (tüm edinim ve koordinasyon giderleri dahil hasta maliyeti) birbirinden ayrılmalıdır.",
-    "sections": [
-      {
-        "heading": "Giriş: Maliyet raporunun üç katmanı",
-        "paragraphs": [
-          "Sağlık turizmi hasta kazanma maliyeti, yalnızca reklam bütçesinin gelen mesaj sayısına bölünmesiyle hesaplanmaz. Mesaj, form veya arama bir başvurudur. Bu kişinin iletişime girmesi, yetkili değerlendirme sürecinden geçmesi, planını teyit etmesi ve hizmete erişmesi farklı aşamalardır. Finansal sonuç bu aşamaların hangisinin tamamlandığına göre değişir.",
-          "Klinik ve hastane yöneticilerinin aynı raporda üç maliyeti görmesi gerekir: yeni başvuru maliyeti, nitelikli başvuru maliyeti ve gerçekleşen yeni hasta maliyeti. İlk gösterge reklamın talep toplama verimliliğini, ikincisi başvuruların karşılanabilirliğini, üçüncüsü ise pazarlama ve iletişim sisteminin ekonomik sonucunu anlatır.",
-          "Bu rehberdeki tüm rakamlar hesaplama yöntemini açıklayan varsayımsal örneklerdir. Sektör ortalaması, önerilen bütçe, piyasa fiyatı veya Overseas Marketing müşteri sonucu değildir. Kurumun gerçek kararları kendi maliyetleri, kayıtları ve olgunlaşmış başvuru grupları üzerinden verilmelidir."
-        ]
-      },
-      {
-        "heading": "CPL ve CAC arasındaki fark nedir?",
-        "paragraphs": [
-          "CPL, bir başvurunun elde edilmesi için harcanan reklam maliyetidir. CAC ise yeni bir hastayı kazanmak için tanımlanan pazarlama ve satış kapsamındaki toplam maliyetin, gerçekleşen yeni hasta sayısına bölünmesidir. Kurum hangi harcamaları CAC kapsamına aldığını raporda açıkça yazmalıdır.",
-          "Medya bazlı hasta maliyetine tam CAC adı verilmemelidir. Ajans, içerik, yazılım ve iletişim ekibi maliyetleri dışarıda bırakıldıysa rapor bu sınırı belirtmelidir. Aksi durumda kurum gerçek harcamasını olduğundan düşük görebilir.",
-          "CPL düşükken CAC yüksek olabilir. Bunun nedeni yanlış talep, zayıf iletişim, değerlendirme kapasitesi veya çok sayıda iptal olabilir. Tersine, daha pahalı bir başvuru kaynağı daha yüksek gerçekleşme oranıyla toplam maliyeti azaltabilir. Bu nedenle kanal seçimi sadece ilk temas fiyatına göre yapılmaz."
-        ],
-        "table": {
-          "headers": [
-            "Gösterge",
-            "Önerilen hesap",
-            "Cevapladığı soru"
-          ],
-          "rows": [
-            [
-              "Medya CPL",
-              "Reklam harcaması / yeni tekil başvuru",
-              "Bir başvuruyu toplamak ne kadara mal oluyor?"
-            ],
-            [
-              "Medya CPQL",
-              "Reklam harcaması / nitelikli başvuru",
-              "Karşılanabilir başvuruya ne kadar harcıyoruz?"
-            ],
-            [
-              "Medya bazlı hasta maliyeti",
-              "Reklam harcaması / gerçekleşen yeni hasta",
-              "Reklam harcamasının hasta başına payı nedir?"
-            ],
-            [
-              "Tam CAC",
-              "Tanımlı toplam edinim maliyeti / gerçekleşen yeni hasta",
-              "Bütün edinim sisteminin hasta başına maliyeti nedir?"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Önce paydadaki sonucu tanımlayın",
-        "paragraphs": [
-          "Bir raporda hasta sayısı rezervasyon, başka bir raporda ödeme, üçüncü raporda gerçekleşen hizmet olarak sayılıyorsa karşılaştırma yapılamaz. Hasta kazanma maliyetini hesaplamadan önce hangi olayın gerçekleşen yeni hasta sayılacağını yazılı olarak belirleyin.",
-          "Bu rehberin örneklerinde gerçekleşen yeni hasta, kurumun hizmete eriştiğini doğruladığı yeni kişidir. Bir kişinin aynı dönemde birden fazla işlem yaptırması birden fazla yeni hasta olarak sayılmaz. Önceki hastanın yeniden başvurusu da yeni edinim maliyetine otomatik eklenmez.",
-          "Rezervasyon ayrı bir ara sonuç olarak izlenebilir. Fakat rezervasyon iptal edilebilir veya ilerleyen dönemde gerçekleşebilir. Aynı şekilde ön ödeme alınması, hizmetin tamamlandığı anlamına gelmez. Ekonomik ve operasyonel raporların hangi aşamayı esas aldığı görünür olmalıdır.",
-          "Payda sıfırsa maliyeti sıfır göstermek yanlış olur. Henüz gerçekleşen hasta yoksa sonuç 'hesaplanamıyor' olarak raporlanmalı, harcama ve açık başvuru sayısı ayrıca gösterilmelidir. İlk günlerde bu durum kampanyanın otomatik olarak başarısız olduğunu da kanıtlamaz; karar süresi henüz tamamlanmamış olabilir."
-        ]
-      },
-      {
-        "heading": "Örnek hasta kazanım hunisi",
-        "paragraphs": [
-          "Aşağıdaki senaryoda 60.000 TL reklam harcamasıyla 100 tekil başvuru elde edildiğini varsayalım. Aynı başvuru grubunun takip sonucunda 30 nitelikli başvuru, 10 görüşme, 4 teyit ve 3 gerçekleşen yeni hasta ürettiğini kabul edelim.",
-          "Bu tablo başvuru maliyetinin 600 TL olduğunu, fakat gerçekleşen hasta başına reklam maliyetinin 20.000 TL'ye ulaştığını gösterir. Sonuçlar farklı sorulara cevap verir; biri diğerinin yerine kullanılmamalıdır.",
-          "Huniyi <a href=\"/blog/yurt-disindan-hasta-nasil-bulunur\">yurt dışından hasta kazanım rehberiyle</a> birlikte değerlendirmek yararlıdır. Maliyet yüksekse çözüm her zaman daha ucuz trafik değildir. Kayıp, başvuru ile görüşme arasında oluşuyorsa iletişim veya ön bilgilendirme tarafında olabilir."
-        ],
-        "table": {
-          "headers": [
-            "Aşama",
-            "Sayı",
-            "Hesaplanan maliyet"
-          ],
-          "rows": [
-            [
-              "Tekil başvuru",
-              "100",
-              "60.000 / 100 = 600 TL medya CPL"
-            ],
-            [
-              "Nitelikli başvuru",
-              "30",
-              "60.000 / 30 = 2.000 TL medya CPQL"
-            ],
-            [
-              "Görüşme",
-              "10",
-              "60.000 / 10 = 6.000 TL medya bazlı görüşme maliyeti"
-            ],
-            [
-              "Teyit",
-              "4",
-              "60.000 / 4 = 15.000 TL medya bazlı teyit maliyeti"
-            ],
-            [
-              "Gerçekleşen yeni hasta",
-              "3",
-              "60.000 / 3 = 20.000 TL medya bazlı hasta maliyeti"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Tam CAC hangi maliyetleri içerir?",
-        "paragraphs": [
-          "Kapsam kurumun muhasebe ve yönetim ihtiyacına göre belirlenir. Ancak hangi kalemin dahil edildiği açıklanmalı ve zaman içinde aynı yöntem korunmalıdır. Reklam harcaması dışındaki edinim giderlerini tamamen unutmak, yeni hasta kazanımının sürdürülebilirliğini yanlış değerlendirebilir.",
-          "Varsayımsal başvuru grubu için aşağıdaki maliyetleri kullanalım:",
-          "Üç gerçekleşen yeni hasta için tam CAC, 90.000 / 3 = 30.000 TL'dir. Bu sonuç medya bazlı 20.000 TL hasta maliyetinden farklıdır. Aradaki 10.000 TL, bu örnekte hasta başına düşen diğer edinim giderlerini gösterir.",
-          "Tedavinin doğrudan sunum maliyetini CAC içine ekleyip daha sonra katkı hesabında yeniden düşmeyin. Aynı giderin iki kez sayılmasını önlemek için edinim gideri ile hizmet sunum gideri ayrı tanımlanmalıdır. Kuruluşun muhasebe sınıflandırması farklıysa hesap mantığı ve kapsamı raporda açıklanır."
-        ],
-        "table": {
-          "headers": [
-            "Maliyet kalemi",
-            "Ayrılan tutar"
-          ],
-          "rows": [
-            [
-              "Reklam harcaması",
-              "60.000 TL"
-            ],
-            [
-              "Reklam yönetimi için ayrılan pay",
-              "12.000 TL"
-            ],
-            [
-              "İçerik ve kreatif üretimi payı",
-              "6.000 TL"
-            ],
-            [
-              "CRM ve iletişim yazılımı payı",
-              "3.000 TL"
-            ],
-            [
-              "Hasta koordinasyon ekibinin edinim faaliyeti payı",
-              "9.000 TL"
-            ],
-            [
-              "Toplam edinim maliyeti",
-              "90.000 TL"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Ortak giderleri nasıl dağıtmalısınız?",
-        "paragraphs": [
-          "Aynı ekip birden fazla ülke veya hizmet için çalışıyorsa ortak maliyetin dağıtılması gerekir. Her kanala toplam giderin tamamını yüklemek de, hiçbirine yüklememek de yanlış bir karşılaştırma oluşturur. Seçilen dağıtım anahtarı baştan yazılmalıdır.",
-          "Hasta koordinasyon gideri için çalışma süresi, aktif kayıt sayısı veya görüşme yükü kullanılabilir. İçerik gideri, kullanım dönemi veya ilgili ülke kümesine ayrılan payla dağıtılabilir. Kurumun elinde ayrıntılı veri yoksa yaklaşık yöntem kullanılabilir; fakat yaklaşık olduğu açıkça belirtilmelidir.",
-          "Sadece reklam harcamasına göre gider dağıtmak pratik olabilir, ancak her durumda en doğru yöntem değildir. Bir kanal daha fazla iletişim yükü oluşturuyorsa koordinasyon maliyeti aynı oranda artmayabilir. Raporlarda hassasiyet analizi yaparak farklı dağıtım varsayımlarının sonucu ne kadar değiştirdiği görülebilir.",
-          "Önemli olan kusursuz görünen bir rakam üretmek değil, yönetim kararlarını tutarlı bir hesapla desteklemektir. Maliyet dağıtım yöntemini her ay değiştirmek, performans değişiminin gerçekten kampanyadan mı yoksa muhasebe yönteminden mi geldiğini belirsizleştirir."
-        ]
-      },
-      {
-        "heading": "Başvuru ayı ile tedavi ayını karıştırmayın (Kohort Takibi)",
-        "paragraphs": [
-          "Ekimde gelen başvuru kasımda hizmete erişebilir. Ekim reklam harcamasını ekimde tedavi edilen bütün yeni hastalara bölmek, başka aylarda kazanılmış kişileri aynı hesapta toplayabilir. Bu durum özellikle karar süresi uzun hizmetlerde sonucu önemli ölçüde değiştirir.",
-          "Çözüm, başvuruları başlangıç dönemine göre bir grup olarak izlemektir. Buna kohort takibi denir. Ekimde ilk kez başvuran kişiler aynı grupta tutulur; bu grubun ilerleyen haftalarda görüşmeye, teyide ve gerçekleşen hizmete dönüşümü takip edilir.",
-          "Olgunlaşmamış bir kohortun sonuçları geçicidir. Her hizmet için kapanma süresini kurumun geçmiş verisiyle belirleyin. Otuz günlük gözlem penceresi bazı kurumlarda anlamlı olabilir, bazı hizmetlerde daha uzun süre gerekir. Bu süre sektör geneli için sabit kabul edilmemelidir."
-        ],
-        "table": {
-          "headers": [
-            "Rapor",
-            "Amaç",
-            "Okuma biçimi"
-          ],
-          "rows": [
-            [
-              "Takvim dönemi raporu",
-              "O ayki harcama ve hizmet yükünü görmek",
-              "Nakit ve kapasite yönetimi"
-            ],
-            [
-              "Başvuru kohortu raporu",
-              "Aynı başlangıç grubunun sonucunu görmek",
-              "Kanal ve edinim verimliliği"
-            ],
-            [
-              "Açık kayıt raporu",
-              "Henüz kapanmamış fırsatları görmek",
-              "Takip ve belirsizlik yönetimi"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "İki kampanyayı nasıl karşılaştırırsınız?",
-        "paragraphs": [
-          "Varsayımsal iki kampanyanın aynı gözlem süresi ve aynı hasta tanımıyla ölçüldüğünü düşünelim. Her ikisi 30.000 TL reklam harcasın. A kampanyası 100 başvuru ve 2 hasta, B kampanyası 50 başvuru ve 3 hasta getirsin.",
-          "Yalnızca CPL'ye bakılırsa A daha iyi görünür. Gerçekleşen yeni hasta maliyetine bakıldığında B daha verimlidir. Ancak iki ve üç hasta gibi küçük sayılarla kesin bir performans hükmü verilmemelidir. Bu tablo yöntemi gösterir; kalıcı üstünlüğü kanıtlamaz.",
-          "Karşılaştırmada hizmet kapsamı ve iletişim koşulları da eşit olmalıdır. A kampanyası farklı bir ülkeye, başka bir branşa veya sınırlı kapasite dönemine aitse sonuçları doğrudan eşitlemek yanıltıcı olabilir. Kanal raporunun yanında operasyon notları bulunmalıdır."
-        ],
-        "table": {
-          "headers": [
-            "Gösterge",
-            "Kampanya A",
-            "Kampanya B"
-          ],
-          "rows": [
-            [
-              "Reklam harcaması",
-              "30.000 TL",
-              "30.000 TL"
-            ],
-            [
-              "Tekil başvuru",
-              "100",
-              "50"
-            ],
-            [
-              "Medya CPL",
-              "300 TL",
-              "600 TL"
-            ],
-            [
-              "Gerçekleşen yeni hasta",
-              "2",
-              "3"
-            ],
-            [
-              "Medya bazlı hasta maliyeti",
-              "15.000 TL",
-              "10.000 TL"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Hedef CAC nasıl belirlenir?",
-        "paragraphs": [
-          "Hedef CAC için hizmet gelirine bakmak tek başına yeterli değildir. Hizmetin değişken giderleri, kurumun sürdürülebilirlik ihtiyacı ve edinim sonrası kalan katkı dikkate alınmalıdır. Yüksek ciro, yüksek kâr anlamına gelmeyebilir.",
-          "Örnek bir hizmette tahsil edilen net gelirin 120.000 TL, değişken hizmet giderlerinin 70.000 TL olduğunu varsayalım. Edinim öncesi katkı 50.000 TL olur. Kurumun bu işlemden edinim gideri sonrası en az 25.000 TL katkı bırakmak istediğini düşünelim. Bu varsayımlarda hedef CAC üst sınırı 25.000 TL'dir.",
-          "Bu örnek basitleştirilmiştir; vergi, genel gider, finansman, iade veya farklı risk kalemleri kurumun hesabına göre ayrıca ele alınabilir. Buradaki 25.000 TL evrensel kabul edilebilir hasta maliyeti değildir. Hizmet ekonomisi değiştiğinde eşik de değişir.",
-          "Geçmiş hastaların tekrar hizmet kullanımı veya yönlendirme katkısı varsa ayrıca izlenebilir. Henüz gözlenmemiş gelecekteki gelirleri bugünkü bütçeyi haklı çıkarmak için kesin varsaymayın. Gerçekleşmiş sonuç ile öngörü aynı raporda ayrı gösterilmelidir."
-        ]
-      },
-      {
-        "heading": "Hasta hedefinden reklam bütçesine geçiş",
-        "paragraphs": [
-          "'Hedef hasta × hedef CAC' hesabı toplam edinim bütçesi için bir başlangıçtır. Bu sonuç doğrudan Google veya Meta bütçesi değildir. Reklam dışındaki giderler çıkarılmalı, kalan tutarın hedefi destekleyip desteklemediği dönüşüm verisiyle kontrol edilmelidir.",
-          "Ayda 10 yeni hasta ve 25.000 TL hedef tam CAC varsayımıyla toplam edinim bütçesi 250.000 TL olur. Reklam dışı edinim giderleri 70.000 TL ise medya için kalan tutar 180.000 TL'dir. Bu ayrım, toplam bütçenin tamamının reklam paneline aktarılması gibi bir hatayı önler.",
-          "Başvurudan gerçekleşen yeni hastaya oran yüzde 5 varsayılırsa, 10 hasta için yaklaşık 200 tekil başvuru gerekir. 180.000 TL medya bütçesiyle bu planın karşılayabildiği medya CPL 900 TL'dir. Dönüşüm oranı yüzde 2,5 olursa ihtiyaç 400 başvuruya çıkar ve karşılanabilir CPL 450 TL'ye düşer.",
-          "Bu değişim, bütçe planının iletişim ve dönüşüm varsayımlarına ne kadar bağlı olduğunu gösterir. Hedefi sadece başvuru sayısı üzerinden büyütmek yerine <a href=\"/blog/saglik-turizminde-lead-kalitesi\">lead kalitesini ve takip sürecini</a> geliştirmek, aynı bütçenin verimliliğini etkileyebilir."
-        ]
-      },
-      {
-        "heading": "CRM'de hangi alanlar bulunmalı ve hassas veri sınırları",
-        "paragraphs": [
-          "Maliyet hesabı için ilk başvuru zamanı, kaynak, kampanya referansı, tekil kayıt anahtarı, aşama tarihleri ve gerçekleşen sonuç gerekir. Dil, ülke ve sorumlu kişi operasyonun açıklanmasına yardımcı olur. Bir kişinin farklı kanallardaki mesajları mümkün olduğunca tek ilişki kaydında birleştirilmelidir.",
-          "İlk temas kaynağı ve son temas kaynağı ayrı tutulabilir. Hasta koordinatörünün kaydı farklı bir kaynağa taşıması, önceki temas bilgisini silmemelidir. Düzenli kayıt tutulmazsa kampanyanın hangi sonucu ürettiğini geriye dönük güvenilir biçimde hesaplamak zorlaşır.",
-          "Hasta kayıtları ile kurumun B2B ajans teklif kayıtları aynı dönüşüm tanımını kullanmamalıdır. Overseas Marketing'in kurumsal formuna gelen klinik yöneticisi talebi ile bir kliniğe gelen tedavi başvurusu farklı ürünlerin ve farklı veri sorumluluklarının parçasıdır.",
-          "Hassas sağlık hizmeti dönüşümlerini enhanced conversions'a yüklemek standart bir çözüm olarak önerilmemelidir. Google'ın müşteri verisi politikası bu kategoriler için kısıtlar içerir. Kurum içi CRM raporu ile reklam platformuna aktarılabilecek veri ayrı tasarlanmalıdır. Hashleme, verinin niteliğini veya paylaşım koşullarını tek başına ortadan kaldırmaz."
-        ]
-      },
-      {
-        "heading": "Aylık maliyet raporu nasıl okunmalı?",
-        "paragraphs": [
-          "Raporun ilk satırında kapsam ve gözlem dönemi bulunmalıdır. Ardından reklam harcaması, diğer edinim giderleri, tekil başvurular, nitelikli başvurular ve gerçekleşen yeni hasta sayısı gösterilir. Açık başvuruların sayısı ve olgunlaşma durumu da aynı ekranda görünmelidir.",
-          "Kayıp nedenlerini maliyet tablosuyla birlikte inceleyin. Bir ülkede kapasite yüzünden görüşme yapılamadıysa sorun reklam talebinin zayıflığı olmayabilir. Başvuru maliyeti yükselmiş ama nitelikli başvuru oranı da artmışsa, toplam ekonomik sonuç olumlu olabilir.",
-          "Kurum ve ajans aynı aşama tanımlarını kullanmalıdır. Ajansın 100 form gönderimi raporladığı yerde kurumun 70 tekil başvuru sayması mümkün olabilir. Bu fark önce tekilleştirme, spam ve kayıt kapsamıyla açıklanmalı; ardından performans kararı verilmelidir.",
-          "Bu raporlama düzeni <a href=\"/hizmetler/saglik-turizmi-crm-yazilimi\">sağlık turizmi CRM sisteminin</a> ve <a href=\"/hizmetler/performans-pazarlama\">performans pazarlama yönetiminin</a> ortak çalışma alanıdır. Finans, iletişim ve reklam ekipleri farklı sayı sözlükleriyle çalışmamalıdır."
-        ]
-      },
-      {
-        "heading": "Varsayımları üç senaryoda test edin",
-        "paragraphs": [
-          "Tek bir bütçe hesabı, değişken dönüşüm oranlarını saklayabilir. Daha sağlam bir plan için düşük, orta ve yüksek gerçekleşme senaryosu hazırlayın. Bu senaryolar bir satış vaadi değildir; aynı medya maliyetinin farklı operasyonel sonuçlarla nasıl değişebileceğini göstermek içindir.",
-          "Her senaryoda 100.000 TL medya harcaması, 40.000 TL diğer edinim gideri ve 100 tekil başvuru olduğunu varsayalım. Gerçekleşen yeni hasta sayısı sırasıyla 2, 4 ve 5 olsun. Medya CPL her üç durumda da 1.000 TL kalır; fakat hasta kazanım maliyetleri değişir.",
-          "Bu tablo, aynı reklam başvuru maliyetinin farklı ekonomik sonuçlar üretebildiğini gösterir. Aradaki farkın nedeni mutlaka danışmanın performansı değildir. Başvurunun niteliği, hekim değerlendirmesi, hizmet kapasitesi, kişinin planı veya seyahat zamanı sonucu etkileyebilir. Yönetim kararı verilmeden önce aşama verisi incelenmelidir.",
-          "Sabit giderlerin arttığı bir senaryo da ayrıca hesaplanabilir. Örneğin yeni bir dil ekibi için ek maliyet doğduğunda aynı medya bütçesiyle toplam CAC yükselir. Ancak bu ekip daha önce karşılanamayan başvuruların ilerlemesini sağlıyorsa ilerleyen dönemde farklı bir sonuç oluşabilir. Başlangıç yatırımını kalıcı giderle aynı şekilde yorumlamamak gerekir."
-        ],
-        "table": {
-          "headers": [
-            "Senaryo",
-            "Gerçekleşen yeni hasta",
-            "Medya bazlı hasta maliyeti",
-            "Tam CAC"
-          ],
-          "rows": [
-            [
-              "Düşük gerçekleşme",
-              "2",
-              "50.000 TL",
-              "70.000 TL"
-            ],
-            [
-              "Orta gerçekleşme",
-              "4",
-              "25.000 TL",
-              "35.000 TL"
-            ],
-            [
-              "Yüksek gerçekleşme",
-              "5",
-              "20.000 TL",
-              "28.000 TL"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Kur ve tahsilat farkını görünür tutun",
-        "paragraphs": [
-          "Gelirin yabancı para, giderin TL olduğu bir kurumda dönemler karşılaştırılırken kullanılan kur açıkça belirtilmelidir. Bir ayın maliyetiyle başka bir ayın gelirini farklı kur mantıklarıyla karşılaştırmak, gerçek performans değişimini gölgeleyebilir. Finans ekibi ortak bir raporlama para birimi ve dönüşüm yöntemi belirlemelidir.",
-          "Teklif edilen tutar, tahsil edilen tutar ve hizmete ilişkin net gelir aynı şey değildir. Maliyet raporunu teklif toplamıyla ilişkilendirmek, gerçekleşmeyen veya değişen planları gelir gibi gösterebilir. Tahsilat, iade ve iptal bilgileri kurumun finans kayıtlarından doğrulanmalıdır.",
-          "Ajans raporunda tedavi gelirinin henüz teyit edilmediği durumlar açıkça gösterilir. Kayıt aşaması 'plan teyit edildi' ise bu durum 'gelir gerçekleşti'ye çevrilmez. Böylece pazarlama raporu finansal sonucun yerine geçmeden, finans ekibinin doğruladığı verilerle ilişkilendirilir.",
-          "Yeni bütçe önerisi bu belirsizlikleri içermelidir. Bekleyen kayıt sayısı yüksekse sonraki dönemin sonucunun değişebileceği belirtilir. Bütçeyi azaltma veya artırma kararı, yalnızca bir ayın geçici maliyet oranına dayanmaz. Olgunlaşmış veri, hizmet katkısı ve kapasite birlikte ele alınır."
-        ]
-      },
-      {
-        "heading": "Sık yapılan hesaplama hataları",
-        "paragraphs": [
-          "Yöneticilerin bütçe kararlarında en sık düştüğü yanılgılar şunlardır:"
-        ],
-        "bulletPoints": [
-          "WhatsApp düğmesi tıklamasını gerçekleşen hasta saymak.",
-          "Aynı kişinin tekrar mesajlarını yeni başvuru olarak çoğaltmak.",
-          "Medya bazlı hasta maliyetini tam CAC diye adlandırmak.",
-          "Tedavi ayı ile başvuru ayını eşleştirmeden oran üretmek.",
-          "Kapasite kaybını reklam başarısızlığı olarak yorumlamak.",
-          "İade, iptal ve gerçekleşmeyen teyitleri sonuç tablosunda saklamak.",
-          "Çok küçük örneklemden kesin bütçe kararı çıkarmak.",
-          "Her kanala ortak maliyetin tamamını yüklemek.",
-          "Hasta olmayan bir dönemde CAC değerini sıfır göstermek."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık turizminde iyi CPL kaç TL'dir?",
-        "a": "Tek bir geçerli rakam yoktur. Ülke, hizmet, rekabet, başvuru tanımı ve dönüşüm oranı birlikte değerlendirilmelidir. CPL'nin kurum için kabul edilebilirliği hasta başına maliyet ve hizmet katkısıyla anlaşılır."
-      },
-      {
-        "q": "Reklam bütçesi CAC hesabında yeterli mi?",
-        "a": "Medya bazlı maliyet için yeterlidir. Tam CAC hesabı ise kurumun tanımladığı reklam dışı pazarlama ve edinim giderlerini de içerir."
-      },
-      {
-        "q": "SEO'dan gelen hasta ücretsiz midir?",
-        "a": "Tıklama için reklam ücreti ödenmeyebilir; ancak içerik, teknik çalışma ve ekip maliyeti vardır. Organik edinimi maliyetsiz kabul etmek, kanal ekonomisini eksik gösterir."
-      },
-      {
-        "q": "Rezervasyon maliyetiyle hasta maliyeti aynı mı?",
-        "a": "Hayır. Rezervasyon ara aşamadır. Gerçekleşen hizmete dönüşmeyen rezervasyonlar ayrıca izlenmelidir."
-      },
-      {
-        "q": "Bütçe ne zaman artırılmalı?",
-        "a": "Olgunlaşmış sonuçlar, katkı, iletişim kapasitesi ve kayıp nedenleri birlikte değerlendirilmelidir. Ucuz başvuru tek başına artırma gerekçesi değildir."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Google Ads — Customer data policies & Enhanced conversions",
-        "url": "https://support.google.com/adspolicy/answer/7475709?hl=en"
-      },
-      {
-        "title": "Google Analytics — Avoid sending PII",
-        "url": "https://support.google.com/analytics/answer/6366371?hl=en"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Google Ads kampanyalarında dönüşüm takibi",
-        "url": "/saglik-turizmi-google-ads"
-      },
-      {
-        "title": "Yurt Dışından Hasta Nasıl Bulunur?",
-        "url": "/blog/yurt-disindan-hasta-nasil-bulunur"
-      },
-      {
-        "title": "Lead Kalitesi ve CRM Rehberi",
-        "url": "/blog/saglik-turizminde-lead-kalitesi"
-      },
-      {
-        "title": "Performans Pazarlama Hizmeti",
-        "url": "/hizmetler/performans-pazarlama"
-      },
-      {
-        "title": "Sağlık Turizmi CRM Yazılımı",
-        "url": "/hizmetler/saglik-turizmi-crm-yazilimi"
-      }
-    ]
+    "quickAnswer": "Üç ayrı hesap yapın. CPL, reklam harcamasının başvuru sayısına bölümüdür. CPQL, aynı harcamanın nitelikli başvuruya bölümüdür. Tam CAC ise reklam, ajans, içerik, yazılım ve ekip giderinin toplamını, gerçekten gelen yeni hasta sayısına böler. Bütçe kararını tam CAC ile verin.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K092",
@@ -9730,10 +9359,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizmi-performans-pazarlama",
     "url": "/blog/saglik-turizmi-performans-pazarlama",
     "category": "Performans Pazarlama",
-    "title": "Sağlık Turizmi Performans Pazarlama: CPL, CAC ve Kampanya Ölçümü",
-    "h1": "Sağlık Turizmi Performans Pazarlama: CPL, CAC ve Kampanya Ölçümü",
-    "seoTitle": "Sağlık Turizmi Performans Pazarlama | CPL, CAC & KPI Rehberi | Overseas",
-    "metaDesc": "Sağlık turizmi performans pazarlama rehberi: Google ve Meta Ads kampanya matematiği, CPL, MQL, SQL formülleri, hasta başı maliyet (CAC) ve attribution modelleme.",
+    "title": "Sağlık Turizmi Performans Pazarlama Rehberi",
+    "h1": "Sağlık turizmi performans pazarlama nedir, nasıl yönetilir?",
+    "seoTitle": "Sağlık Turizmi Performans Pazarlama Rehberi",
+    "metaDesc": "Sağlık turizmi performans pazarlama nedir? Reklam, açılış sayfası ve CRM veri akışı, CPL, MQL, SQL, CAC, negatif kelimeler ve aylık rapor şablonu.",
     "primaryKeyword": "sağlık turizmi performans pazarlama",
     "secondaryKeywords": [
       "sağlık turizmi reklam yönetimi",
@@ -9745,161 +9374,15 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Ticari ve Ölçüm Odaklı (BOFU)",
     "funnel": "BOFU",
-    "readTime": "11 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "4 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Sağlık turizminde performans pazarlama; bütçenin her kuruşunun ölçülebilir hasta kabulü, net gelir ve kârlılık hedefleriyle yönetilmesidir. Başarı göstergesi yalnızca form sayısı veya tıklama başı maliyet değil; formun MQL ve SQL aşamalarından geçerek gerçek hasta kabulüne dönüştüğü Tam Müşteri Edinme Maliyeti'dir (CAC = Toplam Pazarlama ve Satış Giderleri / Kabul Edilen Hasta Sayısı).",
-    "sections": [
-      {
-        "heading": "Performans Pazarlama ile Genel Sağlık Reklamcılığı Farkı",
-        "paragraphs": [
-          "Genel sağlık reklamcılığı genellikle beğeni, takipçi ve gösterim gibi 'boş metrikler' (vanity metrics) peşinde koşarken; performans pazarlama doğrudan kliniğin cerrahi kapasitesini ve randevu takvimini doldurmaya odaklanır.",
-          "Performans pazarlamada her kampanya, her reklam seti ve her kreatif; kaç form ürettiği, bu formların kaçının yanıt verdiği, kaç tanesine tedavi planı sunulduğu ve kaçının uçak bileti alarak kliniğe geldiği verisiyle değerlendirilir.",
-          "Bu disiplin; Google Ads, Meta Ads, dönüşüm odaklı açılış sayfaları ve CRM yazılımının tek bir analitik hatta bağlanmasını zorunlu kılar."
-        ]
-      },
-      {
-        "heading": "Reklam, Açılış Sayfası ve CRM Veri Akış Mimarisi",
-        "paragraphs": [
-          "Uluslararası hasta adayı reklamı tıkladığında başlayan yolculuk 4 kritik aşamadan geçer:",
-          "1. Arama veya Akış: Hasta Google'da arama yapar veya Instagram'da güven veren bir hekim vaka analizini izler.",
-          "2. Nitelikli Açılış Sayfası: Hasta, HealthTürkiye logosunu, hekim özgeçmişini, kliniğin yetki belgesini ve tedavi aşamalarını içeren hızlı bir landing page'e ulaşır.",
-          "3. Doğrudan İletişim: Hasta form doldurur veya doğrudan çok dilli WhatsApp hattına yönelir.",
-          "4. CRM Entegrasyonu: Gelen başvuru saniyeler içinde CRM'e UTM kaynak parametreleriyle (kampanya, anahtar kelime, kreatif) kaydedilir ve nöbetçi uluslararası hasta koordinatörünün ekranına düşer."
-        ]
-      },
-      {
-        "heading": "CPL, MQL, SQL ve Gerçek CAC: Matematiksel Formüller",
-        "paragraphs": [
-          "Sağlık turizmi kliniğinde pazarlama bütçesini doğru yönetmek için şu formüller uygulanır:",
-          "Oranları başka kurumların ortalamasıyla değil, kendi önceki dönemlerinizle karşılaştırın. Başvuru tanımı, ülke ve tedavi farklıysa hazır oranlar yanıltır."
-        ],
-        "table": {
-          "headers": [
-            "Metrik Adı",
-            "Açılımı",
-            "Formülü",
-            "Hangi soruya cevap verir?"
-          ],
-          "rows": [
-            [
-              "CPL",
-              "Cost Per Lead (Form Başı Maliyet)",
-              "Toplam Medya Harcaması / Alınan Form Sayısı",
-              "Reklam ilgi çekiyor mu?"
-            ],
-            [
-              "MQL Oranı",
-              "Marketing Qualified Lead",
-              "(İlgili Ülke ve Branş Kriterine Uyan Formlar) / Toplam Form",
-              "Doğru kişilere ulaşıyor muyuz?"
-            ],
-            [
-              "SQL Oranı",
-              "Sales Qualified Lead",
-              "(Röntgen / Fotoğraf Gönderen ve Fiyat İsteyen) / MQL",
-              "İletişim ve bilgilendirme işliyor mu?"
-            ],
-            [
-              "Hasta Kabul Oranı",
-              "Treatment Acceptance Rate",
-              "Depozito / Bilet Alan Hasta / SQL",
-              "Teklif ve takip işliyor mu?"
-            ],
-            [
-              "Medya CAC",
-              "Media Customer Acquisition Cost",
-              "Medya Harcaması / Tedaviye Gelen Hasta",
-              "Reklam harcaması kaç hasta getirdi?"
-            ],
-            [
-              "Tam CAC",
-              "Total Blended CAC",
-              "(Medya + Acente Komisyonu + Koordinatör + CRM) / Hasta",
-              "Bir hasta kazanmak toplam ne tuttu?"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Platform Politikaları ve Mevzuat Kontrol Matrisi",
-        "paragraphs": [
-          "Sağlık turizmi reklamcılığında kampanya yayına alınmadan önce iki katmanlı mevzuat filtresinden geçirilir:",
-          "Resmî Mevzuat Filtresi: 12 Kasım 2025 tarihli yönetmelik gereği Türkiye içi IP'ler kesin olarak hariç tutulur. Tıbbi tedavi garantisi, 'ağrısız kesin çözüm' veya fiyat kırıcı ifadeler kullanılmaz.",
-          "Platform Politikası Filtresi: Google Healthcare politikaları gereği reçeteli ilaçlar, onaylanmamış estetik maddeler hedefleme dışı bırakılır. Meta'da ise 'öncesi-sonrası' fotoğraflarda şok edici yakın planlar yerine hekimin süreci anlattığı güven videoları tercih edilir."
-        ]
-      },
-      {
-        "heading": "Ülke ve Branş Bazında Kampanya Mimarisi ve Negatif Kelime Yönetimi",
-        "paragraphs": [
-          "Performans pazarlamada bütçenin boşa gitmesini önleyen en kritik unsur negatif anahtar kelime listeleridir.",
-          "Örneğin İngiltere diş kampanyasında 'dental nurse jobs' gibi iş aramaları ilk günden negatif listeye eklenebilir. 'Free' veya 'cheap' gibi kelimelerde önce gelen başvuruların uygun olup olmadığına bakılır. Ayrıntılar <a href=\"/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi\">anahtar kelime ve negatif kelime rehberindedir</a>.",
-          "Kampanya mimarisinde tek bir genel kampanya yerine; 'UK Dental All-on-4 Exact', 'UK Implants Intent', 'DE Haartransplantation DHI' gibi branş ve ülke bazlı dar hedefli reklam grupları kurulur."
-        ]
-      },
-      {
-        "heading": "Örnek Aylık Performans Rapor Şablonu",
-        "paragraphs": [
-          "Klinik yöneticisine sunulan aylık performans raporunda şu 5 veri sütunu mutlaka yer almalıdır:",
-          "1. Harcanan net medya bütçesi (Para birimi bazında).",
-          "2. Üretilen toplam ve nitelikli lead sayısı (MQL).",
-          "3. Tedavi planı aşamasına geçen hasta adayı sayısı (SQL).",
-          "4. Kliniğe gelip ödemesini yapan hasta sayısı ve üretilen toplam ciro.",
-          "5. Net Pazarlama Yatırım Getirisi (ROAS / ROI) ve sonraki ayın bütçe revizyon önerisi."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "CPL düşükse kampanyanın başarılı olduğu anlamına gelir mi?",
-        "a": "Hayır. 5 Euro'ya alınan ancak telefonlara cevap vermeyen veya tedavi bütçesi olmayan yüzlerce form, klinik ekibine sadece operasyonel yük getirir. Başarı kriteri CPL değil, kabul edilen hasta başına maliyettir (CAC)."
-      },
-      {
-        "q": "Medya CAC ile Tam CAC arasındaki fark nedir?",
-        "a": "Medya CAC yalnızca Google ve Meta'ya ödenen reklam tutarını hasta sayısına böler. Tam CAC ise reklam giderine ek olarak tercüman, çağrı merkezi, CRM yazılımı ve transfer gibi tüm hasta edinme masraflarını dahil eder."
-      },
-      {
-        "q": "Performans pazarlama sonuçları ne kadar sürede alınır?",
-        "a": "İlk tıklamalar ve başvurular reklam onaylandıktan sonra gelebilir; kesin bir süre söylenemez. Hangi başvurunun hastaya dönüştüğü, tedavinin karar süresi dolunca anlaşılır. Bu yüzden ilk haftalarda hasta sayısına değil, uygun başvuruya bakın."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Google Ads Healthcare and Medicines Policy",
-        "url": "https://support.google.com/adspolicy/answer/176031"
-      },
-      {
-        "title": "Google Analytics 4 E-commerce & Conversion Tracking Guide",
-        "url": "https://support.google.com/analytics/answer/9267735"
-      },
-      {
-        "title": "12 Kasım 2025 Tarihli Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği",
-        "url": "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Performans Pazarlama Hizmetimiz",
-        "url": "/hizmetler/performans-pazarlama"
-      },
-      {
-        "title": "2026 Sağlık Turizmi Pazarlama Stratejisi",
-        "url": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir"
-      },
-      {
-        "title": "Yetkili Aracı Kuruluşlar İçin Büyüme Ajansı",
-        "url": "/saglik-turizmi-araci-kurulus-pazarlama"
-      },
-      {
-        "title": "Sağlık Turizminde Chatbot ve CRM Otomasyonu",
-        "url": "/blog/saglik-turizminde-chatbot"
-      },
-      {
-        "title": "2026 Sağlık Turizmi Reklam Mevzuatı",
-        "url": "/blog/saglik-turizmi-reklam-mevzuati-2026"
-      }
-    ]
+    "quickAnswer": "Sağlık turizminde performans pazarlama; Google Ads ve Meta Ads kampanyalarını, açılış sayfasını ve CRM’i tek hatta bağlayıp bütçeyi gerçek sonuca göre yönetmektir. Başarı tıklamayla veya form sayısıyla değil; nitelikli başvuru, görüşme, gelen hasta ve hasta edinme maliyetiyle (CAC) ölçülür.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "B02-ARACI",
@@ -10405,10 +9888,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-turizminde-chatbot",
     "url": "/blog/saglik-turizminde-chatbot",
     "category": "Teknoloji & Yapay Zekâ",
-    "title": "Sağlık Turizminde Chatbot ve AI Call Agent: Randevu, Dil ve KVKK",
-    "h1": "Sağlık Turizminde Chatbot ve AI Call Agent: Randevu, Dil ve KVKK",
-    "seoTitle": "Sağlık Turizminde Chatbot & AI Call Agent | KVKK & CRM | Overseas",
-    "metaDesc": "Sağlık turizminde chatbot ve AI Call Agent kullanımı: 7/24 çok dilli hasta karşılama, WhatsApp CRM entegrasyonu, tıbbi teşhis sınırı ve KVKK veri güvenliği.",
+    "title": "Sağlık Turizminde Chatbot ve AI Call Agent Rehberi",
+    "h1": "Sağlık turizminde chatbot ve AI Call Agent: randevu, dil ve KVKK",
+    "seoTitle": "Sağlık Turizminde Chatbot ve AI Call Agent Rehberi",
+    "metaDesc": "Sağlık turizminde chatbot ve AI Call Agent neyi yapar, neyi yapamaz? Randevu, çok dilli karşılama, KVKK, insana devir ve satın almadan önce sorular.",
     "primaryKeyword": "sağlık turizminde chatbot",
     "secondaryKeywords": [
       "sağlık turizmi yapay zeka",
@@ -10418,78 +9901,15 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "B2B Teknoloji ve Otomasyon",
     "funnel": "MOFU",
-    "readTime": "10 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "4 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Sağlık turizminde chatbot ve AI Call Agent; yurt dışından gelen yabancı hastaları 7/24 kendi dilinde karşılayan, sık sorulan soruları yanıtlayan, ön bilgi toplayan ve randevu talebini CRM'e işleyen akıllı otomasyon sistemleridir. Tıbbi teşhis koyamaz veya reçete yazamazlar; görevleri iletişim hızını garanti altına almak ve nitelikli lead'i insan koordinatöre devretmektir.",
-    "sections": [
-      {
-        "heading": "Chatbot Ne Yapar, Ne Yapmaz? Tıbbi Teşhis Sınırı",
-        "paragraphs": [
-          "Yapay zekâ tabanlı sesli ve yazılı asistanlar sağlık turizmi operasyonlarında devrim yaratmaktadır. Ancak yasal sınır kesin ve nettir: AI sistemleri hekim yerine geçemez, teşhis koyamaz, ameliyat garantisi veremez veya ilaç öneremez.",
-          "Chatbot'un rolü; hastanın dilini tespit etmek, ulaşım ve konaklama süreçlerini açıklamak, hekimin uzmanlık alanlarını anlatmak ve hastanın tıbbi fotoğraflarını hekim değerlendirmesi için güvenli CRM'e aktarmaktır."
-        ]
-      },
-      {
-        "heading": "WhatsApp, Form, Çağrı Merkezi ve CRM Entegrasyon Mimarisi",
-        "paragraphs": [
-          "Uluslararası hasta gece 03:00'te WhatsApp'tan mesaj attığında AI Call Agent devreye girer. Hastayı ana dilinde (İngilizce, Almanca, Fransızca, Arapça) karşılar, ilgilendiği tedaviyi sorar ve uygun ön değerlendirme adımlarını başlatır.",
-          "Görüşme anında CRM'e kaydedilir, hasta kartı oluşturulur ve sabah mesaiye başlayan hasta koordinatörüne özet bir brif olarak iletilir."
-        ]
-      },
-      {
-        "heading": "KVKK ve GDPR: Özel Nitelikli Kişisel Sağlık Verisi Riski",
-        "paragraphs": [
-          "Kişisel Verilerin Korunması Kanunu (KVKK md. 6) uyarınca sağlık verileri özel nitelikli kişisel veridir. Açık rıza olmaksızın işlenemez ve üçüncü taraf kontrolsüz LLM sağlayıcılarına aktarılamaz.",
-          "Overseas Marketing'in kurduğu AI ve CRM mimarilerinde veriler uçtan uca şifrelenir, hasta açık rıza onayları dijital olarak loglanır ve veri güvenliği standartları eksiksiz uygulanır."
-        ]
-      },
-      {
-        "heading": "İnsan Temsilciye Devir Kuralları ve Yanıt Hızı Metrikleri",
-        "paragraphs": [
-          "AI asla süreci tek başına bitirmemelidir. Hasta karmaşık bir tıbbi soru sorduğunda, ameliyat kaygısı belirttiğinde veya özel fiyat pazarlığına girdiğinde sistem 'insan devri' (human handoff) protokolünü tetikler ve canlı koordinatörü hatta bağlar."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "AI chatbot hasta için teşhis koyabilir mi?",
-        "a": "Kesinlikle hayır. Tıbbi teşhis ve tedavi önerisi yalnızca yetkili hekimler tarafından verilebilir. Chatbot yalnızca idari ve operasyonel bilgi sağlar."
-      },
-      {
-        "q": "Sağlık verileri genel yapay zekâ modellerine aktarılır mı?",
-        "a": "Hayır. KVKK ve GDPR uyumlu kurumsal mimarilerde kapalı devre ve şifreli veri tabanları kullanılır; hasta verileri yapay zekânın genel eğitim havuzuna gönderilmez."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Kişisel Verileri Koruma Kurumu (KVKK) — Sağlık Verileri Rehberi",
-        "url": "https://www.kvkk.gov.tr/"
-      },
-      {
-        "title": "Google Search Central — AI Optimization Guide",
-        "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Yetkili Aracı Kuruluşlar İçin Büyüme Ajansı",
-        "url": "/saglik-turizmi-araci-kurulus-pazarlama"
-      },
-      {
-        "title": "Sağlık Turizmi Performans Pazarlama",
-        "url": "/blog/saglik-turizmi-performans-pazarlama"
-      },
-      {
-        "title": "Sağlık Turizmi Pazarlaması 2026",
-        "url": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir"
-      },
-      {
-        "title": "Generative Engine Optimization (GEO)",
-        "url": "/hizmetler/geo-generative-engine-optimization"
-      }
-    ]
+    "quickAnswer": "Sağlık turizminde chatbot, yurt dışından yazan kişiyi kendi dilinde karşılar, sık soruları yanıtlar ve randevu talebini CRM’e işler. AI Call Agent aynı işi telefonda yapar. İkisi de teşhis koymaz, tedavi önermez ve kişiye özel fiyat vermez. Bu konularda görüşmeyi hasta koordinatörüne veya hekime devreder.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "B21-HASTA-BIRIMI",
