@@ -85,6 +85,7 @@ export const AD_MANAGEMENT_TR = {
         'Sağlık turizmi performans pazarlama çalışmasında tıklama sayısı tek başına sonuç değildir. Başvurunun ulaşılabilir olup olmadığına, görüşmeye ve tedaviye ilerleyip ilerlemediğine bakarız. Başvuru başına maliyetin düşmesi, nitelikli başvuru da azalıyorsa iyi haber değildir.',
         'Örnek hesap: 3.000 avro reklam harcaması 60 başvuru getirdiyse başvuru başına maliyet 50 avrodur. Bunların 15’i nitelikliyse nitelikli başvuru 200, 3’ü tedavi olduysa hasta başına medya maliyeti 1.000 avrodur. CAC ise ajans, ekip ve yazılım giderlerini de içerir. Rakamlar yalnız hesabı göstermek içindir.',
         'Formüllerin tamamı [hasta kazanma maliyeti rehberinde](/blog/saglik-turizminde-hasta-kazanma-maliyeti), kampanya ölçümünün ayrıntıları [performans pazarlama rehberinde](/blog/saglik-turizmi-performans-pazarlama).',
+        'Bu ölçümün İngiltere pazarında nasıl kullanıldığını [bir klinik grubuyla yaptığımız çalışmada](/basari-hikayeleri#klinik-arti) görebilirsiniz.',
       ],
     },
     {
@@ -189,6 +190,7 @@ export const AD_MANAGEMENT_EN = {
       text: [
         'Clicks alone are not a result. We look at whether the person could be reached and whether the inquiry moved on to a consultation and a treatment. A lower cost per inquiry is not good news if qualified inquiries fall as well.',
         'A worked example: if €3,000 of ad spend brings 60 inquiries, the cost per inquiry is €50. If 15 of them are qualified, a qualified inquiry costs €200; if 3 are treated, the media cost per patient is €1,000. CAC also includes agency, staff and software costs. The figures only illustrate the calculation.',
+        'Our [work with a clinic group in the UK market](/basari-hikayeleri#klinik-arti) shows how this was used (case study in Turkish).',
       ],
     },
     {

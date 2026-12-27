@@ -35,6 +35,7 @@ const DENTAL_TR = {
       text: [
         'Diş kliniği reklam ajansı, kliniği doğru ülkede arayan kişiye gösterir, sorularını cevaplayan sayfayı hazırlar ve gelen başvuruyu takip eder. Dental turizm pazarlama işinde buna seyahat planı da eklenir: tedavi kaç ziyaret sürer, hasta arada nerede kalır, eve dönünce kimi arar?',
         'Yurt dışına reklam vermek için kliniğin [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) olmalıdır. Belgeniz yoksa reklamdan önce onu konuşuruz.',
+        'Yaptığımız işi görmek için [bir diş kliniğinin site ve SEO çalışmasını](/basari-hikayeleri#cevredent) veya [İngiltere’ye yönelik diş kliniği kampanyasını](/basari-hikayeleri#nova-dis) okuyabilirsiniz.',
       ],
     },
     {
@@ -124,6 +125,7 @@ const DENTAL_EN = {
       text: [
         'It shows the clinic to people searching in the right country, prepares a page that answers their questions and tracks each inquiry. Dental tourism adds a travel plan: how many visits, where the patient stays between them and whom to call after going home.',
         'To advertise abroad, a clinic in Türkiye needs a [health tourism authorisation](/saglik-turizmi-yetki-belgesi). If you do not have one, we discuss that before any advertising.',
+        'See our work on [a dental clinic’s website and SEO](/basari-hikayeleri#cevredent) and [a dental campaign for the UK](/basari-hikayeleri#nova-dis) (case studies in Turkish).',
       ],
     },
     {
@@ -214,6 +216,7 @@ const HAIR_TR = {
       text: [
         'Saç ekimi reklam ajansı hedef ülkeyi ve dili seçer, reklamı ve açılış sayfasını hazırlar, başvurunun hekim değerlendirmesine kadar gidip gitmediğini ölçer. İyi bir saç ekimi pazarlama ajansı, günde kaç hastaya hekim ayırabildiğinizi de sorar; bütçe bu sayıyı geçmemelidir.',
         'Saç ekimi sağlık turizmi reklamları, [yetki belgesi](/saglik-turizmi-yetki-belgesi) olan kurumlar için yurt dışına yönelik hazırlanır.',
+        'Gerçek bir örnek için [saç ekimi kliniğiyle yürüttüğümüz sosyal medya ve reklam çalışmasına](/basari-hikayeleri#metropolmed) bakın.',
       ],
     },
     {
@@ -301,6 +304,7 @@ const HAIR_EN = {
       text: [
         'It chooses the target country and language, prepares the ad and landing page, and measures whether an inquiry reaches a physician’s assessment. A good agency also asks how many patients a day your physicians can take, because the budget should not exceed that capacity.',
         'International campaigns are prepared for facilities in Türkiye that hold a [health tourism authorisation](/saglik-turizmi-yetki-belgesi).',
+        'For a real example, see [our social media and advertising work for a hair transplant clinic](/basari-hikayeleri#metropolmed) (in Turkish).',
       ],
     },
     {

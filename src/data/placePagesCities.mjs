@@ -88,6 +88,7 @@ const IST_TR = {
       text: [
         'Google Ads arayan kişiyi, [sosyal medya](/hizmetler/sosyal-medya-yonetimi) ise kliniği tanımak isteyeni karşılar. İkisi de sağlık turizmi CRM kaydına düşer; hangi mesajın doktora ulaştığı görülür.',
         'İstanbul ve Sabiha Gökçen havalimanlarından 2026’nın ilk on bir ayında yaklaşık 87,8 milyon dış hat yolcusu geçti. Bu sayı hasta sayısı değildir; yalnızca birçok ülkeye ulaşımın mümkün olduğunu gösterir. Ülkeyi uçuş çokluğuna göre değil, ekibinizin konuştuğu dile ve gelen başvuruya göre seçeriz.',
+        'Kliniklerle yaptığımız çalışmaların sorununu, yöntemini ve sonucunu [başarı hikâyeleri](/basari-hikayeleri) sayfasında tek tek yazdık.',
       ],
       sources: [DHMI_TR],
     },

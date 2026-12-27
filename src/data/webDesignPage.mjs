@@ -96,6 +96,7 @@ export const WEB_DESIGN_TR = {
       alt: 'Ülkelere göre başvuruları, aday hunisini ve kanal dağılımını gösteren örnek sağlık turizmi CRM paneli',
       text: [
         'Dönüşüm optimizasyonu, sayfayı tahminle değil kayıtla iyileştirmektir. Az ziyaret alan bir sayfada iki tasarımı yarıştırmak yanıltabilir; o durumda önce belirgin engelleri gideririz.',
+        'Site yenilemenin bir diş kliniğinde nasıl ölçüldüğünü [bu müşteri çalışmasında](/basari-hikayeleri#cevredent) okuyabilirsiniz.',
       ],
       table: {
         caption: 'Hız eşiği Google’ın Core Web Vitals önerisidir; sayfa açılışlarının %75’i için geçerlidir. Her sayfa için hedeftir, garanti değildir.',

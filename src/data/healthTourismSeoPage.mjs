@@ -90,7 +90,7 @@ export const HEALTH_SEO_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Arama ile yapay zekâ görünürlüğünün nerede ayrıldığını ve hangisinden başlanacağını [GEO ile SEO arasındaki fark](/blog/geo-ile-seo-arasindaki-fark) yazısında okuyabilirsiniz. Çok branşlı kurumlar için [hastane SEO ve GEO](/blog/hastane-seo-geo-stratejisi) rehberini hazırladık.',
+    text: 'Arama ile yapay zekâ görünürlüğünün nerede ayrıldığını ve hangisinden başlanacağını [GEO ile SEO arasındaki fark](/blog/geo-ile-seo-arasindaki-fark) yazısında okuyabilirsiniz. Çok branşlı kurumlar için [hastane SEO ve GEO](/blog/hastane-seo-geo-stratejisi) rehberini hazırladık. Dört Avrupa ülkesine yönelik [çok dilli SEO çalışmamızı](/basari-hikayeleri#global-medical-care) başarı hikâyelerinde bulabilirsiniz.',
   },
   cta: {
     title: 'Sitenizin hangi aramalarda göründüğüne birlikte bakalım',

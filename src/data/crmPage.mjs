@@ -102,6 +102,7 @@ export const CRM_TR = {
       text: [
         'Rapor, reklam ekibi ile koordinatörlerin aynı kaydı okumasını sağlar. Hangi kampanyanın randevu getirdiğini görmek için başvurunun kaynağı baştan kaydedilmelidir. Bu bilgi [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) kararlarını da değiştirir.',
         'Dört sayı çoğu ekip için yeterli bir başlangıçtır: ilk insan yanıtının süresi, aşamalar arası geçiş, kayıp nedenleri ve kaynak başına randevu. Raporun kurulumu [nitelikli lead ölçümü](/blog/saglik-turizmi-nitelikli-lead-olcumu) yazısındadır. Gider tarafı için [hasta kazanma maliyeti](/blog/saglik-turizminde-hasta-kazanma-maliyeti) rehberine bakın.',
+        'Birden çok şubede başvuru dağıtımının nasıl düzenlendiğini [bir diş hastanesi grubuyla yürüttüğümüz çalışmada](/basari-hikayeleri#hospitadent) anlattık.',
       ],
     },
   ],
@@ -200,6 +201,7 @@ export const CRM_EN = {
       text: [
         'A report lets the advertising team and coordinators read the same record. To see which campaign brings appointments, the source must be recorded from the start. This also changes decisions in [advertising management](/hizmetler/performans-pazarlama).',
         'Four numbers are a good start for most teams: time to the first human reply, movement between stages, reasons for loss and appointments per source.',
+        'We describe how inquiries were shared between branches in [our work with a dental hospital group](/basari-hikayeleri#hospitadent) (in Turkish).',
       ],
     },
   ],
