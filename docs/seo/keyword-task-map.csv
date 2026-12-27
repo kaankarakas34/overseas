@@ -629,13 +629,13 @@ resmi belge doğrulama,L06,/blog/tursab-saglik-turizmi-belgesi-farki,required,CN
 turizm yetki belgesi,L06,/blog/tursab-saglik-turizmi-belgesi-farki,required,CNT-11
 turizm yetki belgesi nasıl alınır,L06,/blog/tursab-saglik-turizmi-belgesi-farki,historical query,CNT-11
 tursab sağlık turizmi belgesi,L06,/blog/tursab-saglik-turizmi-belgesi-farki,historical query,CNT-11
-Antalya sağlık turizmi danışmanlığı,L07,/blog/antalya-saglik-turizmi-danismanligi,primary,YEREL-02
-Antalya klinik web sitesi,L08,/blog/antalya-saglik-turizmi-web-sitesi,required,YEREL-02
-Antalya sağlık turizmi SEO,L08,/blog/antalya-saglik-turizmi-web-sitesi,required,YEREL-02
-Antalya sağlık turizmi web sitesi,L08,/blog/antalya-saglik-turizmi-web-sitesi,primary,YEREL-02
-Antalya sağlık turizmi web tasarım,L08,/blog/antalya-saglik-turizmi-web-sitesi,required,YEREL-02
-landing page,L08,/blog/antalya-saglik-turizmi-web-sitesi,required,YEREL-02
-sağlık turizmi web tasarım Antalya,L08,/blog/antalya-saglik-turizmi-web-sitesi,legacy candidate,YEREL-02
+Antalya sağlık turizmi danışmanlığı,L07,/antalya-saglik-turizmi-reklam-ajansi,required,YEREL-02
+Antalya klinik web sitesi,L08,/antalya-saglik-turizmi-reklam-ajansi,required,YEREL-02
+Antalya sağlık turizmi SEO,L08,/antalya-saglik-turizmi-reklam-ajansi,required,YEREL-02
+Antalya sağlık turizmi web sitesi,L08,/antalya-saglik-turizmi-reklam-ajansi,required,YEREL-02
+Antalya sağlık turizmi web tasarım,L08,/antalya-saglik-turizmi-reklam-ajansi,required,YEREL-02
+landing page,L08,/antalya-saglik-turizmi-reklam-ajansi,required,YEREL-02
+sağlık turizmi web tasarım Antalya,L08,/antalya-saglik-turizmi-reklam-ajansi,legacy candidate,YEREL-02
 EK-1,L09,/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,required,CNT-11
 resmi evrak,L09,/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,required,CNT-11
 sağlık turizmi yetki belgesi başvuru formu,L09,/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,primary,CNT-11

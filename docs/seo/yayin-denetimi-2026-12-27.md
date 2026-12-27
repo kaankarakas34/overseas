@@ -57,4 +57,4 @@ Kendi değeri zayıf olan yalnız son gruptur. Öneri (kullanıcı onayı bekler
 - `/dermatoloji-reklam-ajansi`, `/fizik-tedavi-reklam-ajansi`, `/obezite-cerrahisi-reklam-ajansi`, `/ortopedi-reklam-ajansi` → `/sektorler` ("Ayrı sayfası olmayan branşlar" tablosu). `/tup-mide-reklam-ajansi` de doğrudan oraya gider.
 - Kapanan sayfaların hedef kelimeleri kalan iki sayfada tek tek arandı; `keyword-task-map.csv` yeni sahipleriyle güncellendi.
 - `/doktor-reklami-yasak-mi` → `/doktor-reklam-yasagi`: kısa cevap, yapılabilir/yapılamaz listesi, iki soru ve arama ifadeleri taşındı (kullanıcı ayrıca onayladı).
-- Antalya önerileri uygulanmadı.
+- Antalya danışmanlık ve web sitesi yazıları → `/antalya-saglik-turizmi-reklam-ajansi`: web sitesi bölümü, danışmanlık tablosu ve üç soru eklendi. Kaynaksız hız ve üstünlük cümleleri taşınmadı (kullanıcı birleştirmeyi onayladı).

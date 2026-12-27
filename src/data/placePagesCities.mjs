@@ -206,6 +206,9 @@ const ANT_TR = {
     { q: 'Antalya’da ofisiniz var mı?', a: 'Merkezimiz İstanbul’da. Antalya’daki kliniklerle hem çevrim içi çalışır hem de kliniğe geliriz.' },
     { q: 'Otelde kalan turiste reklam gösterebilir miyiz?', a: 'Sağlık turizmi tanıtımı Türkiye’ye yönelik yapılamaz; hedef kişinin kendi ülkesidir. Tatildeki kişi için reklam yerine doğru işletme bilgisi, yabancı dilde site ve hızlı telefon cevabı hazırlanır.' },
     { q: 'Bize hasta gönderir misiniz?', a: 'Hayır. Biz tanıtım ve takip sistemini kurarız. Hasta yönlendirmek yetkili aracı kuruluşun işidir ve ayrı sözleşme ister.' },
+    { q: 'Yetki belgesi için danışman tutmak zorunlu mu?', a: 'Hayır. Klinik başvuruyu kendi ekibiyle de yapabilir. Biz yetki belgesi başvurusu yapmıyoruz; hazırlık adımlarını yetki belgesi rehberimizde anlattık.' },
+    { q: 'Antalya’daki klinik sitesi hangi dillerde olmalı?', a: 'Belirli bir dil zorunluluğu yok. İngilizce, Almanca ve Rusça Antalya’da ilk değerlendirilen dillerdir; hangisinde cevap verebiliyorsanız onunla başlayın.' },
+    { q: 'Danışman veya ajans seçerken ne sormalıyız?', a: 'Rapor yalnız başvuru sayısını mı, gerçekleşen randevuyu ve hasta başına maliyeti de mi gösteriyor? Reklamlar 12 Kasım 2025 tarihli yönetmeliğe göre kontrol ediliyor mu? Site ChatGPT ve Gemini gibi araçlar için de hazırlanıyor mu?' },
   ],
   cta: 'Antalya kliniğim için plan isteyin',
   sections: [
@@ -264,9 +267,29 @@ const ANT_TR = {
       kicker: 'Dijital pazarlama',
       title: 'Antalya sağlık turizmi dijital pazarlama planı neleri birleştirir?',
       text: [
-        'Arama reklamı, [SEO](/saglik-turizmi-seo), yapay zekâ görünürlüğü ve sosyal medya aynı tedavi sayfasını destekler. Antalya sağlık turizmi web sitesi hazırlanırken ilk soru dil sayısı değil, hangi dilde gerçekten cevap verebildiğinizdir. Ayrıntı [web sitesi rehberinde](/blog/antalya-saglik-turizmi-web-sitesi).',
+        'Arama reklamı, [SEO](/saglik-turizmi-seo), yapay zekâ görünürlüğü ve sosyal medya aynı tedavi sayfasını destekler. Antalya sağlık turizmi web sitesi hazırlanırken ilk soru dil sayısı değil, hangi dilde gerçekten cevap verebildiğinizdir. Ayrıntı aşağıdaki [web sitesi bölümünde](#antalya-saglik-turizmi-web-sitesi).',
         'Antalya klinik reklam ajansı seçerken gelen mesajın nereye düştüğünü de sorun. Form, telefon ve WhatsApp tek kayıtta birleşmiyorsa aynı kişi iki kez aranır ya da hiç aranmaz.',
       ],
+    },
+    {
+      id: 'antalya-saglik-turizmi-web-sitesi',
+      kicker: 'Web sitesi',
+      title: 'Antalya sağlık turizmi web sitesinde neler olmalı?',
+      text: [
+        'Hastanın hekimi, tedavi adımlarını ve yetki bilgisini kendi dilinde görebileceği sayfalar olmalı. Sağlık turizmi web tasarım Antalya klinikleri için bu bilgilerle başlar, görünüm sonra gelir. Antalya sağlık turizmi web tasarım teklifi alırken bu sırayı sorun.',
+        'Çok dilli klinik web sitesi ile reklamdan açılan sayfa aynı şey değildir. Sağlık turizmi landing page Antalya için tek tedaviyi ve tek dili anlatır; Antalya klinik web sitesi ise bütün branşları taşır. Antalya medikal web çalışmasında ikisini birbirine bağlarız. Hizmetin tamamı [web sitesi ve landing page](/hizmetler/web-sitesi-landing-page) sayfasındadır.',
+      ],
+      table: {
+        head: ['Konu', 'Sitede olması gereken'],
+        rows: [
+          ['Yetki ve mevzuat', 'Kuruluşun tescilli adı, sağlık turizmi yetki bilgisi ve HealthTürkiye logosu; garanti ve indirim iddiası yok'],
+          ['Antalya sağlık turizmi SEO', 'Her dil için ayrı adres (/en/, /de/) ve sayfaları birbirine bağlayan hreflang etiketleri'],
+          ['Mobil hız', 'Ana içerik için Google’ın önerdiği 2,5 saniye sınırı, kaymayan sayfa düzeni'],
+          ['İlk form', 'Ad, ülke, telefon ve ilgilenilen branş; rapor ve hastalık geçmişi istenmez'],
+          ['WhatsApp', 'Mesaj nöbetçi tercümana düşer, ilk karşılamada KVKK/GDPR aydınlatma metni verilir'],
+        ],
+      },
+      sources: [['Google: çok dilli sayfalar ve hreflang (İngilizce)', 'https://developers.google.com/search/docs/specialty/international/localized-versions'], ['KVKK', 'https://www.kvkk.gov.tr/']],
     },
     {
       id: 'antalya-saglik-turizmi-danismanligi',
@@ -274,8 +297,16 @@ const ANT_TR = {
       title: 'Antalya sağlık turizmi danışmanlığı hangi noktada gerekir?',
       text: [
         'Reklam çalıştığı hâlde teklif kabul edilmiyorsa sorun çoğu zaman tık sayısında değildir. Cevap süresine, teklif metnine ve doktorun incelemesine birlikte bakarız.',
-        'Bu çalışmanın adımları [danışmanlık rehberinde](/blog/antalya-saglik-turizmi-danismanligi), şehrin genel anlatımı [Antalya sağlık turizmi](/antalya-saglik-turizmi) sayfasındadır.',
+        'Sağlık turizmi danışmanlığı Antalya için üç ayrı işi anlatır. Antalya klinik danışmanlığı alırken hangisini satın aldığınızı sözleşmede yazdırın. Şehrin genel anlatımı [Antalya sağlık turizmi](/antalya-saglik-turizmi) sayfasındadır.',
       ],
+      table: {
+        head: ['Danışmanlık türü', 'Ne yapar?', 'Biz veriyor muyuz?'],
+        rows: [
+          ['Hukuk ve ruhsat', 'Yetki belgesi başvurusunu hazırlar', 'Hayır'],
+          ['Hasta operasyonu', 'Transfer, otel ve karşılamayı düzenler', 'Hayır'],
+          ['Sağlık turizmi pazarlama danışmanı', 'Hedef ülke, reklam, SEO, GEO, site ve CRM planını kurar', 'Evet'],
+        ],
+      },
     },
   ],
 };
@@ -288,6 +319,9 @@ const ANT_EN = {
     { q: 'Do you have an office in Antalya?', a: 'We are based in Istanbul. We work with clinics in Antalya online and also visit them on site.' },
     { q: 'Can we show ads to tourists staying in hotels?', a: 'Health tourism promotion may not target Turkey; the target is the person’s home country. For people already on holiday, prepare accurate business information, a site in their language and quick phone replies instead.' },
     { q: 'Will you send us patients?', a: 'No. We set up promotion and tracking. Referring patients is the job of an authorised facilitator and needs a separate contract.' },
+    { q: 'Do we need a consultant to get the authorisation?', a: 'No. A clinic can apply with its own team. We do not file applications; our authorisation guide explains how to prepare.' },
+    { q: 'Which languages should an Antalya clinic website have?', a: 'No specific language is mandatory. English, German and Russian are usually considered first in Antalya; start with the one you can reply in.' },
+    { q: 'What should we ask a consultant or agency?', a: 'Does the report show attended appointments and cost per patient, or only inquiries? Are ads checked against the regulation of 12 November 2025? Is the site prepared for tools such as ChatGPT and Gemini too?' },
   ],
   cta: 'Request a plan for my Antalya clinic',
   sections: [
@@ -346,9 +380,29 @@ const ANT_EN = {
       kicker: 'Digital marketing',
       title: 'What does the digital marketing plan bring together?',
       text: [
-        'Search ads, [SEO](/saglik-turizmi-seo), AI visibility and social media all support the same treatment page. When we plan the website, the first question is not how many languages to add but in which ones you can really reply. More in the [website guide](/blog/antalya-saglik-turizmi-web-sitesi).',
+        'Search ads, [SEO](/saglik-turizmi-seo), AI visibility and social media all support the same treatment page. When we plan the website, the first question is not how many languages to add but in which ones you can really reply. More in the [website section](#antalya-saglik-turizmi-web-sitesi) below.',
         'When choosing an agency, ask where incoming messages land. If form, phone and WhatsApp do not share one record, the same person is called twice or not at all.',
       ],
+    },
+    {
+      id: 'antalya-saglik-turizmi-web-sitesi',
+      kicker: 'Website',
+      title: 'What should an Antalya clinic website include?',
+      text: [
+        'Pages where patients can see the doctor, the treatment steps and the authorisation in their own language. In web design for Antalya clinics we settle this information first and the look second.',
+        'A multilingual clinic website and an ad landing page are different things. A landing page covers one treatment in one language; the website covers every branch. The full service is on the [website and landing page](/hizmetler/web-sitesi-landing-page) page.',
+      ],
+      table: {
+        head: ['Topic', 'What the site needs'],
+        rows: [
+          ['Authorisation and rules', 'Registered name, health tourism authorisation and the HealthTürkiye logo; no guarantees or discount claims'],
+          ['SEO', 'A separate address for each language (/en/, /de/) and hreflang tags that connect the pages'],
+          ['Mobile speed', 'Google’s recommended 2.5-second limit for main content and a layout that does not shift'],
+          ['First form', 'Name, country, phone and branch of interest; no reports or medical history'],
+          ['WhatsApp', 'Messages reach the interpreter on duty, and the first reply includes the KVKK/GDPR privacy notice'],
+        ],
+      },
+      sources: [['Google: localised versions and hreflang', 'https://developers.google.com/search/docs/specialty/international/localized-versions'], ['KVKK, Turkish data protection authority (Turkish)', 'https://www.kvkk.gov.tr/']],
     },
     {
       id: 'antalya-saglik-turizmi-danismanligi',
@@ -356,8 +410,16 @@ const ANT_EN = {
       title: 'When does an Antalya clinic need consulting?',
       text: [
         'If ads work but quotes are not accepted, the number of clicks is rarely the problem. We look at reply time, the wording of the quote and the doctor’s review together.',
-        'The steps are in our [consulting guide](/blog/antalya-saglik-turizmi-danismanligi); a general view of the city is on the [Antalya health tourism](/antalya-saglik-turizmi) page.',
+        'Consulting can mean three different jobs, so have the contract state which one you are buying. A general view of the city is on the [Antalya health tourism](/antalya-saglik-turizmi) page.',
       ],
+      table: {
+        head: ['Type of consulting', 'What it covers', 'Do we offer it?'],
+        rows: [
+          ['Legal and licensing', 'Prepares the authorisation application', 'No'],
+          ['Patient operations', 'Arranges transfers, hotels and reception', 'No'],
+          ['Health tourism marketing', 'Plans target countries, ads, SEO, GEO, website and CRM', 'Yes'],
+        ],
+      },
     },
   ],
 };
