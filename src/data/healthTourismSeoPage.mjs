@@ -121,7 +121,7 @@ const rich = text => splitLinks(text)
 /** JavaScript çalıştırmayan botlar için aynı içeriğin statik HTML'i. */
 export function healthSeoPageHtml(page = HEALTH_SEO_PAGE) {
   const table = data => `<table><thead><tr>${data.head.map(cell => `<th scope="col">${escapeHtml(cell)}</th>`).join('')}</tr></thead><tbody>${
-    data.rows.map(row => `<tr>${row.map(cell => `<td>${escapeHtml(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    data.rows.map(row => `<tr>${row.map(cell => `<td>${rich(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   const pairs = list => list.map(([title, text]) => `<h3>${escapeHtml(title)}</h3><p>${rich(text)}</p>`).join('');
   return [
     `<p>${escapeHtml(page.lede)}</p>`,

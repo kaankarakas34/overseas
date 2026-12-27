@@ -48,8 +48,8 @@ try {
     await home.close();
   }
   for (const [url, date] of [
-    ['/blog/saglik-turizmi-pazarlamasi-nasil-yapilir', '2026-10-19'],
-    ['/blog/yurt-disindan-hasta-nasil-bulunur', '2026-10-09'],
+    ['/antalya-saglik-turizmi/acentalari', '2026-10-19'],
+    ['/blog/turkiyede-saglik-turizmi', '2026-10-19'],
     ['/antalya-saglik-turizmi', '2026-10-19'],
   ]) {
     assert.equal((await page.goto(base.origin + url + '/')).status(), 200);

@@ -65,12 +65,14 @@ const TOPICS = [
     ['/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari', '/uluslararasi-hasta-kazanimi'],
     ['/blog/saglik-turizmi-yetki-belgesi-ucreti', '/saglik-turizmi-dijital-pazarlama'],
     ['/uluslararasi-saglik-turizmi-yonetmeligi', '/klinik-reklam-ajansi'],
+    ['/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026', '/saglik-reklam-ajansi'],
     ['/saglik-turizmi-hukuku', '/saglik-reklam-ajansi'],
     ['/saglik-turizmi-tesvikleri', '/saglik-turizmi-dijital-pazarlama'],
     ['/blog/saglik-turizmi-reklam-mevzuati-2026', '/saglik-reklam-ajansi'],
   ],
   // Aracı kuruluş, acenta ve danışmanlık
   [
+    ['/blog/turkiyede-saglik-turizmi-yapan-acentalar', '/saglik-turizmi-araci-kurulus-pazarlama'],
     ['/saglik-turizmi/acentalari', '/saglik-turizmi-araci-kurulus-pazarlama'],
     ['/saglik-turizmi/acente-araci-kurum-farki', '/saglik-turizmi-araci-kurulus-pazarlama'],
     ['/blog/tursab-saglik-turizmi-belgesi-farki', '/saglik-turizmi-araci-kurulus-pazarlama'],
@@ -86,6 +88,7 @@ const TOPICS = [
   ],
   // Şehirler
   [
+    ['/blog/turkiyede-saglik-turizmi-merkezleri', '/istanbul-saglik-turizmi-reklam-ajansi'],
     ['/istanbul-saglik-turizmi', '/istanbul-saglik-turizmi-reklam-ajansi'],
     ['/istanbul-saglik-turizmi/firmalar', '/istanbul-saglik-turizmi-reklam-ajansi'],
     ['/antalya-saglik-turizmi/acenta-klinik', '/antalya-saglik-turizmi-reklam-ajansi'],
@@ -123,6 +126,10 @@ const TOPICS = [
   ],
   // Hedef ülkeler
   [
+    ['/blog/yurt-disindan-hasta-nasil-bulunur', '/uluslararasi-hasta-kazanimi'],
+    ['/blog/saglik-turizminde-hasta-nasil-bulunur', '/uluslararasi-hasta-kazanimi'],
+    ['/blog/saglik-turizmi-pazarlamasi-nasil-yapilir', '/saglik-turizmi-dijital-pazarlama'],
+    ['/blog/saglik-turizminde-dijital-pazarlama-rehberi', '/saglik-turizmi-dijital-pazarlama'],
     ['/blog/uluslararasi-seo-hedef-ulke-secimi', '/uluslararasi-hasta-kazanimi'],
     ['/blog/almanyadan-turkiyeye-hasta-nasil-getirilir', '/almanya-saglik-turizmi-reklamlari'],
     ['/blog/almanya-saglik-turizmi-google-ads-rehberi', '/almanya-saglik-turizmi-reklamlari'],

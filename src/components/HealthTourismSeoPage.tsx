@@ -46,7 +46,7 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
           {rows.map(row => (
             <tr key={row[0]} className="border-t border-[var(--om-border)] align-top">
               {row.map((cell, index) => (
-                <td key={index} className={`px-6 py-4 ${index === 0 ? 'font-medium text-[var(--om-navy)]' : 'text-[var(--om-muted)]'}`}>{cell}</td>
+                <td key={index} className={`px-6 py-4 ${index === 0 ? 'font-medium text-[var(--om-navy)]' : 'text-[var(--om-muted)]'}`}><Rich text={cell} /></td>
               ))}
             </tr>
           ))}

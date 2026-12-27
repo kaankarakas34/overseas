@@ -8005,10 +8005,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "yurt-disindan-hasta-nasil-bulunur",
     "url": "/blog/yurt-disindan-hasta-nasil-bulunur",
     "category": "Uluslararası Hasta Kazanımı",
-    "title": "Yurt Dışından Hasta Nasıl Bulunur? Uluslararası Hasta Kazanım Rehberi",
-    "h1": "Yurt Dışından Hasta Nasıl Bulunur? Uluslararası Hasta Kazanım Rehberi",
-    "seoTitle": "Yurt Dışından Hasta Nasıl Bulunur? | Overseas Marketing",
-    "metaDesc": "Yurt dışından hasta kazanımı için ülke seçimi, Google ve Meta reklamları, SEO, GEO, çok dilli sayfalar ve CRM takibini birlikte planlayın.",
+    "title": "Yurt Dışından Hasta Nasıl Bulunur? Adım Adım Rehber",
+    "h1": "Yurt dışından hasta nasıl bulunur?",
+    "seoTitle": "Yurt Dışından Hasta Nasıl Bulunur? Adım Adım Rehber",
+    "metaDesc": "Yurt dışından hasta bulma: kapasite, hedef ülke, Google Ads, Meta, SEO, GEO, açılış sayfası, WhatsApp ve CRM. Örnek huni ve bir sayfalık başlangıç planı.",
     "primaryKeyword": "yurt dışından hasta bulma",
     "secondaryKeywords": [
       "yabancı hasta kazanımı",
@@ -8019,300 +8019,25 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Bilgi + çözüm araştırma",
     "funnel": "MOFU",
-    "readTime": "16 dk okuma",
-    "publishedDate": "9 Ekim 2026",
+    "readTime": "4 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Yurt dışından hasta bulma yalnızca reklam vermekten ibaret değildir. Sağlık kuruluşunun hizmet kapasitesi, doğru hedef pazar seçimi, anlaşılır ve güvenilir bilgi, çok dilli açılış sayfası ve başvuru sonrası CRM tabanlı hasta koordinasyonunun birlikte işletilmesini gerektirir.",
-    "sections": [
-      {
-        "heading": "Giriş: Uluslararası hasta kazanımının kapsamı",
-        "paragraphs": [
-          "Yurt dışından hasta bulma, hedef ülkedeki kişilere reklam göstermekten daha kapsamlı bir süreçtir. Sağlık kuruluşunun hizmet kapasitesi, doğru pazar seçimi, anlaşılır bilgi, güvenilir dijital kimlik ve başvuru sonrası iletişim birlikte çalışmalıdır. Reklam bir kişiyi sayfaya getirebilir; o kişinin gerçekten değerlendirme sürecine girmesi, planını anlaması ve Türkiye'ye gelmesi başka aşamaların sonucudur.",
-          "Uluslararası hasta kazanımı; yabancı ülkelerde yaşayan kişilerin bir sağlık kuruluşunu bulması, hizmet hakkında bilgi edinmesi, yetkili ekiple görüşmesi ve uygun koşullarda sağlık hizmetine erişmesi için kurulan pazarlama ve iletişim sistemidir. Bu sistemin başarısı yalnızca gelen mesaj sayısıyla ölçülmez. Nitelikli başvuru, doğru bilgilendirme, görüşme, gerçekleşen hizmet ve hasta sonrası iletişim de takip edilir.",
-          "Klinik ve hastane yöneticileri için başlangıç sorusu şudur: Hangi hizmeti, hangi ülkede yaşayan, hangi dili kullanan kişilere, hangi operasyonel kapasiteyle anlatabiliriz? Bu sorunun cevabı olmadan açılan kampanyalar çok sayıda düşük değerli başvuru üretebilir. Aynı şekilde iyi tasarlanmış bir kampanya, yanıt vermeyen iletişim ekibi nedeniyle sonuçsuz kalabilir."
-        ]
-      },
-      {
-        "heading": "Hasta kazanımı neden tek kanal üzerinden yönetilemez?",
-        "paragraphs": [
-          "Bir kişi Google'da araştırma yapabilir, sosyal medyada hekimi inceleyebilir, bir yapay zekâ aracına soru sorabilir ve ardından WhatsApp üzerinden iletişime geçebilir. İlk görülen kanal ile son başvurunun geldiği kanal aynı olmayabilir. Bu yüzden yalnızca son tıklamayı izlemek, karar sürecindeki diğer temasları görünmez hâle getirir.",
-          "Her kanal farklı bir ihtiyaca hizmet eder. Arama reklamı mevcut talebe ulaşır. Eğitim amaçlı sosyal içerik hizmetin nasıl sunulduğunu anlatır. SEO, ayrıntılı soruların cevaplanmasına yardımcı olur. GEO çalışması kurum bilgilerinin ve kaynak içeriğinin yapay zekâ destekli araştırmalarda bulunabilmesini hedefler. CRM ise bütün bu temasların ardından gelen başvurunun kaybolmamasını sağlar.",
-          "Bu kanalların etkisi birbirinden bağımsız değerlendirilmemelidir. Örneğin bir hasta reklama tıklamadan önce hekim profilini ve kliniğin konumunu araştırmış olabilir. Reklam panelinde iyi görünen bir sonuç, gerçekte güçlü organik güvenin de katkısını içerir. Bütçe kararları alınırken bu ilişki göz önünde tutulmalıdır."
-        ]
-      },
-      {
-        "heading": "Önce hizmet ve iletişim kapasitesini tanımlayın",
-        "paragraphs": [
-          "Hasta kazanım planı, kurumun gerçek kapasitesinden başlamalıdır. Haftalık görüşme sayısı, kullanılabilen diller, hekim değerlendirme düzeni, seyahat koordinasyonu ve takip hizmeti netleşmelidir. Pazarlama ekibi, kurumun sunamadığı bir hizmeti veya karşılayamayacağı bir iletişim hızını vaat etmemelidir.",
-          "İlk çalışma dosyasında hangi kuruluşun sağlık hizmetini sunduğu, hangi tarafın koordinasyon yaptığı ve hangi tarafın pazarlama danışmanlığı verdiği açıkça yazılmalıdır. Aracı kuruluş ile sağlık tesisinin rolleri, hastanın karşısındaki sayfalarda da anlaşılır olmalıdır. Tanıtım koşulları için kuruluşun yetkisi, hedef ülke ve güncel resmî kurallar ayrıca kontrol edilmelidir.",
-          "Dil kapasitesi yalnızca reklam metninin çevrilebilmesi değildir. Başvuruya yanıt verecek ekip, tedavi planını açıklayacak yetkili personel ve hizmet sonrası iletişim aynı dili yönetebilmelidir. Almanca bir reklamla başlayan deneyimin Türkçe bir otomatik mesajla devam etmesi, ilk temasta kurulan güveni zayıflatabilir.",
-          "Kapasite planı ayrıca reklamın ne zaman azaltılacağını da tanımlamalıdır. Yeni başvurulara zamanında dönemeyen bir ekipte bütçeyi artırmak, daha fazla bekleyen kayıt üretir. Önce iletişim yükünün dengelenmesi, sonra talebin artırılması daha sağlıklı bir operasyon oluşturur."
-        ]
-      },
-      {
-        "heading": "Hedef ülke seçimi nasıl yapılır?",
-        "paragraphs": [
-          "Ülke seçimini sadece yüksek alım gücü veya duyulan başarı hikâyelerine göre yapmayın. Hizmetin araştırılma biçimini, dil kapasitesini, seyahat koşullarını, rekabeti ve kurumun geçmiş sonuçlarını birlikte değerlendirin. Veri yoksa ilk hedef, birkaç ülkeyi aynı anda büyütmek yerine bir pazarda süreci öğrenmek olabilir.",
-          "İngiltere ve Almanya için aynı reklamın sadece ülke adını değiştirerek kullanılması yeterli değildir. Aranan kelimeler, terminoloji, iletişim dili ve kişinin ihtiyaç duyduğu bilgiler farklılaşabilir. Bu farklar araştırılmalı; ülkeye ilişkin varsayımlar hazır gerçekler gibi kullanılmamalıdır.",
-          "Örneğin İngiltere pazarına giriş planında saat farkı, İngilizce görüşme kapasitesi ve hastanın seyahat öncesi soruları birlikte ele alınabilir. <a href=\"/ingiltere-saglik-turizmi-reklamlari\">İngiltere sağlık turizmi pazarlama yaklaşımı</a>, ülke çalışmasını genel hasta kazanım sistemiyle ilişkilendirmek için bir başlangıç noktasıdır."
-        ],
-        "table": {
-          "headers": [
-            "Değerlendirme başlığı",
-            "Sorulacak soru",
-            "Karara katkısı"
-          ],
-          "rows": [
-            [
-              "Arama ihtiyacı",
-              "İlgili hizmet hangi sorgularla araştırılıyor?",
-              "İçerik ve reklam dilini belirler"
-            ],
-            [
-              "İletişim",
-              "Ekip bu dilde nitelikli görüşme yapabiliyor mu?",
-              "Başvuru sonrası kaybı azaltır"
-            ],
-            [
-              "Seyahat",
-              "Hastanın planlamasında hangi bilgiler gerekiyor?",
-              "Sayfanın pratik sorularını belirler"
-            ],
-            [
-              "Rekabet",
-              "Rakipler hangi hizmetleri ve süreçleri anlatıyor?",
-              "Gerçek farklılıkları ortaya çıkarır"
-            ],
-            [
-              "Kapasite",
-              "İlgili hizmet için yeterli değerlendirme ve takip imkânı var mı?",
-              "Büyüme sınırını belirler"
-            ],
-            [
-              "Veri",
-              "Geçmiş başvurularda görüşme ve gerçekleşme oranı nasıl?",
-              "Sezgi yerine kurum verisiyle karar verir"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Google Ads ile mevcut talebe ulaşmak",
-        "paragraphs": [
-          "Google Ads arama kampanyaları, belirli bir hizmeti araştıran kişilere ilgili bir sayfa sunmak için kullanılabilir. Buradaki temel ayrım, bilgi arayan kullanıcı ile kurum veya değerlendirme süreci araştıran kullanıcı arasındadır. Her sorguyu aynı reklam grubuna toplamak, mesajın ve bütçenin odağını zayıflatır.",
-          "Anahtar kelime listesi hazırlanırken sorgu niyeti yazılmalıdır. Hizmetin ne olduğunu soran sorgu, süreç hakkında bilgi veren bir rehbere uygun olabilir. Belirli bir konumdaki klinik seçeneklerini inceleyen sorgu ise kurum, hekim, iletişim ve değerlendirme sürecini açıklayan sayfaya ihtiyaç duyar.",
-          "Negatif kelime çalışması da yalnızca bir defalık kurulum değildir. Gerçek arama terimleri incelenerek iş arayanlar, eğitim araştıranlar veya kurumun sunmadığı hizmetlere ilişkin sorgular ayıklanır. Bunun amacı olabildiğince çok trafik almak değil, sayfanın cevap verebildiği ihtiyaca ulaşmaktır.",
-          "Kampanya sonuçları başvuru kalitesiyle birlikte okunmalıdır. Çok ucuz tıklama, yanlış niyetli kullanıcılar getiriyorsa toplam iletişim maliyetini artırabilir. Az sayıda fakat doğru bağlama sahip başvuru, daha düşük fiyatlı fakat karşılanamayan yüzlerce mesajdan daha değerli olabilir. Kanal yönetiminin bu yönü <a href=\"/hizmetler/performans-pazarlama\">performans pazarlama hizmeti</a> kapsamında ele alınır."
-        ]
-      },
-      {
-        "heading": "Meta ve Instagram'ın hasta yolculuğundaki rolü",
-        "paragraphs": [
-          "Sosyal platformlarda kullanıcı her zaman bir sağlık hizmeti arayışıyla bulunmaz. Bu nedenle reklamın veya içeriğin ilk görevi, bağlama uygun ve anlaşılır bilgi sunmaktır. Kurumun çalışma süreci, hekimlerin uzmanlık alanları ve hizmetin nasıl değerlendirildiği gibi konular güven oluşturan bir bilgi zemini sağlayabilir.",
-          "İçerik planı, kişiye bir kusur atfetmeden ve sonuç garantisi vermeden hazırlanmalıdır. Kullanılan görseller, ifadeler, hedefleme ve sayfa içeriği birlikte kontrol edilmelidir. Bir metnin kabul edilmesi, her görselin veya her hedeflemenin aynı şekilde uygun olduğu anlamına gelmez.",
-          "WhatsApp'a yönlendiren kampanyalarda tıklama ile gerçek görüşme ayrılmalıdır. Düğmeye basan kişinin mesaj gönderip göndermediği ve ekiple iletişime girip girmediği farklı olaylardır. Benzer biçimde formu dolduran herkes, görüşme yapmak isteyen veya doğru hizmeti araştıran bir kişi olmayabilir.",
-          "Sosyal kampanya değerlendirmesinde başvuru kaynağına göre iletişim kurulabilen kişi sayısı, bilgi ihtiyacı ve görüşme ilerlemesi incelenmelidir. Hangi içeriklerin doğru beklenti oluşturduğu bu verilerden öğrenilebilir. Sadece video izlenmesini veya ucuz form maliyetini büyüme göstergesi saymak eksik bir değerlendirmedir."
-        ]
-      },
-      {
-        "heading": "SEO ile araştırma sorularına cevap verin",
-        "paragraphs": [
-          "SEO çalışmasının içerik tarafı, hastanın karar verirken sorduğu gerçek soruları anlaşılır biçimde cevaplamalıdır. Hizmetin kapsamı, değerlendirme süreci, hazırlık, hekim ve kurum kimliği, takip düzeni ve iletişim yolları birbirine bağlı bir bilgi yapısı oluşturmalıdır. Tıbbi açıklamalar ilgili sağlık uzmanının değerlendirmesinden geçmelidir.",
-          "İçerik üretmek, aynı konuyu farklı kelimelerle defalarca yazmak değildir. Her sayfanın sahip olduğu bir soru olmalıdır. Genel hizmet rehberi süreç hakkında bilgi verirken, hekim sayfası kişiyi ve uzmanlık alanını, kurum sayfası kuruluşu ve konumu anlatmalıdır. Bu sayfalar arasında açıklayıcı bağlantılar kurulmalıdır.",
-          "Çok dilli sitede çeviri kalitesi, teknik dil eşleşmeleri ve doğru iletişim akışı birlikte yönetilir. İngilizce içerikte Türkçe form hata mesajlarının kalması veya menünün başka dile dönmesi, deneyimi kesintiye uğratır. Dil seçimi, kullanıcının bulunduğu sayfanın uygun karşılığına götürmelidir.",
-          "Kurum içindeki sık sorulan sorular içerik kaynağı olarak değerlidir. Ancak hasta mesajlarını kimlik bilgileriyle yayımlamak yerine sorular anonimleştirilmiş bir editoryal listeye dönüştürülmelidir. Böylece içerik gerçek bilgi ihtiyacından beslenirken özel görüşmeler korunur."
-        ]
-      },
-      {
-        "heading": "GEO çalışmasını doğrulanabilir bilgi üzerine kurun",
-        "paragraphs": [
-          "GEO, üretken yapay zekâ destekli araştırma deneyimlerinde bir kuruluşun veya içeriğinin doğru anlaşılmasını ve bulunabilmesini hedefleyen çalışmalar için kullanılan terimdir. Klinik kimliği, hekim profilleri, hizmet kapsamı ve kaynak içerikleri bu çalışmanın temel malzemesidir.",
-          "Pratikte ilk adım, dijital bilgiler arasındaki tutarlılığı sağlamaktır. Kurum adı, adres, hekimlerin çalışma yeri ve sunulan hizmetler birbiriyle çelişmemelidir. Bir yapay zekâ sisteminin gösterebileceği kaynak sayfa, okuyucunun da doğrulayabileceği açık bilgiler içermelidir.",
-          "Google'ın AI arama özellikleri için yayımladığı rehber, ek bir özel schema veya AI dosyası şartı koymuyor. Bu nedenle çalışma erişilebilir içerik, açık kurum bilgileri ve temel SEO üzerine kurulmalıdır. Bir metne belirli kelimeler eklemek veya schema kullanmak, herhangi bir sistemin kliniği önermesini garanti etmez.",
-          "Görünürlük ölçümünde örnek soru seti, tarih, dil ve oturum koşulları kaydedilebilir. Bir cevapta kurumun anılması, kaynak bağlantısının gösterilmesi ve o bağlantıdan ziyaret gelmesi ayrı göstergelerdir. Tek bir olumlu cevabı bütün ülkeler için kalıcı görünürlük kanıtı saymayın. <a href=\"/hizmetler/geo-generative-engine-optimization\">GEO hizmet yaklaşımı</a> bu ölçüm sınırlarıyla anlatılmalıdır."
-        ]
-      },
-      {
-        "heading": "Landing page hangi bilgileri vermeli?",
-        "paragraphs": [
-          "Açılış sayfası, reklamın verdiği mesajı devam ettirmelidir. Kullanıcı neyi araştırıyorsa sayfa önce o soruyu cevaplamalıdır. Her reklamı kurumun genel ana sayfasına göndermek, kişiyi doğru bilgiyi yeniden aramak zorunda bırakabilir.",
-          "Sayfanın üst bölümünde hizmetin ne olduğu, hangi kuruluş tarafından sunulduğu ve ilk iletişimin nasıl ilerlediği anlaşılmalıdır. Hekim bilgisi doğrulanabilir olmalı; unvanlar ve kurum ilişkileri açık yazılmalıdır. İletişim seçenekleri kolay bulunmalı fakat sayfa sadece tekrar eden düğmelerden oluşmamalıdır.",
-          "Mobil deneyim özellikle kontrol edilmelidir. Formun klavyeyle kullanımı, ülke kodu, hata mesajı, gizlilik açıklaması ve başarılı gönderim sonrası yönlendirme gerçek cihazlarda denenmelidir. Kullanıcı, mesajının alınıp alınmadığını ve sonraki adımın ne olduğunu bilmelidir.",
-          "Sayfada vaka, belge veya başka bir kanıt kullanılıyorsa gerçekliği ve yayımlanma uygunluğu doğrulanmalıdır. Görseldeki bir sertifika, hangi kuruluşa ve hangi kapsama ait olduğu açıklanmadan güven kanıtı sayılmamalıdır. Bu içerik ve teknik deneyim <a href=\"/hizmetler/web-sitesi-landing-page\">web sitesi ve landing page çalışmasının</a> birlikte ele alınması gereken parçalarıdır."
-        ]
-      },
-      {
-        "heading": "WhatsApp ve CRM neden kritik?",
-        "paragraphs": [
-          "Başvuruyu mesaj uygulamasında bırakmak, takip sorumluluğunu belirsiz hâle getirebilir. Aynı kişi farklı kanallardan yazdığında ayrı kayıt açılması, başka danışmana atanması veya önceki konuşmanın kaybolması mümkündür. CRM, kayıtları bir ilişki ve görev sistemi içinde toplamak için kullanılır.",
-          "Her başvuruda tek sorumlu, bir sonraki işlem ve işlem zamanı bulunmalıdır. İlk cevap verilmiş olsa bile görüşme planı yapılmadıysa kayıt ilerlememiş olabilir. Otomatik karşılama ile nitelikli insan yanıtı ayrı zaman damgalarıyla ölçülmelidir.",
-          "Başvuru aşamaları kurum içinde aynı anlamı taşımalıdır. Yeni başvuru, iletişim kuruldu, bilgi beklendi, yetkili değerlendirmeye iletildi, görüşme yapıldı ve süreç kapandı gibi durumların giriş kriterleri tanımlanmalıdır. Sağlık açısından uygunluk kararını satış skoru veya otomatik mesaj sistemi vermemelidir.",
-          "<a href=\"/hizmetler/saglik-turizmi-crm-yazilimi\">Sağlık turizmi CRM altyapısı</a>, yalnızca kişi listesinin saklandığı ekran olarak düşünülmemelidir. Dil ataması, görev hatırlatması, kaynak takibi ve kayıp nedeni kaydı aynı süreçte çalışmalıdır. Bu düzen, reklam ekibinin de hangi başvuruların ilerlediğini anlayabilmesini sağlar."
-        ]
-      },
-      {
-        "heading": "Başvuru ile gerçekleşen hasta arasındaki fark",
-        "paragraphs": [
-          "Aşağıdaki sayılar tamamen örnek bir senaryodur; sektör ortalaması veya Overseas Marketing müşteri sonucu değildir.",
-          "Bu örnekte başvurudan gerçekleşen hastaya oran yüzde 3'tür. Ancak tek bir orana bakmak, sorunun hangi aşamada olduğunu göstermez. İletişim kurulabilen kişi sayısı düşükse kaynak kalitesi ve yanıt süreci incelenir. Görüşmeden sonra kayıp varsa bilgi açıklığı, kapasite ve planlama engelleri değerlendirilir.",
-          "Bu farkın finansal etkisini <a href=\"/blog/saglik-turizminde-hasta-kazanma-maliyeti\">hasta kazanma maliyeti rehberinde</a>, iletişim tarafını ise <a href=\"/blog/saglik-turizminde-lead-kalitesi\">lead kalitesi rehberinde</a> ayrıntılı inceleyebilirsiniz."
-        ],
-        "table": {
-          "headers": [
-            "Aşama",
-            "Kişi sayısı",
-            "Yorum"
-          ],
-          "rows": [
-            [
-              "Tekilleştirilmiş yeni başvuru",
-              "100",
-              "Aynı kişinin tekrar mesajları çıkarılmıştır"
-            ],
-            [
-              "İletişim kurulabilen",
-              "60",
-              "İki yönlü iletişim doğrulanmıştır"
-            ],
-            [
-              "Operasyonel olarak nitelikli",
-              "30",
-              "Hizmet, dil ve süreç beklentisi karşılanabilir görünür"
-            ],
-            [
-              "Görüşme yapılan",
-              "10",
-              "Yetkili ekip görüşmesi gerçekleşmiştir"
-            ],
-            [
-              "Planı teyit edilen",
-              "4",
-              "Kurumun tanımladığı teyit koşulu sağlanmıştır"
-            ],
-            [
-              "Gerçekleşen yeni hasta",
-              "3",
-              "Hizmete erişim kurum kayıtlarında doğrulanmıştır"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "İlk uygulama adımları",
-        "paragraphs": [
-          "Başlangıçta tek hedef ülke ve tek hizmet kümesi seçin. İlgili sorguları, bilgi ihtiyacını ve kurum kapasitesini aynı dosyada toplayın. Bu seçimin gerekçesini yazın; böylece ileride sonuçlara göre neden devam edildiği veya yön değiştirildiği anlaşılır olur.",
-          "İkinci adımda açılış sayfasını, formu ve CRM atamasını birlikte kurun. Reklam açılmadan önce örnek başvurunun doğru kişiye ulaştığını, cevaplandığını ve aşama değişikliklerinin raporda göründüğünü kontrol edin. Başvurunun alındığını gösteren ekran, arka planda kayıt oluştuğunun tek başına kanıtı değildir.",
-          "Üçüncü adımda sınırlı bir kampanya testi başlatın. Hedef, ilk günlerde yüksek hacim göstermekten çok sorgu, mesaj ve iletişim akışını öğrenmektir. Yanlış beklenti üreten reklamları düzeltin. Sorulan soruları yeni içerik ve sayfa güncellemelerine dönüştürün.",
-          "Sonraki kararlar aşama verisine dayanmalıdır. Bütçeyi, ekip kapasitesini ve nitelikli başvuru oranını birlikte değerlendirin. Verisi henüz olgunlaşmamış bir kampanyayı çok hızlı başarılı veya başarısız ilan etmeyin. Özellikle planlama süresi uzun başvuruların kapanması için gereken süreyi hesaba katın."
-        ]
-      },
-      {
-        "heading": "Hasta koordinasyonu ve bilgi devri",
-        "paragraphs": [
-          "Pazarlama ekibinden hasta koordinasyonuna aktarılan kayıt, sadece bir telefon numarası olmamalıdır. Kişinin hangi sayfadan geldiği, hangi dilde iletişim beklediği ve genel olarak hangi hizmeti araştırdığı yönlendirme için yeterli bir başlangıç bağlamı oluşturur. Böylece danışman ilk konuşmada başvurunun neden yapıldığını yeniden tahmin etmek zorunda kalmaz.",
-          "Bilgi devri sırasında gereksiz ayrıntıların paylaşılması da önlenmelidir. Pazarlama raporunda kişinin tıbbi dosyasına ihtiyaç yoktur. Koordinasyon ve sağlık ekibi arasındaki gerekli veri akışı kurumun kendi yetkilendirme düzeninde ilerlemelidir. Hangi çalışanın hangi kaydı görebildiği ve hangi işlemi yapabildiği açıkça belirlenmelidir.",
-          "Kişiye gönderilen bilgi, reklamdaki mesajla uyumlu olmalıdır. Reklam bir değerlendirme sürecine davet ediyorsa ilk görüşme aynı süreci açıklamalıdır. Kurumun sunmadığı transfer, konaklama veya takip hizmeti varmış gibi anlaşılmamalıdır. Birden fazla kuruluş sürece katılıyorsa görevler ve iletişim noktaları doğru aktarılmalıdır.",
-          "Hizmet öncesi bilgilendirme, karar vermeyi kolaylaştıran bir açıklık taşımalıdır. Kişi sürecin hangi kısmında hekimle görüşeceğini, hangi bilgilerin değerlendirileceğini ve henüz kesinleşmemiş konuların hangileri olduğunu anlayabilmelidir. Klinik değerlendirme gerektiren sorular, satış diline çevrilerek kesin cevaplanmamalıdır.",
-          "Hizmet sonrası iletişim de hasta kazanım planında yer almalıdır. Koordinasyonun tedavi günü sona erdiği bir deneyim, kişinin beklediği destekle örtüşmeyebilir. Kurumun takip kapsamı, sorumlu ekibi ve iletişim yolları başlangıçtan itibaren doğru anlatılmalıdır. Pazarlama bu kapsamı oluşturmaz; gerçek hizmeti doğru açıklamakla sorumludur."
-        ]
-      },
-      {
-        "heading": "Yönetici için tek sayfalık başlangıç brifi",
-        "paragraphs": [
-          "Çalışmaya başlarken hedef ülke, genel hizmet kümesi, dil kapasitesi, haftalık görüşme kapasitesi ve temel iletişim kanalı aynı sayfada yazılmalıdır. Bu bilgilerin yanına ilk ölçüm dönemi ve sorumlu kişiler eklenir. Doküman, reklam ekibinin kampanya planı ile kurumun operasyon planını ortak bir başlangıç noktasına taşır.",
-          "Brifte başarı tanımı da bulunmalıdır. Örneğin yalnızca başvuru toplamak yerine iletişim kurulabilen ve doğru sürece yönlendirilmiş tekil kayıt sayısı izlenebilir. Gerçekleşen hizmetin teyidi kurum verisinden alınır. İlk dönemde bütün göstergeler için iddialı hedefler uydurmak yerine mevcut durum ölçülür ve sonraki kararlar bu ölçüme dayanır.",
-          "Bu kısa dosya değişen koşulların kaydı için de kullanılır. Ekip dili, kapasite veya hizmet kapsamı değiştiğinde kampanya ve içerik aynı anda gözden geçirilir. Böylece pazarlama, kurumun geçmişte sunabildiği fakat artık sunamadığı bir deneyimi anlatmaya devam etmez."
-        ]
-      },
-      {
-        "heading": "Sık yapılan hatalar",
-        "paragraphs": [
-          "Aşağıdaki operasyonel tuzaklar sağlık turizminde en sık karşılaşılan kaynak israflarıdır:"
-        ],
-        "bulletPoints": [
-          "Aynı anda çok sayıda ülke açıp her pazarın verisini yetersiz bırakmak.",
-          "Ucuz mesaj sayısını hasta kazanımı olarak raporlamak.",
-          "Reklam, sayfa ve danışman konuşması arasında farklı beklentiler oluşturmak.",
-          "Başvuruyu alan kişiyi ve sonraki işlem zamanını kaydetmemek.",
-          "Tıbbi değerlendirmeyi ticari bir skorla otomatikleştirmek.",
-          "Organik görünürlük veya yapay zekâ önerisi için kesin sonuç vaat etmek.",
-          "Yeni bir başlık eklerken mevcut içerikle aynı arama niyetini tekrar hedeflemek."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Yurt dışından hasta bulmak için yalnızca reklam yeterli mi?",
-        "a": "Reklam talebe ulaşmayı sağlar; başvuru sonrası iletişim, değerlendirme, bilgilendirme ve planlama süreci ayrıca yönetilmelidir. Bu aşamalar kopuksa reklam bütçesi beklenen sonuçları vermeyebilir."
-      },
-      {
-        "q": "Hangi ülkeyle başlanmalı?",
-        "a": "Kurumun dil kapasitesi, hizmeti, geçmiş başvuruları ve pazar araştırması birlikte değerlendirilmelidir. Her kuruluş için geçerli tek bir başlangıç ülkesi yoktur."
-      },
-      {
-        "q": "SEO mu, reklam mı önce yapılmalı?",
-        "a": "Teknik olarak çalışan bir site ve ölçüm düzeni başlangıç koşuludur. Reklam talep testinde, SEO ise araştırma sorularını ve sürekli bulunabilirliği geliştirmede kullanılabilir. Öncelik kurumun mevcut durumuna göre belirlenir."
-      },
-      {
-        "q": "ChatGPT'de görünmek hasta getirmeyi garanti eder mi?",
-        "a": "Hayır. Anılma, kaynak bağlantısı, ziyaret ve başvuru farklı aşamalardır. Görünürlük, doğru bilgiye erişim hedefiyle değerlendirilmelidir."
-      },
-      {
-        "q": "En önemli rapor hangisidir?",
-        "a": "Başvuru kaynağını CRM aşamaları ve gerçekleşen sonuçlarla birlikte gösteren rapordur. Reklam paneli tek başına bütün hasta kazanım sürecini açıklamaz."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Google Search Central — AI features and your website",
-        "url": "https://developers.google.com/search/docs/appearance/ai-features"
-      },
-      {
-        "title": "T.C. Sağlık Bakanlığı — Uluslararası Sağlık Turizmi Yönetmeliği",
-        "url": "https://shgmturizm.saglik.gov.tr"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Performans Pazarlama Hizmeti",
-        "url": "/hizmetler/performans-pazarlama"
-      },
-      {
-        "title": "GEO Hizmet Yaklaşımı",
-        "url": "/hizmetler/geo-generative-engine-optimization"
-      },
-      {
-        "title": "Sağlık Turizmi CRM Yazılımı",
-        "url": "/hizmetler/saglik-turizmi-crm-yazilimi"
-      },
-      {
-        "title": "Web Sitesi ve Landing Page",
-        "url": "/hizmetler/web-sitesi-landing-page"
-      },
-      {
-        "title": "İngiltere Sağlık Turizmi Reklamları",
-        "url": "/ingiltere-saglik-turizmi-reklamlari"
-      },
-      {
-        "title": "Hasta Kazanma Maliyeti Rehberi",
-        "url": "/blog/saglik-turizminde-hasta-kazanma-maliyeti"
-      },
-      {
-        "title": "Lead Kalitesi ve CRM Rehberi",
-        "url": "/blog/saglik-turizminde-lead-kalitesi"
-      }
-    ]
+    "quickAnswer": "Yurt dışından hasta bulmak için tek ülke ve tek tedaviyle başlayın. Önce ekibinizin hangi dilde kaç kişiyle görüşebileceğini yazın. Sonra o tedaviyi anlatan bir sayfa hazırlayın, arayan kişilere Google Ads ile ulaşın, her başvuruyu CRM’e kaydedin. Başarıyı mesaj sayısıyla değil, tedaviye gelen hastayla ölçün.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K088",
     "slug": "saglik-turizminde-hasta-nasil-bulunur",
     "url": "/blog/saglik-turizminde-hasta-nasil-bulunur",
     "category": "Uluslararası Hasta Kazanımı",
-    "title": "Sağlık Turizminde Hasta Nasıl Bulunur? İşletme Modeli ve Edinme Kanalları",
-    "h1": "Sağlık Turizminde Hasta Nasıl Bulunur? İşletme Modeli ve Edinme Kanalları",
-    "seoTitle": "Sağlık Turizminde Hasta Nasıl Bulunur? | Overseas Marketing",
-    "metaDesc": "Trafik ≠ Lead ≠ Hasta ayrımı. Direkt klinik, yetkili acente, referral ve dijital kanallarla sağlık turizminde sürdürülebilir hasta edinme stratejileri.",
+    "title": "Sağlık Turizmi Hasta Bulma: Kendi Kanalınız mı, Acente mi?",
+    "h1": "Sağlık turizminde hasta nasıl bulunur: kendi kanalınız mı, acente mi?",
+    "seoTitle": "Sağlık Turizmi Hasta Bulma: Kendi Kanalınız mı, Acente mi?",
+    "metaDesc": "Sağlık turizmi hasta bulma yöntemleri: kendi reklamınız, acente anlaşmaları, lead satışı ve eski hastalar. Farkları, riskleri ve sözleşmede sorulacaklar.",
     "primaryKeyword": "sağlık turizmi hasta bulma",
     "secondaryKeywords": [
       "sağlık turizmi hasta kazanımı",
@@ -8323,125 +8048,25 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Ticari ve Operasyonel (Commercial + Strategy)",
     "funnel": "BOFU",
-    "readTime": "11 dk okuma",
-    "publishedDate": "5 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Sağlık turizminde hasta bulma; doğrudan klinik dijital varlıkları (paid ads + SEO/GEO), yetkili uluslararası aracı kuruluş iş birlikleri (B2B acenteler) ve tedavi olmuş hastaların tavsiye mekanizmalarının (referral) dengeli bir karmasıdır. En kritik ticari ilke: Trafik ≠ Lead ≠ Hasta ayrımıdır. Yalnızca form toplamak başarı değildir; operasyonel süreç bu talepleri kliniğe adım atan gerçek hastaya dönüştürmelidir.",
-    "sections": [
-      {
-        "heading": "Trafik ≠ Lead ≠ Hasta: Sağlık turizminin temel denklemi",
-        "subheading": "Dijital yanılsamaları bırakıp gerçek ciroya odaklanmak",
-        "paragraphs": [
-          "Birçok klinik sahibi veya hastane yöneticisi dijital pazarlamaya başlarken 'Web sitemiz ayda 50 bin tık alıyor' veya 'Bu ay 400 lead topladık' verisini bir başarı zanneder. Oysa sağlık turizminde ciro üreten tek metrik, uçaktan inip ameliyathaneye veya tedavi koltuğuna oturan hastadır.",
-          "Web sitesine gelen trafik yalnızca dikkattir. Doldurulan form (lead) yalnızca bir iletişim iznidir. Ancak bu formun arkasındaki kişinin tıbbi belgelerini göndermesi, finansal yeterliliğe sahip olması, uçak biletini alması ve kliniğe gelmesi gerçek hasta kazanımıdır."
-        ],
-        "table": {
-          "headers": [
-            "Kavram",
-            "Tanım",
-            "Risk / Yanılsama",
-            "Sağlıklı Başarı Göstergesi"
-          ],
-          "rows": [
-            [
-              "Trafik (Clicks)",
-              "Web sitesini veya profili ziyaret eden kullanıcı",
-              "Botlar, alakasız araştırmacılar veya iş arayanlar olabilir",
-              "Hedef ülkeden gelen nitelikli ziyaretçi oranı (Bounce rate < %45)"
-            ],
-            [
-              "Lead (Başvuru)",
-              "Telefon veya e-posta bırakan kullanıcı",
-              "Meraklı, bütçesiz veya tedaviye tıbben uygun olmayan kişiler olabilir",
-              "Qualified Lead Oranı (> %30), WhatsApp yanıt verme hızı"
-            ],
-            [
-              "Hasta (Acquired Patient)",
-              "Tedavisini alan, ödemesini yapan hasta",
-              "Gelip memnun kalmazsa kötü yorum ve referral kaybı yaratır",
-              "Hasta Edinme Maliyeti (CAC) / Ortalama Tedavi Geliri (LTV)"
-            ]
-          ]
-        }
-      },
-      {
-        "heading": "Sağlık turizminde 4 ana hasta kazanım kanalı",
-        "subheading": "Tek kanala bağımlı kalmadan çok kanallı gelir mimarisi kurmak",
-        "paragraphs": [
-          "1. <strong>Doğrudan Klinik Dijital Pazarlaması (Direct to Consumer):</strong> Kliniğin kendi markasıyla Google Ads, Meta ve TikTok üzerinden yürüttüğü kampanyalar. Kar marjı en yüksek olan ancak güçlü bir satış ekibi ve CRM gerektiren modeldir.",
-          "2. <strong>Yetkili Aracı Kuruluşlar ve Acenteler (B2B):</strong> Yurt dışındaki medikal broker'lar ve Türkiye'deki yetkili sağlık turizmi acenteleriyle komisyon veya paket bazlı çalışma modeli. Pazarlama riski acentededir ancak klinik hasta başına %15-30 komisyon öder.",
-          "3. <strong>Referral ve Hasta Tavsiye Sistemleri:</strong> Başarıyla tedavi edilen hastaların aile ve çevrelerini yönlendirmesi. Edinme maliyeti sıfıra yakındır ve dönüşüm oranı en yüksek (%60+) kanaldır.",
-          "4. <strong>Yapay Zekâ ve Organik Otorite (GEO & SEO):</strong> ChatGPT, Gemini ve Google aramalarında kliniğin vaka sonuçları ve hekim uzmanlığıyla referans gösterilmesi."
-        ]
-      },
-      {
-        "heading": "Doğrudan klinik modeli mi, acente ortaklığı mı?",
-        "subheading": "Hangi aşamadaki sağlık kuruluşu hangi stratejiyi seçmeli?",
-        "paragraphs": [
-          "Yeni kurulan ve henüz yabancı dil bilen satış/hasta koordinasyon ekibi bulunmayan kliniklerin ilk etapta yetkili acentelerle tecrübe kazanması mantıklı olabilir. Ancak ölçeklenmek ve marka değerini büyütmek isteyen kliniklerin mutlaka kendi doğrudan dijital kazanım kanallarını inşa etmesi şarttır.",
-          "Doğrudan modelde hasta verisi, hasta iletişimi ve hasta sadakati tamamen kliniğe aittir. Acente bağımlılığı ise kliniği komisyon pazarlıklarına ve değişken hasta hacimlerine mahkum edebilir."
-        ]
-      },
-      {
-        "heading": "Hasta koordinasyon ekibinin (Call Center) hayati rolü",
-        "subheading": "Reklam bütçesinin boşa gitmesini engelleyen satış disiplini",
-        "paragraphs": [
-          "Pazarlama ekibinin görevi nitelikli bir hasta adayını telefonun ucuna getirmektir; o adayı ameliyata ikna etmek ise hasta koordinatörünün uzmanlığıdır. Başarılı bir sağlık turizmi satış operasyonu şu kurallarla çalışır:",
-          "• Yabancı dili aksansız, hedef ülkenin kültürel kodlarına hakim danışmanlar çalıştırılmalıdır.",
-          "• Hasta ile sadece yazışarak değil, mutlaka Zoom/Google Meet üzerinden görüntülü hekim ön muayenesi organize edilmelidir.",
-          "• Şeffaf tedavi planı ve ek maliyet çıkarmayan 'all-inclusive' paket sunumu yapılmalıdır."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık turizmi acenteleri hasta başına ne kadar komisyon alır?",
-        "a": "Sektörel teamüllere ve tedavi branşına göre aracı kuruluş komisyonları genellikle %15 ile %35 arasında değişiklik gösterir."
-      },
-      {
-        "q": "Yabancı hasta kazanımında en hızlı sonuç veren yöntem hangisidir?",
-        "a": "Doğru kurgulanmış Google Ads arama ağı kampanyaları ve optimize edilmiş çok dilli açılış sayfaları ilk 2-4 hafta içinde ilk sıcak hasta temaslarını üretmeye başlar."
-      },
-      {
-        "q": "Hastadan depozito almak neden önemlidir?",
-        "a": "Uçak bileti alıp gelmeyen veya son anda vazgeçen (no-show) hastaların ameliyathane ve hekim takvimini kitlemesini önlemek için %10-20 oranında ön rezervasyon depozitosu alınması operasyonel bir zorunluluktur."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "HealthTürkiye Yetkili Aracı Kuruluşlar Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/agency"
-      },
-      {
-        "title": "Resmî Gazete Uluslararası Sağlık Turizmi Yönetmeliği",
-        "url": "https://resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Yurt Dışından Hasta Nasıl Bulunur?",
-        "url": "/blog/yurt-disindan-hasta-nasil-bulunur"
-      },
-      {
-        "title": "Sağlık Turizmi CRM Yazılımı",
-        "url": "/hizmetler/saglik-turizmi-crm-yazilimi"
-      },
-      {
-        "title": "Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?",
-        "url": "/blog/saglik-turizminde-lead-kalitesi"
-      }
-    ]
+    "quickAnswer": "Sağlık turizminde hasta dört yoldan gelir: kliniğin kendi dijital kanalı, yetkili aracı kuruluş, organik arama ve eski hastaların tavsiyesi. Dil bilen ekibiniz yoksa yetkili acenteyle başlamak kolaydır. Uzun vadede hasta kaydının ve marka bilinirliğinin sizde kalması için kendi kanalınızı da kurun.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K089",
     "slug": "saglik-turizmi-pazarlamasi-nasil-yapilir",
     "url": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir",
     "category": "Pazarlama Stratejisi",
-    "title": "Sağlık Turizmi Pazarlaması 2026: SEO, GEO, Reklam ve CRM Stratejisi",
-    "h1": "Sağlık Turizmi Pazarlaması 2026: SEO, GEO, Reklam ve CRM Stratejisi",
-    "seoTitle": "Sağlık Turizmi Pazarlaması 2026: Entegre Büyüme Stratejisi | Overseas",
-    "metaDesc": "2026 sağlık turizmi pazarlama rehberi: Hedef pazar seçimi, çok dilli Google ve Meta Ads, medikal SEO, GEO (AI arama motorları) ve WhatsApp CRM yönetimi.",
+    "title": "Sağlık Turizmi Pazarlaması Nasıl Yapılır? 90 Günlük Plan",
+    "h1": "Sağlık turizmi pazarlaması nasıl yapılır?",
+    "seoTitle": "Sağlık Turizmi Pazarlaması Nasıl Yapılır? 90 Günlük Plan",
+    "metaDesc": "Sağlık turizmi pazarlaması nasıl yapılır? Pazar seçimi puanı, B2B ve B2C farkı, 90 günlük plan, SEO, GEO, reklam, CRM ve takip edilecek göstergeler.",
     "primaryKeyword": "sağlık turizmi pazarlaması",
     "secondaryKeywords": [
       "sağlık turizmi dijital pazarlama",
@@ -8452,128 +8077,25 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Ticari Strateji Rehberi (BOFU)",
     "funnel": "BOFU",
-    "readTime": "14 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Sağlık turizmi pazarlaması; yetkili klinik ve aracı kuruluşların yurt dışındaki hedef kitleye mevzuata uygun, kanıta dayalı ve çok dilli kanallarla ulaşarak sürdürülebilir yabancı hasta kazanmasını sağlayan entegre büyüme modelidir. Başarılı bir model; Google Ads ile mevcut arama talebini yakalar, Meta ile görsel güven inşa eder, SEO ve GEO ile yapay zekâ yanıtlarında otorite olur ve WhatsApp CRM ile başvuruyu kliniğe kabul edilen hastaya dönüştürür.",
-    "sections": [
-      {
-        "heading": "Yetkili Kuruluşun Pazarlama Hedefi ve Mevzuat Sınırları",
-        "paragraphs": [
-          "Sağlık turizmi pazarlamasının temel amacı, sıradan bir e-ticaret satışı gibi agresif indirimlerle form toplamak değil; tedavi arayışındaki uluslararası hastaya klinik güveni, hekim yetkinliğini ve operasyonel konforu şeffafça aktarmaktır.",
-          "Türkiye'de 12 Kasım 2025 tarihli Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği uyarınca yurt içine yönelik sağlık reklamı yasaktır. Ancak yetki belgesine sahip kurumlar, hedef ülkenin dilinde ve mevzuat sınırları içinde yurt dışına tanıtım yapabilir. Bu tanıtımlarda 'garantili sonuç', 'yüzde yüz başarı' veya fiyat manipülasyonu içeren vaatler kullanılamaz.",
-          "Overseas Marketing, sağlık kuruluşlarına pazarlama ve teknoloji danışmanlığı sunar; sağlık hizmeti sunucusu veya aracı kuruluş değildir."
-        ]
-      },
-      {
-        "heading": "Pazar, Ülke ve Branş Eşleştirme Metodolojisi",
-        "paragraphs": [
-          "Her tedavi her ülkede aynı karşılığı bulmaz. Başarılı bir sağlık turizmi pazarlama planı, branş bazında hedef ülke dinamiklerini analiz ederek başlar.",
-          "Örneğin İngiltere pazarı; NHS bekleme sürelerinin uzunluğu nedeniyle dental implant, all-on-4, saç ekimi ve obezite cerrahisinde yüksek dönüşüm üretir. Almanya ve DACH bölgesi ise dil uyumu yüksek cerrahlar, tescilli kalite sertifikaları ve şeffaf komplikasyon güvenceleri talep eder.",
-          "Reklam bütçeleri körlemesine 20 ülkeye dağıtılmamalı; direkt uçuş ağı olan 2-3 birincil hedef ülkede derinleşilmelidir."
-        ]
-      },
-      {
-        "heading": "SEO ve GEO ile Uzmanlık ve AI Arama Görünürlüğü",
-        "paragraphs": [
-          "Uluslararası hastalar artık sadece Google arama sonuçlarını değil; ChatGPT, Perplexity ve Google AI Overviews sistemlerini de birer 'ikinci tıbbi görüş' aracı olarak kullanmaktadır.",
-          "Generative Engine Optimization (GEO); kliniğin vaka çalışmalarını, hekimin akademik yayınlarını ve tedavi protokollerini yapay zekâ algoritmalarının doğrudan kaynak gösterebileceği yapılandırılmış veri ve E-E-A-T standartlarında dijital ortama taşır.",
-          "Çok dilli SEO ise hedef dillerdeki (İngilizce, Almanca, Fransızca, Arapça) arama niyetlerini karşılayan bağımsız ve teknik açılış sayfalarıyla organik hasta trafiği çeker."
-        ]
-      },
-      {
-        "heading": "Google ve Meta Performans Kampanyalarının Rolü ve Yasal Çerçeve",
-        "paragraphs": [
-          "Google Ads Arama Ağı; 'hair transplant Turkey' veya 'dental implants Antalya' gibi aktif tedavi arayışında olan yüksek niyetli hastayı yakalar.",
-          "Meta Ads (Instagram & Facebook); hekimin uzmanlık videoları, klinik hijyen standartları ve hasta yolculuğu hikayeleriyle bilinirliği ve duygusal güveni pekiştirir.",
-          "Her iki platformda da Google Healthcare and Medicines politikaları ile Meta Sağlık Politikaları titizlikle gözetilmeli; onaylanmayan anahtar kelimeler ve yasaklı görsel formatları önceden ayıklanmalıdır."
-        ]
-      },
-      {
-        "heading": "Açılış Sayfası, WhatsApp, CRM ve Çağrı Merkezi Entegrasyonu",
-        "paragraphs": [
-          "En pahalı reklam dahi, zayıf bir iletişim sürecini telafi edemez. Reklamdan gelen hastanın karşılaştığı landing page; 2 saniyenin altında açılmalı, mobil uyumlu olmalı ve HealthTürkiye yetki bilgilerini taşımalıdır.",
-          "Form dolduran veya WhatsApp butonuna tıklayan hastaya en geç 5 dakika içinde ana dilinde yanıt verilmelidir. 7/24 çok dilli çağrı merkezi ve AI Call Agent sistemleri ilk temas hızını garanti altına alır.",
-          "CRM sistemi üzerinden hastanın ilk temastan tedavi teklifine, bilet alımından klinik kabulüne kadar olan tüm hunisi şeffafça izlenmeli ve kohort bazında raporlanmalıdır."
-        ]
-      },
-      {
-        "heading": "Raporlama: Talep Kalitesi, Hasta Kabul Oranı ve CAC Analizi",
-        "paragraphs": [
-          "Sağlık turizmi pazarlamasında tek metrik form maliyeti (CPL) olamaz. 10 Euro'ya alınan 100 kalitesiz form, klinik satış ekibini kilitlerken sıfır hasta üretebilir. Buna karşılık 80 Euro'ya alınan nitelikli 10 başvuru 3 ameliyata dönüşebilir.",
-          "Bu nedenle Overseas Marketing raporlama modelinde MQL (Pazarlama Onaylı Talep), SQL (Satış Onaylı Talep) ve gerçekleşen Hasta Edinme Maliyeti (CAC) formülleriyle şeffaf matematiksel modeller uygulanır."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık turizmi pazarlamasında reklam mı yoksa SEO mu daha etkilidir?",
-        "a": "Reklam hızlı nakit akışı ve anlık talep üretirken, SEO ve GEO uzun vadeli güven ve sıfır medya maliyetli otorite sağlar. Sağlıklı bir sağlık turizmi büyüme modeli her iki kanalı dengeli olarak entegre eder."
-      },
-      {
-        "q": "Yurt dışına sağlık reklamı verirken ceza almamak için neye dikkat edilmelidir?",
-        "a": "Kurumun Sağlık Bakanlığı sağlık turizmi yetki belgesine sahip olması, reklamların yalnızca yurt dışı IP ve dillerine hedeflenmesi, HealthTürkiye logosunun bulunması ve garantili sonuç/fiyat indirimi vaat edilmemesi şarttır."
-      },
-      {
-        "q": "CRM entegrasyonu olmadan sağlık turizmi pazarlaması yapılabilir mi?",
-        "a": "Yapılabilir ancak bütçenin en az %40'ı israf edilir. WhatsApp ve form başvurularının hangi kampanyadan geldiği ve kaçının hastaya dönüştüğü ölçülemezse reklam optimizasyonu yapılamaz."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği (12 Kasım 2025)",
-        "url": "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html"
-      },
-      {
-        "title": "Google Ads Healthcare and Medicines Policy",
-        "url": "https://support.google.com/adspolicy/answer/176031"
-      },
-      {
-        "title": "Meta Advertising Standards — Health and Wellness",
-        "url": "https://www.facebook.com/policies_center/ads"
-      },
-      {
-        "title": "Google Search Central — AI Features & E-E-A-T Guidelines",
-        "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Performans Pazarlama Hizmeti",
-        "url": "/hizmetler/performans-pazarlama"
-      },
-      {
-        "title": "Uluslararası SEO Hizmeti",
-        "url": "/hizmetler/uluslararasi-seo-hizmeti"
-      },
-      {
-        "title": "Generative Engine Optimization (GEO) Çözümleri",
-        "url": "/hizmetler/geo-generative-engine-optimization"
-      },
-      {
-        "title": "Performans Pazarlama Metrikleri ve CAC Hesabı",
-        "url": "/blog/saglik-turizmi-performans-pazarlama"
-      },
-      {
-        "title": "Sağlık Turizminde Chatbot ve AI Entegrasyonu",
-        "url": "/blog/saglik-turizminde-chatbot"
-      },
-      {
-        "title": "2026 Sağlık Turizmi Reklam Mevzuatı",
-        "url": "/blog/saglik-turizmi-reklam-mevzuati-2026"
-      }
-    ]
+    "quickAnswer": "Sağlık turizmi pazarlaması beş adımdan oluşur: yetki belgesini ve mecrayı hazırlamak, ülke ve tedavi seçmek, tedavi sayfasını kurmak, reklam ve organik görünürlüğü başlatmak, başvuruyu gelen hastaya kadar izlemek. İlk 90 günde tek ülke ve tek tedaviyle çalışın; ikinci pazarı ilk sonuçlara göre açın.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K090",
     "slug": "saglik-turizminde-dijital-pazarlama-rehberi",
     "url": "/blog/saglik-turizminde-dijital-pazarlama-rehberi",
     "category": "Dijital Pazarlama Pillar",
-    "title": "Sağlık Turizminde Dijital Pazarlama Rehberi: 2026 Entegre Büyüme Modeli",
-    "h1": "Sağlık Turizminde Dijital Pazarlama Rehberi: 2026 Entegre Büyüme Modeli",
-    "seoTitle": "Sağlık Turizminde Dijital Pazarlama Rehberi | Overseas Marketing",
-    "metaDesc": "Kapsamlı sağlık turizmi dijital pazarlama rehberi: Paid search, paid social, çok dilli medikal SEO, GEO yapay zekâ optimizasyonu, CRM ve satış hunisi entegrasyonu.",
+    "title": "Sağlık Turizminde Dijital Pazarlama Rehberi",
+    "h1": "Sağlık turizminde dijital pazarlama rehberi: dört temel ve doğru sıra",
+    "seoTitle": "Sağlık Turizminde Dijital Pazarlama Rehberi",
+    "metaDesc": "Sağlık turizmi dijital pazarlama rehberi: reklam, medikal SEO ve GEO, web sitesi ve CRM hangi sırayla kurulur? Dört temel, dil seçimi ve olgunluk testi.",
     "primaryKeyword": "sağlık turizmi dijital pazarlama",
     "secondaryKeywords": [
       "sağlık turizmi dijital pazarlama rehberi",
@@ -8584,80 +8106,15 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Geniş Bilgilendirici ve Ticari (Pillar Content)",
     "funnel": "MOFU",
-    "readTime": "16 dk okuma",
-    "publishedDate": "5 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Sağlık turizminde dijital pazarlama; tekil reklam kampanyalarının ötesinde, yabancı hasta adayının arama motorundan yapay zekâ asistanlarına kadar her temas noktasında güven inşa eden çok kanallı bir büyüme sistemidir. Paid kanallar (Google/Meta) hızlı nakit akışı sağlarken, SEO ve GEO organik maliyetleri kalıcı olarak düşürür; CRM ve WhatsApp otomasyonları ise toplanan ilgiyi ameliyat rezervasyonuna dönüştürür.",
-    "sections": [
-      {
-        "heading": "Giriş: Dijital pazarlama neden sağlık turizminin merkezinde?",
-        "subheading": "Geleneksel fuar ve acente modellerinden dijital doğrudan kazanım çağına",
-        "paragraphs": [
-          "Geçmişte sağlık turizmi büyük ölçüde yurt dışı sağlık fuarları, B2B acente temasları ve ikili anlaşmalarla yürütülüyordu. Bugün ise hasta adaylarının %85'inden fazlası tedavi kararını Google aramaları, sosyal medya vaka incelemeleri ve ChatGPT gibi yapay zekâ araçlarıyla bireysel olarak almaktadır.",
-          "Bu durum klinikler için hem muazzam bir fırsat hem de yüksek bir rekabet ortamı yaratmıştır. Artık yalnızca iyi ameliyat yapmak yetmemekte; hekimin ve kliniğin uzmanlığını dijital dünyada çok dilli, şeffaf ve bilimsel olarak anlatabilmesi gerekmektedir."
-        ]
-      },
-      {
-        "heading": "Entegre dijital büyüme ekosisteminin 4 temel direği",
-        "subheading": "Ücretli Reklamlar, Organik Otorite, Dönüşüm Mühendisliği ve Satış Teknolojisi",
-        "paragraphs": [
-          "1. <strong>Ücretli Performans Reklamları (Paid Growth):</strong> Google Search Ads, YouTube ve Meta Ads ile hedef pazarlarda sıcak arama niyetini ve görsel güveni yakalama.",
-          "2. <strong>Organik Görünürlük (SEO & GEO):</strong> Çok dilli medikal içerik mimarisi, teknik SEO, Schema yapıları ve ChatGPT/Perplexity yapay zekâ arama optimizasyonu.",
-          "3. <strong>Dönüşüm Odaklı Açılış Sayfaları (CRO):</strong> 2 saniyenin altında açılan, yerelleştirilmiş, şeffaf doktor profilleri ve hasta yorumları barındıran landing page'ler.",
-          "4. <strong>Satış ve CRM Teknolojileri:</strong> İlk 90 saniyede WhatsApp üzerinden temas sağlayan, hasta geçmişini ve röntgenlerini arşivleyen bulut tabanlı sağlık CRM'i."
-        ]
-      },
-      {
-        "heading": "Medikal SEO ve GEO: Organik hasta kazanımının geleceği",
-        "subheading": "Yapay zekâ yanıt motorlarında referans gösterilen klinik olmak",
-        "paragraphs": [
-          "Geleneksel medikal SEO arama motoru sonuç sayfalarında (SERP) ilk sırayı hedeflerken, GEO (Generative Engine Optimization) yapay zekânın doğrudan ürettiği sentez yanıtlarda kliniğinizin 'en güvenilir seçenek' olarak anılmasını sağlar.",
-          "Bunun için web sitenizde sadece jenerik tanıtım yazıları değil; vaka başarı oranları, olası komplikasyon yönetimi, hekimin akademik geçmişi ve bağımsız inceleme sitelerindeki (Trustpilot, Google Maps) gerçek hasta geri bildirimleri yapılandırılmış veri (Schema) ile işaretlenmelidir."
-        ]
-      },
-      {
-        "heading": "Teknoloji ve otomasyon: Satış ekibini güçlendiren araçlar",
-        "subheading": "Kayıp lead'leri sıfırlayan akıllı takip mekanizmaları",
-        "paragraphs": [
-          "Dijital pazarlamaya binlerce Euro harcayıp gelen lead'leri manuel Excel tablolarında takip etmek en büyük sermaye israfıdır. Overseas Marketing olarak uyguladığımız modelde; reklamdan gelen her lead anında CRM'e düşer, otomatik olarak satış danışmanına atanır ve hastaya kendi saat dilimine uygun kişiselleştirilmiş ilk karşılama mesajı iletilir."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık turizmi dijital pazarlamasında ne kadar sürede sonuç alınır?",
-        "a": "Google Ads ve Meta reklamları ilk 15-30 gün içinde lead akışı başlatır. SEO ve GEO gibi organik otorite kanalları ise 3-6 ay içinde kalıcı ve düşük maliyetli hasta trafiği üretmeye başlar."
-      },
-      {
-        "q": "Hangi dillerde dijital pazarlama yapılmalıdır?",
-        "a": "İlk etapta uluslararası lingua franca olan İngilizce ile başlanmalı; ardından hedeflenen pazara göre Almanca, Fransızca, Felemenkçe veya Arapça yerelleştirilmiş sayfalar açılmalıdır."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "HealthTürkiye Resmî Portalı",
-        "url": "https://healthturkiye.gov.tr/tr/homepage"
-      },
-      {
-        "title": "T.C. Ticaret Bakanlığı Hizmet İhracatı Genel Müdürlüğü",
-        "url": "https://ticaret.gov.tr/"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi SEO Ajansı",
-        "url": "/hizmetler/uluslararasi-seo-hizmeti"
-      },
-      {
-        "title": "Generative Engine Optimization (GEO)",
-        "url": "/hizmetler/geo-generative-engine-optimization"
-      },
-      {
-        "title": "Sağlık Turizmi Google Ads Rehberi",
-        "url": "/blog/saglik-turizmi-icin-google-ads-nasil-yapilir"
-      }
-    ]
+    "quickAnswer": "Sağlık turizminde dijital pazarlama dört temele dayanır: ücretli reklam, organik görünürlük (SEO ve GEO), hastayı ikna etmeden bilgilendiren web sitesi ve başvuruyu takip eden CRM. Doğru sıra sondan başlar: önce kayıt ve sayfa, sonra reklam, ardından kalıcı içerik.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "K091",
@@ -9521,10 +8978,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "saglik-bakanligi-saglik-turizmi-mevzuati-2026",
     "url": "/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026",
     "category": "Hukuk & Mevzuat",
-    "title": "Sağlık Bakanlığı Sağlık Turizmi Mevzuatı 2026: Hangi Yönetmelikler Geçerli?",
-    "h1": "Sağlık Bakanlığı Sağlık Turizmi Mevzuatı 2026: Hangi Yönetmelikler Geçerli?",
-    "seoTitle": "Sağlık Bakanlığı Sağlık Turizmi Mevzuatı 2026 | Güncel Yönetmelik | Overseas",
-    "metaDesc": "Sağlık Bakanlığı sağlık turizmi mevzuatı: 26 Nisan 2025 Uluslararası Sağlık Turizmi Yönetmeliği, 12 Kasım 2025 Tanıtım Yönetmeliği ve 2026 yasal kurallar.",
+    "title": "Sağlık Bakanlığı Sağlık Turizmi Mevzuatı 2026 Özeti",
+    "h1": "Sağlık Bakanlığı sağlık turizmi mevzuatı 2026: hangi kural geçerli?",
+    "seoTitle": "Sağlık Bakanlığı Sağlık Turizmi Mevzuatı 2026 Özeti",
+    "metaDesc": "Sağlık Bakanlığı sağlık turizmi mevzuatı 2026: yürürlükteki iki yönetmelik, kalkan eski kurallar, hangi işte hangi madde ve yıl sonu kontrol listesi.",
     "primaryKeyword": "sağlık bakanlığı sağlık turizmi",
     "secondaryKeywords": [
       "sağlık turizmi yönetmeliği 2026",
@@ -9533,84 +8990,15 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Hukuki ve Kurumsal Uyum",
     "funnel": "MOFU",
-    "readTime": "11 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "2026 yılı itibarıyla Türkiye'de sağlık turizmini yöneten iki temel Sağlık Bakanlığı düzenlemesi yürürlüktedir: 1) 26 Nisan 2025 tarihli ve 32882 sayılı Uluslararası Sağlık Turizmi Yönetmeliği (2017 yönetmeliğini ilga etmiştir), 2) 12 Kasım 2025 tarihli ve 33075 sayılı Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği (2023 yönetmeliğini ilga etmiştir).",
-    "sections": [
-      {
-        "heading": "Hangi Temel Düzenlemeler Yürürlüktedir?",
-        "paragraphs": [
-          "Türkiye'de sağlık turizmi sektöründe son 18 ayda köklü bir mevzuat reformu yapılmıştır. Eski düzenlemeler olan 2017 Sağlık Turizmi Yönetmeliği ve 29 Temmuz 2023 Tanıtım Yönetmeliği tamamen yürürlükten kalkmıştır.",
-          "2026 yılındaki tüm yetki alma, denetim, hasta kabulü ve tanıtım faaliyetleri 2025 yılında yayımlanan iki yeni temel yönetmelik hükümlerine göre yürütülmektedir."
-        ]
-      },
-      {
-        "heading": "26 Nisan 2025 Uluslararası Sağlık Turizmi Yönetmeliği Önemli Maddeleri",
-        "paragraphs": [
-          "Madde 4: Temel tanımlar; aracı kuruluş, sağlık tesisi, yetki belgesi ve HealthTürkiye portalının yasal statüsü belirlenmiştir.",
-          "Madde 5 ve 6: Sağlık tesislerinin EKİP üzerinden EK-1/A ile, aracı kuruluşların ise USHAŞ üzerinden EK-1/B ile yetki belgesi alma usulleri kurala bağlanmıştır.",
-          "Madde 8: Uluslararası sağlık turizmi birimi kurulması ve personelin yabancı dil yeterlilik standartları düzenlenmiştir.",
-          "Madde 13: Tanıtım ve bilgilendirme faaliyetlerinde genel sağlık tanıtım mevzuatına ve HealthTürkiye portalı entegrasyonuna atıf yapılmıştır."
-        ]
-      },
-      {
-        "heading": "12 Kasım 2025 Tanıtım Yönetmeliğinde Sağlık Turizmi Ayrımı",
-        "paragraphs": [
-          "12 Kasım 2025 tarihli 33075 sayılı yönetmelik ile sağlıkta reklam yasağının sınırları netleştirilmiştir:",
-          "Madde 5: Türkiye içi kitleye sağlık hizmetlerinde açık veya örtülü reklam yapılması kesinlikle yasaktır.",
-          "Madde 7 ve 8: Uluslararası sağlık turizmi yetki belgesine sahip kurumların yurt dışına yönelik yabancı dilde bilgilendirme faaliyetleri reklam yasağının istisnası olarak tanımlanmıştır; ancak bu istisna HealthTürkiye logosu kullanımı ve bilimsel kanıta dayalı anlatım şartlarına bağlanmıştır."
-        ]
-      },
-      {
-        "heading": "Mevzuata Göre Pazarlama Kontrol Listesi",
-        "paragraphs": [
-          "Bir sağlık turizmi kampanyasının Bakanlık denetimlerinden sorunsuz geçmesi için:",
-          "1. Kampanya hedeflemesinde Türkiye IP'lerinin tamamen hariç tutulması.",
-          "2. Fiyat indirimi, 'en iyi klinik', 'sıfır risk garantisi' gibi talep yaratıcı ticari vaatlerden kaçınılması.",
-          "3. Tescilli hekim unvanlarının ve yetki belgesi numarasının açılış sayfasında görünür olması şarttır."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "2023 tarihli tanıtım yönetmeliği hâlâ geçerli midir?",
-        "a": "Hayır. 12 Kasım 2025 tarihli Resmî Gazete'de yayımlanan yönetmeliğin 19. maddesi ile 29 Temmuz 2023 tarihli eski yönetmelik yürürlükten kaldırılmıştır."
-      },
-      {
-        "q": "Sağlık Bakanlığı yetkisiz sağlık turizmi yapanlara ne ceza verir?",
-        "a": "Yetkisiz sağlık turizmi faaliyeti yürüten kurumlara ağır idari para cezası kesilir ve sağlık tesisinin faaliyetleri geçici veya kalıcı olarak durdurulur."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "26.04.2025 Tarihli Uluslararası Sağlık Turizmi Yönetmeliği",
-        "url": "https://resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm"
-      },
-      {
-        "title": "12.11.2025 Tarihli Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği",
-        "url": "https://antalyaism.saglik.gov.tr/TR-366500/saglik-hizmetlerinde-tanitim-ve-bilgilendirme--faaliyetleri-hakkinda-yonetmelik.html"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Sağlık Turizmi Reklam Mevzuatı 2026",
-        "url": "/blog/saglik-turizmi-reklam-mevzuati-2026"
-      },
-      {
-        "title": "Sağlık Turizmi Yetki Belgesi Ana Rehberi",
-        "url": "/saglik-turizmi-yetki-belgesi"
-      },
-      {
-        "title": "Aracı Kuruluş Yetki Şartları",
-        "url": "/blog/saglik-turizmi-araci-kurulus-yetki-belgesi"
-      },
-      {
-        "title": "Sağlık Turizmi Performans Pazarlama Hizmeti",
-        "url": "/hizmetler/performans-pazarlama"
-      }
-    ]
+    "quickAnswer": "Sağlık turizminde 2026’da iki temel yönetmelik geçerlidir. 26 Nisan 2025 tarihli yönetmelik yetki belgesini, sağlık turizmi birimini, kaydı ve denetimi düzenler. 12 Kasım 2025 tarihli yönetmelik sağlıkta tanıtımı düzenler. 2017 tarihli sağlık turizmi ve 2023 tarihli tanıtım yönetmelikleri yürürlükten kalkmıştır.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "B11-TR",
@@ -9711,10 +9099,10 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     "slug": "turkiyede-saglik-turizmi-merkezleri",
     "url": "/blog/turkiyede-saglik-turizmi-merkezleri",
     "category": "Destinasyon Rehberi",
-    "title": "Sağlık Turizmi Merkezleri ve Türkiye’de Yapıldığı Yerler: Destinasyon Rehberi",
-    "h1": "Sağlık Turizmi Merkezleri ve Türkiye’de Yapıldığı Yerler: Destinasyon Rehberi",
-    "seoTitle": "Sağlık Turizmi Merkezleri | Türkiye'de Nerede Yapılır? | Overseas",
-    "metaDesc": "Sağlık turizmi merkezleri nerede bulunur? Türkiye'de sağlık turizmi yapılan şehirler, yetkili klinik doğrulama, HealthTürkiye listesi ve şehir branş analizi.",
+    "title": "Sağlık Turizmi Merkezleri: Türkiye’de Nerede Yapılır?",
+    "h1": "Sağlık turizmi merkezleri Türkiye’de nerelerde bulunur?",
+    "seoTitle": "Sağlık Turizmi Merkezleri: Türkiye’de Nerede Yapılır?",
+    "metaDesc": "Sağlık turizmi merkezleri nerede? İstanbul, Antalya, İzmir, Ankara ve Bursa’daki yetkili tesis sayıları, şehir farkları ve yetki kontrolünün adımları.",
     "primaryKeyword": "sağlık turizmi merkezleri",
     "secondaryKeywords": [
       "sağlık turizmi nerelerde yapılır",
@@ -9723,86 +9111,25 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Destinasyon ve Lokasyon Sorgusu",
     "funnel": "MOFU",
-    "readTime": "9 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Türkiye'de sağlık turizmi merkezleri başta İstanbul, Antalya, İzmir, Ankara, Bursa ve Muğla olmak üzere doğrudan uçuş ağına ve akredite sağlık altyapısına sahip büyükşehirlerde yoğunlaşmıştır. T.C. Sağlık Bakanlığı onaylı yetkili sağlık tesisleri ve merkezleri resmî olarak HealthTürkiye portalı üzerinden sorgulanabilir.",
-    "sections": [
-      {
-        "heading": "Sağlık Turizmi Nerelerde Gerçekleşir?",
-        "paragraphs": [
-          "Sağlık turizmi faaliyetleri rastgele muayenehanelerde değil; Sağlık Bakanlığı'ndan Uluslararası Sağlık Turizmi Yetki Belgesi almış ruhsatlı hastaneler, tıp merkezleri ve polikliniklerde yürütülür.",
-          "Türkiye'de uluslararası hasta kabul eden yetkili kurumların %80'den fazlası havalimanı ve otel entegrasyonu güçlü olan metropollerde yer alır."
-        ]
-      },
-      {
-        "heading": "Şehir ve Branş Odak Haritası",
-        "paragraphs": [
-          "Şehirlerin öne çıkan branş uzmanlıkları:",
-          "1. İstanbul: Saç ekimi, genel cerrahi, onkoloji, estetik plastik cerrahi ve organ nakli.",
-          "2. Antalya: Dental turizm (diş klinikleri), estetik cerrahi, saç ekimi ve göz tedavileri.",
-          "3. İzmir: Butik diş tedavileri, obezite cerrahisi ve termal sağlık turizmi.",
-          "4. Ankara: Üniversite ve araştırma hastaneleriyle ileri cerrahi, tüp bebek ve genel hastane operasyonları.",
-          "5. Bursa & Afyonkarahisar: Termal sağlık turizmi, romatoloji ve medikal rehabilitasyon merkezleri."
-        ]
-      },
-      {
-        "heading": "Yetkili Klinik ve Merkez Nasıl Sorgulanır?",
-        "paragraphs": [
-          "Uluslararası hastaların ve aracı kuruluşların güvenliği için Sağlık Bakanlığı 'HealthTürkiye' platformunu kurmuştur. HealthTürkiye portalında yer almayan bir kliniğin yabancı hasta kabul yetkisi bulunmamaktadır.",
-          "Doğrulama yapılırken kliniğin tescilli ticaret unvanı, ruhsat numarası ve EK-3/A yetki belgesi tarihi portal üzerinden teyit edilir."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "Sağlık turizmi merkezi resmî bir unvan mıdır?",
-        "a": "Hukuken 'Sağlık Turizmi Merkezi' adında ayrı bir ruhsat türü yoktur; yetkilendirilmiş hastane, tıp merkezi veya poliklinikler bu kapsamda merkez olarak adlandırılır."
-      },
-      {
-        "q": "En çok sağlık turisti çeken il hangisidir?",
-        "a": "Türkiye'ye gelen uluslararası hastaların en büyük bölümü İstanbul ve Antalya illerindeki yetkili sağlık tesislerinde tedavi olmaktadır."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "HealthTürkiye Onaylı Sağlık Hizmeti Sağlayıcıları",
-        "url": "https://healthturkiye.gov.tr/certificated-health-service-providers"
-      },
-      {
-        "title": "Sağlık Bakanlığı Sağlık Hizmetleri Genel Müdürlüğü",
-        "url": "https://shgmturizmdb.saglik.gov.tr/"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Türkiye'de Sağlık Turizmi Sektör Yapısı",
-        "url": "/blog/turkiyede-saglik-turizmi"
-      },
-      {
-        "title": "Antalya Sağlık Turizmi Ekosistemi",
-        "url": "/antalya-saglik-turizmi"
-      },
-      {
-        "title": "Sağlık Turizmi Yetki Belgesi Ana Rehberi",
-        "url": "/saglik-turizmi-yetki-belgesi"
-      },
-      {
-        "title": "Yetkili Aracı Kuruluş Doğrulama Rehberi",
-        "url": "/blog/turkiyede-saglik-turizmi-yapan-acentalar"
-      }
-    ]
+    "quickAnswer": "Türkiye’de sağlık turizmi; yetki belgesi olan hastane, tıp merkezi, poliklinik ve muayenehanelerde yapılır. Bakanlık listelerinde İstanbul’da 2.198, Antalya’da 558, İzmir’de 338, Ankara’da 334 ve Bursa’da 77 yetkili tesis saydık. “Sağlık turizmi merkezi” adında ayrı bir ruhsat türü yoktur.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "B17-TRACENTA",
     "slug": "turkiyede-saglik-turizmi-yapan-acentalar",
     "url": "/blog/turkiyede-saglik-turizmi-yapan-acentalar",
     "category": "Acenta & Doğrulama",
-    "title": "Türkiye'de Sağlık Turizmi Yapan Acentalar: Yetki Listesi Nasıl Doğrulanır?",
-    "h1": "Türkiye'de Sağlık Turizmi Yapan Acentalar: Yetki Listesi Nasıl Doğrulanır?",
-    "seoTitle": "Türkiye'de Sağlık Turizmi Yapan Acentalar | Resmî Liste Doğrulama | Overseas",
-    "metaDesc": "Türkiye'de sağlık turizmi yapan acentalar listesi: USHAŞ ve HealthTürkiye yetkili aracı kuruluş sicili nasıl sorgulanır? Yetki belgesi kontrol adımları.",
+    "title": "Türkiye’de Sağlık Turizmi Yapan Acentalar ve Listesi",
+    "h1": "Türkiye’de sağlık turizmi yapan acentalar: resmî liste nasıl okunur?",
+    "seoTitle": "Türkiye’de Sağlık Turizmi Yapan Acentalar ve Listesi",
+    "metaDesc": "Türkiye’de sağlık turizmi yapan acentalar listesi nerede? USHAŞ yetkili acentaları HealthTürkiye’de doğrulama, unvan kontrolü ve belgesizde yaptırım.",
     "primaryKeyword": "türkiye'de sağlık turizmi yapan acentalar",
     "secondaryKeywords": [
       "sağlık turizmi acentaları listesi",
@@ -9811,77 +9138,15 @@ export const SEO_ARTICLES: SeoArticleItem[] = [
     ],
     "searchIntent": "Güven ve Doğrulama Sorgusu",
     "funnel": "MOFU",
-    "readTime": "9 dk okuma",
-    "publishedDate": "19 Ekim 2026",
+    "readTime": "3 dk okuma",
+    "publishedDate": "27 Aralık 2026",
     "author": "Overseas Marketing",
     "reviewer": "",
-    "quickAnswer": "Türkiye'de sağlık turizmi yapan acentalar; T.C. Sağlık Bakanlığı ve USHAŞ tarafından tescillenmiş yetkili aracı kuruluşlardır. Resmî ve güncel yetkili acenta listesi münhasıran devletin resmî portalı olan HealthTürkiye (healthturkiye.gov.tr) üzerinden sorgulanabilir. İnternetteki uydurma 'en iyi 10 acente' blog listelerine itibar edilmemelidir.",
-    "sections": [
-      {
-        "heading": "Türkiye Genelindeki Aracı Kuruluşları Nereden Bulabilirsiniz?",
-        "paragraphs": [
-          "Türkiye'de sağlık turizmi yetkisine sahip yüzlerce aracı kuruluş bulunmaktadır. Bu kuruluşlar İstanbul, Antalya, İzmir, Ankara ve Muğla gibi turizm merkezlerinde konuşlanmıştır.",
-          "Yabancı hastalar veya klinik yöneticileri yetkili acenta listesini ararken ticari SEO amacıyla açılmış sahte sıralama sitelerine değil; Sağlık Bakanlığı’nın resmî kayıtlarına başvurmalıdır."
-        ]
-      },
-      {
-        "heading": "Yetki Numarası ve Tüzel Kişilik Eşleşmesi Nasıl Kontrol Edilir?",
-        "paragraphs": [
-          "1. HealthTürkiye portalında 'Yetkili Aracı Kuruluşlar' sekmesi açılır.",
-          "2. Firmanın vergi levhasındaki resmî ticaret unvanı aratılır.",
-          "3. Firmanın internet sitesindeki unvanı ile USHAŞ yetki belgesindeki unvan karşılaştırılır; yönetmelik ikisinin uyumlu olmasını ister.",
-          "4. Tescilli olmayan veya belgesi askıya alınmış kurumlarla kesinlikle sözleşme imzalanmamalıdır."
-        ]
-      },
-      {
-        "heading": "Overseas Marketing Acente Listesinde Neden Yer Almaz?",
-        "paragraphs": [
-          "Overseas Marketing bir sağlık turizmi aracı kuruluşu veya seyahat acentası DEĞİLDİR. Overseas Marketing; sağlık tesislerine ve yetkili aracı kuruluşlara uluslararası hasta kazanımı, performans reklamcılığı ve CRM yazılımı danışmanlığı veren bir teknoloji ajansıdır."
-        ]
-      }
-    ],
-    "faqs": [
-      {
-        "q": "İnternetteki 'En İyi Sağlık Turizmi Acentaları' listeleri resmî midir?",
-        "a": "Hayır. Bu listeler genellikle ajansların veya web sitelerinin ticari reklam amaçlı hazırladığı içeriklerdir; resmî geçerliliği yoktur. Resmî tek kaynak HealthTürkiye portalıdır."
-      },
-      {
-        "q": "Belgesiz acentaya hasta yönlendiren hekime ceza uygulanır mı?",
-        "a": "Evet. 2025 yönetmeliği hem yetkisiz aracıya hem de onunla çalışan sağlık tesisine ağır yaptırımlar öngörmüştür."
-      }
-    ],
-    "officialSources": [
-      {
-        "title": "HealthTürkiye Yetkili Aracı Kuruluşlar Sorgulama",
-        "url": "https://healthturkiye.gov.tr/certificated-health-service-providers"
-      },
-      {
-        "title": "USHAŞ Uluslararası Sağlık Hizmetleri A.Ş.",
-        "url": "https://www.ushas.gov.tr/"
-      }
-    ],
-    "internalLinks": [
-      {
-        "title": "Antalya Sağlık Turizmi Acentaları",
-        "url": "/antalya-saglik-turizmi/acentalari"
-      },
-      {
-        "title": "Aracı Kuruluş Yetki Belgesi Şartları",
-        "url": "/blog/saglik-turizmi-araci-kurulus-yetki-belgesi"
-      },
-      {
-        "title": "Sağlık Turizmi Acentası Nasıl Kurulur?",
-        "url": "/saglik-turizmi-acentesi-acmak"
-      },
-      {
-        "title": "Türkiye'de Sağlık Turizmi Sektör Rehberi",
-        "url": "/blog/turkiyede-saglik-turizmi"
-      },
-      {
-        "title": "Yetkili Aracı Kuruluşlar İçin Büyüme Ajansı",
-        "url": "/saglik-turizmi-araci-kurulus-pazarlama"
-      }
-    ]
+    "quickAnswer": "Türkiye’de sağlık turizmi yapan acentaların mevzuattaki adı yetkili aracı kuruluştur. Yetki belgesini USHAŞ verir, güncel sağlık turizmi acentaları listesi HealthTürkiye portalında yayımlanır. Şirketin tam ticari unvanını listede arayın, belgeyi isteyin ve sitedeki adla karşılaştırın. “En iyi acentalar” listeleri resmî değildir.",
+    "sections": [],
+    "faqs": [],
+    "officialSources": [],
+    "internalLinks": []
   },
   {
     "id": "B20-AI",
