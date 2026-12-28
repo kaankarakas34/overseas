@@ -4,7 +4,9 @@ Tarih: 28.12.2026. Kaynak: GA4 Data API, salt okunur hizmet hesabı. Dönem aksi
 
 ## Başvuru
 
-- Yıl başından beri canlı sitede kayıtlı ilk form başvurusu 28.12.2026'da geldi. Kaynak Google araması; ziyaret `/almanya-saglik-turizmi-reklamlari` sayfasında başladı, `/referanslar` sayfasından geçti, form `/hizmetler` sayfasında gönderildi. Başvurunun niteliği bilinmiyor.
+- Yıl başından beri canlı sitede kayıtlı ilk form başvurusu 28.12.2026'da geldi. Kaynak Google araması; oturumun ilk kaydı `/almanya-saglik-turizmi-reklamlari` sayfasında, ziyaretçi `/referanslar` sayfasından geçti, form `/hizmetler` sayfasında gönderildi. Analytics'in giriş sayfası alanı ise `/referanslar` diyor; günün verisi kesinleşince yeniden bakılmalı. Başvurunun niteliği bilinmiyor.
+- E-postanın ulaştığını kullanıcı doğruladı: form, e-posta ve ölçüm zinciri gerçek bir başvuruyla çalıştı.
+- Haftalık rapor artık başvuruyu, WhatsApp tıklamasını, giriş sayfasını, kaynağı ve 404 adreslerini de yazıyor (`scripts/weeklySearchCheck.mjs`).
 - WhatsApp tıklaması: 5 (Kasım 3, Aralık 2).
 - Sınır: form ölçümü site sürümleri arasında değişti; eski dönemdeki sıfır, başvuru olmadığını kanıtlamaz.
 

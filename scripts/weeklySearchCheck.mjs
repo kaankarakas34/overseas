@@ -1,4 +1,4 @@
-// Haftalık arama kontrolü (SORGU-06). Yalnız okur: Search Console performansı + URL denetimi.
+// Haftalık arama kontrolü (SORGU-06). Yalnız okur: Search Console performansı, URL denetimi, Analytics başvuruları.
 // Çalıştırma: node scripts/weeklySearchCheck.mjs [YYYY-AA-GG]
 // Canlı siteye istek göndermez; açık adres kontrolü site haritası ve vercel.json üzerinden yapılır.
 // Anahtar repoda durmaz: OVERSEAS_GSC_KEY ya da ~/.config/overseas-seo/google-service-account.json
@@ -18,7 +18,7 @@ const call = (url, options = {}) => fetch(url, { ...options, signal: AbortSignal
 const key = JSON.parse(fs.readFileSync(process.env.OVERSEAS_GSC_KEY ?? path.join(os.homedir(), '.config/overseas-seo/google-service-account.json'), 'utf8'));
 const part = value => Buffer.from(JSON.stringify(value)).toString('base64url');
 const now = Math.floor(Date.now() / 1000);
-const unsigned = `${part({ alg: 'RS256', typ: 'JWT' })}.${part({ iss: key.client_email, scope: 'https://www.googleapis.com/auth/webmasters.readonly', aud: 'https://oauth2.googleapis.com/token', iat: now, exp: now + 3000 })}`;
+const unsigned = `${part({ alg: 'RS256', typ: 'JWT' })}.${part({ iss: key.client_email, scope: 'https://www.googleapis.com/auth/webmasters.readonly https://www.googleapis.com/auth/analytics.readonly', aud: 'https://oauth2.googleapis.com/token', iat: now, exp: now + 3000 })}`;
 const assertion = `${unsigned}.${crypto.sign('RSA-SHA256', Buffer.from(unsigned), key.private_key).toString('base64url')}`;
 const token = await (await call('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion }) })).json();
 if (!token.access_token) throw new Error(`Google girişi başarısız: ${token.error}`);
@@ -49,6 +49,28 @@ const [totals, queries, pages, pairs, prevTotals, prevQueries, prevPages] = awai
 
 const byDevice = await query(start, last, ['date', 'device']);
 
+// Analytics (TECH-11): bugünden önceki 7 tam gün. Yalnız canlı alan adı sayılır; okunamazsa rapor yine yazılır.
+const GA = '440460658';
+const gaStart = shift(today, -7);
+const gaEnd = shift(today, -1);
+const exact = (fieldName, value) => ({ filter: { fieldName, stringFilter: { value } } });
+const report = async (dimensions, metrics, extra = []) => {
+  const data = await (await call(`https://analyticsdata.googleapis.com/v1beta/properties/${GA}:runReport`, { method: 'POST', headers, body: JSON.stringify({ dateRanges: [{ startDate: gaStart, endDate: gaEnd }], dimensions: dimensions.map(name => ({ name })), metrics: metrics.map(name => ({ name })), dimensionFilter: { andGroup: { expressions: [exact('hostName', 'www.overseas.marketing'), ...extra] } }, limit: 1000 }) })).json();
+  if (data.error) throw new Error(data.error.message);
+  return (data.rows ?? []).map(row => [...(row.dimensionValues ?? []).map(item => item.value), ...row.metricValues.map(item => +item.value)]);
+};
+let analytics;
+let analyticsError = '';
+try {
+  const [leads, visits, google, missing] = await Promise.all([
+    report(['date', 'eventName', 'landingPage', 'pagePath', 'sessionSource'], ['eventCount'], [{ filter: { fieldName: 'eventName', inListFilter: { values: ['generate_lead', 'whatsapp_click'] } } }]),
+    report(['country'], ['sessions', 'engagedSessions']),
+    report(['landingPage'], ['sessions', 'engagedSessions'], [exact('sessionSource', 'google'), exact('sessionMedium', 'organic')]),
+    report(['pagePath'], ['screenPageViews'], [{ filter: { fieldName: 'pageTitle', stringFilter: { matchType: 'BEGINS_WITH', value: '404' } } }]),
+  ]);
+  analytics = { period: [gaStart, gaEnd], leads: leads.sort(), visits, google, missing };
+} catch (error) { analyticsError = error.message.slice(0, 160); }
+
 const sitemap = [...fs.readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)/g)].map(match => match[1]);
 const live = new Set(sitemap.map(url => new URL(url).pathname));
 const redirects = new Set(JSON.parse(fs.readFileSync('vercel.json', 'utf8')).redirects.map(rule => rule.source));
@@ -77,7 +99,7 @@ await Promise.all(Array.from({ length: 24 }, async () => {
 fs.mkdirSync(OUT, { recursive: true });
 const before = fs.readdirSync(OUT).filter(name => /^\d{4}-\d\d-\d\d\.json$/.test(name) && name < `${today}.json`).sort().at(-1);
 const previous = before && JSON.parse(fs.readFileSync(`${OUT}/${before}`, 'utf8'));
-const snapshot = { date: today, period: [start, last], days, totals: totals[0], queries: queries.map(row => [row.keys[0], row.impressions, row.clicks, +row.position.toFixed(1)]), pages: pages.map(row => [strip(row.keys[0]), row.impressions, row.clicks, +row.position.toFixed(1)]), index };
+const snapshot = { date: today, period: [start, last], days, totals: totals[0], queries: queries.map(row => [row.keys[0], row.impressions, row.clicks, +row.position.toFixed(1)]), pages: pages.map(row => [strip(row.keys[0]), row.impressions, row.clicks, +row.position.toFixed(1)]), index, analytics };
 fs.writeFileSync(`${OUT}/${today}.json`, `${JSON.stringify(snapshot)}\n`);
 
 const num = value => value.toFixed(1).replace('.', ',');
@@ -89,6 +111,26 @@ for (const [state] of Object.values(index)) count[state] = (count[state] ?? 0) +
 const group = state => /bilinmiyor|Keşfedildi/.test(state) ? 'Henüz okunmadı' : state;
 const failed = Object.entries(index).filter(([, [, fetchState, robots]]) => !['SUCCESSFUL', 'PAGE_FETCH_STATE_UNSPECIFIED', undefined].includes(fetchState) || robots === 'DISALLOWED');
 const changed = previous ? Object.entries(index).filter(([p, [state]]) => previous.index[p] && group(previous.index[p][0]) !== group(state)).map(([p, [state]]) => `\`${p}\`: ${previous.index[p][0]} → ${state}`) : [];
+const sum = (rows, column) => rows.reduce((total, row) => total + row[column], 0);
+const cell = value => value.replaceAll('|', '\\|');
+const analyticsText = analytics ? `Dönem: ${gaStart} – ${gaEnd}. Yalnız \`www.overseas.marketing\`. Bot ziyaretleri toplamın içinde olabilir. Önceki haftalarla karşılaştırma için önceki rapora bakılır.
+
+- Form başvurusu: ${sum(analytics.leads.filter(row => row[1] === 'generate_lead'), 5)}
+- WhatsApp tıklaması: ${sum(analytics.leads.filter(row => row[1] === 'whatsapp_click'), 5)}
+- Oturum: ${sum(analytics.visits, 1)} (etkileşimli ${sum(analytics.visits, 2)}); Türkiye ${sum(analytics.visits.filter(row => row[0] === 'Türkiye' || row[0] === 'Turkey'), 1)}
+- Google aramasından: ${sum(analytics.google, 1)} (etkileşimli ${sum(analytics.google, 2)})
+${analytics.leads.length ? `
+| Gün | Tür | Giriş sayfası | Gönderilen sayfa | Kaynak | Adet |
+|---|---|---|---|---|--:|
+${analytics.leads.map(([date, name, landing, page, source, total]) => `| ${date.replace(/(\d{4})(\d\d)(\d\d)/, '$1-$2-$3')} | ${name === 'generate_lead' ? 'Form' : 'WhatsApp'} | ${cell(landing)} | ${cell(page)} | ${cell(source)} | ${total} |`).join('\n')}
+` : ''}
+Google'dan etkileşimli girişler:
+
+${list(analytics.google.filter(row => row[2]).sort((a, b) => b[2] - a[2]).slice(0, 10).map(row => `\`${row[0]}\`: ${row[2]}`))}
+
+404 görülen adresler:
+
+${list(analytics.missing.sort((a, b) => b[1] - a[1]).slice(0, 20).map(row => `\`${row[0]}\`: ${row[1]} görüntüleme`))}` : `Okunamadı: ${analyticsError}`;
 const known = new Set(prevQueries.map(row => row.keys[0]));
 const seen = new Set(pages.map(row => strip(row.keys[0])));
 const ranked = queries.filter(row => row.position >= 4 && row.position <= 15).sort((a, b) => b.impressions - a.impressions);
@@ -99,6 +141,10 @@ Dönem: ${start} – ${last} (${length} gün). Kaynak: Search Console, \`node sc
 
 - Bu dönem: ${line(totals[0])}
 - Önceki eşit dönem: ${comparable ? line(prevTotals[0]) : `karşılaştırılamaz; mülkte veri ${days[0].date} tarihinde başlıyor`}
+
+## Başvuru ve ziyaret (Analytics)
+
+${analyticsText}
 
 ## Gün ve cihaz
 
@@ -143,4 +189,4 @@ ${Object.entries(count).sort((a, b) => b[1] - a[1]).map(([state, total]) => `| $
 
 Önceki kontrole göre değişen: ${previous ? `\n\n${list(changed)}` : 'ilk kayıt.'}
 ${errors.length ? `\nDenetlenemeyen adresler:\n\n${list(errors)}\n` : ''}`);
-console.log(`${OUT}/${today}.md`, line(totals[0]), JSON.stringify(count), 'hata', errors.length);
+console.log(`${OUT}/${today}.md`, line(totals[0]), JSON.stringify(count), 'hata', errors.length, 'başvuru', analytics ? sum(analytics.leads.filter(row => row[1] === 'generate_lead'), 5) : `okunamadı: ${analyticsError}`);
