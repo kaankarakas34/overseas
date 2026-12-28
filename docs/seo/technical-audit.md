@@ -37,6 +37,16 @@ Yöntem: Lighthouse 13.9.1, mobil, `--throttling-method=devtools` (yavaş ağ ve
 - Sınır: ölçüm ekran kartı olmadan yapıldı; cam efektleri ve küre TBT'yi yükseltir. Header ve menü değiştirilmedi. Gerçek kullanıcı verisi (CrUX) ve INP hâlâ yok.
 - Geri alma: "perf: mobil açılışı hızlandır" commit'i tek başına geri alınabilir.
 
+### Üçüncü hız turu (28 Aralık 2026, `18d5c26`)
+
+- Bulgu: statik sayfada giriş paragrafı, açıklama ve yazar satırının altındaydı; asıl sayfada başlığın hemen altında. Metin yer değiştirince en büyük içerik (LCP) ikinci kez, geç sayılıyordu.
+- Yapılan: rehber ve doktor sayfalarının statik metni asıl sayfayla aynı sıraya ve ölçüye getirildi; ekranın altındaki statik bölümlerin yerleşimi erteleniyor. Kelime kaybı yok (231 HTML dosyasında kelime listesi aynı).
+- Yerel karşılaştırma (aynı koşul, dönüşümlü üç tur, ortanca LCP): `/blog/ingiltere-sac-ekimi-reklam-stratejisi` 3,7 → 2,1 sn; `/doktor-marka-yonetimi` 3,5 → 2,1; `/saglik-turizmi/acentalari` 3,7 → 2,1. Bu son deneme yarım punto büyük yazıyla yapıldı; yayımlanan sürüm bir önceki punto, saç ekimi yazısında LCP ilk çizimle aynı anda.
+- Tarama (186 sayfa, kısıtsız): LCP'si ikinci çizimde sayılan sayfa 37 → 8. Eski taramada 9 sayfa hata verdi; o yüzden 37 eksik sayım olabilir. Kalan yedi rehberde fark yüzde 1–4; sekizinci `/ulkeler`.
+- Canlı Lighthouse, saç ekimi yazısı (devtools modu, beş tur): puan 52–77, ortanca 62; LCP 2,4–4,1, ortanca 3,3 sn; TBT ortanca 872 ms. Aynı günün önceki ölçümü 52 / 4,7 / 1553 (üç tur). Ağ ikinci ölçümde daha yavaştı; sayılar oynak. Her turda LCP ilk çizimle aynı anda.
+- Açık: TBT. Sürenin çoğu JavaScript değil, stil ve yerleşim hesabı; bu tur onu belirgin değiştirmedi (yerel fark ölçüm oynaması içinde). CrUX ve INP verisi yok.
+- Geri alma: `18d5c26` tek başına geri alınabilir.
+
 ## TECH-05 · Ham ve işlenmiş HTML
 
 Yöntem: `scripts/auditRenderParity.mjs`. Sitemap'teki her adres bir kez JavaScript kapalı, bir kez açık okunur. Googlebot mobil kullanıcı adı kullanılır, Türkçe sürüm denetlenir.
