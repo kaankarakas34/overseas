@@ -1160,10 +1160,10 @@ sağlık turizmi hedef pazar,S06,/blog/uluslararasi-seo-hedef-ulke-secimi,requir
 uluslararası SEO hedef ülke,S06,/blog/uluslararasi-seo-hedef-ulke-secimi,required,CNT-03
 uluslararası SEO hedef ülke seçimi,S06,/blog/uluslararasi-seo-hedef-ulke-secimi,primary,CNT-03
 yerel anahtar kelime,S06,/blog/uluslararasi-seo-hedef-ulke-secimi,required,CNT-03
-AI görünürlük,S07,/saglik-turizmi/seo-geo-stratejisi,required,CNT-02
-sağlık turizmi GEO stratejisi,S07,/saglik-turizmi/seo-geo-stratejisi,required,CNT-02
-sağlık turizmi SEO GEO,S07,/saglik-turizmi/seo-geo-stratejisi,required,CNT-02
-sağlık turizmi SEO ve GEO stratejisi,S07,/saglik-turizmi/seo-geo-stratejisi,primary,CNT-02
+AI görünürlük,S07,/blog/geo-ile-seo-arasindaki-fark,required,CNT-02
+sağlık turizmi GEO stratejisi,S07,/blog/geo-ile-seo-arasindaki-fark,required,CNT-02
+sağlık turizmi SEO GEO,S07,/blog/geo-ile-seo-arasindaki-fark,required,CNT-02
+sağlık turizmi SEO ve GEO stratejisi,S07,/blog/geo-ile-seo-arasindaki-fark,primary,CNT-02
 GEO içerik yazımı,S08,/blog/saglik-iceriklerinde-e-e-a-t-ve-tibbi-inceleme,required,CNT-02
 YMYL sağlık SEO,S08,/blog/saglik-iceriklerinde-e-e-a-t-ve-tibbi-inceleme,required,CNT-02
 doktor uzmanlık içeriği,S08,/blog/saglik-iceriklerinde-e-e-a-t-ve-tibbi-inceleme,required,CNT-02

@@ -11,7 +11,7 @@ Overseas İstanbul'da, sağlık turizmi alanında çalışan bir dijital pazarla
 | [keyword-task-map.csv](keyword-task-map.csv) | 1.283 ifadenin her biri: hedef sayfa ve Notion görevi |
 | [icerik-plani.csv](icerik-plani.csv) | 132 sayfa: sıra, iş, ana sorgu, önerilen H1 ve H2'ler |
 | [ic-link-plani.csv](ic-link-plani.csv) | 836 bağlantı önerisi: kaynak, hedef, bağlantı metni, uygulama dalgası |
-| [keyword-url-map.csv](keyword-url-map.csv) | 15 ana sorgunun Search Console kanıtı |
+| [keyword-url-map.csv](keyword-url-map.csv) | 15 ana sorgunun sahibi ve eski Search Console mülkündeki kaydı (bugünkü www sitesinin performansı değil) |
 
 Ayrıntılı brifler `seogeo/Overseas_Project/Reference_Archive_2026-12-17/01_SEO_GEO_V2/` klasöründe, brif koduyla aranır. Bu belgeyle çelişirlerse bu belge geçerlidir.
 
