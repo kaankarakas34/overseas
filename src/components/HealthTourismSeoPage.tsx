@@ -15,6 +15,7 @@ import type { ServiceItem } from '../data/masterPlanData';
 import { EvidenceBox } from './EvidenceBox';
 import { JsonLdSchema } from './JsonLdSchema';
 import { SEOHead } from './SEOHead';
+import { FIRST_PUBLISHED } from '../data/firstPublished.mjs';
 import { SERVICE_RELATIONS } from '../data/serviceRelations';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { Breadcrumbs } from './ui/breadcrumbs';
@@ -31,6 +32,21 @@ function Rich({ text }: { text: string }) {
         ? <Link key={index} to={part.href} className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">{part.text}</Link>
         : <React.Fragment key={index}>{part.text}</React.Fragment>)}
     </>
+  );
+}
+
+/** Article şemasındaki yazar ve tarihlerin okura görünen karşılığı (TECH-15). */
+function Byline({ path, updated, lang }: { path: string; updated: string; lang: 'tr' | 'en' }) {
+  const published = (FIRST_PUBLISHED as Record<string, string>)[path];
+  const day = (iso: string) => (
+    <time dateTime={iso}>{new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso))}</time>
+  );
+  return (
+    <p className="mt-6 flex flex-wrap gap-x-5 gap-y-1 text-[15px] leading-[1.6] text-[var(--om-muted)]">
+      <span>{lang === 'en' ? 'Prepared by' : 'Hazırlayan'}: <Link to="/hakkimizda" className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">Overseas Marketing</Link></span>
+      {published && <span>{lang === 'en' ? 'Published' : 'Yayın'}: {day(published)}</span>}
+      {updated !== published && <span>{lang === 'en' ? 'Last updated' : 'Son güncelleme'}: {day(updated)}</span>}
+    </p>
   );
 }
 
@@ -98,6 +114,7 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
         <header className="max-w-[900px]">
           <h1 className="text-[36px] font-semibold leading-[1.08] text-[var(--om-navy)] sm:text-[56px] text-balance">{page.h1}</h1>
           <p className="mt-6 max-w-[720px] text-[18px] leading-[1.65] text-[var(--om-muted)] sm:text-[20px]">{page.lede}</p>
+          {'guide' in page && <Byline path={page.path} updated={page.updated} lang={lang} />}
           <button type="button" onClick={onOpenConsultation} className="om-btn om-btn-primary mt-8">
             {page.cta.button} <ArrowRight size={18} aria-hidden="true" />
           </button>

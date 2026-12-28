@@ -1045,6 +1045,14 @@ const breadcrumbHtml = page => {
   return `<nav aria-label="Breadcrumb">${parents.map(({ name, item }) => `<a href="${navEscape(item.replace(BASE_DOMAIN, '') || '/')}">${navEscape(name)}</a>`).join(' / ')}</nav>`;
 };
 
+// Rehberin yazar ve tarih satırı; değerler sayfanın kendi Article verisinden gelir (TECH-15).
+const bylineHtml = page => {
+  const article = (page?.schemas ?? []).map(json => JSON.parse(json)).find(schema => schema['@type'] === 'Article');
+  if (!article?.dateModified) return '';
+  const day = iso => `<time datetime="${iso}">${new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso))}</time>`;
+  return `<p>Hazırlayan: <a href="/hakkimizda">${navEscape(article.author.name)}</a> · Yayın: ${day(article.datePublished)}${article.dateModified === article.datePublished ? '' : ` · Son güncelleme: ${day(article.dateModified)}`}</p>`;
+};
+
 const renderedPages = new Map(await Promise.all(ROUTES.filter(route => !route.isAuthorProfile)
   .map(async route => [route.path, await readPage(route)])));
 
@@ -1166,6 +1174,7 @@ for (const route of ROUTES) {
         <p style="color: #595F69; margin-bottom: 24px;">${route.description}</p>
         <div style="margin-top: 24px; line-height: 1.6; color: #222222;">
           ${route.article ? `<p>Hazırlayan: ${navEscape(route.article.author)}${route.article.reviewer ? ` · İnceleyen: ${navEscape(route.article.reviewer)}` : ''} · Yayın: ${navEscape(route.article.publishedDate)}</p>` : ''}
+          ${bylineHtml(page)}
           ${route.content}
           ${route.article ? `<section><h2>Kaynaklar</h2><ul>${route.article.officialSources
             .filter(source => /^https?:\/\//i.test(source.url))

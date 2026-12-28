@@ -268,7 +268,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
               <span>Kaynaklar</span>
             </div>
             <p className="text-[16px] text-om-muted">
-              Bu rehberdeki bilgiler Sağlık Bakanlığı ve yetkili kamu kurumlarının resmî mevzuat ve duyurularından doğrulanmıştır:
+              Bu rehberde yararlanılan kaynaklar:
             </p>
             <div className="flex flex-wrap gap-3 pt-2">
               {article.officialSources.map((src, idx) => (

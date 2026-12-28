@@ -142,6 +142,9 @@ export const AGENCY_GUIDE_PAGE = {
   },
 };
 
+// Görsel yalnız rehberin kendi içinde görünüyorsa bildirilir; genel görsel konmaz (GEO-08).
+const articleImage = page => page.sections.find(section => section.image)?.image.name;
+
 export const guideArticleSchema = page => ({
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -151,6 +154,7 @@ export const guideArticleSchema = page => ({
   datePublished: FIRST_PUBLISHED[page.path],
   dateModified: page.updated,
   mainEntityOfPage: `https://www.overseas.marketing${page.path}`,
+  image: articleImage(page) && `https://www.overseas.marketing/images/${articleImage(page)}-1200.webp`,
   author: { '@type': 'Organization', '@id': 'https://www.overseas.marketing/#organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
   publisher: { '@type': 'Organization', '@id': 'https://www.overseas.marketing/#organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
 });
