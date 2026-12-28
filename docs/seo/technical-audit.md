@@ -47,6 +47,24 @@ Yöntem: Lighthouse 13.9.1, mobil, `--throttling-method=devtools` (yavaş ağ ve
 - Açık: TBT. Sürenin çoğu JavaScript değil, stil ve yerleşim hesabı; bu tur onu belirgin değiştirmedi (yerel fark ölçüm oynaması içinde). CrUX ve INP verisi yok.
 - Geri alma: `18d5c26` tek başına geri alınabilir.
 
+### Dördüncü hız turu (28 Aralık 2026, `7207bc6`)
+
+- Bulgu: telefonda uzun süren işlerin ana nedeni JavaScript değil, bütün sayfanın tek seferde yerleştirilmesi.
+- Yapılan: telefonda (767 px ve altı), yalnız sitenin ilk açılan sayfasında, uzun kart listeleri ve sayfa altı ekrana yaklaşınca yerleşiyor (`content-visibility`). Metin HTML'de durur.
+- Yerel ölçüm (4 kat yavaş işlemci, dönüşümlü beşer tur, ortanca, eski → yeni):
+
+| Sayfa | Uzun iş (ms) | Stil + yerleşim (ms) |
+|---|---|---|
+| /blog | 1279 → 681 | 2712 → 1615 |
+| /sac-ekimi-reklam-ajansi | 450 → 308 | 1617 → 1303 |
+| /saglik-turizmi-yetki-belgesi | 465 → 465 | 1787 → 1472 |
+
+- LCP'de belirgin değişim yok. Ana sayfada kazanç ölçülmedi.
+- Vazgeçilen: aynı kuralı metin bölümlerine de vermek. Yerleşim süresini azaltıyordu, ama içindekiler bağlantısı yetki belgesi sayfasında 398 piksel yanlış yerde duruyordu.
+- Kontrol: dokuz görünümde sayfa boyu aynı, farklar yazı kenarı yuvarlaması; içindekiler bağlantıları ve blogdan geri dönüş eski sürümle aynı yerde.
+- Açık: canlı Lighthouse yinelenmedi, CrUX ve INP verisi yok. Mobil gösterim düşüşünün (SORGU-06) hızdan kaynaklandığı kanıtlanmadı.
+- Geri alma: `7207bc6` tek başına geri alınabilir.
+
 ## TECH-05 · Ham ve işlenmiş HTML
 
 Yöntem: `scripts/auditRenderParity.mjs`. Sitemap'teki her adres bir kez JavaScript kapalı, bir kez açık okunur. Googlebot mobil kullanıcı adı kullanılır, Türkçe sürüm denetlenir.
