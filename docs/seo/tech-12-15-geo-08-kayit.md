@@ -1,0 +1,24 @@
+# TECH-15, GEO-08 ve TECH-12 kaydı
+
+Tarih: 28.12.2026. Canlı sürüm: `a7f4f05`.
+
+## TECH-15 · Yazar, kaynak ve tarih
+
+- Bulgu: 124 rehberin yazar ve tarihleri yalnız arama motoruna bildiriliyordu, okura görünmüyordu.
+- Yapılan: başlığın altına "Hazırlayan · Yayın · Son güncelleme" satırı eklendi. Değerler sayfanın kendi Article verisiyle aynı. Satır JavaScript kapalıyken de var.
+- Denetim: 124 rehberin canlı ham HTML'inde satır ve iki tarih doğrulandı. Üç rehber, üç genişlik ve iki dilde açıldı; taşma veya hata yok.
+- Eski makale şablonunda "kamu kurumlarından doğrulanmıştır" cümlesi "yararlanılan kaynaklar" oldu; her kaynağın resmî kurum olduğu kanıtlı değildi.
+- Kaynağı olmayan rehber: `/blog/saglik-turizmi-reklam-ajansi-fiyatlari`. Dış kaynağa dayanan bir iddia taşımıyorsa eklenmesi gerekmez; ayrıca incelenmedi.
+- Açık: gerçek kişi adıyla yazar ve inceleyen. Ad kullanıcıdan gelmeden yazılmaz.
+
+## GEO-08 · Article görseli
+
+- 124 rehberin birinde sayfada görünen görsel var: `/saglik-turizmi-reklami-nasil-verilir`. Şemaya o görsel yazıldı.
+- Diğer 123 rehberde görsel yok; şemada alan boş bırakıldı. Sayfada olmayan genel görsel bildirilmez.
+- Rehbere görsel eklendiğinde şema kendiliğinden dolar.
+
+## TECH-12 · Bing ve IndexNow
+
+- Anahtar dosyası canlıda. 186 adres gönderildi: yanıt 202 (kabul, anahtar doğrulaması bekliyor). Kısa süre sonra tek adresle tekrar: 200. Kabul, dizine eklenme anlamına gelmez.
+- Yeni veya değişen sayfa yayımlanınca: `node scripts/indexNow.mjs /yol`. Bütün adresler için `--hepsi`.
+- Açık: Bing Webmaster Tools mülkü ve site haritası gönderimi. Kullanıcının Bing hesabıyla girişi gerekiyor.

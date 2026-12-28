@@ -17,6 +17,35 @@ Tarih: 27.12.2026. Canlı sürüm: `1b09eed`; düzeltmeler bir sonraki yayında.
 | Hız | Google Ads sayfasının boyutu 589 KB (26.12: 636 KB). Puan ölçülemedi; bilgisayar yük altındaydı. Açık |
 | Header | Değişmedi |
 
+## DENETIM-02 · İkinci kontrol (28.12.2026)
+
+Canlı sürüm: `a7f4f05`.
+
+| Kontrol | Sonuç |
+| --- | --- |
+| Site haritası, 186 adres | Hepsi 200, dizine açık, kendi canonical adresinde |
+| Eski adresler | 97 yönlendirme çalışıyor; olmayan sayfa 404 veriyor |
+| www, https, eğik çizgi | Tek fark tek adım. `http://overseas.marketing/…` iki, sonunda eğik çizgi de varsa üç adım (barındırma katmanı) |
+| JavaScript öncesi metin | 186 sayfada başlık, tek H1 ve metin var. En kısa: /teklif-al (form sayfası) |
+| Dil eşleri | 182 İngilizce sayfada canonical ve hreflang karşılıklı. İki sayfa yalnız Türkçe, iki profil sayfası ayrı kontrol edildi |
+| Yapılandırılmış veri | 124 rehberde yazar ve iki tarih sayfada görünüyor |
+| Ülkeye göre dil | Ülke yanıtı taklit edilerek denendi: TR Türkçe; DE ve GB İngilizce |
+| Menü ve ana sayfa | 375 px menüde sorun 0; ana sayfada taşma yok. Onaylı sürümden (`0d4dfed`) beri menü, header ve ana sayfa dosyaları değişmedi |
+
+### Mobil hız
+
+Lighthouse 13.9.1, mobil, `--throttling-method=devtools`, canlı site, üç turun ortancası.
+
+| Sayfa | Puan (üç tur) | LCP (sn) | CLS | TBT (ms) | Aktarılan (KB) |
+| --- | --- | --- | --- | --- | --- |
+| / | 65 (57–66) | 2,3 | 0,000 | 1632 | 706 |
+| /saglik-turizmi-google-ads | 64 (60–66) | 2,7 | 0,002 | 1353 | 595 |
+| /ingiltere-saglik-turizmi-reklamlari | 65 (64–66) | 2,6 | 0,000 | 1266 | 537 |
+| /blog/ingiltere-sac-ekimi-reklam-stratejisi | 52 (49–59) | 4,7 | 0,015 | 1553 | 484 |
+
+- 26.12 başlangıcı: aynı sırayla puan 31, 27, 52, 55; LCP 13,9, 8,5, 7,8, 8,0 sn. Yöntem farklı (simulate, yerel sunucu); yön gösterir, birebir fark sayılmaz.
+- 27.12 yerel ölçümüne (67, 75, 75, 70) göre puanlar daha düşük. Bu ölçüm gerçek ağ üzerinden yapıldı; farkın nedeni ayrılmadı. En yavaş sayfa ve yüksek TBT, TECH-09 işidir.
+
 ## DENETIM-03 · Ticari sayfalar
 
 57 sayfa: 46 geçti, 11 kaldı. Liste: [denetim-03-ticari-sayfalar.csv](denetim-03-ticari-sayfalar.csv).
