@@ -1035,7 +1035,9 @@ const hasOwnBody = route => contentPages.has(route.path) || route.schemas || ['/
 
 // Sayfa yüklenene kadar görünen metnin biçimi; React sayfayı çizince #root içeriğiyle birlikte kalkar.
 // Puntolar asıl sayfayla aynı: metin yer değiştirirken sıçramaz ve en büyük içerik ilk çizimde sayılır.
-const STATIC_STYLE = '<style>#root>main h1{font-size:clamp(40px,5vw,68px);line-height:1.2;font-weight:700;color:#16202E;margin:0 0 16px}#root>main h2{font-size:24px;line-height:1.3;font-weight:700;color:#16202E;margin:28px 0 10px}#root>main h3{font-size:18px;line-height:1.4;font-weight:600;color:#16202E;margin:18px 0 6px}#root>main p,#root>main ul,#root>main ol,#root>main table{margin:0 0 12px}#root>main ul{list-style:disc;padding-left:20px}#root>main ol{list-style:decimal;padding-left:20px}#root>main td,#root>main th{padding:6px 12px 6px 0;text-align:left;vertical-align:top}#root>main p{font-size:18px;line-height:1.75}</style>';
+// Giriş paragrafı bir punto büyük: yedek yazı tipi Inter'den dar, böylece satırlar asıl sayfadaki kadar yer tutar.
+// Ekranın altında kalan bölümlerin yerleşimi ertelenir; metin HTML'de durur (TECH-09).
+const STATIC_STYLE = '<style>#root>main h1{font-size:clamp(40px,5vw,68px);line-height:1.2;font-weight:700;color:#16202E;margin:0 0 16px}#root>main h2{font-size:24px;line-height:1.3;font-weight:700;color:#16202E;margin:28px 0 10px}#root>main h3{font-size:18px;line-height:1.4;font-weight:600;color:#16202E;margin:18px 0 6px}#root>main p,#root>main ul,#root>main ol,#root>main table{margin:0 0 12px}#root>main ul{list-style:disc;padding-left:20px}#root>main ol{list-style:decimal;padding-left:20px}#root>main td,#root>main th{padding:6px 12px 6px 0;text-align:left;vertical-align:top}#root>main p{font-size:18px;line-height:1.75}#root>main.rehber h1{font-size:clamp(36px,5vw,56px);line-height:1.08}#root>main.rehber h1+p{font-size:clamp(19px,2.4vw,21px)}#root>main.rehber h1~div{margin-top:-4px}#root>main.rehber h1~div h2{margin-top:16px}#root>main.rehber h1~div section:first-of-type p{font-size:18.5px;line-height:1.6}#root>main section~section{content-visibility:auto;contain-intrinsic-size:auto 480px}</style>';
 
 // Görünen sayfa yolu: basamaklar sayfanın kendi BreadcrumbList verisinden gelir (NAV-08).
 const breadcrumbHtml = page => {
@@ -1053,6 +1055,14 @@ const bylineHtml = page => {
   return `<p>Hazırlayan: <a href="/hakkimizda">${navEscape(article.author.name)}</a> · Yayın: ${day(article.datePublished)}${article.dateModified === article.datePublished ? '' : ` · Son güncelleme: ${day(article.dateModified)}`}</p>`;
 };
 
+// Rehberin metni asıl sayfayla aynı sırada durur: başlık, giriş, yazar satırı, bölümler. Sıra farklı olunca
+// giriş paragrafı yer değiştiriyor ve en büyük içerik geç sayılıyordu (TECH-09). Açıklama metni sonda kalır.
+const guideBody = (route, page) => {
+  const byline = bylineHtml(page);
+  const [, lede, rest] = ((byline || route.path.startsWith('/doktor')) && !route.article && route.content.match(/^\s*(<p>[\s\S]*?<\/p>)([\s\S]*)$/)) || [];
+  return lede && { lede, byline, rest };
+};
+
 const renderedPages = new Map(await Promise.all(ROUTES.filter(route => !route.isAuthorProfile)
   .map(async route => [route.path, await readPage(route)])));
 
@@ -1064,6 +1074,7 @@ for (const route of ROUTES) {
     route.noindex = /noindex/.test(page.robots);
   }
   const isNoindex = route.noindex ?? false;
+  const guide = guideBody(route, page);
   const canonicalPath = SERVICE_ALIASES[route.path] ?? route.path;
   const canonicalUrl = `${BASE_DOMAIN}${canonicalPath}`;
   const title = route.isAuthorProfile ? navEscape(route.title) : route.title;
@@ -1168,14 +1179,13 @@ for (const route of ROUTES) {
         ${page.body}
       </main>
       ` : `
-      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 16px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 16px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;"${guide ? ' class="rehber"' : ''}>
         ${breadcrumbHtml(page)}
         <h1>${route.h1}</h1>
-        <p style="color: #595F69; margin-bottom: 24px;">${route.description}</p>
-        <div style="margin-top: 24px; line-height: 1.6; color: #222222;">
+        ${guide ? guide.lede : `<p style="color: #595F69; margin-bottom: 24px;">${route.description}</p>`}
+        <div style="${guide ? '' : 'margin-top: 24px; '}line-height: 1.6; color: #222222;">
           ${route.article ? `<p>Hazırlayan: ${navEscape(route.article.author)}${route.article.reviewer ? ` · İnceleyen: ${navEscape(route.article.reviewer)}` : ''} · Yayın: ${navEscape(route.article.publishedDate)}</p>` : ''}
-          ${bylineHtml(page)}
-          ${route.content}
+          ${guide ? `${guide.byline}${guide.rest}<p style="color: #595F69;">${route.description}</p>` : `${bylineHtml(page)}${route.content}`}
           ${route.article ? `<section><h2>Kaynaklar</h2><ul>${route.article.officialSources
             .filter(source => /^https?:\/\//i.test(source.url))
             .map(source => `<li><a href="${navEscape(source.url)}">${navEscape(source.title)}</a></li>`).join('')}</ul></section>` : ''}
