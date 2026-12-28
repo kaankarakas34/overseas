@@ -21,4 +21,6 @@ Tarih: 28.12.2026. Canlı sürüm: `a7f4f05`.
 
 - Anahtar dosyası canlıda. 186 adres gönderildi: yanıt 202 (kabul, anahtar doğrulaması bekliyor). Kısa süre sonra tek adresle tekrar: 200. Kabul, dizine eklenme anlamına gelmez.
 - Yeni veya değişen sayfa yayımlanınca: `node scripts/indexNow.mjs /yol`. Bütün adresler için `--hepsi`.
-- Açık: Bing Webmaster Tools mülkü ve site haritası gönderimi. Kullanıcının Bing hesabıyla girişi gerekiyor.
+- Bing Webmaster Tools: `https://www.overseas.marketing/` 28.12.2026'da eklendi ve XML dosyasıyla doğrulandı (`a22fe5f`). `public/BingSiteAuth.xml` silinmemeli; silinirse doğrulama düşebilir.
+- Site haritası aynı gün gönderildi. Bing 1 harita, 0 hata, 0 uyarı gösteriyor; durum "Processing", bulunan adres sayısı henüz 0. Bing verilerin 48 saate kadar gelebileceğini yazıyor.
+- Sonraki bakış: 30.12.2026 sonrası harita durumu ve bulunan adres sayısı (beklenen 186).
