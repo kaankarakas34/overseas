@@ -574,7 +574,7 @@ const DIFFERENCE_GUIDE = {
       ['Seyahat acentası belgesi devredilebilir mi?', '1618 sayılı Kanun, Bakanlık izniyle işletme belgesinin başka bir tüzel kişiye devrine imkân verir. Sağlık turizmi yetki belgesi ise devredilemez.'],
     ],
     sources: src('tr', 'reg', 'law'),
-    related: { title: 'Bundan sonra', text: `Seyahat acentasıysanız geçiş adımları [seyahat acentaları için sağlık turizmi](${TRAVEL}) sayfasında. Belge başvurusu için [aracı kuruluş yetki belgesi](${FACILITATOR_CERT}) rehberine bakın.` },
+    related: { title: 'Bundan sonra', text: `Seyahat acentasıysanız geçiş adımları [seyahat acentaları için sağlık turizmi](${TRAVEL}) sayfasında. Belge başvurusu için [aracı kuruluş yetki belgesi](${FACILITATOR_CERT}) rehberine bakın. Çalışacağınız firmayı listeden doğrulamak için [sağlık turizmi yapan acentalar](/blog/turkiyede-saglik-turizmi-yapan-acentalar) yazısındaki adımları izleyin.` },
     cta: { title: 'İş bölümünüzü birlikte netleştirelim', text: 'Klinik, acenta veya aracı kuruluş olduğunuzu ve bugün hangi işi yaptığınızı yazın.', button: 'Ön Görüşme Al' },
   },
   en: {
@@ -647,7 +647,7 @@ const DIFFERENCE_GUIDE = {
       ['Can a travel agency licence be transferred?', 'Law no. 1618 allows a licence to pass to another legal entity with the Ministry’s permission. A health tourism authorisation cannot be transferred.'],
     ],
     sources: src('en', 'reg', 'law'),
-    related: { title: 'What comes next', text: `If you run a travel agency, see [health tourism for travel agencies](${TRAVEL}). To apply, read our guide to the [facilitator authorisation](${FACILITATOR_CERT}).` },
+    related: { title: 'What comes next', text: `If you run a travel agency, see [health tourism for travel agencies](${TRAVEL}). To apply, read our guide to the [facilitator authorisation](${FACILITATOR_CERT}). To check a company against the official list, follow the steps in [agencies working in health tourism](/blog/turkiyede-saglik-turizmi-yapan-acentalar).` },
     cta: { title: 'Let us clarify who does what', text: 'Tell us whether you are a clinic, an agency or a facilitator, and what you do today.', button: 'Request a Consultation' },
   },
 };
