@@ -5,6 +5,8 @@
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VT6D7HPR64"></script>
     <script>
+      // Yalnız canlı site sayılır; yerel ve önizleme testleri Analytics'e yazılmaz.
+      if (location.hostname !== 'www.overseas.marketing') window['ga-disable-G-VT6D7HPR64'] = true;
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
