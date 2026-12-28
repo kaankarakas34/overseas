@@ -22,8 +22,8 @@ const FREE = '/blog/reklam-vermeden-doktor-googleda-nasil-gorunur';
 const CERT = '/saglik-turizmi-yetki-belgesi';
 const HOWTO = '/saglik-turizmi-reklami-nasil-verilir';
 
-const TR = { hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-25', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar' };
-const EN = { hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-25', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources' };
+const TR = { guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-25', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar' };
+const EN = { guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-25', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources' };
 const RULE_TR = ['Resmî Gazete 33075: Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği', RULE];
 const RULE_EN = ['Official Gazette 33075: regulation on health promotion and information (Turkish)', RULE];
 const FORMS_TR = ['Yönetmeliğin ekleri: onam formu, yaptırım formu, taahhütname (PDF)', FORMS];

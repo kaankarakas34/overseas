@@ -1,0 +1,187 @@
+﻿sayfa,rol,üst sayfa,başlık (H1),ana kelime,niyet,en çok göründüğü arama,gösterim,tıklama,ortalama sıra,Google dizin durumu
+/hizmetler,Hizmet merkezi,/,Dijital pazarlama ve büyüme hizmetleri,,doğru sayfayı bulmak,büyüme danışmanlığı,2,0,18,Gönderildi ve dizine eklendi
+/hizmetler/crm-otomasyon,Ana hizmet,/hizmetler,CRM & Otomasyon,sağlık turizmi CRM ve otomasyon,hizmet almak,,0,0,,Gönderildi ve dizine eklendi
+/hizmetler/icerik-marka-yonetimi,Ana hizmet,/hizmetler,İçerik & Marka,sağlık kuruluşu marka yönetimi,hizmet almak,,0,0,,Gönderildi ve dizine eklendi
+/,Ana sayfa,-,Sağlık Turizmi Reklam Ajansı,sağlık turizmi reklam ajansı,ajans seçmek,turizm pazarlama ajansı,13,0,25.2,Gönderildi ve dizine eklendi
+/doktor-marka-yonetimi,Alt hizmet,/hizmetler/icerik-marka-yonetimi,Doktor marka yönetimi,doktor marka yönetimi,hizmet almak,doktor reklam ajansı,1,0,96,Gönderildi ve dizine eklendi
+/doktor-reklam-ajansi,Branş,/hizmetler,Doktor reklam ajansı,doktor reklam ajansı,ajans seçmek,doktor reklam ajansı,3,0,36.7,Gönderildi ve dizine eklendi
+/doktorlar-icin-seo-ve-geo,Alt hizmet,/hizmetler,Doktorlar için SEO ve GEO,doktor SEO,hizmet almak,,0,0,,URL Google tarafından bilinmiyor
+/doktor-web-sitesi-tasarimi,Alt hizmet,/hizmetler,Doktor web sitesi tasarımı,doktor web sitesi tasarımı,hizmet almak,,0,0,,URL Google tarafından bilinmiyor
+/doktorlar-icin-linkedin-pazarlamasi,Alt hizmet,/hizmetler,Doktorlar için LinkedIn yönetimi,doktor LinkedIn yönetimi,hizmet almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/doktor-pr-medya-tanitimi,Alt hizmet,/hizmetler,Doktor PR ve medya danışmanlığı,doktor PR danışmanlığı,hizmet almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/doktorlar-icin-youtube-instagram-icerik-pazarlamasi,Alt hizmet,/hizmetler,Doktorlar için YouTube ve Instagram içerikleri,doktor içerik pazarlaması,hizmet almak,,0,0,,URL Google tarafından bilinmiyor
+/doktor-reklam-yonetmeligi,Rehber,/blog,Doktor reklam yönetmeliği: madde madde sade anlatım,doktor reklam yönetmeliği,bilgi almak,,1,0,1,Gönderildi ve dizine eklendi
+/doktor-reklam-cezasi,Rehber,/blog,"Doktor reklam cezası: kime, ne kadar?",doktor reklam cezası,bilgi almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/hizmetler/performans-pazarlama,Ana hizmet,/hizmetler,"Sağlık turizmi reklam yönetimi: ülke, branş ve dönüşüm odaklı plan",sağlık turizmi reklam yönetimi,hizmet almak,sağlık turizminde pazarlama,6,0,91,Gönderildi ve dizine eklendi
+/hizmetler/uluslararasi-seo-hizmeti,Ana hizmet,/hizmetler,Uluslararası SEO ve yurtdışı SEO hizmeti,yurtdışı seo,hizmet almak,uluslararası seo,5,0,57.6,Gönderildi ve dizine eklendi
+/hizmetler/geo-generative-engine-optimization,Ana hizmet,/hizmetler,GEO ajansı ve yapay zekâ arama optimizasyonu danışmanlığı,GEO ajansı,hizmet almak,geo hizmeti,27,0,83.7,Gönderildi ve dizine eklendi
+/hizmetler/web-sitesi-landing-page,Ana hizmet,/hizmetler,Sağlık turizmi web sitesi ve landing page tasarımı,sağlık turizmi web sitesi tasarımı,hizmet almak,,0,0,,Gönderildi ve dizine eklendi
+/hizmetler/saglik-turizmi-crm-yazilimi,Alt hizmet,/hizmetler/crm-otomasyon,Sağlık turizmi CRM yazılımı ve hasta takip sistemi,sağlık turizmi CRM yazılımı,hizmet almak,sağlık crm,10,0,61.9,Gönderildi ve dizine eklendi
+/hizmetler/yapay-zeka-otomasyon,Alt hizmet,/hizmetler/crm-otomasyon,"Sağlık turizminde yapay zekâ otomasyonu, chatbot ve AI Call Agent",sağlık turizmi yapay zekâ otomasyonu,hizmet almak,,1,0,4,Gönderildi ve dizine eklendi
+/hizmetler/sosyal-medya-yonetimi,Alt hizmet,/hizmetler/icerik-marka-yonetimi,Sağlık turizmi ve klinikler için sosyal medya yönetimi,sağlık turizmi sosyal medya yönetimi,hizmet almak,sağlık turizmi sosyal medya,1,0,51,Gönderildi ve dizine eklendi
+/hizmetler/icerik-produksiyon,Alt hizmet,/hizmetler/icerik-marka-yonetimi,Sağlık turizmi içerik üretimi ve medikal prodüksiyon,medikal prodüksiyon,hizmet almak,,0,0,,Gönderildi ve dizine eklendi
+/sac-ekimi-reklam-ajansi,Branş,/sektorler,Saç ekimi klinikleri için reklam ajansı ve sağlık turizmi stratejisi,saç ekimi reklam ajansı,ajans seçmek,saç ekim merkezi dijital pazarlama,10,0,32.9,Gönderildi ve dizine eklendi
+/dis-klinigi-reklam-ajansi,Branş,/sektorler,Diş klinikleri için reklam ajansı ve dental turizm pazarlaması,diş kliniği reklam ajansı,ajans seçmek,diş kliniği reklam ajansı,8,0,40.8,Gönderildi ve dizine eklendi
+/plastik-cerrahi-reklam-ajansi,Branş,/sektorler,Plastik cerrahi için sağlık turizmi reklam ajansı ve dijital iletişim,plastik cerrahi reklam ajansı,ajans seçmek,estetik için,4,0,20.8,Gönderildi ve dizine eklendi
+/yuz-cerrahisi-reklam-ajansi,Branş,/sektorler,Yüz cerrahisi klinikleri için reklam ajansı ve sağlık turizmi iletişimi,yüz cerrahisi reklam ajansı,ajans seçmek,,0,0,,Gönderildi ve dizine eklendi
+/tup-bebek-reklam-ajansi,Branş,/sektorler,Tüp bebek ve IVF klinikleri için sağlık turizmi iletişim stratejisi,tüp bebek reklam ajansı,ajans seçmek,,0,0,,Gönderildi ve dizine eklendi
+/goz-klinigi-reklam-ajansi,Branş,/sektorler,Göz klinikleri için sağlık turizmi dijital iletişim,göz kliniği reklam ajansı,ajans seçmek,,0,0,,Gönderildi ve dizine eklendi
+/hastane-reklam-ajansi,Branş,/hizmetler,Hastaneler için reklam ajansı ve kurumsal dijital büyüme,hastane reklam ajansı,ajans seçmek,hastane reklam ajansı,2,0,43,Gönderildi ve dizine eklendi
+/ingiltere-saglik-turizmi-reklamlari,Ülke,/ulkeler,İngiltere sağlık turizmi reklamları ve hasta kazanım stratejisi,İngiltere sağlık turizmi reklamları,ajans seçmek,,0,0,,Gönderildi ve dizine eklendi
+/almanya-saglik-turizmi-reklamlari,Ülke,/ulkeler,Almanya sağlık turizmi reklamları ve DACH pazarlama stratejisi,Almanya sağlık turizmi reklamları,ajans seçmek,,1,1,1,Gönderildi ve dizine eklendi
+/fransa-saglik-turizmi-reklamlari,Ülke,/ulkeler,Fransa sağlık turizmi pazarlama ve reklam stratejisi,Fransa sağlık turizmi reklamları,ajans seçmek,yabancı hasta reklamları,1,0,54,Gönderildi ve dizine eklendi
+/hollanda-saglik-turizmi-reklamlari,Ülke,/ulkeler,Hollanda sağlık turizmi pazarlama ve Benelüks stratejisi,Hollanda sağlık turizmi reklamları,ajans seçmek,,0,0,,Gönderildi ve dizine eklendi
+/istanbul-saglik-turizmi-reklam-ajansi,Şehir,/hizmetler,İstanbul sağlık turizmi reklam ajansı ve klinik büyüme hizmetleri,istanbul sağlık turizmi reklam ajansı,ajans seçmek,,1,0,4,Gönderildi ve dizine eklendi
+/antalya-saglik-turizmi-reklam-ajansi,Şehir,/hizmetler,Antalya sağlık turizmi reklam ajansı ve klinik büyüme danışmanlığı,Antalya sağlık turizmi reklam ajansı,ajans seçmek,antalya sağlık turizmi,4,0,66.8,Gönderildi ve dizine eklendi
+/izmir-saglik-turizmi-reklam-ajansi,Şehir,/hizmetler,İzmir sağlık turizmi reklam ajansı ve dijital pazarlama,İzmir sağlık turizmi reklam ajansı,ajans seçmek,,2,1,32,Gönderildi ve dizine eklendi
+/ankara-saglik-turizmi-reklam-ajansi,Şehir,/hizmetler,Ankara sağlık turizmi reklam ajansı ve hastane pazarlaması,Ankara sağlık turizmi reklam ajansı,ajans seçmek,ankara sağlık turizmi reklam ajansı,2,0,41.5,Gönderildi ve dizine eklendi
+/b2b-linkedin-outreach,Ana hizmet,/,"Hedef Müşterilerinize Doğrudan Ulaşın, Takviminizi Nitelikli B2B Toplantılarla Doldurun.",B2B LinkedIn outreach,hizmet almak,,0,0,,Gönderildi ve dizine eklendi
+/hakkimizda,Kurumsal,/,Sağlık kuruluşları için sürdürülebilir uluslararası hasta kazanım altyapısı kuruyoruz.,,firmayı tanımak,sağlık sektörü performans pazarlama ajansı,2,0,38.5,Gönderildi ve dizine eklendi
+/ekibimiz,Kurumsal,/,Yalnızca sağlık turizmine odaklanmış uzman strateji ve teknoloji ekibi.,,firmayı tanımak,inbound marketing danışmanlığı,3,0,63.7,Gönderildi ve dizine eklendi
+/referanslar,Kurumsal,/,Birlikte büyüdüğümüz sağlık kuruluşları ve klinikler.,,firmayı tanımak,,1,0,4,Gönderildi ve dizine eklendi
+/basari-hikayeleri,Kurumsal,/,"Sağlık turizminde gerçek sonuçlar: Sorun, strateji ve ölçülebilir başarı.",,firmayı tanımak,,0,0,,Gönderildi ve dizine eklendi
+/iletisim,Kurumsal,/,Kliniğinizin büyüme hedeflerini birlikte planlayalım.,,firmayı tanımak,,0,0,,Gönderildi ve dizine eklendi
+/teklif-al,Kurumsal,/,Kliniğinize özel sağlık turizmi büyüme teklifi alın,,firmayı tanımak,,0,0,,Gönderildi ve dizine eklendi
+/metodoloji,Kurumsal,/,İlk aramadan ameliyata: 6 aşamalı entegre hasta büyüme modeli.,,firmayı tanımak,,0,0,,Gönderildi ve dizine eklendi
+/sektorler,Branş merkezi,/,Klinik branşlarına ve kurum türüne göre sağlık turizmi pazarlaması,,doğru sayfayı bulmak,,1,0,5,Gönderildi ve dizine eklendi
+/ulkeler,Ülke merkezi,/,Kliniğiniz için hedef ülkeye göre sağlık turizmi pazarlaması,,doğru sayfayı bulmak,yurtdışından hasta getiren acenteler,2,0,38.5,Gönderildi ve dizine eklendi
+/blog,Rehber merkezi,/,Sağlık turizminde büyümek için kapsamlı sektörel rehberler.,,doğru sayfayı bulmak,temos nedir,13,0,62.1,Gönderildi ve dizine eklendi
+/yazarlar,Kurumsal,/,Doğrulanabilir sağlık pazarlaması uzmanlığı: Yazarlarımız ve editoryal kadromuz.,,firmayı tanımak,,1,0,2,Gönderildi ve dizine eklendi
+/klinik-reklam-ajansi,Branş,/hizmetler,Klinik reklam ajansı: yetkili kliniklerde dijital pazarlama,klinik reklam ajansı,ajans seçmek,klinik reklam ajansı,5,0,41.2,Gönderildi ve dizine eklendi
+/saglik-turizmi-araci-kurulus-pazarlama,Branş,/sektorler,Sağlık turizmi aracı kuruluşları için pazarlama ve CRM,aracı kuruluş dijital pazarlama,ajans seçmek,sağlık turizmi acentaları,7,0,84.9,Gönderildi ve dizine eklendi
+/saglik-turizmi-google-ads,Alt hizmet,/hizmetler/performans-pazarlama,Sağlık turizmi Google Ads ajansı ve reklam danışmanlığı,sağlık turizmi Google Ads ajansı,hizmet almak,sağlık turizmi ads ajansı,3,0,41.3,Gönderildi ve dizine eklendi
+/saglik-turizmi-meta-reklamlari,Alt hizmet,/hizmetler/performans-pazarlama,Sağlık turizmi Meta reklam ajansı: Instagram ve Facebook,sağlık turizmi Meta reklam ajansı,hizmet almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi-landing-page,Alt hizmet,/hizmetler/web-sitesi-landing-page,Sağlık turizmi landing page tasarımı,sağlık turizmi landing page tasarımı,hizmet almak,,0,0,,URL Google tarafından bilinmiyor
+/saglik-turizmi-dijital-pazarlama,Ana hizmet,/hizmetler,Sağlık turizmi dijital pazarlama ve büyüme danışmanlığı,sağlık turizmi dijital pazarlama ajansı,hizmet almak,,0,0,,URL Google tarafından bilinmiyor
+/uluslararasi-hasta-kazanimi,Ana hizmet,/hizmetler,Uluslararası Hasta Kazanımı,uluslararası hasta kazanımı,hizmet almak,,0,0,,URL Google tarafından bilinmiyor
+/yayin-ilkeleri,Kurumsal,/,"Doğrulanabilir, Mevzuata Uygun ve Şeffaf Bilgi Üretim İlkelerimiz.",,firmayı tanımak,,0,0,,Gönderildi ve dizine eklendi
+/ekip/kaan-karakas,Kurumsal,/hakkimizda,Kaan Karakaş Kimdir? Sağlık Turizmi ve Sağlık Pazarlaması Growth Systems Architect,,firmayı tanımak,kaan karakaş,4,0,10,Gönderildi ve dizine eklendi
+/en/kaan-karakas,Kurumsal,/hakkimizda,Who is Kaan Karakaş? Healthcare & Medical Tourism Growth Systems Architect,,firmayı tanımak,,0,0,,URL Google tarafından bilinmiyor
+/sozluk,Rehber,/blog,Sağlık turizmi ve dijital pazarlama sözlüğü,sağlık turizmi pazarlama terimleri,bilgi almak,saglikla ilgili,4,0,3.5,Gönderildi ve dizine eklendi
+/saglik-turizmi/nasil-yapilir,Rehber,/blog,Sağlık turizmi nasıl yapılır?,sağlık turizmi nasıl yapılır,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/acentalari,Rehber,/blog,Sağlık turizmi acentaları nasıl çalışır?,sağlık turizmi acentaları,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/araci-kurumlar,Rehber,/blog,"Sağlık turizmi aracı kurumlar ne iş yapar, hastaneyle nasıl çalışır?",sağlık turizmi aracı kurumlar,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/doktor-reklami-nasil-yapilir,Rehber,/blog,Doktor reklamı nasıl yapılır? Reklam yasağına takılmadan tanıtım,doktor reklamı nasıl yapılır,bilgi almak,,1,0,87,Gönderildi ve dizine eklendi
+/doktor-reklam-yasagi,Rehber,/blog,Doktor reklamı yasak mı? Doktorlar reklam verebilir mi?,doktor reklamı yasak mı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi-reklami-nasil-verilir,Rehber,/blog,Sağlık turizmi reklamı nasıl verilir?,sağlık turizmi reklamı nasıl verilir,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/turkiyede-saglik-turizmi,Rehber,/blog,Türkiye’de sağlık turizmi nasıl işliyor?,türkiye'de sağlık turizmi,bilgi almak,sağlık turizmi,1,0,63,Gönderildi ve dizine eklendi
+/antalya-saglik-turizmi,Rehber,/blog,"Antalya sağlık turizmi: şehirde kim var, hasta ne arıyor?",antalya sağlık turizmi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/antalya-saglik-turizmi/acentalari,Rehber,/blog,Antalya sağlık turizmi acentaları: yetki nasıl kontrol edilir?,antalya sağlık turizmi acentaları,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizminde-chatbot,Rehber,/blog,"Sağlık turizminde chatbot ve AI Call Agent: randevu, dil ve KVKK",sağlık turizminde chatbot,bilgi almak,sağlık turizminde chatbot,7,0,28,Gönderildi ve dizine eklendi
+/blog/saglik-turizminde-hasta-kazanma-maliyeti,Rehber,/blog,Sağlık turizminde hasta kazanma maliyeti nasıl hesaplanır?,sağlık turizmi hasta kazanma maliyeti,bilgi almak,,2,0,2.5,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-performans-pazarlama,Rehber,/blog,"Sağlık turizmi performans pazarlama nedir, nasıl yönetilir?",sağlık turizmi performans pazarlama,bilgi almak,,3,0,5.7,Gönderildi ve dizine eklendi
+/blog/yurt-disindan-hasta-nasil-bulunur,Rehber,/blog,Yurt dışından hasta nasıl bulunur?,yurt dışından hasta bulma,bilgi almak,yurtdışından hasta nasıl getirilir,7,0,37.9,Gönderildi ve dizine eklendi
+/blog/saglik-turizminde-hasta-nasil-bulunur,Rehber,/blog,"Sağlık turizminde hasta nasıl bulunur: kendi kanalınız mı, acente mi?",sağlık turizmi hasta bulma,bilgi almak,sağlık turizmi hasta bulma,5,0,34,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-pazarlamasi-nasil-yapilir,Rehber,/blog,Sağlık turizmi pazarlaması nasıl yapılır?,sağlık turizmi pazarlaması,bilgi almak,sağlık turizmi pazarlama,9,0,69.1,Gönderildi ve dizine eklendi
+/blog/saglik-turizminde-dijital-pazarlama-rehberi,Rehber,/blog,Sağlık turizminde dijital pazarlama rehberi: dört temel ve doğru sıra,sağlık turizminde dijital pazarlama,bilgi almak,sağlık turizminde pazarlama,9,0,35.1,Gönderildi ve dizine eklendi
+/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026,Rehber,/blog,Sağlık Bakanlığı sağlık turizmi mevzuatı 2026: hangi kural geçerli?,sağlık bakanlığı sağlık turizmi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/turkiyede-saglik-turizmi-merkezleri,Rehber,/blog,Sağlık turizmi merkezleri Türkiye’de nerelerde bulunur?,sağlık turizmi merkezleri,bilgi almak,sağlık turizmi acentaları,6,0,44.5,Gönderildi ve dizine eklendi
+/blog/turkiyede-saglik-turizmi-yapan-acentalar,Rehber,/blog,Türkiye’de sağlık turizmi yapan acentalar: resmî liste nasıl okunur?,türkiye'de sağlık turizmi yapan acentalar,bilgi almak,sağlık turizmi acentaları,10,0,47.5,Gönderildi ve dizine eklendi
+/blog/hastane-seo-geo-stratejisi,Rehber,/blog,Hastaneler için SEO ve GEO stratejisi nasıl kurulur?,hastane SEO ve GEO,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/almanyadan-turkiyeye-hasta-nasil-getirilir,Rehber,/blog,Almanya’dan Türkiye’ye hasta nasıl getirilir?,almanya'dan hasta bulma,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/almanya-saglik-turizmi-google-ads-rehberi,Rehber,/blog,Almanya sağlık turizmi Google Ads rehberi,almanya sağlık turizmi google ads,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/almanya-saglik-turizmi-seo-stratejisi,Rehber,/blog,Almanya sağlık turizmi SEO ve Almanca sayfa stratejisi,almanya sağlık turizmi seo,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/blog/almanyada-turkce-ve-almanca-saglik-reklami,Rehber,/blog,"Almanya’da sağlık reklamı Türkçe mi, Almanca mı olmalı?",almanya'da türkçe sağlık reklamı,bilgi almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/blog/saglik-turizmi-icin-google-ads-nasil-yapilir,Rehber,/blog,Sağlık turizmi için Google Ads nasıl yapılır?,sağlık turizmi için google ads,bilgi almak,sağlık turizmi google ads,9,0,18.3,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-google-ads-anahtar-kelime-secimi,Rehber,/blog,Sağlık turizmi Google Ads anahtar kelime seçimi ve negatif kelimeler,sağlık turizmi google ads anahtar kelime,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir,Rehber,/blog,Sağlık turizmi reklam bütçesi nasıl belirlenir?,sağlık turizmi reklam bütçesi,bilgi almak,sağlık sektörü reklam bütçesi yönetimi,3,0,12.3,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir,Rehber,/blog,Sağlık turizmi Instagram ve Meta reklamları nasıl verilir?,sağlık turizmi instagram reklamları,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-reklam-lead-formu-ve-whatsapp,Rehber,/blog,Sağlık turizmi reklamlarında lead formu mu WhatsApp mı?,sağlık turizmi lead formu,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/dis-klinigi-seo-ve-geo-stratejisi,Rehber,/blog,Diş klinikleri için SEO ve GEO stratejisi nasıl kurulur?,diş kliniği SEO ve GEO,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/sac-ekimi-seo-ve-geo-stratejisi,Rehber,/blog,Saç ekimi klinikleri için SEO ve GEO stratejisi nasıl kurulur?,saç ekimi SEO ve GEO,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/estetik-ameliyat-sayfasi-nasil-olmali,Rehber,/blog,Estetik ameliyat sayfası nasıl olmalı?,estetik ameliyat sayfası,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/tup-bebek-hedef-ulke-arastirmasi,Rehber,/blog,Tüp bebek merkezleri hedef ülkeyi nasıl araştırmalı?,tüp bebek hedef ülke araştırması,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir,Rehber,/blog,İngiltere’den Türkiye’ye hasta nasıl getirilir?,ingiltereden türkiyeye hasta getirme,bilgi almak,,3,0,6.7,Gönderildi ve dizine eklendi
+/blog/ingiltere-saglik-turizmi-google-ads-rehberi,Rehber,/blog,İngiltere sağlık turizmi Google Ads rehberi,ingiltere sağlık turizmi google ads,bilgi almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/blog/ingilterede-dis-hastasina-nasil-ulasilir,Rehber,/blog,İngiltere’de diş hastasına nasıl ulaşılır?,ingilterede diş hastası kazanımı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/ingiltere-sac-ekimi-reklam-stratejisi,Rehber,/blog,İngiltere’ye saç ekimi reklamı nasıl yapılır?,ingiltere saç ekimi reklam stratejisi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi-tesvikleri,Rehber,/blog,Sağlık turizmi teşvikleri: 2026 destekleri ve başvuru,sağlık turizmi teşvikleri,bilgi almak,sağlık turizmi teşvikleri,10,0,81.2,Gönderildi ve dizine eklendi
+/blog/saglik-turizminde-is-ortakligi,Rehber,/blog,Sağlık turizminde iş ortağı nasıl bulunur?,sağlık turizminde iş ortaklığı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizminde-markalasma,Rehber,/blog,Sağlık turizminde markalaşma nasıl yapılır?,sağlık turizminde markalaşma,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi-yetki-belgesi,Rehber,/blog,Sağlık turizmi yetki belgesi nasıl alınır?,sağlık turizmi yetki belgesi,bilgi almak,uluslararası sağlık turizmi yetki belgesi nasıl alınır,21,0,56.5,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-araci-kurulus-yetki-belgesi,Rehber,/blog,Sağlık turizmi aracı kuruluş yetki belgesi şartları,sağlık turizmi aracı kuruluş yetki belgesi,bilgi almak,sağlık turizmi aracı kuruluş yetki belgesi,8,0,58.8,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari,Rehber,/blog,Sağlık turizmi yetki belgesi başvuru formu: EK-1 ve EK-3 farkı,sağlık turizmi yetki belgesi başvuru formu,bilgi almak,sağlık turizmi yetki belgesi,21,1,11.2,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-yetki-belgesi-ucreti,Rehber,/blog,Sağlık turizmi yetki belgesi ücreti ne kadar?,sağlık turizmi yetki belgesi ücreti,bilgi almak,sağlık turizmi yetki belgesi ücreti,5,0,20.8,Gönderildi ve dizine eklendi
+/blog/tursab-saglik-turizmi-belgesi-farki,Rehber,/blog,TÜRSAB sağlık turizmi belgesi var mı?,TÜRSAB sağlık turizmi belgesi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi-acentesi-acmak,Rehber,/blog,Sağlık turizmi acentası nasıl kurulur?,sağlık turizmi acentası nasıl kurulur,bilgi almak,sağlık turizmi acentesi,11,0,82.4,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-sirketi-kurmak,Rehber,/blog,Sağlık turizmi şirketi kurmak: iş modeli ve iş planı,sağlık turizmi şirketi kurmak,bilgi almak,sağlık turizmi acentesi,10,0,17.6,Gönderildi ve dizine eklendi
+/blog/klinik-sosyal-medya-yonetimi-nasil-yapilir,Rehber,/blog,Klinik sosyal medya yönetimi nasıl yapılır? Kontrol listesi,klinik sosyal medya yönetimi nasıl yapılır,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/doktor-sosyal-medya-icerik-takvimi,Rehber,/blog,Doktorlar için sosyal medya içerik takvimi nasıl hazırlanır?,doktor sosyal medya içerik takvimi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-sosyal-medya-ajansi-secimi,Rehber,/blog,Sağlık turizmi sosyal medya ajansı seçerken nelere bakılmalı?,sağlık turizmi sosyal medya ajansı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi,Rehber,/blog,Sağlık turizminde ChatGPT reklamı verilebilir mi?,sağlık turizmi ChatGPT reklamı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/doktor-chatgptde-nasil-gorunur,Rehber,/blog,ChatGPT beni nasıl önerir? Doktorlar için yapay zekâ görünürlüğü,doktor ChatGPT'de nasıl görünür,bilgi almak,,1,1,8,Gönderildi ve dizine eklendi
+/blog/doktor-hasta-yorumu-paylasabilir-mi,Rehber,/blog,Doktorlar hasta yorumlarını paylaşabilir mi?,doktor hasta yorumu paylaşabilir mi,bilgi almak,,6,0,6.8,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-reklam-mevzuati-2026,Rehber,/blog,Sağlık turizmi reklam mevzuatı: yurt dışı tanıtım şartları,sağlık turizmi reklam mevzuatı,bilgi almak,,1,0,9,Gönderildi ve dizine eklendi
+/blog/doktor-reklam-yasagi-2026,Rehber,/blog,Doktor reklam yasağı: hekimler neyi paylaşabilir?,doktor reklam yasağı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/doktor-google-ads-verebilir-mi,Rehber,/blog,Doktorlar Google Ads reklamı verebilir mi?,doktorlar Google Ads verebilir mi,bilgi almak,doktorlar için google ads,7,1,14.7,Gönderildi ve dizine eklendi
+/blog/doktor-instagram-reklami-verebilir-mi,Rehber,/blog,Doktorlar Instagram’da reklam verebilir mi?,doktor Instagram reklamı,bilgi almak,doktor instagram reklamı,7,0,11.6,Gönderildi ve dizine eklendi
+/blog/doktor-sosyal-medya-kurallari,Rehber,/blog,Doktor sosyal medya kuralları: ne paylaşılabilir?,doktor sosyal medya kuralları,bilgi almak,doktor sosyal medya yönetimi,3,0,34.3,Gönderildi ve dizine eklendi
+/blog/doktor-yurt-disina-reklam-verebilir-mi,Rehber,/blog,Doktorlar yurt dışına reklam verebilir mi?,doktor yurt dışına reklam verebilir mi,bilgi almak,,1,0,30,Gönderildi ve dizine eklendi
+/blog/doktor-oncesi-sonrasi-fotograf,Rehber,/blog,Doktor öncesi sonrası fotoğraf paylaşabilir mi?,doktor öncesi sonrası fotoğraf paylaşabilir mi,bilgi almak,,5,0,7,Gönderildi ve dizine eklendi
+/blog/reklam-vermeden-doktor-googleda-nasil-gorunur,Rehber,/blog,Reklam vermeden doktor Google’da nasıl görünür?,doktor Google'da nasıl görünür,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/doktor-kisisel-marka-reklam-yasagi,Rehber,/blog,Doktor kişisel markası nasıl oluşturulur?,doktor kişisel markası nasıl oluşturulur,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/doktor-web-sitesi-nasil-olmali,Rehber,/blog,Doktor web sitesi nasıl olmalı?,doktor web sitesi nasıl olmalı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/muayenehane-dijital-kimlik-yonetimi,Rehber,/blog,Yeni muayenehanenin dijital kimliği nasıl kurulur?,muayenehane tanıtımı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/doktor-dijital-gorunurluk-analizi,Rehber,/blog,Doktor dijital görünürlük analizi nasıl yapılır?,doktor dijital görünürlük analizi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-crm-nasil-kurulur,Rehber,/blog,Sağlık turizmi CRM sistemi nasıl kurulur?,sağlık turizmi CRM nasıl kurulur,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizminde-lead-kalitesi,Rehber,/blog,Sağlık turizminde lead kalitesi nasıl artırılır?,sağlık turizminde lead kalitesi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-whatsapp-otomasyonu,Rehber,/blog,Sağlık turizmi WhatsApp otomasyonu nasıl kurulur?,klinik WhatsApp CRM,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-reklam-ajansi-fiyatlari,Rehber,/blog,Sağlık turizmi reklam ajansı fiyatları neye göre belirlenir?,sağlık turizmi reklam ajansı fiyatları,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/saglik-turizmi-danismanlik,Rehber,/blog,Sağlık turizmi danışmanlığı neleri kapsar?,sağlık turizmi danışmanlık,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/danismanlik-sirketleri,Rehber,/blog,Sağlık turizmi danışmanlık şirketi nasıl seçilir?,sağlık turizmi danışmanlık şirketleri,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/saglik-turizmi/firmalari,Rehber,/blog,Sağlık turizmi firmaları: hangisi ne iş yapar?,sağlık turizmi firmaları,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/istanbul-saglik-turizmi,Rehber,/blog,İstanbul sağlık turizmi rehberi,istanbul sağlık turizmi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/istanbul-saglik-turizmi/firmalar,Rehber,/blog,İstanbul’da sağlık turizmi yapan firmalar nasıl bulunur?,sağlık turizmi yapan firmalar istanbul,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/dis-fiyatlari,Rehber,/blog,Diş sağlık turizmi fiyatları nasıl karşılaştırılır?,diş sağlık turizmi fiyatları,bilgi almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/ankara-saglik-turizmi,Rehber,/blog,Ankara sağlık turizmi rehberi,ankara sağlık turizmi,bilgi almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/bursa-saglik-turizmi,Rehber,/blog,Bursa sağlık turizmi rehberi,bursa sağlık turizmi,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/izmir-saglik-turizmi/acentalari,Rehber,/blog,İzmir sağlık turizmi acentaları nasıl seçilir?,izmir sağlık turizmi acentaları,bilgi almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/izmir-saglik-turizmi/pazarlama,Rehber,/blog,İzmir’de sağlık turizmi nasıl pazarlanır?,izmir sağlık turizmi pazarlama,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/saglik-turizmi-fiyat-listesi,Rehber,/blog,Sağlık turizmi fiyat listesi nasıl hazırlanır?,sağlık turizmi fiyat listesi,bilgi almak,,1,0,6,Gönderildi ve dizine eklendi
+/antalya-saglik-turizmi/acenta-klinik,Rehber,/blog,"Antalya’da sağlık turizmi: klinikle mi, acentayla mı?",antalya sağlık turizmi acenta mı klinik mi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/nedir,Rehber,/blog,Sağlık turizmi nedir?,sağlık turizmi nedir,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/cesitleri,Rehber,/blog,Sağlık turizmi çeşitleri nelerdir?,sağlık turizmi çeşitleri,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/medikal,Rehber,/blog,"Medikal turizm nedir, süreç nasıl işler?",medikal sağlık turizmi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/dental,Rehber,/blog,"Dental turizm nedir, diş kliniği nasıl hazırlanır?",dental sağlık turizmi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/dis-saglik-turizmi,Rehber,/blog,Diş sağlık turizminde hasta yolculuğu nasıl işler?,diş sağlık turizmi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/termal-turizm,Rehber,/blog,"Termal turizm nedir, sağlık turizminden farkı ne?",sağlık turizmi ve termal turizm,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi-fuari,Rehber,/blog,Sağlık turizmi fuarı rehberi: 2027 tarihleri ve hazırlık,sağlık turizmi fuarı,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/konya-saglik-turizmi-dernegi,Rehber,/blog,Konya Sağlık Turizmi Derneği ve şehirdeki yapı,konya sağlık turizmi derneği,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/saglik-turizmi/sorular,Rehber,/blog,Sağlık turizmi hakkında sık sorulan sorular,sağlık turizmi soruları,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/dis-klinikleri,Rehber,/blog,Sağlık turizmi yapan diş klinikleri nasıl bulunur?,sağlık turizmi yapan diş klinikleri,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/saglik-turizmi-isletmeciligi,Rehber,/blog,"Sağlık turizmi işletmeciliği nedir, ne iş yapar?",sağlık turizmi işletmeciliği,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/gelen-turist-sayisi,Rehber,/blog,Türkiye’ye yılda kaç sağlık turisti geliyor?,sağlık turizmi için gelen turist sayısı,bilgi almak,,2,0,9.5,Gönderildi ve dizine eklendi
+/saglik-turizmi/istatistikler,Rehber,/blog,Dünyada sağlık turizmi istatistikleri ne söylüyor?,dünyada sağlık turizmi istatistikleri,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/dunyada,Rehber,/blog,Dünyada sağlık turizmi nasıl işliyor?,dünyada sağlık turizmi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi/acente-araci-kurum-farki,Rehber,/blog,Seyahat acentası ile sağlık turizmi aracı kuruluşu arasındaki fark nedir?,sağlık turizmi acenteleri,bilgi almak,sağlık turizmi acentaları,9,0,66,Gönderildi ve dizine eklendi
+/saglik-turizmi/seyahat-acentalari,Rehber,/blog,Seyahat acentası sağlık turizmine nasıl girer?,sağlık turizmi seyahat acentaları,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi-hukuku,Rehber,/blog,Sağlık turizmi hukuku klinikte neyi değiştirir?,sağlık turizmi hukuku,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/amerika-saglik-turizmi,Rehber,/blog,Amerika sağlık turizmi: Türkiye’deki klinik nasıl hazırlanmalı?,amerika sağlık turizmi,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/hollanda-saglik-turizmi,Rehber,/blog,Hollanda sağlık turizmi: hasta Türkiye’ye gelmeden önce neye bakar?,hollanda sağlık turizmi,bilgi almak,,1,0,10,Gönderildi ve dizine eklendi
+/uluslararasi-saglik-turizmi-yonetmeligi,Rehber,/blog,Sağlık turizmi yönetmeliği ne istiyor?,uluslararası sağlık turizmi ve turistin sağlığı hakkında yönetmelik,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/chatgptde-klinik-nasil-gorunur,Rehber,/blog,ChatGPT’de klinik nasıl görünür?,ChatGPT’de klinik nasıl görünür,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/chatgpt-klinik-onerilerini-nasil-olusturur,Rehber,/blog,ChatGPT klinik önerilerini nasıl oluşturur?,ChatGPT klinikleri nasıl öneriyor,bilgi almak,,0,0,,Keşfedildi - şu anda dizine eklenmiş değil
+/blog/chatgpt-seo-nedir,Rehber,/blog,ChatGPT SEO nedir?,ChatGPT SEO nedir,bilgi almak,chatgpt seo,4,0,26.2,Gönderildi ve dizine eklendi
+/blog/geo-ile-seo-arasindaki-fark,Rehber,/blog,GEO ile SEO arasındaki fark nedir?,GEO ile SEO arasındaki fark,bilgi almak,geo seo,14,0,43.3,Gönderildi ve dizine eklendi
+/blog/google-ai-overviews-saglik-turizmini-nasil-degistiriyor,Rehber,/blog,Google AI Overviews sağlık turizmini nasıl değiştiriyor?,Google AI Overviews sağlık turizmi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/perplexityde-klinik-nasil-gorunur,Rehber,/blog,Perplexity’de klinik nasıl görünür?,Perplexity klinik görünürlüğü,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/geminide-klinik-nasil-gorunur,Rehber,/blog,Google Gemini’de klinik nasıl görünür?,Gemini klinik görünürlüğü,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/doktor-entity-seo-nedir,Rehber,/blog,Doktor entity SEO nedir?,doktor entity SEO,bilgi almak,doktor seo uzmanı,1,0,9,Gönderildi ve dizine eklendi
+/blog/klinik-entity-seo-nedir,Rehber,/blog,Klinik entity SEO nedir?,klinik entity SEO,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/schema-markup-ai-gorunurlugunu-etkiler-mi,Rehber,/blog,Schema markup yapay zekâ görünürlüğünü etkiler mi?,schema markup yapay zekâ görünürlüğü,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/ai-sistemleri-klinik-bilgilerini-nereden-alir,Rehber,/blog,Yapay zekâ klinik ve doktor bilgilerini nereden alır?,yapay zekâ klinik bilgilerini nereden alır,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/chatgpt-markami-neden-tanimiyor,Rehber,/blog,"ChatGPT markamı neden tanımıyor, ne yapabilirim?",ChatGPT markamı neden tanımıyor,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir,Rehber,/blog,Yapay zekâ görünürlük analizi nasıl yapılır?,yapay zekâ görünürlük analizi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-markalari-icin-brand-mention-stratejisi,Rehber,/blog,"Sağlık markaları için brand mention nedir, nasıl izlenir?",sağlık markaları brand mention,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-nitelikli-lead-olcumu,Rehber,/blog,Sağlık turizminde nitelikli lead nasıl ölçülür?,sağlık turizmi nitelikli lead,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/yurtdisi-seo-nedir,Rehber,/blog,"Yurtdışı SEO nedir, uluslararası SEO nasıl planlanır?",yurtdışı seo nedir,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/uluslararasi-seo-hedef-ulke-secimi,Rehber,/blog,Uluslararası SEO’da hedef ülke nasıl seçilir?,uluslararası seo hedef ülke seçimi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-sitelerinde-hreflang-canonical,Rehber,/blog,Hreflang nedir ve çok dilli sitede nasıl kullanılır?,hreflang nedir,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/saglik-turizmi-landing-page-nasil-olmali,Rehber,/blog,Sağlık turizmi landing page nasıl olmalı?,sağlık turizmi landing page nasıl olmalı,bilgi almak,,2,0,5.5,Gönderildi ve dizine eklendi
+/saglik-turizmi-web-sitesi,Rehber,/blog,Sağlık turizmi web sitesi nasıl olmalı?,sağlık turizmi web sitesi nasıl olmalı,bilgi almak,sağlık turizmi web sitesi tasarımı,3,0,61.7,Gönderildi ve dizine eklendi
+/saglik-turizmi/cok-dilli-web-sitesi,Rehber,/blog,Çok dilli sağlık turizmi web sitesi nasıl planlanır?,çok dilli web sitesi,bilgi almak,,0,0,,Gönderildi ve dizine eklendi
+/blog/uluslararasi-hasta-departmani-nasil-kurulur,Rehber,/blog,Hastanede uluslararası hasta departmanı nasıl kurulur?,uluslararası hasta departmanı,bilgi almak,,0,0,,URL Google tarafından bilinmiyor
+/saglik-turizmi-ajansi,Rehber,/blog,"Sağlık turizmi ajansı ne iş yapar, nasıl seçilir?",sağlık turizmi ajansları,bilgi almak,sağlık turizmi uzmanı,1,0,78,Gönderildi ve dizine eklendi
+/saglik-reklam-ajansi,Ana hizmet,/hizmetler,"Sağlık reklam ajansı: doktor, klinik ve hastane iletişimi",sağlık reklam ajansı,hizmet almak,,0,0,,Gönderildi ve dizine eklendi
+/saglik-turizmi-seo,Alt hizmet,/hizmetler,Sağlık turizmi SEO ajansı: klinik ve hastaneler için organik arama,sağlık turizmi seo,hizmet almak,,0,0,,Doğru standart etikete sahip alternatif sayfa
+/saglik-turizmi-geo,Alt hizmet,/hizmetler,Sağlık turizmi GEO ajansı: kliniklerin yapay zekâ görünürlüğü,sağlık turizmi GEO ajansı,hizmet almak,,0,0,,URL Google tarafından bilinmiyor

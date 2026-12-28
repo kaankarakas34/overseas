@@ -1,5 +1,7 @@
 # NAV-01 — URL ve sayfa rolü sınıflandırması
 
+> Geçmiş kayıt. Güncel liste: [nav-01-sayfa-rolleri.md](nav-01-sayfa-rolleri.md) (28.12.2026).
+
 Tarih: 11 Ekim 2026. Durum: Kod/sitemap tabanlı ön çalışma; GSC doğrulaması bekleniyor.
 
 ## Kullanıcı kuralı

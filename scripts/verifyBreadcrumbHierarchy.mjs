@@ -68,6 +68,13 @@ assert(fs.existsSync(perfHtmlPath), 'dist/.../performans-pazarlama/index.html me
 const perfHtml = fs.readFileSync(perfHtmlPath, 'utf8');
 assert(perfHtml.includes('"@type":"BreadcrumbList"') && perfHtml.includes('"position":3') && !perfHtml.includes('"position":4'), 'Performans Pazarlama statik HTML 3 kademeli BreadcrumbList içeriyor');
 
+// 6b2. Rehber sayfası hizmet olarak işaretlenmemeli ve Bilgi Merkezi altında durmalı (NAV-01)
+for (const slug of ['doktor-reklam-yonetmeligi', 'doktor-reklam-cezasi']) {
+  const guideHtml = fs.readFileSync(path.resolve(distDir, slug, 'index.html'), 'utf8');
+  assert(!guideHtml.includes('"serviceType":"Rehber"') && guideHtml.includes('"@type":"Article"'), `${slug} rehber olarak işaretli`);
+  assert(/"position":2,"name":"Bilgi Merkezi","item":"[^"]*\/blog"/.test(guideHtml), `${slug} Bilgi Merkezi altında`);
+}
+
 // 6c. Doktor Marka Yönetimi 4 kademe
 const docHtmlPath = path.resolve(distDir, 'doktor-marka-yonetimi/index.html');
 assert(fs.existsSync(docHtmlPath), 'dist/doktor-marka-yonetimi/index.html mevcut');
