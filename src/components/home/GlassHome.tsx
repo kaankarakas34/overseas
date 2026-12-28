@@ -6,7 +6,7 @@ import { JsonLdSchema } from '../JsonLdSchema';
 import { SheenPillLink } from '@/components/ui/sheen-pill-button';
 import { ArrowRight, ArrowUpRight, Check, Plus } from 'lucide-react';
 import {
-  hero, partners, references, services, cases, doctor, visibility, crm, method, dataCenter, faq, finalCta, brandImages,
+  hero, partners, references, services, cases, doctor, visibility, crm, scope, quality, method, working, dataCenter, faq, finalCta, brandImages,
 } from './homeContent';
 
 // Overseas brand kit v1.0: Arctic Blue Medical Growth Editorial, light glass.
@@ -67,6 +67,18 @@ const TextLink: React.FC<{ to: string; children: React.ReactNode }> = ({ to, chi
     <span className="om-link">{children}</span>
     <ArrowRight aria-hidden="true" className="h-4 w-4 text-om-blue transition-transform group-hover:translate-x-0.5" />
   </Link>
+);
+
+// Cümle içinde virgülle ayrılan sayfa bağlantıları: "diş, saç ekimi ve göz."
+const InlineLinks: React.FC<{ items: { label: string; href: string }[] }> = ({ items }) => (
+  <>
+    {items.map((item, i) => (
+      <React.Fragment key={item.href}>
+        {i > 0 && (i === items.length - 1 ? ' ve ' : ', ')}
+        <Link to={item.href} className="om-focus font-semibold text-om-navy underline decoration-om-blue/40 underline-offset-4 hover:text-om-blue">{item.label}</Link>
+      </React.Fragment>
+    ))}
+  </>
 );
 
 // Art-directed picture: separate mobile 4:5 file below 768px.
@@ -179,6 +191,17 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
             </ul>
           </div>
           <p className="max-w-3xl text-sm leading-relaxed text-om-muted">{services.note}</p>
+        </div>
+      </section>
+
+      {/* 03b — Specialties and markets */}
+      <section aria-labelledby="scope-title" className="om-section">
+        <div className={`${wrap} grid gap-10 lg:grid-cols-12`}>
+          <h2 id="scope-title" className={`${h2Class} lg:col-span-5`}>{scope.h2}</h2>
+          <div className="om-glass divide-y divide-om-border/80 !rounded-3xl px-6 sm:px-9 lg:col-span-7">
+            <p className={`${bodyClass} py-7`}>{scope.branchLead} <InlineLinks items={scope.branches} />. {scope.branchNote}</p>
+            <p className={`${bodyClass} py-7`}>{scope.countryLead} <InlineLinks items={scope.countries} /> {scope.countryNote}</p>
+          </div>
         </div>
       </section>
 
@@ -315,6 +338,28 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
         </div>
       </section>
 
+      {/* 07b — Why inquiry count is not enough */}
+      <section aria-labelledby="quality-title" className="om-section">
+        <div className={`${wrap} grid gap-10 lg:grid-cols-12`}>
+          <div className="space-y-4 lg:col-span-5">
+            <h2 id="quality-title" className={h2Class}>{quality.h2}</h2>
+            <p className={bodyClass}>{quality.text}</p>
+          </div>
+          <div className="space-y-5 lg:col-span-7">
+            <p className={bodyClass}>{quality.lead}</p>
+            <ul className="grid gap-4 sm:grid-cols-2">
+              {quality.metrics.map((metric) => (
+                <li key={metric} className="om-glass flex items-center gap-3 p-6 text-xl font-semibold leading-snug text-om-navy">
+                  <Check aria-hidden="true" className="h-5 w-5 shrink-0 text-om-blue" />
+                  {metric}
+                </li>
+              ))}
+            </ul>
+            <p className={bodyClass}>{quality.outro}</p>
+          </div>
+        </div>
+      </section>
+
       {/* 08 — Methodology */}
       <section aria-labelledby="method-title" className="om-section">
         <div className={`${wrap} space-y-12`}>
@@ -335,6 +380,25 @@ export const GlassHome: React.FC<GlassHomeProps> = ({ onOpenConsultation }) => {
             {method.steps.map((step, i) => (
               <li key={step.title} className="space-y-3 border-t-2 border-om-border pt-5 first:border-om-blue">
                 <span className="text-sm font-semibold text-om-blue">Adım {i + 1}</span>
+                <h3 className="text-xl font-semibold leading-snug text-om-navy">{step.title}</h3>
+                <p className="text-[16px] leading-relaxed text-om-muted">{step.text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* 08b — Working together */}
+      <section aria-labelledby="working-title" className="om-section">
+        <div className={`${wrap} grid gap-10 lg:grid-cols-12`}>
+          <div className="space-y-4 lg:col-span-5">
+            <h2 id="working-title" className={h2Class}>{working.h2}</h2>
+            <p className={bodyClass}>{working.text}</p>
+            <p className={bodyClass}>{working.outro}</p>
+          </div>
+          <ol className="om-glass divide-y divide-om-border/80 !rounded-3xl px-6 sm:px-9 lg:col-span-7">
+            {working.steps.map((step) => (
+              <li key={step.title} className="space-y-2 py-7">
                 <h3 className="text-xl font-semibold leading-snug text-om-navy">{step.title}</h3>
                 <p className="text-[16px] leading-relaxed text-om-muted">{step.text}</p>
               </li>

@@ -167,6 +167,47 @@ export const method = {
   ],
 };
 
+export const scope = {
+  h2: 'Hangi branş ve ülkelerde çalışıyoruz?',
+  branchLead: 'Altı branşa odaklanıyoruz:',
+  branches: [
+    { label: 'diş', href: '/dis-klinigi-reklam-ajansi' },
+    { label: 'saç ekimi', href: '/sac-ekimi-reklam-ajansi' },
+    { label: 'estetik cerrahi', href: '/plastik-cerrahi-reklam-ajansi' },
+    { label: 'yüz cerrahisi', href: '/yuz-cerrahisi-reklam-ajansi' },
+    { label: 'göz', href: '/goz-klinigi-reklam-ajansi' },
+    { label: 'tüp bebek', href: '/tup-bebek-reklam-ajansi' },
+  ],
+  branchNote: 'Tüp bebekte reklam vermiyor, yalnız bilgilendirici çalışma yapıyoruz.',
+  countryLead: 'Ülke rehberlerimiz',
+  countries: [
+    { label: 'İngiltere', href: '/ingiltere-saglik-turizmi-reklamlari' },
+    { label: 'Almanya', href: '/almanya-saglik-turizmi-reklamlari' },
+    { label: 'Fransa', href: '/fransa-saglik-turizmi-reklamlari' },
+    { label: 'Hollanda', href: '/hollanda-saglik-turizmi-reklamlari' },
+  ],
+  countryNote: 'için hazır. Başka bir ülke düşünüyorsanız önce aramalara, dile ve ekibinizin kapasitesine bakarız.',
+};
+
+export const quality = {
+  h2: 'Neden yalnız başvuru sayısına bakmıyoruz?',
+  text: 'Çok başvuru, çok hasta demek değildir. Yanlış ülkeden gelen veya cevapsız kalan başvuru yalnız masraf olur.',
+  lead: 'Bu yüzden şu dört sayıyı birlikte izleriz:',
+  metrics: ['Uygun başvuru', 'Randevu', 'Tedaviye gelen hasta', 'Hasta başına maliyet'],
+  outro: 'Yurt dışından hasta kazanımında hangi reklamın işe yaradığını böyle anlarız.',
+};
+
+export const working = {
+  h2: 'Bizimle çalışma nasıl ilerler?',
+  text: 'Sağlık turizmi reklam ajansı olarak kliniklerle aylık çalışıyoruz.',
+  steps: [
+    { title: 'İlk görüşme', text: 'Hangi tedaviyi öne çıkarmak istediğinizi, hangi dillerde cevap verebildiğinizi ve yetki belgenizin durumunu konuşuruz. İstanbul’daki ofisimizde veya çevrim içi görüşebiliriz.' },
+    { title: 'Plan', text: 'Başlangıç için bir veya iki ülke seçeriz. Hangi işi neden yapacağımızı ve neyle ölçeceğimizi yazarız.' },
+    { title: 'Her ay', text: 'Yapılan işi ve gelen sonucu birlikte inceler, sonraki ay neyi değiştireceğimize karar veririz.' },
+  ],
+  outro: 'Reklam hesapları kurumunuzun adına açılır ve çalışma bitince sizde kalır.',
+};
+
 // Only published, working resources. Research reports join when they go live.
 export const dataCenter = {
   kicker: 'Otorite kaynağımız',
