@@ -80,6 +80,9 @@ export function ServicesDirectoryPage({familyId, onOpenConsultation}: {familyId?
                 <h3 className="text-2xl font-bold mb-3">{copy(item.name)}</h3>
                 <p className="text-[#595F69] leading-relaxed mb-5">{copy(item.description)}</p>
                 <p className="text-sm leading-relaxed border-l-2 border-[#446CB5] pl-3 mb-5"><strong>{isEn ? 'Start here: ' : 'Buradan başlayın: '}</strong>{copy(item.need)}</p>
+                {item.links.length > 0 && <ul className="mb-4 space-y-1">{item.links.map(link => <li key={link.url}>
+                  <Link to={href(link.url)} className="inline-flex min-h-11 items-center text-[15px] text-[#16202E] underline decoration-[#446CB5]/40 underline-offset-4 hover:text-[#446CB5]">{copy(link.label)}</Link>
+                </li>)}</ul>}
                 <div className="mt-auto">{familyLink(item)}</div>
               </article>)}
             </div>
@@ -89,14 +92,14 @@ export function ServicesDirectoryPage({familyId, onOpenConsultation}: {familyId?
             <p className="text-[#595F69] leading-relaxed mb-5">{isEn ? 'Review your organisation, target countries and current acquisition process before choosing a channel. A CRM follow-up problem and an advertising problem need different interventions.' : 'Kanal seçmeden önce kurumunuzu, hedef ülkeleri ve mevcut başvuru sürecini birlikte değerlendiririz. CRM takibindeki bir sorun ile reklam erişimindeki bir sorun farklı müdahaleler gerektirir.'}</p>
             <ol className="list-decimal pl-5 space-y-3 text-[#595F69]"><li>{isEn ? 'Define the audience, languages and target markets.' : 'Hedef kitleyi, dilleri ve hedef pazarları netleştirin.'}</li><li>{isEn ? 'Identify the bottleneck between discovery, enquiry and follow-up.' : 'Görünürlük, başvuru ve takip arasındaki darboğazı belirleyin.'}</li><li>{isEn ? 'Agree priorities, ownership and measurement for the selected services.' : 'Seçilen hizmetler için öncelik, sorumluluk ve ölçüm planını oluşturun.'}</li></ol>
             <div className="grid sm:grid-cols-2 gap-4 mt-8 pt-6 border-t border-slate-100">
-              <Link to="/sektorler" className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#DDE2E8] hover:border-[#446CB5] flex items-center justify-between">
+              <Link to={href('/sektorler')} className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#DDE2E8] hover:border-[#446CB5] flex items-center justify-between">
                 <div>
                   <div className="text-xs font-bold text-[#446CB5] uppercase">{isEn ? 'Specialty Solutions' : 'Klinik Branşları'}</div>
-                  <div className="text-sm font-semibold text-[#16202E]">{isEn ? 'Explore 15 Healthcare Sectors' : '15 Uzmanlık Alanı ve Branş Mimarisi'}</div>
+                  <div className="text-sm font-semibold text-[#16202E]">{isEn ? 'Guides for six specialties' : 'Altı branş için rehberler'}</div>
                 </div>
                 <ArrowRight className="w-4 h-4 text-[#446CB5]" />
               </Link>
-              <Link to="/ulkeler" className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#DDE2E8] hover:border-[#446CB5] flex items-center justify-between">
+              <Link to={href('/ulkeler')} className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#DDE2E8] hover:border-[#446CB5] flex items-center justify-between">
                 <div>
                   <div className="text-xs font-bold text-[#446CB5] uppercase">{isEn ? 'Target Markets' : 'Hedef Pazarlar'}</div>
                   <div className="text-sm font-semibold text-[#16202E]">{isEn ? 'Cross-Border Patient Corridors' : 'Avrupa ve Küresel Sağlık Koridorları'}</div>
@@ -115,14 +118,14 @@ export function ServicesDirectoryPage({familyId, onOpenConsultation}: {familyId?
           <section className="bg-white border border-[#DDE2E8] rounded-3xl p-6 sm:p-8 mb-12">
             <h2 className="text-xl font-bold mb-4">{isEn ? 'Specialty & Market Integrations' : 'Bağlantılı Klinik Branşlar ve Hedef Pazarlar'}</h2>
             <div className="grid sm:grid-cols-2 gap-4">
-              <Link to="/sektorler" className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#DDE2E8] hover:border-[#446CB5] flex items-center justify-between">
+              <Link to={href('/sektorler')} className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#DDE2E8] hover:border-[#446CB5] flex items-center justify-between">
                 <div>
                   <div className="text-xs font-bold text-[#446CB5] uppercase">{isEn ? 'Clinical Specialties' : 'Klinik Branşları'}</div>
-                  <div className="text-sm font-semibold text-[#16202E]">{isEn ? 'View 15 Medical Specialties' : '15 Sağlık Branşı ve Çözümleri'}</div>
+                  <div className="text-sm font-semibold text-[#16202E]">{isEn ? 'Guides for six specialties' : 'Altı branş için rehberler'}</div>
                 </div>
                 <ArrowRight className="w-4 h-4 text-[#446CB5]" />
               </Link>
-              <Link to="/ulkeler" className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#DDE2E8] hover:border-[#446CB5] flex items-center justify-between">
+              <Link to={href('/ulkeler')} className="p-4 rounded-2xl bg-[#F8FAFC] border border-[#DDE2E8] hover:border-[#446CB5] flex items-center justify-between">
                 <div>
                   <div className="text-xs font-bold text-[#446CB5] uppercase">{isEn ? 'Target Markets' : 'Hedef Pazarlar'}</div>
                   <div className="text-sm font-semibold text-[#16202E]">{isEn ? 'UK, DACH, France, Benelux' : 'İngiltere, DACH, Fransa, Benelüks'}</div>
