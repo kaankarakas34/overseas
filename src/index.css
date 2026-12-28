@@ -422,3 +422,11 @@
   .om-mega-card:hover { transform: none; }
   .om-btn:hover, .om-btn:active, .om-lift:hover, .group:hover .om-zoom { transform: none; }
 }
+
+/* Telefonda uzun kart listeleri ve sayfa altı sırası gelince yerleştirilir (TECH-09). Metin HTML'de durur.
+   Yalnız ilk açılışta (data-first-view); sayfa değişince kapanır ki geri dönüşte kaydırma yeri tutsun.
+   Sayfa içi bağlantısı olan bölümlere ekleme: yükseklik tahmini tutmayınca bağlantı yanlış yerde duruyor. */
+@media (max-width: 767px) {
+  html[data-first-view] .om-page article.om-glass:nth-of-type(n+5) { content-visibility: auto; contain-intrinsic-size: auto 325px; }
+  html[data-first-view] footer { content-visibility: auto; contain-intrinsic-size: auto 2144px; }
+}

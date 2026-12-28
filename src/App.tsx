@@ -1,4 +1,4 @@
-import React, { useState, useEffect, Suspense, lazy, use } from 'react';
+import React, { useState, useEffect, useLayoutEffect, Suspense, lazy, use } from 'react';
 import { Navigate, Routes, Route, useNavigate, useLocation } from 'react-router-dom';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
@@ -124,6 +124,8 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
   useEffect(() => { firstPaintDone = true; }, []);
   useEffect(() => { if (isConsultationModalOpen) setModalRequested(true); }, [isConsultationModalOpen]);
   const AuthorProfilePage = InitialAuthorProfile ?? LazyAuthorProfilePage;
+  // 'default': ziyaretçinin siteyi açtığı sayfa. Sonraki sayfalarda ertelenmiş yerleşim kapanır (index.css).
+  useLayoutEffect(() => { if (location.key !== 'default') delete document.documentElement.dataset.firstView; }, [location.key]);
 
   const handleNavigateHome = () => {
     navigate('/');

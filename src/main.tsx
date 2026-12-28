@@ -21,6 +21,8 @@ async function renderApp() {
     return null;
   };
 
+  document.documentElement.dataset.firstView = '';
+
   // Sayfa hazır olana kadar statik HTML ekranda kalır (PageLoadingFallback ilk açılışta bekletir).
   const root = ReactDOM.createRoot(document.getElementById('root')!);
   startTransition(() => root.render(
