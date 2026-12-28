@@ -9,3 +9,11 @@ Tarih: 26.12.2026. Liste: [karar-01-eski-adresler.csv](karar-01-eski-adresler.cs
 - Kullanıcı 26.12.2026 tarihinde 20 yönlendirmeyi onayladı; `vercel.json` buna göre değişti.
 
 Geri alma: `vercel.json` içindeki ilgili satırlar silinir ve site yeniden yayımlanır.
+
+## 28.12.2026 · Yeniden kontrol
+
+- Search Console, eski listeler ve site haritasının Git geçmişinden 337 adres canlıda denendi; 50'si 200 dönmedi. Bunların 17'si hiç yayımlanmamış plan adresi.
+- 404 veren adreslerden Google dizininde olan yok.
+- 186 sayfa Türkçe ve İngilizce tarayıcıda açıldı, site içinde 187 bağlantıya tıklandı; hiçbirinde 404 ekranı çıkmadı.
+- Eski site haritamızda bulunan `/saglik-turizmi/devlet-destekleri-nasil-alinir` 404 veriyordu; `/saglik-turizmi-tesvikleri` sayfasına yönlendirildi.
+- Analytics'teki 404 ziyaretlerinin adresi okunamadı: GA4 erişimi yok, Vercel istek kaydı ücretli pakette.

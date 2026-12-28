@@ -30,6 +30,7 @@
     { "source": "/saglik-turizmi-tesvikleri/rehber", "destination": "/saglik-turizmi-tesvikleri", "permanent": true },
     { "source": "/saglik-turizmi/devlet-tesvikleri", "destination": "/saglik-turizmi-tesvikleri", "permanent": true },
     { "source": "/saglik-turizmi/devlet-destekleri", "destination": "/saglik-turizmi-tesvikleri", "permanent": true },
+    { "source": "/saglik-turizmi/devlet-destekleri-nasil-alinir", "destination": "/saglik-turizmi-tesvikleri", "permanent": true },
     { "source": "/saglik-turizmi-tesvik-basvurusu", "destination": "/saglik-turizmi-tesvikleri", "permanent": true },
     { "source": "/saglik-turizmi-tesvik-danismanligi", "destination": "/saglik-turizmi-tesvikleri", "permanent": true },
     { "source": "/saglik-turizmi/vergi-muafiyeti", "destination": "/saglik-turizmi-tesvikleri", "permanent": true },

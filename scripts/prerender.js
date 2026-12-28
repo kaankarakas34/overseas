@@ -1057,7 +1057,7 @@ for (const route of ROUTES) {
   }
   const isNoindex = route.noindex ?? false;
   const canonicalPath = SERVICE_ALIASES[route.path] ?? route.path;
-  const canonicalUrl = `${BASE_DOMAIN}${canonicalPath === '/' ? '' : canonicalPath}`;
+  const canonicalUrl = `${BASE_DOMAIN}${canonicalPath}`;
   const title = route.isAuthorProfile ? navEscape(route.title) : route.title;
 
   // Replace Title with data-rh="true"
@@ -1113,6 +1113,7 @@ for (const route of ROUTES) {
   pageHtml = pageHtml.replace('</head>', () => `${pagePreloads(route)}</head>`);
 
   // Dil sürümü bağlantıları sayfanın kendi SEOHead çıktısından gelir (TECH-14).
+  route.alternates = page?.alternates;
   const alternateTags = (page?.alternates ?? []).map(([lang, url]) => `<link data-rh="true" rel="alternate" hreflang="${lang}" href="${url}" />\n`).join('');
   pageHtml = pageHtml.replace('</head>', () => `${alternateTags}</head>`);
 
@@ -1124,6 +1125,7 @@ for (const route of ROUTES) {
     const identity = JSON.parse(fs.readFileSync(new URL('../src/data/organizationIdentity.json', import.meta.url), 'utf8'));
     const schema = JSON.stringify(buildProfileSchema(language, identity)).replaceAll('<', '\\u003c');
     const alternates = { ...PROFILE_URLS, 'x-default': PROFILE_URLS.tr };
+    route.alternates = Object.entries(alternates);
     pageHtml = pageHtml
       .replace('<html lang="tr"', `<html lang="${language}"`)
       .replace('property="og:locale" content="tr_TR"', `property="og:locale" content="${language === 'en' ? 'en_US' : 'tr_TR'}"`)
@@ -1233,14 +1235,19 @@ const permanentRedirectSources = new Set(redirects
 const indexableRoutes = uniqueRoutes.filter(r =>
   !r.noindex && !permanentRedirectSources.has(r.path) && !SERVICE_ALIASES[r.path]);
 
+// İngilizce sürümler de bulunsun diye dil bağlantıları site haritasına da yazılır (TECH-14). Tek dilli sayfada gerek yok.
+const alternateLinks = route => (route.alternates ?? []).some(([lang]) => lang === 'en')
+  ? route.alternates.map(([lang, url]) => `\n    <xhtml:link rel="alternate" hreflang="${lang}" href="${url}" />`).join('')
+  : '';
+
 const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${indexableRoutes.map(r => {
   const loc = `${BASE_DOMAIN}${r.path === '/' ? '/' : r.path}`;
   const priority = r.path === '/' ? '1.0' : (r.path.startsWith('/hizmetler/') || r.path === '/saglik-turizmi-yetki-belgesi' || r.path === '/antalya-saglik-turizmi-reklam-ajansi') ? '0.9' : '0.8';
   const changefreq = r.path === '/' ? 'weekly' : 'monthly';
   return `  <url>
-    <loc>${loc}</loc>
+    <loc>${loc}</loc>${alternateLinks(r)}
     <lastmod>${r.lastmod ?? (r.isAuthorProfile ? '2026-12-12' : today)}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
