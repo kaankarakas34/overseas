@@ -366,7 +366,7 @@ const CENTRE_GUIDE = {
       ['Sağlık turizmi merkezi resmî bir unvan mı?', 'Hayır. Ayrı bir ruhsat türü değildir. Yetki belgesi olan hastane, tıp merkezi, poliklinik veya muayenehane için günlük dilde kullanılır.'],
       ['En çok sağlık turisti hangi ile geliyor?', 'İl bazında hasta sayısını gösteren güncel bir resmî rakam bulamadık. En çok yetkili tesis İstanbul’da; saydığımız şehirler içinde ikinci sırada Antalya var.'],
       ['Sağlık turizmi yetki belgesi olan kurumlar nerede listelenir?', 'Sağlık Bakanlığı’nın sağlık turizmi sayfasında, tesis türüne göre ayrılmış hâlde. Bağlantı aşağıdaki kaynaklarda.'],
-      ['Overseas hastaya klinik öneriyor mu?', 'Hayır. Biz klinik ve hastanelere reklam hizmeti veririz; hasta yönlendirmeyiz.'],
+      ['Overseas hastaya klinik öneriyor mu?', 'Hayır. Biz [klinik ve hastanelere reklam hizmeti](/klinik-reklam-ajansi) veririz; hasta yönlendirmeyiz.'],
     ],
     sources: [
       ['Sağlık Bakanlığı: yetkili sağlık tesisleri listeleri', FACILITIES],
@@ -455,7 +455,7 @@ const CENTRE_GUIDE = {
       ['Is “health tourism centre” an official title?', 'No. It is not a separate licence. People use it for authorised hospitals, medical centres, outpatient clinics and practices.'],
       ['Which province receives most health tourists?', 'We found no current official patient figure by province. Istanbul has the most authorised facilities, followed by Antalya among the cities we counted.'],
       ['Where is the list of authorised facilities?', 'On the Ministry of Health’s health tourism pages, divided by type of facility. The link is in the sources below.'],
-      ['Does Overseas recommend clinics to patients?', 'No. We provide advertising for clinics and hospitals and do not refer patients.'],
+      ['Does Overseas recommend clinics to patients?', 'No. We provide [advertising for clinics](/klinik-reklam-ajansi) and hospitals and do not refer patients.'],
     ],
     sources: [
       ['Turkish Ministry of Health: lists of authorised facilities (Turkish)', FACILITIES],

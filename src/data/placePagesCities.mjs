@@ -219,7 +219,7 @@ const ANT_TR = {
       title: 'Antalya sağlık turizmi ajansı ile aracı kuruluş aynı şey mi?',
       text: [
         'Değildir. Reklam ajansı kliniğin sitesini, reklamını ve ölçümünü yönetir. Aracı kuruluş ise yetki belgesiyle hastayı tesise yönlendirir, ulaşım ve konaklamayı düzenler.',
-        'Biz birinci gruptayız. Yetkili bir aracı kuruluş işletiyorsanız [aracı kuruluş pazarlama](/saglik-turizmi-araci-kurulus-pazarlama) sayfası, şehirdeki kuruluşları arıyorsanız [Antalya acentaları](/antalya-saglik-turizmi/acentalari) sayfası size uygundur.',
+        'Biz birinci gruptayız; ofisimizi ve çalışma biçimimizi [İstanbul reklam ajansı](/istanbul-saglik-turizmi-reklam-ajansi) sayfasında anlattık. Yetkili bir aracı kuruluş işletiyorsanız [aracı kuruluş pazarlama](/saglik-turizmi-araci-kurulus-pazarlama) sayfası, şehirdeki kuruluşları arıyorsanız [Antalya acentaları](/antalya-saglik-turizmi/acentalari) sayfası size uygundur.',
       ],
     },
     {
@@ -332,7 +332,7 @@ const ANT_EN = {
       title: 'Is a marketing agency in Antalya the same as a facilitator?',
       text: [
         'No. An advertising agency runs the clinic’s website, ads and measurement. A facilitator holds an authorisation, refers patients to facilities and arranges transport and accommodation.',
-        'We belong to the first group. If you run an authorised facilitator, see [facilitator marketing](/saglik-turizmi-araci-kurulus-pazarlama). If you are looking for companies in the city, see [Antalya agencies](/antalya-saglik-turizmi/acentalari).',
+        'We belong to the first group; our office and way of working are on the [Istanbul advertising agency](/istanbul-saglik-turizmi-reklam-ajansi) page. If you run an authorised facilitator, see [facilitator marketing](/saglik-turizmi-araci-kurulus-pazarlama). If you are looking for companies in the city, see [Antalya agencies](/antalya-saglik-turizmi/acentalari).',
       ],
     },
     {
@@ -442,7 +442,7 @@ const IZM_TR = {
       title: 'İzmir klinik reklam ajansı ile çalışmaya nereden başlanır?',
       text: [
         'Üç kararla: yetki belgesi hangi işlemleri kapsıyor, hangi branşta boş randevu var, ekip hangi dilde cevap verebiliyor? Bu üçü netleşmeden reklam hesabı açmayız.',
-        'İzmir sağlık turizmi ajansı ararken şehirdeki acentalarla reklam ajanslarını karıştırmayın. Hasta yönlendiren kuruluşlar için [İzmir acentaları](/izmir-saglik-turizmi/acentalari) sayfasına bakabilirsiniz.',
+        'İzmir’deki kliniklere [klinik reklam ajansı](/klinik-reklam-ajansi) olarak hizmet veririz. İzmir sağlık turizmi ajansı ararken şehirdeki acentalarla reklam ajanslarını karıştırmayın. Hasta yönlendiren kuruluşlar için [İzmir acentaları](/izmir-saglik-turizmi/acentalari) sayfasına bakabilirsiniz.',
       ],
     },
     {
@@ -521,7 +521,7 @@ const IZM_EN = {
       title: 'Where does an Izmir clinic begin with an agency?',
       text: [
         'With three decisions: which procedures does the authorisation cover, which branch has free appointments, and in which language can the team reply? We open no ad account before these are clear.',
-        'Do not confuse advertising agencies with companies that refer patients. For the latter, see [Izmir agencies](/izmir-saglik-turizmi/acentalari).',
+        'We work with clinics in Izmir as a [clinic advertising agency](/klinik-reklam-ajansi). Do not confuse advertising agencies with companies that refer patients. For the latter, see [Izmir agencies](/izmir-saglik-turizmi/acentalari).',
       ],
     },
     {
@@ -601,7 +601,7 @@ const ANK_TR = {
       title: 'Ankara’da sağlık turizmi reklam ajansı ne yapar?',
       text: [
         'Hastane veya kliniğin yabancı hastaya açık bölümlerini seçer, bunların sayfasını hazırlar, reklamı yönetir ve başvurunun doğru birime ulaştığını kontrol eder.',
-        'Bütün hastaneyi aynı anda tanıtmayız. [Göz](/goz-klinigi-reklam-ajansi), [estetik cerrahi](/plastik-cerrahi-reklam-ajansi) veya [yüz cerrahisi](/yuz-cerrahisi-reklam-ajansi) gibi hekimi, kapasitesi ve yabancı dil desteği hazır olan bir bölümle başlarız.',
+        'Ankara’ya [İstanbul’daki ofisimizden](/istanbul-saglik-turizmi-reklam-ajansi) hizmet veririz. Bütün hastaneyi aynı anda tanıtmayız. [Göz](/goz-klinigi-reklam-ajansi), [estetik cerrahi](/plastik-cerrahi-reklam-ajansi) veya [yüz cerrahisi](/yuz-cerrahisi-reklam-ajansi) gibi hekimi, kapasitesi ve yabancı dil desteği hazır olan bir bölümle başlarız.',
       ],
     },
     {
@@ -692,7 +692,7 @@ const ANK_EN = {
       title: 'What does a health tourism agency do in Ankara?',
       text: [
         'It selects the departments open to foreign patients, prepares their pages, runs the ads and checks that each inquiry reaches the right unit.',
-        'We do not promote the whole hospital at once. We begin with a department whose doctor, capacity and language support are ready, such as [eye care](/goz-klinigi-reklam-ajansi), [plastic surgery](/plastik-cerrahi-reklam-ajansi) or [facial surgery](/yuz-cerrahisi-reklam-ajansi).',
+        'We serve Ankara from [our Istanbul office](/istanbul-saglik-turizmi-reklam-ajansi). We do not promote the whole hospital at once. We begin with a department whose doctor, capacity and language support are ready, such as [eye care](/goz-klinigi-reklam-ajansi), [plastic surgery](/plastik-cerrahi-reklam-ajansi) or [facial surgery](/yuz-cerrahisi-reklam-ajansi).',
       ],
     },
     {

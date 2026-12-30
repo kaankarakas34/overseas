@@ -291,7 +291,7 @@ const KONYA_GUIDE = {
     ],
     faq: [
       ['Konya’da sağlık turizmi yapmak için derneğe üye olmak şart mı?', 'Hayır. Yönetmelikte dernek üyeliği şartı yoktur; [yetki belgesi](/saglik-turizmi-yetki-belgesi) gerekir.'],
-      ['Sağlık turizmi danışmanlık hizmetini dernek mi verir?', 'Dernek bilgi paylaşabilir. Kliniğin site, reklam ve başvuru takibi gibi işleri için ayrı bir hizmet gerekir.'],
+      ['Sağlık turizmi danışmanlık hizmetini dernek mi verir?', 'Dernek bilgi paylaşabilir. Kliniğin site, reklam ve başvuru takibi gibi işleri için [klinik reklam ajansı](/klinik-reklam-ajansi) gibi ayrı bir hizmet gerekir.'],
       ['Overseas Konya’daki kliniklerle çalışıyor mu?', 'Hizmet bölgemiz İstanbul ve Antalya. Bu sayfa bilgi amaçlıdır; dernekle bir bağımız yoktur.'],
     ],
     sources: [FAC_TR, ['Konyanın Sesi: Konya Sağlık Turizmi Derneği’nin kuruluş amacı', KONYA_NEWS], ['Anadolu’da Bugün: derneğin kuruluşu üzerine köşe yazısı', KONYA_COLUMN], REG_TR],
@@ -363,7 +363,7 @@ const KONYA_GUIDE = {
     ],
     faq: [
       ['Do clinics in Konya have to join the association?', 'No. The regulation does not require membership; it requires an [authorisation](/saglik-turizmi-yetki-belgesi).'],
-      ['Does the association provide consulting?', 'It may share information. Your website, advertising and inquiry follow-up need a separate service.'],
+      ['Does the association provide consulting?', 'It may share information. Your website, advertising and inquiry follow-up need a separate service, such as a [clinic advertising agency](/klinik-reklam-ajansi).'],
       ['Does Overseas work with clinics in Konya?', 'Our service area is Istanbul and Antalya. This page is for information, and we have no link to the association.'],
     ],
     sources: [FAC_EN, ['Konyanın Sesi: aims of the Konya Health Tourism Association (Turkish)', KONYA_NEWS], ['Anadolu’da Bugün: column on the founding of the association (Turkish)', KONYA_COLUMN], REG_EN],

@@ -284,7 +284,7 @@ const ABROAD_GUIDE = {
             ['Ek soru', 'Ne zaman açıksınız?', 'Nasıl gelirim, dönünce kim takip eder?'],
           ],
         },
-        outro: 'İkisi birbirinin yerine geçmez. İstanbul’daki bir klinik hem haritada doğru görünmeli hem de hedef dilde cevap vermelidir.',
+        outro: 'İkisi birbirinin yerine geçmez. [İstanbul’daki bir klinik](/istanbul-saglik-turizmi-reklam-ajansi) hem haritada doğru görünmeli hem de hedef dilde cevap vermelidir.',
       },
       {
         id: 'surec',
@@ -369,7 +369,7 @@ const ABROAD_GUIDE = {
             ['Extra question', 'When are you open?', 'How do I get there, and who follows up?'],
           ],
         },
-        outro: 'One does not replace the other. A clinic in Istanbul should be correct on the map and also answer questions in the target language.',
+        outro: 'One does not replace the other. [A clinic in Istanbul](/istanbul-saglik-turizmi-reklam-ajansi) should be correct on the map and also answer questions in the target language.',
       },
       {
         id: 'surec',

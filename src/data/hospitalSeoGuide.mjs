@@ -120,7 +120,7 @@ export const HOSPITAL_SEO_GUIDE = {
     faqTitle: 'Sık sorulan sorular',
     faq: [
       ['Hastane SEO çalışması ne kadar sürede sonuç verir?', 'Kesin süre verilemez. Sitenin geçmişi, rekabet, teknik sorunlar ve hekim onayının hızı sonucu değiştirir. İlk aylarda hatalı sayfaların azalması ve doğru sayfanın görünmesi izlenebilir.'],
-      ['Her hekim için ayrı internet sitesi gerekir mi?', 'Hastane SEO çalışması için gerekmez. Hastane sitesinde eksiksiz bir hekim profili iyi bir başlangıçtır. Hekimin kendi sitesi varsa unvan ve çalışma yeri iki tarafta aynı olmalıdır.'],
+      ['Her hekim için ayrı internet sitesi gerekir mi?', 'Hastane SEO çalışması için gerekmez. Hastane sitesinde eksiksiz bir hekim profili iyi bir başlangıçtır. [Hekimin kendi sitesi](/doktor-web-sitesi-tasarimi) varsa unvan ve çalışma yeri iki tarafta aynı olmalıdır.'],
       ['Yapay zekâ ile yazılmış tıbbi içerik yayınlanabilir mi?', 'Google yapay zekâ kullanımını tek başına yasaklamaz, değer katmadan çok sayıda sayfa üretilmesini spam sayar. Tıbbi metni yayından önce alanında yetkili hekim kontrol etmelidir.'],
       ['Hastane Türkiye’de Google reklamı verebilir mi?', 'Tanıtım yönetmeliği ücretli ve öne çıkarmaya yönelik tanıtımı sınırlar; açılıştan sonraki ilk bir ay gibi istisnalar vardır. Organik arama kaydı ise ilkelere uymak şartıyla mümkündür (madde 5/1-i ve j).'],
       ['Yurt dışı sitesi ayrı alan adında olursa SEO bozulur mu?', 'Farklı alan adları hreflang ile birbirine bağlanabilir. Ayrı sitenin bakımı ve içeriği de ayrı emek ister. Yapıyı seçmeden önce hukuk, bilgi işlem ve pazarlama birlikte karar vermelidir.'],
@@ -252,7 +252,7 @@ export const HOSPITAL_SEO_GUIDE = {
     faqTitle: 'Frequently asked questions',
     faq: [
       ['How long does hospital SEO take?', 'No fixed time can be given. Site history, competition, technical problems and approval speed all matter. In the first months you can track fewer faulty pages and whether the right page appears.'],
-      ['Does every doctor need a separate website?', 'Not for hospital SEO. A complete profile on the hospital site is a good start. If a doctor has their own site, title and workplace must match in both places.'],
+      ['Does every doctor need a separate website?', 'Not for hospital SEO. A complete profile on the hospital site is a good start. If a [doctor has their own site](/doktor-web-sitesi-tasarimi), title and workplace must match in both places.'],
       ['Can we publish medical content written with AI?', 'Google does not ban AI use as such, but treats producing many pages without added value as spam. A doctor qualified in the field should check medical text before publication.'],
       ['Can a hospital run Google Ads inside Turkey?', 'The promotion regulation restricts paid and sponsored promotion, with exceptions such as the first month after opening. Unpaid search listings are possible if they follow its principles (Article 5/1-i and j).'],
       ['Does a separate domain for abroad harm SEO?', 'Different domains can be connected with hreflang. A separate site also needs its own content and upkeep. Legal, IT and marketing should decide together.'],

@@ -435,7 +435,7 @@ const IZMIR_AGENTS_GUIDE = {
     faq: [
       ['Yalnız İzmir’deki acentalarla mı çalışmalıyız?', 'Hayır. Başka şehirdeki yetkili kuruluşla da çalışabilirsiniz. Önemli olan hastayı İzmir’de kimin karşılayacağının belli olmasıdır.'],
       ['Acenta olmadan yabancı hasta kabul edebilir miyiz?', 'Evet. Yetkili sağlık tesisi doğrudan başvuran hastayı kabul edebilir.'],
-      ['Overseas bu acentalardan biri mi?', 'Hayır. Reklam ajansıyız; hasta yönlendirmez, konaklama veya transfer satmayız.'],
+      ['Overseas bu acentalardan biri mi?', 'Hayır. [İstanbul’da çalışan bir sağlık turizmi reklam ajansıyız](/istanbul-saglik-turizmi-reklam-ajansi); hasta yönlendirmez, konaklama veya transfer satmayız.'],
     ],
     sources: [AG_TR, REG_TR],
     related: { title: 'Bundan sonra', text: `Acentaların bir hastayı nasıl yürüttüğünü [şu rehberde](${AGENTS_WORK}) okuyabilirsiniz. Kendi hastanızı doğrudan bulmak istiyorsanız [İzmir’de pazarlama planı](${IZMIR_MARKETING}) sayfasına geçin.` },
@@ -506,7 +506,7 @@ const IZMIR_AGENTS_GUIDE = {
     faq: [
       ['Should we only work with agencies based in Izmir?', 'No. An authorised company in another city is fine, as long as it is clear who will meet the patient in Izmir.'],
       ['Can we accept patients without an agency?', 'Yes. An authorised facility may accept patients who apply directly.'],
-      ['Is Overseas one of these agencies?', 'No. We are a marketing agency. We do not refer patients or sell accommodation or transfers.'],
+      ['Is Overseas one of these agencies?', 'No. We are a [health tourism advertising agency in Istanbul](/istanbul-saglik-turizmi-reklam-ajansi). We do not refer patients or sell accommodation or transfers.'],
     ],
     sources: [AG_EN, REG_EN],
     related: { title: 'What comes next', text: `Read [how these agencies work](${AGENTS_WORK}). If you want to reach patients directly, see our [marketing plan for Izmir](${IZMIR_MARKETING}).` },

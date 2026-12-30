@@ -449,7 +449,7 @@ export const SOCIAL_CONTENT_GUIDES = [
           intro: 'Kapsamak zorunda değil. Teklifte iki iş ayrı yazılmalı, yoksa paranın nereye gittiğini göremezsiniz.',
           items: [
             ['Hesap yönetimi', 'Konu, metin, tasarım, yayın, mesaj yönlendirme ve aylık rapor.'],
-            ['Reklam yönetimi', 'Hedef ülke, bütçe, reklam metni ve başvuru ölçümü. Platforma ödenen para ajans ücretinden ayrıdır.'],
+            ['Reklam yönetimi', 'Hedef ülke, bütçe, reklam metni ve başvuru ölçümü. Platforma ödenen para [ajans ücretinden](/blog/saglik-turizmi-reklam-ajansi-fiyatlari) ayrıdır.'],
           ],
           outro: `Reklam tarafını [reklam yönetimi](${AD_MANAGEMENT}) sayfasında anlattık.`,
         },
@@ -541,7 +541,7 @@ export const SOCIAL_CONTENT_GUIDES = [
           intro: 'Not necessarily. The offer should list the two jobs separately, or you will not see where the money goes.',
           items: [
             ['Account management', 'Topics, text, design, publishing, passing on messages and a monthly report.'],
-            ['Ad management', 'Target country, budget, ad text and measuring enquiries. What you pay the platform is separate from the agency fee.'],
+            ['Ad management', 'Target country, budget, ad text and measuring enquiries. What you pay the platform is separate from the [agency fee](/blog/saglik-turizmi-reklam-ajansi-fiyatlari).'],
           ],
           outro: `We explain the advertising side on our [ad management](${AD_MANAGEMENT}) page.`,
         },

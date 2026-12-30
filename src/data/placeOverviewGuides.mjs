@@ -46,7 +46,7 @@ const TURKEY = {
             ['Reklam ajansı', 'Site, reklam ve ölçümü yönetir; hasta yönlendirmez', 'Sağlık turizmi yetkisi aranmaz'],
           ],
         },
-        outro: 'Overseas son satırdadır. Klinik ve yetkili kuruluşlara reklam hizmeti veririz, tedavi veya seyahat satmayız.',
+        outro: 'Overseas son satırdadır. [İstanbul’da çalışan bir sağlık turizmi reklam ajansıyız](/istanbul-saglik-turizmi-reklam-ajansi); tedavi veya seyahat satmayız.',
       },
       {
         id: 'turistin-sagligi',
@@ -148,7 +148,7 @@ const TURKEY = {
             ['Advertising agency', 'Runs the website, ads and measurement; does not refer patients', 'No health tourism authorisation required'],
           ],
         },
-        outro: 'Overseas belongs in the last row. We provide advertising services to clinics and authorised organisations. We do not sell treatment or travel.',
+        outro: 'Overseas belongs in the last row. We are a [health tourism advertising agency in Istanbul](/istanbul-saglik-turizmi-reklam-ajansi) working for clinics and authorised organisations. We do not sell treatment or travel.',
       },
       {
         id: 'turistin-sagligi',
@@ -502,7 +502,7 @@ const ANTALYA_AGENTS = {
       },
     ],
     faq: [
-      ['Overseas Marketing bir sağlık turizmi acentası mı?', 'Hayır. Seyahat acentası veya aracı kuruluş değiliz, hasta yönlendirmeyiz. Klinik ve yetkili acentalara reklam, SEO ve CRM hizmeti veririz.'],
+      ['Overseas Marketing bir sağlık turizmi acentası mı?', 'Hayır. Seyahat acentası veya aracı kuruluş değiliz, hasta yönlendirmeyiz. [Klinikler için reklam ajansı](/klinik-reklam-ajansi) olarak çalışır, yetkili acentalara da reklam, SEO ve CRM hizmeti veririz.'],
       ['Antalya’da kaç yetkili acenta var?', 'Güncel toplamı veren resmî bir metin bulamadığımız için sayı yazmıyoruz. HealthTürkiye’deki listeye bakın.'],
       ['Otelim bana bir klinik önerdi, güvenilir mi?', 'Önce kliniğin yetkisini Bakanlık listesinde kontrol edin. Önerinin karşılığında ödeme alınıp alınmadığını da sorabilirsiniz.'],
       ['Acenta kullanmak zorunlu mu?', 'Hayır. Hasta yetkili kliniğe doğrudan başvurabilir. Farkları [klinik mi, acenta mı](/antalya-saglik-turizmi/acenta-klinik) yazısında.'],
@@ -588,7 +588,7 @@ const ANTALYA_AGENTS = {
       },
     ],
     faq: [
-      ['Is Overseas Marketing a health tourism agency?', 'Not in this sense. We are not a travel agency or facilitator and do not refer patients. We provide advertising, SEO and CRM services to clinics and authorised agencies.'],
+      ['Is Overseas Marketing a health tourism agency?', 'Not in this sense. We are not a travel agency or facilitator and do not refer patients. We work as an [advertising agency for clinics](/klinik-reklam-ajansi) and also provide advertising, SEO and CRM services to authorised agencies.'],
       ['How many authorised agencies are there in Antalya?', 'We found no official text with a current total, so we give no number. See the list on HealthTürkiye.'],
       ['My hotel recommended a clinic. Can I trust it?', 'First check the clinic’s authorisation in the Ministry’s list. You can also ask whether the hotel is paid for the recommendation.'],
       ['Do I have to use an agency?', 'No. Patients can contact an authorised clinic directly. See [clinic or agency](/antalya-saglik-turizmi/acenta-klinik) for the differences.'],

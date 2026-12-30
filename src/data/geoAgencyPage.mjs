@@ -6,7 +6,7 @@ export const GEO_AGENCY_PAGE = {
   path: '/hizmetler/geo-generative-engine-optimization',
   serviceName: 'GEO (Generative Engine Optimization)',
   serviceCategory: 'GEO ve yapay zekâ görünürlüğü',
-  updated: '2026-12-27',
+  updated: '2026-12-30',
   hasEnglish: true,
   title: 'GEO Ajansı | Yapay Zekâ Arama Optimizasyonu | Overseas',
   description: 'GEO danışmanlığı: ChatGPT, Gemini, Perplexity ve Google yapay zekâ yanıtlarında markanızı ölçer, erişim ve içerik eksiklerini giderir, sonucu raporlarız.',
@@ -117,6 +117,26 @@ export const GEO_AGENCY_PAGE = {
         ],
       },
       outro: 'Soru listesini ve kayıt tablosunu kendiniz denemek isterseniz [yapay zekâ görünürlük analizi](/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir) rehberi adımları gösterir.',
+    },
+    {
+      id: 'kendi-olcumumuz',
+      title: 'Kendi markamızda yaptığımız ölçüm ne gösterdi?',
+      intro: 'Aynı yöntemi önce kendimize uyguladık. 26 ve 30 Aralık 2026’da ChatGPT ve Gemini’ye Türkiye’den, her soruyu yeni sohbette sorarak Overseas hakkında ne söylediklerini kaydettik.',
+      table: {
+        head: ['Ne sorduk?', 'ChatGPT', 'Gemini'],
+        rows: [
+          ['26 Aralık: marka adı geçen 5 soruda doğru tanınma', '5 sorunun 4’ü', '5 sorunun 5’i'],
+          ['26 Aralık: marka adı geçmeyen 15 soruda anılma', '15 sorunun 0’ı', '15 sorunun 1’i'],
+          ['30 Aralık: marka adı geçen 5 soruda doğru tanınma', '5 sorunun 4’ü', '5 sorunun 5’i'],
+          ['30 Aralık: marka adı geçmeyen 1 soruda anılma', 'Anılmadı', 'Anılmadı'],
+        ],
+      },
+      bullets: [
+        'Bulgu: ChatGPT “Overseas Marketing nedir?” sorusunda şirketi değil, yurt dışı pazarlama kavramını anlattı.',
+        'Bulgu: Gemini ilk ölçümde eski bir adres verdi. Sitedeki şirket tanımını ve hizmet bölgesini 26 Aralık’ta netleştirdik; 30 Aralık’ta okuduğumuz yanıtlarda eski adres yoktu.',
+        'Açık iş: Adımız sorulmadan yapılan ajans aramalarında neredeyse hiç çıkmıyoruz. Bunu başarı gibi göstermiyor, sonraki ölçümlerde izliyoruz.',
+      ],
+      outro: 'Gemini’de ilk ölçümde oturum açıktı, ikincisinde kapalıydı; bu yüzden iki sonuç birebir karşılaştırılamaz. Dört gün arayla iki ölçüm kalıcı bir değişimi de kanıtlamaz.',
     },
     {
       id: 'geo-kanit',
