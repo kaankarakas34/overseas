@@ -97,13 +97,39 @@ Mevcut kayıtlar geçerlidir: `tech-10-ic-links.md` ölçümü, `link-01-02-hari
 
 ## Yayın kapısı
 
-- [ ] Niyet sahibi tek, çakışma kontrolü kayıtlı
-- [ ] İddiaların kaynağı var, mevzuat cümleleri güncel resmî metinle doğrulandı
-- [ ] H1, başlık, açıklama, canonical ve robots doğru; ana metin sunucudan gelen HTML'de var
-- [ ] Bağlantıların hepsi 200 ve doğru canonical adrese gidiyor
-- [ ] Mobil görünüm, içindekiler ve görüşme çağrısı çalışıyor
-- [ ] Başlangıç ölçümü ve değişiklik tarihi Notion görevine yazıldı
-- [ ] Kullanıcı yayın onayı verdi
+Son güncelleme: 30.12.2026 (OPS-01).
+
+**1. Yazmadan önce, kısa brif.** Notion görevine altı satır yazılır:
+
+| Satır | Ne yazılır |
+|---|---|
+| Soru | Ana arama ve okuyanın gerçekte öğrenmek istediği |
+| Sahip | Bu niyetin sayfası; yeni sayfa, güncelleme, birleştirme veya vazgeçme kararı |
+| Katkı | Rakiplerde olmayan ne veriyoruz |
+| Kaynak | Her iddianın resmî kaynağı; mevzuatsa madde ve tarih |
+| Yol | Hangi hizmet sayfasına bağlanır, hangi sayfalardan bağlantı alır |
+| Ölçü | Bugünkü gösterim, tıklama, sıra ve bakma tarihi |
+
+**2. Otomatik denetim.** Önce commit, sonra `bash scripts/yayinDenetimi.sh`. `SONUC 0` değilse yayınlanmaz.
+
+- Bakılanlar: tek H1; benzersiz başlık ve açıklama; noindex; canonical ve site haritası; kırık bağlantı; rehberde kısa cevap, bölümler, tarih, Türkçe ve İngilizce bölüm eşliği; hiç bağlantı almayan rehber; yapılandırılmış veri; menünün değişmediği.
+- `UYARI` satırları yayını durdurmaz ama okunur: kaynak listesi yok, hizmet sayfasına bağlantı yok, vaat gibi okunabilen cümle.
+- Tek sayfa için: `node scripts/verifyContentPackage.mjs /yol`
+
+**3. Gözle bakılanlar.** Betik bunları bilemez:
+
+- [ ] Rakamlar ve mevzuat cümleleri kaynağın kendisinde okundu
+- [ ] Aynı niyette başka sayfa yok
+- [ ] Türkçe ve İngilizce, 375 ve 1280 genişlikte taşma ve hata yok
+- [ ] Görüşme çağrısı çalışıyor
+- [ ] Sayfa süren bir deneyde değil (`growth-02-deney-defteri.md`); bilgi ve mevzuat düzeltmesi bunun dışında
+- [ ] Branş metniyse altı branştan biri
+
+**4. Yayın.** Kullanıcının sürekli izni var: biten iş sorulmadan canlıya alınır. Ayrıca sorulması gerekenler: ana sayfa, menü ve header, sayfa birleştirme, yeni yönlendirme, site dışı işler, hukukçunun onayladığı KVKK metninde hukuki değişiklik.
+
+**5. Yayından sonra.** Canlı adres 200 mü bakılır, `node scripts/indexNow.mjs /yol` çalıştırılır, Notion ve deney defteri güncellenir.
+
+**Bilinen eksik (30.12.2026):** 31 rehberin metninde Türkçe veya İngilizce sürümde hizmet sayfasına bağlantı yok. Toplu değişiklik ocak ölçümünü bozacağı için 28.01.2027 kararından sonra, en çok gösterim alandan başlanarak eklenir. Güncel liste: `node scripts/verifyContentPackage.mjs`.
 
 Yayından sonra 28. günde sorgu, gösterim ve nitelikli başvuru okunur. Veri yetersizse karar verilmez, süre uzatılır.
 
