@@ -319,6 +319,7 @@ const LEADS_GUIDE = {
   path: LEADS,
   tr: {
     ...TR,
+    updated: '2026-12-30',
     serviceName: 'Lead kalitesi rehberi',
     title: 'Sağlık Turizminde Lead Kalitesi Nasıl Artırılır?',
     description: 'Sağlık turizminde lead kalitesi: nitelikli başvuru tanımı, örnek lead scoring tablosu, yanıt süresi ölçümü ve başvuruların hastaya dönüşmeme nedenleri.',
@@ -359,6 +360,22 @@ const LEADS_GUIDE = {
           ],
         },
         outro: 'Gelir tahmini, köken ve sağlık geçmişi puana girmez. Acil bir sağlık durumu yazan kişi puan sırasına bırakılmaz; hemen yetkili sağlık ekibine yönlendirilir. Üç ayda bir yüksek puanlı kişilerin gerçekten ilerleyip ilerlemediğine bakın ve puanları düzeltin.',
+      },
+      {
+        id: 'yapay-zeka-puani',
+        title: 'Yapay zekâ ile lead scoring yapılabilir mi?',
+        intro: 'Evet, ama yapay zekâ puanı önermeli, kararı insan vermelidir. Önce yukarıdaki elle puanlamayı bir süre kullanın; karşılaştıracak kaydınız yoksa önerinin doğru olup olmadığını bilemezsiniz.',
+        table: {
+          head: ['İş', 'Yapay zekâ', 'İnsan'],
+          rows: [
+            ['Mesajın dilini ve istenen hizmeti ayırmak', 'Yapabilir', 'Örnekleri kontrol eder'],
+            ['Uzun yazışmayı özetlemek', 'Yapabilir', 'Aramadan önce okur'],
+            ['Kimin önce aranacağını önermek', 'Önerir, nedenini yazar', 'Sırayı onaylar'],
+            ['Başvuruyu kapatmak', 'Tek başına yapmaz', 'Karar verir'],
+            ['Tedaviye uygunluk', 'Yapmaz', 'Hekim karar verir'],
+          ],
+        },
+        outro: `KVKK’nın 11. maddesine göre kişi, verisinin yalnız otomatik sistemlerle analiz edilmesi yüzünden aleyhine çıkan sonuca itiraz edebilir. Düşük puan alan kişiyi bu yüzden kendiliğinden elemeyin. Her ay düşük puanlı birkaç kaydı elle okuyun. Robotun ilk karşılamada ne yapacağını [chatbot ve AI Call Agent](/blog/saglik-turizminde-chatbot) rehberinde anlattık.`,
       },
       {
         id: 'neden-donusmuyor',
@@ -440,13 +457,14 @@ const LEADS_GUIDE = {
     sources: [
       ['Resmî Gazete 32882, yönetmelik ekleri (EK-2 değerlendirme ölçütleri)', EK2],
       ['Google Analytics: kişisel bilgi göndermeme (İngilizce)', PII],
-      ['KVKK: 6698 sayılı Kanun, madde 6 (İngilizce metin)', KVKK],
+      ['KVKK: 6698 sayılı Kanun, madde 6 ve 11 (İngilizce metin)', KVKK],
     ],
     related: { title: 'Bundan sonra', text: `Aşamaları ve görevleri kurmak için [CRM kurulum rehberine](${SETUP}), kampanya ile sonucu birleştirmek için [nitelikli lead ölçümüne](${MEASURE}) geçin. Hazır destek için [sağlık turizmi CRM yazılımı](${CRM}) sayfası var.` },
     cta: { title: 'Kaybın yerini birlikte bulalım', text: 'Son ayın başvuru sayısını ve en sık kapanış nedenlerini getirin; önce neyi düzelteceğinizi konuşalım.', button: 'Ön Görüşme Al' },
   },
   en: {
     ...EN,
+    updated: '2026-12-30',
     serviceName: 'Lead quality guide',
     title: 'How to Improve Medical Tourism Lead Quality',
     description: 'Improve medical tourism lead quality: define a qualified inquiry, use a sample lead scoring table, measure response time and see why leads do not convert.',
@@ -487,6 +505,22 @@ const LEADS_GUIDE = {
           ],
         },
         outro: 'Guesses about income, ethnic origin and health history do not belong in the score. Anyone who describes a medical emergency goes straight to the authorised medical team, whatever their score. Every three months, check whether high scorers really moved forward and adjust the points.',
+      },
+      {
+        id: 'yapay-zeka-puani',
+        title: 'Can AI do lead scoring?',
+        intro: 'Yes, but it should suggest the score while a person decides. Use the manual scoring above for a while first. Without records to compare with, you cannot tell whether the suggestion is right.',
+        table: {
+          head: ['Task', 'AI', 'Person'],
+          rows: [
+            ['Detect the language and the service requested', 'Can do it', 'Checks samples'],
+            ['Summarise a long conversation', 'Can do it', 'Reads it before calling'],
+            ['Suggest who to call first', 'Suggests and gives the reason', 'Approves the order'],
+            ['Close an inquiry', 'Not on its own', 'Decides'],
+            ['Suitability for treatment', 'Does not do it', 'The physician decides'],
+          ],
+        },
+        outro: `Article 11 of Turkey’s data protection law (KVKK) lets people object to an unfavourable result that comes only from automated analysis of their data. So do not drop low scorers automatically. Read a few low-scoring records by hand every month. What a bot should do at first contact is covered in our [chatbot and AI Call Agent](/blog/saglik-turizminde-chatbot) guide.`,
       },
       {
         id: 'neden-donusmuyor',
@@ -568,7 +602,7 @@ const LEADS_GUIDE = {
     sources: [
       ['Official Gazette 32882, annexes to the regulation (Annex 2, Turkish)', EK2],
       ['Google Analytics: avoid sending personal information', PII],
-      ['Turkish data protection law no. 6698, article 6', KVKK],
+      ['Turkish data protection law no. 6698, articles 6 and 11', KVKK],
     ],
     related: { title: 'What comes next', text: `Use the [CRM setup guide](${SETUP}) to build stages and tasks, then [measure qualified leads](${MEASURE}) by campaign. For hands-on help, see our [medical tourism CRM](${CRM}) page.` },
     cta: { title: 'Let us find where you lose people', text: 'Bring last month’s inquiry count and the most common reasons for closing. We will discuss what to fix first.', button: 'Request a Consultation' },

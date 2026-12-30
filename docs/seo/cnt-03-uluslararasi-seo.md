@@ -23,5 +23,5 @@ Beş sayfanın hepsi dizinde (son tarama 25–29.12.2026).
 
 ## Açık
 
-- İnsan editör kontrolü ve gerçek inceleyen adı.
+- İnsan editör kontrolü ve gerçek inceleyen adı (yazar 30.12.2026'da Kaan Karakaş olarak belirlendi).
 - 28.01.2027'de sıra ve iki sayfanın aynı aramada yarışıp yarışmadığı.

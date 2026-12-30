@@ -29,4 +29,4 @@ Sayılar karar vermek için az. "Tasarım" aramasının sahibi hizmet sayfasıd�
 
 ## Açık
 
-- İnsan editör ve hukuk kontrolü, gerçek inceleyen adı.
+- İnsan editör ve hukuk kontrolü, gerçek inceleyen adı (yazar 30.12.2026'da Kaan Karakaş olarak belirlendi).

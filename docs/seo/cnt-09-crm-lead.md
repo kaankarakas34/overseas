@@ -29,4 +29,4 @@ Konuların hepsi yazılmış ve sayfalar dizinde. Kurulum rehberi ile hizmet say
 
 - Lisans modeli. (Hizmet sayfasındaki özelliklerin hepsini kullanıcı 30.12.2026'da doğruladı.)
 - Veri koruma bölümünün hukuk kontrolü.
-- İnsan editör kontrolü ve gerçek inceleyen adı.
+- İnsan editör kontrolü ve gerçek inceleyen adı (yazar 30.12.2026'da Kaan Karakaş olarak belirlendi).

@@ -67,7 +67,7 @@ export const SOCIAL_CONTENT_GUIDES = [
               ['Havalimanından beni kim alacak?', 'Kısa video veya hikâye', 'Hasta danışmanı'],
             ],
           },
-          outro: `Video için çekim listesi [içerik ve prodüksiyon](${PRODUCTION}) sayfasında.`,
+          outro: `Video için çekim listesi [içerik ve prodüksiyon](${PRODUCTION}) sayfasında. Hekimin kendi kanalı için [doktorlar için YouTube ve Instagram](${VIDEO}) sayfasına bakın.`,
         },
         {
           id: 'blog',

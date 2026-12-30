@@ -542,6 +542,7 @@ const BUDGET_GUIDE = {
   path: BUDGET,
   tr: {
     ...TR,
+    updated: '2026-12-30',
     serviceName: 'Sağlık turizmi reklam bütçesi hesaplama',
     title: 'Sağlık Turizmi Reklam Bütçesi Nasıl Belirlenir?',
     description: 'Sağlık turizmi reklam bütçesi hesaplama: hasta hedefinden başvuru sayısına, günlük Google Ads tutarına ve üst sınıra adım adım, örnek sayılarla.',
@@ -617,6 +618,26 @@ const BUDGET_GUIDE = {
         ],
       },
       {
+        id: 'dagitim',
+        title: 'Reklam bütçesi ülkelere ve branşlara nasıl dağıtılır?',
+        intro: 'Eşit bölmek adil görünür ama sonucu zayıflatır. Bütçeyi ülke, dil ve tedavi birlikte bir satır olacak biçimde yazın. Her satırı uygun başvuru başına maliyetle karşılaştırın. Tablodaki sayılar varsayımdır.',
+        table: {
+          head: ['Satır', 'Harcama', 'Başvuru', 'Uygun başvuru', 'Başvuru başına', 'Uygun başvuru başına'],
+          rows: [
+            ['A ülkesi, saç ekimi', '30.000 TL', '50', '20', '600 TL', '1.500 TL'],
+            ['B ülkesi, saç ekimi', '30.000 TL', '75', '15', '400 TL', '2.000 TL'],
+          ],
+        },
+        bullets: [
+          'B ülkesinde form daha ucuz, ama uygun başvuru daha pahalı. Yalnız başvuru maliyetine bakan kişi yanlış ülkeyi büyütür.',
+          'Dilini konuşan çalışanınız olmayan ülkeye pay ayırmayın.',
+          'Branşları kendi içinde karşılaştırın. Hastadan kalan katkı ve karar süresi farklı olduğu için diş ile tüp bebeğin üst sınırı aynı olamaz.',
+          'Karar verecek kadar başvuru birikmeden pay değiştirmeyin.',
+          'Yeni ülke için ayrı ve küçük bir deneme payı yazın; çalışan satırın parasını kesmeyin.',
+        ],
+        outro: 'Uygun başvurunun tanımı satırlar arasında aynı olmalıdır. Tanımı [lead kalitesi](/blog/saglik-turizminde-lead-kalitesi) rehberinden alabilirsiniz.',
+      },
+      {
         id: 'artirma',
         title: 'Bütçe ne zaman artırılır, ne zaman azaltılır?',
         table: {
@@ -649,6 +670,7 @@ const BUDGET_GUIDE = {
   },
   en: {
     ...EN,
+    updated: '2026-12-30',
     serviceName: 'Medical tourism advertising budget',
     title: 'How to Set a Medical Tourism Advertising Budget',
     description: 'Work out a medical tourism ad budget step by step: from patient target to inquiries, daily Google Ads budget and spending limit, with example figures.',
@@ -722,6 +744,26 @@ const BUDGET_GUIDE = {
           ['Work out how many clicks you can buy', 'Divide the test budget by the cost per click. If that cannot bring enough inquiries for a decision, narrow the scope further.'],
           ['Write down what you can afford to lose', 'A test buys information and may not bring patients. Set the rule for stopping before you launch.'],
         ],
+      },
+      {
+        id: 'dagitim',
+        title: 'How do you split the ad budget between countries and specialties?',
+        intro: 'Equal shares look fair but weaken the result. Write the budget in lines, each combining a country, a language and a treatment. Compare the lines by cost per suitable inquiry. The figures in the table are assumptions.',
+        table: {
+          head: ['Line', 'Spend', 'Inquiries', 'Suitable inquiries', 'Per inquiry', 'Per suitable inquiry'],
+          rows: [
+            ['Country A, hair transplant', 'TRY 30,000', '50', '20', 'TRY 600', 'TRY 1,500'],
+            ['Country B, hair transplant', 'TRY 30,000', '75', '15', 'TRY 400', 'TRY 2,000'],
+          ],
+        },
+        bullets: [
+          'Forms are cheaper in country B, but suitable inquiries cost more. Looking only at cost per inquiry would make you grow the wrong country.',
+          'Do not fund a country whose language nobody on your team speaks.',
+          'Compare each specialty with itself. What a patient contributes and how long they take to decide differ, so dental care and IVF cannot share one ceiling.',
+          'Do not move money until there are enough inquiries to judge by.',
+          'Give a new country its own small test share instead of cutting a line that works.',
+        ],
+        outro: 'Use the same definition of a suitable inquiry in every line. You can take one from our guide to [lead quality](/blog/saglik-turizminde-lead-kalitesi).',
       },
       {
         id: 'artirma',

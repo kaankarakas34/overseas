@@ -563,7 +563,7 @@ const AUDIT_GUIDE = {
       PROFILE_TR,
       RULE_TR,
     ],
-    related: { title: 'Düzeltmeden sonra', text: `Eksik kalan bilgiyi sitenize eklemek için [doktor web sitesi kontrol listesini](${SITE}) kullanın. Google’ın sizi tek kişi olarak tanıması için [doktor entity SEO](${ENTITY}) yazısını okuyun. Düzenli takip [doktor marka yönetimi](${BRAND}) kapsamındadır.` },
+    related: { title: 'Düzeltmeden sonra', text: `Eksik kalan bilgiyi sitenize eklemek için [doktor web sitesi kontrol listesini](${SITE}) kullanın. Google’ın sizi tek kişi olarak tanıması için [doktor entity SEO](${ENTITY}) yazısını okuyun. Meslektaşlara dönük profil için [doktorlar için LinkedIn](/doktorlar-icin-linkedin-pazarlamasi), haberlerde doğru anılmak için [doktor PR ve medya](/doktor-pr-medya-tanitimi) sayfasına bakın. Düzenli takip [doktor marka yönetimi](${BRAND}) kapsamındadır.` },
     cta: { title: 'Adınızı birlikte aratalım', text: 'Adınızı, uzmanlığınızı ve çalıştığınız kurumu yazın; ilk sonuçları birlikte inceleyelim.', button: 'Ön Görüşme Al' },
   },
   en: {
@@ -672,7 +672,7 @@ const AUDIT_GUIDE = {
       PROFILE_EN,
       RULE_EN,
     ],
-    related: { title: 'After the corrections', text: `Use our [doctor website checklist](${SITE}) to add missing details to your site. Read about [doctor entity SEO](${ENTITY}) to help Google recognise you as one person. Regular monitoring is part of our [doctor branding](${BRAND}) service.` },
+    related: { title: 'After the corrections', text: `Use our [doctor website checklist](${SITE}) to add missing details to your site. Read about [doctor entity SEO](${ENTITY}) to help Google recognise you as one person. For a profile aimed at colleagues, see [LinkedIn for doctors](/doktorlar-icin-linkedin-pazarlamasi); for being quoted correctly in the news, see [PR and media for doctors](/doktor-pr-medya-tanitimi). Regular monitoring is part of our [doctor branding](${BRAND}) service.` },
     cta: { title: 'Let us search your name together', text: 'Tell us your name, specialty and workplace. We will go through the first results with you.', button: 'Request a Consultation' },
   },
 };

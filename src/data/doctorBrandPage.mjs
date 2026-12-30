@@ -6,7 +6,7 @@
 const RULE = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
 const PROFILE = 'https://support.google.com/business/answer/3038177';
 
-const PAGE = { path: '/doktor-marka-yonetimi', updated: '2026-12-25', hasEnglish: true };
+const PAGE = { path: '/doktor-marka-yonetimi', updated: '2026-12-30', hasEnglish: true };
 const WEB = { name: 'web_landing_page_design', width: 1200, height: 670 };
 const AI = { name: 'geo_ai_search', width: 1200, height: 670 };
 
@@ -119,6 +119,22 @@ export const DOCTOR_BRAND_TR = {
         ],
       },
       outro: 'Sağlık turizminde ikisi aynı bilgiyi göstermelidir. Yabancı hastaya yönelik çalışma, yetkili kurumun kanallarında yürür; kurallar [yurt dışına reklam](/blog/doktor-yurt-disina-reklam-verebilir-mi) yazısında. Kurumun kendi tanıtımı [sağlık reklam ajansı](/saglik-reklam-ajansi) sayfasındadır.',
+    },
+    {
+      id: 'yabanci-hasta',
+      title: 'Yabancı hasta hekime nasıl güvenir?',
+      intro: 'Yurt dışındaki hasta sizi muayenede tanıyamaz. Karar vermeden önce adınızı, unvanınızı ve çalıştığınız kurumu başka kaynaklarda arar. Bilgiler birbirini tutmuyorsa soru sormadan vazgeçebilir.',
+      table: {
+        head: ['Hastanın sorusu', 'Nerede cevap bulmalı?'],
+        rows: [
+          ['Bu kişi gerçekten uzman mı?', 'Tescilli uzmanlık, eğitim ve üyelikler; mümkünse kurumun kaydına bağlantı'],
+          ['Hangi kurumda çalışıyor?', 'Hekimin ve kurumun sitesinde aynı bilgi'],
+          ['Adı her yerde aynı mı yazılıyor?', 'Site, yayınlar ve profillerde tek yazım; Türkçe harfsiz biçim de belirtilir'],
+          ['Benimle hangi dilde konuşacak?', 'Hekimin bildiği dil ve çeviri desteği açıkça yazılır'],
+          ['Dönünce kime ulaşırım?', 'Kurumun takip düzeni ve iletişim kanalı'],
+        ],
+      },
+      outro: 'Yabancı dildeki tanıtım yetkili kurumun kanalında yürür. Hekim olarak sizin payınız, o kanalda yazan bilginin doğru ve güncel olmasıdır. Kurum tarafının işleyişi [uluslararası hasta departmanı](/blog/uluslararasi-hasta-departmani-nasil-kurulur) rehberinde.',
     },
     {
       id: 'olcum',
@@ -263,6 +279,22 @@ export const DOCTOR_BRAND_EN = {
         ],
       },
       outro: 'In medical tourism, both should show the same facts. Work aimed at foreign patients runs through the authorised facility’s channels; the rules are in our article on [advertising abroad](/blog/doktor-yurt-disina-reklam-verebilir-mi). Promotion for the facility itself is on our [healthcare advertising](/saglik-reklam-ajansi) page.',
+    },
+    {
+      id: 'yabanci-hasta',
+      title: 'How do international patients come to trust a doctor?',
+      intro: 'A patient abroad cannot meet you in the consulting room first. Before deciding, they look up your name, title and workplace in other sources. If the details do not match, they may give up without asking.',
+      table: {
+        head: ['The patient’s question', 'Where should the answer be?'],
+        rows: [
+          ['Is this person really a specialist?', 'Registered specialty, education and memberships, with a link to the institution’s record where possible'],
+          ['Where do they work?', 'The same information on the doctor’s and the institution’s websites'],
+          ['Is the name spelled the same everywhere?', 'One spelling on the website, publications and profiles, plus the version without Turkish letters'],
+          ['Which language will we speak?', 'The languages the doctor speaks and the interpreting support, stated clearly'],
+          ['Who do I contact once I am home?', 'The institution’s follow-up process and contact channel'],
+        ],
+      },
+      outro: 'Promotion in foreign languages runs on the authorised institution’s channels. Your part as a doctor is to keep the information there correct and current. How the institution organises its side is in our guide to the [international patient department](/blog/uluslararasi-hasta-departmani-nasil-kurulur).',
     },
     {
       id: 'olcum',
