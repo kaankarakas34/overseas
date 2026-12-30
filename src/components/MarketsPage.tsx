@@ -86,7 +86,16 @@ export const MarketsPage = ({ onOpenConsultation }: MarketsPageProps) => {
 
       <section className={section}>
         <h2 className={heading}>{copy.expansionTitle}</h2>
-        <p className="text-base text-om-muted max-w-[80ch] leading-relaxed">{copy.expansionIntro}</p>
+        <p className="text-base text-om-muted max-w-[70ch] leading-relaxed mb-8">{copy.expansionIntro}</p>
+        <dl className="grid md:grid-cols-3 gap-6">{copy.expansionGroups.map(([name, list]) => <div key={name} className="om-glass p-6">
+          <dt className="text-lg font-semibold mb-2">{name}</dt><dd className="text-base text-om-muted leading-relaxed">{list}</dd>
+        </div>)}</dl>
+        <p className="mt-6 text-base text-om-muted max-w-[70ch] leading-relaxed">{copy.expansionNote}</p>
+        <p className="mt-2 text-[16px]"><a href={copy.expansionSource[1]} target="_blank" rel="noopener noreferrer" className={`text-om-blue underline underline-offset-4 ${focus}`}>{copy.expansionSource[0]}</a></p>
+        <h3 className="mt-10 mb-4 text-xl font-semibold">{copy.guidesTitle}</h3>
+        <ul className="grid sm:grid-cols-2 gap-x-8 gap-y-3 text-[16px] max-w-4xl">{copy.guides.map(([url, name]) => <li key={url}>
+          <Link to={href(url)} className={`text-om-blue underline underline-offset-4 ${focus}`}>{name}</Link>
+        </li>)}</ul>
       </section>
 
       <section className={section}>

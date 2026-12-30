@@ -6,6 +6,7 @@ const IVF_REG = 'https://www.resmigazete.gov.tr/eskiler/2014/09/20140930-4.htm';
 const PROMO_REG = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
 const HFEA = 'https://www.hfea.gov.uk/treatments/explore-all-treatments/fertility-treatment-abroad/';
 const FDA_LASIK = 'https://www.fda.gov/medical-devices/lasik/what-are-risks-and-how-can-i-find-right-doctor-me';
+const FDA_EXPECT = 'https://www.fda.gov/medical-devices/lasik/what-should-i-expect-during-and-after-surgery';
 const FDA_NOT = 'https://www.fda.gov/medical-devices/lasik/when-lasik-not-me';
 
 export const IVF_TR = {
@@ -53,6 +54,23 @@ export const IVF_TR = {
         'HFEA yüksek başarı oranlarına da temkinli bakılmasını istiyor; oran yalnız genç hastaları veya doğum yerine gebeliği gösteriyor olabilir. Türkiye’deki yönetmelik tedaviyi evli çiftler için düzenliyor. Bunu baştan yazmak, uygun olmayan kişilerin boşuna umutlanmasını önler.',
       ],
       sources: [['HFEA: yurt dışında üreme tedavisi (İngilizce)', HFEA]],
+    },
+    {
+      id: 'ivf-site-sayfalari',
+      kicker: 'Web sitesi',
+      title: 'Tüp bebek merkezinin sitesinde hangi sayfalar olmalı?',
+      text: ['Yurt dışındaki çift çoğu soruyu mesaj atmadan önce sitede arar. Aşağıdaki altı sayfa, reklam olmadan da işinize yarar. Her birini her hizmet dilinde ayrı hazırlayın.'],
+      table: {
+        head: ['Sayfa', 'Cevaplayacağı soru', 'Dikkat edilecek nokta'],
+        rows: [
+          ['Kurum ve yetki', 'Bu merkez izinli mi, tedaviyi kim yapıyor?', 'Ruhsat, yetki belgesi ve hekim adları güncel olmalı'],
+          ['Kimler başvurabilir?', 'Bizim durumumuz Türkiye’de uygun mu?', 'Evlilik ve donör kuralı açık yazılmalı'],
+          ['Süreç ve geliş planı', 'Kaç kez, kaç gün gelmeliyiz?', 'Kesin gün yerine hekimin belirleyeceği aralık verilmeli'],
+          ['Ücret planı', 'Teklife ne dahil, ne değil?', 'İlaç, tetkik, ek işlem ve iptal koşulu ayrı satırda olmalı'],
+          ['Belgeler ve kayıtlar', 'Eski sonuçlarımı nasıl gönderirim, kopya alabilir miyim?', 'Güvenli yükleme yolu ve saklama süresi yazılmalı'],
+          ['İletişim', 'Hangi dilde, kaç saatte cevap alırım?', 'Tıbbi soruyu kimin cevapladığı belli olmalı'],
+        ],
+      },
     },
     {
       id: 'ivf-mahremiyet',
@@ -124,6 +142,23 @@ export const IVF_EN = {
       sources: [['HFEA: fertility treatment abroad', HFEA]],
     },
     {
+      id: 'ivf-site-sayfalari',
+      kicker: 'Website',
+      title: 'Which pages does an IVF clinic website need?',
+      text: ['Couples abroad look for most answers on the website before they write. These six pages are useful even without advertising. Prepare each one separately in every language you serve.'],
+      table: {
+        head: ['Page', 'Question it answers', 'What to watch'],
+        rows: [
+          ['Clinic and authorisation', 'Is this centre licensed, and who treats us?', 'Keep the licence, authorisation and physician names current'],
+          ['Who can apply?', 'Is treatment in Türkiye possible for us?', 'State the marriage and donor rules clearly'],
+          ['Process and travel plan', 'How often and for how long must we come?', 'Give a range set by the physician, not a fixed date'],
+          ['Cost plan', 'What does the quote include and exclude?', 'List medicine, tests, extra procedures and cancellation separately'],
+          ['Documents and records', 'How do we send earlier results, and can we get copies?', 'Describe the secure upload route and storage period'],
+          ['Contact', 'In which language and how soon will we get a reply?', 'Say who answers medical questions'],
+        ],
+      },
+    },
+    {
       id: 'ivf-mahremiyet',
       kicker: 'Privacy',
       title: 'How should a fertility clinic receive an inquiry?',
@@ -191,6 +226,22 @@ export const EYE_TR = {
       sources: [['FDA: LASIK kimler için uygun olmayabilir? (İngilizce)', FDA_NOT], ['FDA: LASIK riskleri ve hekim seçimi (İngilizce)', FDA_LASIK]],
     },
     {
+      id: 'goz-gelis-plani',
+      kicker: 'Geliş planı',
+      title: 'Yurt dışından gelen göz hastasına yola çıkmadan ne söylenmeli?',
+      text: [
+        'Lens kullanan hasta, lensini çıkarmadan gelirse ölçüm yanlış çıkabilir ve yolculuk boşa gidebilir. FDA ilk ölçümden önce yumuşak lens için iki hafta, torik yumuşak ve gaz geçirgen lens için en az üç hafta ara verilmesini yazıyor. Son kararı ve sert lens süresini göz hekiminiz belirler.',
+        'FDA ameliyattan sonraki ilk kontrolün 24–48 saat içinde yapılmasını, takibin de en az altı ay sürmesini öneriyor. Dönüş biletini ilk kontrolden önceye almayın; sonraki kontrolleri kimin yapacağını yola çıkmadan yazılı verin.',
+      ],
+      steps: [
+        ['Randevu verilmeden', 'Lens türü, gözlük numarasındaki değişim ve eski ölçümler sorulur.'],
+        ['Bilet alınmadan', 'Lense ne zaman ara verileceği ve muayenede ameliyat önerilmeyebileceği yazılı bildirilir.'],
+        ['Dönmeden', 'İlk kontrol yapılır, damla ve ilaç kullanımı hastanın dilinde verilir.'],
+        ['Evdeyken', 'Kontrol tarihleri [CRM](/hizmetler/saglik-turizmi-crm-yazilimi) üzerinden hatırlatılır, şikâyet hekime iletilir.'],
+      ],
+      sources: [['FDA: LASIK öncesinde ve sonrasında ne beklenir? (İngilizce)', FDA_EXPECT]],
+    },
+    {
       id: 'goz-reklam-dili',
       kicker: 'Reklam dili',
       title: 'Göz ameliyatı reklamında ne söylenmemeli?',
@@ -256,6 +307,22 @@ export const EYE_EN = {
         'The FDA also says some patients still need glasses after surgery and may have glare at night or dry eyes that can be permanent. A patient who reads this on your website first arrives with more realistic expectations.',
       ],
       sources: [['FDA: when is LASIK not for me?', FDA_NOT], ['FDA: LASIK risks and choosing a doctor', FDA_LASIK]],
+    },
+    {
+      id: 'goz-gelis-plani',
+      kicker: 'Travel plan',
+      title: 'What should an eye patient know before travelling?',
+      text: [
+        'If a patient arrives still wearing contact lenses, the measurements can be wrong and the trip wasted. The FDA advises stopping soft lenses for two weeks, and toric soft or gas permeable lenses for at least three weeks, before the first evaluation. Your eye surgeon makes the final decision and sets the time for hard lenses.',
+        'The FDA recommends a first check within 24 to 48 hours after surgery and follow-up for at least six months. Do not book the return flight before the first check, and tell the patient in writing who will do the later ones.',
+      ],
+      steps: [
+        ['Before the appointment', 'Ask about lens type, changes in prescription and earlier measurements.'],
+        ['Before the ticket', 'Explain in writing when to stop wearing lenses and that surgery may not be recommended.'],
+        ['Before the return', 'Do the first check and give instructions for drops and medicine in the patient’s language.'],
+        ['Back home', 'The [CRM](/hizmetler/saglik-turizmi-crm-yazilimi) sends check-up reminders, and complaints go to the physician.'],
+      ],
+      sources: [['FDA: what to expect before, during and after LASIK', FDA_EXPECT]],
     },
     {
       id: 'goz-reklam-dili',

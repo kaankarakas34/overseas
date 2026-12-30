@@ -103,7 +103,7 @@ const HOW_TO = {
             ['Nereden başvurur?', 'EKİP üzerinden, EK-1/A belgeleriyle', 'USHAŞ’a, EK-1/B belgeleriyle'],
           ],
         },
-        outro: 'Bu rehber sağlık tesisini anlatır. Aracı kuruluş olacaksanız [sağlık turizmi acentası nasıl kurulur](/saglik-turizmi-acentesi-acmak) rehberine geçin.',
+        outro: 'Bu rehber sağlık tesisini anlatır. Aracı kuruluş olacaksanız [sağlık turizmi acentası nasıl kurulur](/saglik-turizmi-acentesi-acmak) rehberine, gider ve iş planı için [sağlık turizmi şirketi kurmak](/blog/saglik-turizmi-sirketi-kurmak) yazısına geçin.',
       },
       {
         id: 'sureler',

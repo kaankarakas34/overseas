@@ -5,16 +5,16 @@
       "tr": "İngiltere / Birleşik Krallık",
       "en": "England / United Kingdom",
       "summary": {
-        "tr": "İngilizce arama niyetini, açılış sayfasını ve başvuru sonrası iletişimi birlikte planlayın. Birleşik Krallık içindeki ülke ve şehir hedeflerini ayrı ölçün; tek bir ülke ortalamasını kliniğinizin sonucu olarak kullanmayın.",
-        "en": "Plan English search intent, landing pages and enquiry follow-up together. Measure country and city targeting within the UK separately rather than treating a national average as your clinic’s result."
+        "tr": "Dil avantajı var ama rekabet yüksek. İngilizce sayfanızı, sterlin fiyat anlatımını ve akşam saatlerindeki yanıt düzeninizi reklamdan önce hazırlayın.",
+        "en": "English is an advantage, but competition is strong. Prepare your English page, how you explain prices in pounds and evening replies before you advertise."
       },
       "question": {
-        "tr": "İngilizce arama sorgusu, kurumun hizmet kapsamıyla ve başvuru formuyla örtüşüyor mu?",
-        "en": "Does the English search query match the provider’s scope and enquiry form?"
+        "tr": "Ekibiniz İngilizce telefon görüşmesi yapabiliyor mu?",
+        "en": "Can your team handle phone calls in English?"
       },
       "input": {
-        "tr": "Birleşik Krallık sorgu/konum verisi, İngilizce içerik ve GBP teklif sunumu incelemesi; CRM’de başvuru kaynağı ve yanıt süresi.",
-        "en": "UK query/location data, English content and GBP quotation presentation review; enquiry source and response times in the CRM."
+        "tr": "İngilizce aramalar, şehir kırılımı ve başvuruya ilk yanıt süresi",
+        "en": "English searches, city breakdown and time to first reply"
       },
       "branches": [
         "dis-klinigi-reklam-ajansi",
@@ -26,16 +26,16 @@
       "tr": "Almanya",
       "en": "Germany",
       "summary": {
-        "tr": "Almanca içerik ile danışman ekibinin dil kapasitesini eşleştirin. Avusturya ve İsviçre’yi otomatik olarak aynı kampanyaya katmak yerine ülke, dil ve hizmet kapsamını ayrıca değerlendirin.",
-        "en": "Match German content with the team’s ability to handle enquiries in German. Assess Austria and Switzerland separately for country, language and service scope before including them in the same campaign."
+        "tr": "Almanca konuşan hasta, Almanca yanıt bekler. Türkçe konuşan kitleyi ve Almanca konuşan kitleyi ayrı planlayın. Avusturya ve İsviçre’yi de aynı kampanyaya katmayın.",
+        "en": "German-speaking patients expect replies in German. Plan Turkish-speaking and German-speaking audiences separately, and do not add Austria and Switzerland to the same campaign."
       },
       "question": {
-        "tr": "Almanca sayfadaki hizmet açıklaması ve başvuru sonrası süreç aynı bilgiyi veriyor mu?",
-        "en": "Do the German service page and follow-up process communicate the same scope?"
+        "tr": "Almanca bilen biri her iş günü başvurulara bakabiliyor mu?",
+        "en": "Is someone who speaks German available every working day?"
       },
       "input": {
-        "tr": "Almanya sorgu ve bölge kırılımı, Almanca editör kontrolü, ekip dil kapasitesi; Avusturya/İsviçre için ayrı veri.",
-        "en": "German query and regional breakdowns, native editorial review and team language capacity; separate evidence for Austria/Switzerland."
+        "tr": "Almanca ve Türkçe aramalar, bölge kırılımı ve dile göre başvuru sayısı",
+        "en": "German and Turkish searches, regional breakdown and inquiries by language"
       },
       "branches": [
         "hastane-reklam-ajansi",
@@ -47,16 +47,16 @@
       "tr": "Fransa",
       "en": "France",
       "summary": {
-        "tr": "Fransızca sorguları, sayfa anlatımını ve form sorularını aynı hizmet ihtiyacı etrafında düzenleyin. Sadece reklamı çevirmek yerine içerik, ekip yanıtları ve kaynak gösterilen iddiaları birlikte inceleyin.",
-        "en": "Align French queries, page copy and form questions around the same service need. Review content, team responses and evidence for claims together rather than translating the advertisement alone."
+        "tr": "Fransızca reklamdan İngilizce sayfaya gelen kişi çoğu zaman geri döner. Reklam, sayfa, form ve danışman yanıtı aynı dilde olmalı.",
+        "en": "People who click a French ad and land on an English page often leave. The ad, page, form and reply should all be in French."
       },
       "question": {
-        "tr": "Fransızca reklam vaadi, sayfa içeriği ve danışman yanıtı birbiriyle tutarlı mı?",
-        "en": "Are the French advertisement, page content and coordinator response consistent?"
+        "tr": "Başvurudan tedavi planına kadar her adım Fransızca mı?",
+        "en": "Is every step in French, from inquiry to treatment plan?"
       },
       "input": {
-        "tr": "Fransa sorgu/kampanya verisi, Fransızca içerik incelemesi, form terk noktaları ve nitelikli başvuru tanımı.",
-        "en": "French query/campaign data, French editorial review, form drop-off points and a qualified enquiry definition."
+        "tr": "Fransızca aramalar, formun yarım bırakıldığı yer ve uygun başvuru sayısı",
+        "en": "French searches, where people leave the form and number of suitable inquiries"
       },
       "branches": [
         "plastik-cerrahi-reklam-ajansi",
@@ -68,16 +68,16 @@
       "tr": "Hollanda",
       "en": "Netherlands",
       "summary": {
-        "tr": "Felemenkçe ve İngilizce deneyimleri ayrı ölçerek dil seçimini veriye dayandırın. Belçika’yı tek bir dil veya Hollanda ile aynı ülke hedefi olarak varsaymadan ayrıca değerlendirin.",
-        "en": "Measure Dutch and English experiences separately to inform language choices. Assess Belgium independently rather than assuming one language or the same country targeting as the Netherlands."
+        "tr": "Felemenkçe ve İngilizce sayfayı ayrı ölçün; hangisinin daha uygun başvuru getirdiğini tahmin etmeyin. Belçika için ayrı araştırma yapın.",
+        "en": "Measure Dutch and English pages separately instead of guessing which brings better inquiries. Research Belgium on its own."
       },
       "question": {
-        "tr": "Dil tercihi ile başvuru kalitesi arasında kliniğe ait ölçülebilir bir fark var mı?",
-        "en": "Does your clinic’s data show a measurable difference in enquiry quality by language?"
+        "tr": "Felemenkçe sayfa açacak ve güncel tutacak bir editörünüz var mı?",
+        "en": "Do you have an editor who can write and update a Dutch page?"
       },
       "input": {
-        "tr": "Hollanda dil/konum kırılımı, sayfa ve form performansı, ekip yanıtları; Belçika için ayrı ülke ve dil araştırması.",
-        "en": "Dutch language/location breakdowns, page and form performance and team responses; separate country/language research for Belgium."
+        "tr": "Dile göre başvuru sayısı, sayfa ve form sonuçları",
+        "en": "Inquiries by language, page and form results"
       },
       "branches": [
         "dis-klinigi-reklam-ajansi",
@@ -87,150 +87,242 @@
   ],
   "copy": {
     "tr": {
-      "title": "Sağlık Turizminde Hedef Ülkeler ve Pazarlar | Overseas",
-      "description": "İngiltere, Almanya, Fransa, Hollanda ve Körfez pazarlarında sağlık turizmi reklam yönetimi, hasta profilleri ve pazar dinamikleri rehberi.",
+      "title": "Sağlık Turizmi Hedef Ülkeler: Nasıl Seçilir? | Overseas",
+      "description": "Sağlık turizmi hedef ülkeler listesi, kliniğiniz için ülke seçme soruları ve İngiltere, Almanya, Fransa, Hollanda reklam rehberleri tek sayfada.",
       "home": "Ana Sayfa",
       "directory": "Hedef Ülkeler",
-      "h1": "Kliniğiniz için hedef ülkeye göre sağlık turizmi pazarlaması",
-      "intro": "Klinik sahipleri, hastane yöneticileri ve uluslararası hasta ekipleri için pazar planlama merkezi. Mevcut dört ülke rehberini; dil kapasiteniz, hizmet kapsamınız, reklam, SEO ve CRM verinizle birlikte değerlendirin. Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır; tedavi sunmaz veya sağlık turizmi aracılığı yapmaz.",
-      "cta": "Pazar planını görüşün",
-      "directoryTitle": "Mevcut ülke rehberleri",
-      "directoryIntro": "Ülke rehberleriyle dil, içerik ve başvuru sonrası iletişim ihtiyacınızı değerlendirin. Her rehberden kurumunuzun branşına uygun planlama örneklerine geçebilirsiniz.",
-      "detail": "Ülke rehberini inceleyin",
-      "branchLinks": "Branşa göre planlama örnekleri",
-      "matrixTitle": "Pazar seçmeden önce hangi veriye bakmalısınız?",
-      "matrixIntro": "Kliniğinizin verisini ve ekip kapasitesini dört ülke için aynı çerçevede değerlendirin. Arama sorgusundan başvurunun niteliğine uzanan akışı inceleyerek pilot kampanyanın önceliklerini belirleyin.",
+      "h1": "Sağlık turizmi hedef ülkeler: kliniğiniz için hangisi doğru?",
+      "intro": "Doğru ülke, en çok hastanın geldiği ülke değildir; dilini konuşabildiğiniz, hastayı takip edebildiğiniz ve tedavinizin arandığı ülkedir. Bu sayfada resmî hedef ülke listesini, seçim sorularını ve ülke rehberlerimizi bulursunuz. Overseas, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır; tedavi sunmaz, hasta aracılığı yapmaz.",
+      "cta": "Hedef ülke planı isteyin",
+      "directoryTitle": "Ülke ülke reklam rehberleri",
+      "directoryIntro": "Dört ülke için dil, arama ve başvuru takibini ayrı ayrı anlattık. Branş bağlantıları kendi kliniğinize uyan örneğe götürür.",
+      "detail": "Ülke rehberini okuyun",
+      "branchLinks": "Örnek branşlar",
+      "matrixTitle": "Hedef ülkeyi seçmeden önce hangi soruları cevaplamalısınız?",
+      "matrixIntro": "Önce soruya “evet” diyebildiğiniz ülkeyle başlayın. Sonra son sütundaki verilerle küçük bir deneme yapın ve sonucu karşılaştırın.",
       "matrixColumns": [
         "Ülke",
-        "Planlama sorusu",
-        "İncelenecek veri"
+        "Kendinize sorun",
+        "Bakılacak veri"
       ],
-      "expansionTitle": "Diğer ülkeler için araştırma kapsamı",
-      "expansionIntro": "İrlanda, İtalya, İspanya, Belçika, Avusturya, İsviçre ve Körfez ülkeleri için yeni pazar araştırmasında ülke ve dil sorguları, kurumun hizmet kapsamı, ekip kapasitesi ve pilot kampanya hedefi birlikte ele alınır. Bu ülkeler için ayrı rehber hazırlamadan önce yerel içerik ve iletişim ihtiyacı değerlendirilir.",
-      "reviewTitle": "Kampanya öncesi kapsam ve yayın kontrolü",
-      "reviewIntro": "Pazar planı; kurumun rolü, hedef ülkedeki yayın koşulları ve veri akışı üzerinden değerlendirilir. Bu çalışma hukuk onayı veya mevzuata tam uyum garantisi değildir.",
+      "expansionTitle": "Sağlık turizmi hedef ülkeler listesi (2026)",
+      "expansionIntro": "Ticaret Bakanlığı, hizmet ihracatı destekleri için bir hedef ülke listesi yayımlıyor. Bu ülkelere yönelik reklamda destek oranı daha yüksektir. Liste size en uygun ülkeyi söylemez, yalnız desteğin nerede arttığını gösterir.",
+      "reviewTitle": "Yeni ülkede reklama başlamadan önce",
+      "reviewIntro": "Bu dört konu hazır değilse bütçeyi bekletin. Liste hukuki onay yerine geçmez.",
       "reviews": [
         {
-          "title": "Kurum ve hizmet kapsamı",
-          "text": "Sağlık tesisi, hekim ve aracı kuruluş rollerini ayırın; kampanyada kimin hangi hizmeti sunduğunu belgelerle netleştirin."
+          "title": "Yetki ve hizmet",
+          "text": "Yetki belgeniz geçerli mi, hizmeti hangi tesis ve hekim veriyor? Reklamda ve sayfada aynı bilgi yazmalı."
         },
         {
-          "title": "Yerel dil ve iddialar",
-          "text": "Reklam, sayfa ve danışman metnini birlikte inceleyin. Fiyat, başarı, akreditasyon ve hasta deneyimi ifadelerini kaynak ve kullanım izniyle doğrulayın."
+          "title": "Yerel dilde metin",
+          "text": "Metni o dili ana dili gibi bilen biri okusun. Fiyat, sonuç ve hasta yorumu gibi ifadelerin belgesi olsun."
         },
         {
-          "title": "Ülke ve platform incelemesi",
-          "text": "Türkiye, hedef ülke ve reklam platformunun güncel koşullarını ayrı değerlendirin; gerekli hukuk/uyum incelemesini yayın öncesinde tamamlayın."
+          "title": "Hedef ülkenin kuralları",
+          "text": "Türkiye’deki kural yetmez. Hedef ülkenin sağlık reklamı kuralına ve reklam platformunun koşullarına ayrıca bakın."
         },
         {
-          "title": "Ölçüm ve iletişim verisi",
-          "text": "Nitelikli başvuru tanımını, CRM alanlarını ve erişim yetkilerini belirleyin. Analitik olaylara tıbbi belge veya kişisel başvuru içeriği taşımayın."
+          "title": "Ölçüm",
+          "text": "“Uygun başvuru”nun ne olduğunu baştan yazın ve CRM’de ülkeye göre işaretleyin. Analiz araçlarına sağlık bilgisi göndermeyin."
         }
       ],
-      "specialtiesTitle": "Ülke planını kurumunuzun branşıyla eşleştirin",
-      "specialtiesIntro": "Branş rehberleriyle içerik, hizmet kapsamı ve başvuru sürecini kurumunuzun ihtiyacına göre planlayın. Ülke kartlarındaki branş bağlantıları bu değerlendirmeye başlamak için örnek yollar sunar.",
-      "specialtiesLink": "Tüm uzmanlık alanlarını inceleyin",
-      "servicesTitle": "Pazar planını destekleyen hizmetler",
-      "servicesIntro": "Pazar hedefinizi belirledikten sonra reklam, SEO, web ve CRM ihtiyacınıza uygun hizmet merkezini inceleyin.",
-      "serviceLink": "Hizmet merkezini inceleyin",
-      "faqTitle": "Hedef ülke planlaması hakkında sorular",
+      "specialtiesTitle": "Ülke seçimi branşa göre değişir",
+      "specialtiesIntro": "Saç ekimi için doğru olan ülke, tüp bebek için uygun olmayabilir. Branşınızın sayfasında hasta sorularını ve reklam sınırlarını okuyun.",
+      "specialtiesLink": "Tüm branşları görün",
+      "servicesTitle": "Ülke belli olunca hangi hizmet gerekir?",
+      "servicesIntro": "Sıra genellikle şöyledir: hedef dilde sayfa, ölçüm ve takip düzeni, sonra reklam ve SEO.",
+      "serviceLink": "Hizmetleri görün",
+      "faqTitle": "Hedef ülkeler hakkında sorular",
       "faqs": [
+        {
+          "q": "Sağlık turizminde hedef ülkeler hangileri?",
+          "a": "Ticaret Bakanlığı’nın 2026 listesinde 20 ülke var. Aralarında Almanya, Birleşik Krallık, Fransa, İrlanda, ABD, Kanada, Suudi Arabistan, Katar, Azerbaycan ve Rusya bulunuyor. Kliniğiniz için doğru ülkeyi ise dil, tedavi ve takip gücünüz belirler."
+        },
         {
           "q": "Kliniğimiz önce hangi ülkeye odaklanmalı?",
-          "a": "Tek bir ülkeyi her klinik için ilk sıraya koymuyoruz. Mevcut başvuru kaynakları, dil kapasitesi, hizmet kapsamı, ülke bazlı sorgular ve bütçeyle birlikte ölçülebilir bir pilot seçilir. Veri yoksa önce veri toplama planı hazırlanır."
+          "a": "Her klinik için geçerli tek bir ülke yok. Son bir yılda size hangi ülkelerden başvuru geldiğine ve hangi dilde görüşebildiğinize bakın. İkisi kesişen ülke genellikle iyi bir başlangıçtır."
         },
         {
-          "q": "Aynı reklam ve sayfa metnini farklı ülkelere çevirmek yeterli mi?",
-          "a": "Çeviri başlangıç olabilir; ülke hedefini, sorgu niyetini, hizmet açıklamasını, formu ve ekibin yanıt kapasitesini birlikte incelemek gerekir. Bir dilde elde edilen sonuç diğer ülke için performans kanıtı sayılmaz."
+          "q": "Aynı anda kaç ülkeye reklam verilmeli?",
+          "a": "Yeni başlıyorsanız bir ülkeyle başlayın. Birden fazla ülke, her biri için ayrı dil, sayfa ve yanıt ekibi ister. İlk ülkede uygun başvuru düzenli gelince ikincisini ekleyin."
         },
         {
-          "q": "Pazar karşılaştırması için hangi veriler gerekir?",
-          "a": "Ülke ve dil bazlı arama/kampanya verisi, sayfa ve form ölçümleri, CRM’de başvuru kaynağı, yanıt süresi ve kurumun nitelikli başvuru tanımı gerekir. Klinik verisi olmadan ortalama maliyet veya dönüşüm rakamı sunmuyoruz."
+          "q": "Aynı reklamı ve sayfayı çevirmek yeterli mi?",
+          "a": "Hayır. İnsanlar aynı tedaviyi her ülkede farklı kelimelerle arar ve farklı sorular sorar. Çeviriyi taslak olarak kullanın, sonra o ülkenin aramalarına göre yeniden yazın."
         },
         {
-          "q": "Neden her ülke için ayrı bir sayfa yok?",
-          "a": "Bu merkez mevcut İngiltere, Almanya, Fransa ve Hollanda rehberlerini bir araya getirir. Diğer ülkelerde ayrı arama niyeti, içerik ve kurum kapasitesi doğrulanmadan birbirine benzeyen sayfalar oluşturulmaz."
-        },
-        {
-          "q": "Overseas Marketing tedavi veya hasta yönlendirme hizmeti mi sunuyor?",
-          "a": "Overseas Marketing kuruluşlara pazarlama ve teknoloji hizmetleri sunar; tedavi planı, tıbbi değerlendirme veya sağlık turizmi aracılığı yapmaz. Kampanyanın hizmet sağlayıcısı ve iletişim kapsamı müşteri kurumun rolüne göre belirlenir."
+          "q": "Listede olmayan ülkeye reklam verilebilir mi?",
+          "a": "Liste yalnız devlet desteğinin oranıyla ilgilidir. Yetki belgesi ve tanıtım kuralları her ülke için ayrıca geçerlidir. Örneğin Hollanda listede yok ama ayrı bir Hollanda rehberimiz var."
         }
       ],
-      "ctaTitle": "Ülke, dil ve ölçüm planını birlikte netleştirelim",
-      "ctaText": "Mevcut pazar verinizi, ekip kapasitenizi ve hizmet kapsamınızı paylaşın; reklam, SEO, içerik ve CRM için incelenecek adımları belirleyelim."
+      "ctaTitle": "Hangi ülkeyle başlayacağınızı birlikte bulalım",
+      "ctaText": "Bugüne kadar hangi ülkelerden başvuru aldığınızı, konuştuğunuz dilleri ve branşınızı yazın. Size başlangıç ülkesi ve ilk adımlar için öneri hazırlayalım.",
+      "expansionGroups": [
+        [
+          "Avrupa",
+          "Almanya, Birleşik Krallık, Fransa, İrlanda, İspanya, Norveç, Polonya, Romanya"
+        ],
+        [
+          "Körfez ve Afrika",
+          "Birleşik Arap Emirlikleri, Katar, Suudi Arabistan, Mısır, Nijerya, Senegal"
+        ],
+        [
+          "Diğer",
+          "ABD, Kanada, Azerbaycan, Kazakistan, Özbekistan, Rusya"
+        ]
+      ],
+      "expansionNote": "Hollanda bu listede yok; bu, orada reklam verilemeyeceği anlamına gelmez.",
+      "expansionSource": [
+        "Kaynak: Ticaret Bakanlığı, hedef ülkeler (EK-53)",
+        "https://ticaret.gov.tr/destekler/hizmet-sektoru-destekleri/hizmet-sektorlerinin-desteklenmesine-iliskin-genelge-ve-ekleri/hizmet-sektorleri-atilim-programi"
+      ],
+      "guidesTitle": "Karar vermeden önce okuyun",
+      "guides": [
+        [
+          "/blog/uluslararasi-seo-hedef-ulke-secimi",
+          "Hedef ülke seçimi: adım adım yöntem"
+        ],
+        [
+          "/saglik-turizmi-tesvikleri",
+          "Sağlık turizmi teşvikleri ve oranlar"
+        ],
+        [
+          "/amerika-saglik-turizmi",
+          "Amerika’dan hasta kabulü"
+        ],
+        [
+          "/hollanda-saglik-turizmi",
+          "Hollanda’dan hasta kabulü"
+        ],
+        [
+          "/blog/tup-bebek-hedef-ulke-arastirmasi",
+          "Tüp bebek için hedef ülke araştırması"
+        ],
+        [
+          "/saglik-turizmi/dunyada",
+          "Dünyada sağlık turizmi"
+        ]
+      ]
     },
     "en": {
-      "title": "Target Countries & International Medical Markets | Overseas Marketing",
-      "description": "Cross-border healthcare marketing strategies across the UK, Germany, France, Netherlands, and GCC with localized patient acquisition funnels.",
+      "title": "Target Countries for Health Tourism | Overseas",
+      "description": "The official list of target countries for health tourism in Turkey, questions for choosing a country, and our UK, Germany, France and Netherlands guides.",
       "home": "Home",
       "directory": "Target Countries",
-      "h1": "Plan healthcare marketing around your clinic’s target countries",
-      "intro": "A market planning hub for clinic owners, hospital managers and international patient teams. Assess the four existing country guides against your language capacity, service scope and advertising, SEO and CRM data. Overseas Marketing is a health tourism digital marketing and advertising agency based in Istanbul; it does not provide treatment or medical tourism intermediary services.",
-      "cta": "Discuss your market plan",
-      "directoryTitle": "Existing country guides",
-      "directoryIntro": "Use the country guides to assess language, content and enquiry follow-up requirements. Each guide links to specialty planning examples relevant to your organisation.",
-      "detail": "Explore the country guide",
-      "branchLinks": "Specialty planning examples",
-      "matrixTitle": "What evidence should inform your market choice?",
-      "matrixIntro": "Assess your clinic’s evidence and team capacity using the same framework across four countries. Review the journey from search query to enquiry quality to set priorities for a pilot campaign.",
+      "h1": "Target countries for health tourism: which one suits your clinic?",
+      "intro": "The right country is not the one that sends the most patients. It is the one whose language you speak, whose patients you can follow up and where people search for your treatment. This page has the official target country list, the questions to ask and our country guides. Overseas is a health tourism digital marketing and advertising agency in Istanbul; it does not provide treatment or act as a patient facilitator.",
+      "cta": "Request a target country plan",
+      "directoryTitle": "Advertising guides by country",
+      "directoryIntro": "For four countries we explain language, search and inquiry follow-up separately. The specialty links lead to examples that fit your clinic.",
+      "detail": "Read the country guide",
+      "branchLinks": "Example specialties",
+      "matrixTitle": "Which questions should you answer before choosing a country?",
+      "matrixIntro": "Start with a country where you can answer “yes”. Then run a small test with the data in the last column and compare the results.",
       "matrixColumns": [
         "Country",
-        "Planning question",
-        "Evidence to review"
+        "Ask yourself",
+        "Data to check"
       ],
-      "expansionTitle": "Research scope for other countries",
-      "expansionIntro": "Researching Ireland, Italy, Spain, Belgium, Austria, Switzerland or the Gulf countries brings together country and language queries, provider scope, team capacity and pilot objectives. Assess local content and communication requirements before preparing a dedicated guide for another country.",
-      "reviewTitle": "Scope and publishing review before a campaign",
-      "reviewIntro": "Review the market plan against the provider’s role, publishing conditions in the target country and data flows. This process is not legal approval or a guarantee of regulatory compliance.",
+      "expansionTitle": "Official target countries for health tourism (2026)",
+      "expansionIntro": "Turkey’s Ministry of Trade publishes a target country list for its service export support. Advertising aimed at these countries receives a higher support rate. The list does not tell you which country suits you; it only shows where support is higher.",
+      "reviewTitle": "Before you advertise in a new country",
+      "reviewIntro": "If these four points are not ready, hold the budget. The list does not replace legal approval.",
       "reviews": [
         {
-          "title": "Provider and service scope",
-          "text": "Distinguish healthcare providers, individual practitioners and intermediaries. Document who provides each service presented in the campaign."
+          "title": "Authorisation and service",
+          "text": "Is your certificate valid, and which facility and physician provide the service? The ad and the page must say the same."
         },
         {
-          "title": "Local language and claims",
-          "text": "Review advertisements, pages and coordinator copy together. Verify pricing, outcomes, accreditation and patient experience claims against sources and permissions."
+          "title": "Text in the local language",
+          "text": "Have a native speaker read it. Keep evidence for statements on price, results and patient reviews."
         },
         {
-          "title": "Country and platform review",
-          "text": "Assess current Turkish, target country and advertising platform conditions separately. Complete any required legal/compliance review before publishing."
+          "title": "Rules in the target country",
+          "text": "Turkish rules are not enough. Check the target country’s healthcare advertising rules and the ad platform’s terms as well."
         },
         {
-          "title": "Measurement and contact data",
-          "text": "Define qualified enquiries, CRM fields and access permissions. Do not send medical documents or personal enquiry content through analytics events."
+          "title": "Measurement",
+          "text": "Define a suitable inquiry in advance and mark it by country in the CRM. Do not send health information to analytics tools."
         }
       ],
-      "specialtiesTitle": "Connect the country plan to your specialty",
-      "specialtiesIntro": "Use specialty guides to plan content, service scope and enquiry handling around your organisation’s needs. The specialty links in each country card offer example paths for starting that assessment.",
-      "specialtiesLink": "Explore all specialties",
-      "servicesTitle": "Services that support your market plan",
-      "servicesIntro": "Once you have defined a market objective, explore the service hub that fits your advertising, SEO, website or CRM requirements.",
-      "serviceLink": "Explore the service hub",
-      "faqTitle": "Questions about target country planning",
+      "specialtiesTitle": "The right country depends on the specialty",
+      "specialtiesIntro": "A country that suits hair transplants may not suit IVF. Read the patient questions and advertising limits on your specialty’s page.",
+      "specialtiesLink": "See all specialties",
+      "servicesTitle": "Which services do you need once the country is set?",
+      "servicesIntro": "The usual order is a page in the target language, then measurement and follow-up, then advertising and SEO.",
+      "serviceLink": "See the services",
+      "faqTitle": "Questions about target countries",
       "faqs": [
         {
-          "q": "Which country should our clinic prioritise?",
-          "a": "We do not rank one country first for every clinic. Choose a measurable pilot using existing enquiry sources, language capacity, service scope, country-level queries and budget. If evidence is missing, begin with a data collection plan."
+          "q": "Which are the target countries for health tourism?",
+          "a": "The Ministry of Trade’s 2026 list has 20 countries, including Germany, the United Kingdom, France, Ireland, the USA, Canada, Saudi Arabia, Qatar, Azerbaijan and Russia. The right one for your clinic depends on your languages, treatments and follow-up capacity."
         },
         {
-          "q": "Is translating the same advertisement and page enough?",
-          "a": "Translation can be a starting point. Review country targeting, search intent, service explanations, forms and the team’s response capacity together. Results in one language are not performance evidence for another country."
+          "q": "Which country should our clinic start with?",
+          "a": "No single country suits every clinic. Look at where your inquiries came from in the past year and which languages you can speak with patients. A country that meets both is usually a good start."
         },
         {
-          "q": "What data is needed to compare markets?",
-          "a": "Country and language-level search/campaign data, page and form measurements, enquiry sources in the CRM, response times and the provider’s qualified enquiry definition are needed. We do not present average cost or conversion figures without clinic data."
+          "q": "How many countries should we advertise in at once?",
+          "a": "Start with one. Each additional country needs its own language, page and team for replies. Add a second when the first brings suitable inquiries regularly."
         },
         {
-          "q": "Why is there no separate page for every country?",
-          "a": "This hub brings together the existing UK, Germany, France and Netherlands guides. Similar pages are not created for other countries until distinct search intent, useful content and provider capacity have been established."
+          "q": "Is translating the same ad and page enough?",
+          "a": "No. People in each country search for the same treatment with different words and ask different questions. Use the translation as a draft, then rewrite it around local searches."
         },
         {
-          "q": "Does Overseas Marketing provide treatment or patient referrals?",
-          "a": "Overseas Marketing provides marketing and technology services to organisations; it does not offer treatment planning, medical assessments or medical tourism intermediary services. The campaign’s provider and contact scope depend on the client organisation’s role."
+          "q": "Can we advertise in a country that is not on the list?",
+          "a": "The list only concerns the rate of state support. Authorisation and promotion rules apply separately for every country. The Netherlands, for example, is not on the list, but we have a separate guide for it."
         }
       ],
-      "ctaTitle": "Clarify your country, language and measurement plan",
-      "ctaText": "Share your existing market evidence, team capacity and service scope so we can identify what to review across advertising, SEO, content and CRM."
+      "ctaTitle": "Let us find your starting country together",
+      "ctaText": "Tell us where your inquiries have come from, which languages you speak and your specialty. We will suggest a starting country and the first steps.",
+      "expansionGroups": [
+        [
+          "Europe",
+          "Germany, the United Kingdom, France, Ireland, Spain, Norway, Poland, Romania"
+        ],
+        [
+          "Gulf and Africa",
+          "the United Arab Emirates, Qatar, Saudi Arabia, Egypt, Nigeria, Senegal"
+        ],
+        [
+          "Others",
+          "the USA, Canada, Azerbaijan, Kazakhstan, Uzbekistan, Russia"
+        ]
+      ],
+      "expansionNote": "The Netherlands is not on the list. That does not mean you cannot advertise there.",
+      "expansionSource": [
+        "Source: Ministry of Trade, target countries (Annex 53, in Turkish)",
+        "https://ticaret.gov.tr/destekler/hizmet-sektoru-destekleri/hizmet-sektorlerinin-desteklenmesine-iliskin-genelge-ve-ekleri/hizmet-sektorleri-atilim-programi"
+      ],
+      "guidesTitle": "Read before you decide",
+      "guides": [
+        [
+          "/blog/uluslararasi-seo-hedef-ulke-secimi",
+          "Choosing a target country step by step"
+        ],
+        [
+          "/saglik-turizmi-tesvikleri",
+          "Health tourism incentives and rates"
+        ],
+        [
+          "/amerika-saglik-turizmi",
+          "Receiving patients from the USA"
+        ],
+        [
+          "/hollanda-saglik-turizmi",
+          "Receiving patients from the Netherlands"
+        ],
+        [
+          "/blog/tup-bebek-hedef-ulke-arastirmasi",
+          "Target country research for IVF"
+        ],
+        [
+          "/saglik-turizmi/dunyada",
+          "Health tourism around the world"
+        ]
+      ]
     }
   }
 }
