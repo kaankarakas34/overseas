@@ -65,7 +65,7 @@ export const ContactPage: React.FC = () => {
     <div className="om-page min-h-screen overflow-x-clip pt-32 pb-24 sm:pt-36">
       <ArcticBackdrop />
       <SEOHead
-        title={isEn ? "Contact Overseas Marketing | Health Tourism Growth Agency" : "İletişim | Overseas Marketing Sağlık Turizmi Reklam Ajansı"}
+        title={isEn ? "Contact Overseas Marketing | Health Tourism Advertising Agency" : "İletişim | Overseas Marketing Sağlık Turizmi Reklam Ajansı"}
         description={isEn
           ? "Contact Overseas Marketing: Schedule a strategic discovery call, get our agency address, phone, and WhatsApp contact lines."
           : "Overseas Marketing ile iletişime geçin: Sağlık turizmi strateji toplantısı planlayın, ajans telefon, e-posta, WhatsApp ve adres bilgileri."}
