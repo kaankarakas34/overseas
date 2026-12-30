@@ -98,7 +98,13 @@
     { "source": "/tag/saglik-turizmi-whatsapp-chatbot", "destination": "/blog/saglik-turizminde-chatbot", "permanent": true },
     { "source": "/saglik-turizmi-pazarlamasi-rekabet-avantaji-saglamak-icin-neler-yapmalisiniz", "destination": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir", "permanent": true },
     { "source": "/tag/saglik-turizmi-hasta-bulma", "destination": "/blog/yurt-disindan-hasta-nasil-bulunur", "permanent": true },
-    { "source": "/saglik-turizmine-yonelik-tesvikler", "destination": "/saglik-turizmi-tesvikleri", "permanent": true }
+    { "source": "/saglik-turizmine-yonelik-tesvikler", "destination": "/saglik-turizmi-tesvikleri", "permanent": true },
+    { "source": "/saglik-turizmi-pazarlamasinda-yeni-trendler", "destination": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir", "permanent": true },
+    { "source": "/tag/saglik-turizmi-pazarlama-stratejileri", "destination": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir", "permanent": true },
+    { "source": "/tag/saglik-turizminde-pazarlama-stratejileri", "destination": "/blog/saglik-turizmi-pazarlamasi-nasil-yapilir", "permanent": true },
+    { "source": "/dijital-pazarlamanin-saglik-turizmine-etkisi", "destination": "/blog/saglik-turizminde-dijital-pazarlama-rehberi", "permanent": true },
+    { "source": "/tag/dijital-pazarlamanin-saglik-turizmine-etkisi", "destination": "/blog/saglik-turizminde-dijital-pazarlama-rehberi", "permanent": true },
+    { "source": "/tag/saglik-sektorunde-seo", "destination": "/saglik-turizmi-seo", "permanent": true }
   ],
   "rewrites": [
     {
