@@ -69,3 +69,18 @@ Bakanlık listeleri 25.12.2026'da yenilendi. 27.12.2026'da sıra numaralarından
 ## Son parti: Amerika ve Hollanda (27.12.2026)
 
 `src/data/countryGuides.mjs` iki rehberi Türkçe ve İngilizce taşır. Rehberler pazarı anlatır; Hollanda'da reklam kurulumu `/hollanda-saglik-turizmi-reklamlari` sayfasındadır. Kaynaklar: CDC, Medicare, Google Ads, Rijksoverheid, Nederland Wereldwijd, Your Europe. Türkiye'ye gelen Amerikalı ve Hollandalı hasta sayısı için güvenilir kaynak bulunmadı; sayı yazılmadı.
+
+## Kapanış denetimi (30.12.2026)
+
+Karar tablosu: `denetim-05-kararlar.csv` (123 rehber). Gösterimler 22–30.12.2026; son günler henüz kesinleşmedi.
+
+| Karar | Rehber | Gerekçe |
+| --- | --: | --- |
+| Koru | 84 | Sorun bulunmadı veya metin yeni, karar için erken |
+| Güncelle (28.01 sonrası) | 28 | Metninde hizmet sayfasına bağlantı yok |
+| İzle (28.01) | 11 | Süren deneyde veya hizmet sayfasıyla aynı aramada görünüyor |
+
+- Birleştirme veya kaldırma önerisi yok: dokuz günlük veriyle bu karar verilemez. 62 rehber henüz hiç gösterim almadı.
+- Hizmet sayfasıyla çakışma: 157 aramanın 13'ünde bir hizmet sayfası başka bir sayfamızla birlikte görünüyor. En belirgini CRM (rehber 21,8, hizmet 66) ve Google Ads (rehber 15,3, hizmet 56). Bu ikisi D6 deneyinde.
+- Kaynaklar: `node scripts/checkSources.mjs` (yaklaşık 25 saniye). 162 adresin 152'si açık, kırık yok. Otomatik okunamayan 8 KVKK sayfası ayrıca açılıp doğrulandı. GMC sayfası otomatik isteği engelliyor, fuarvakti.com (Ethexpo) yanıt vermedi; ikisi doğrulanamadı.
+- Yazar gerçek (Kaan Karakaş). İnceleyen adı yalnız hukukçunun okuduğu KVKK rehberinde var.
