@@ -48,6 +48,25 @@ export const SOCIAL_MEDIA_TR = {
       sources: [['Resmî Gazete 33075, madde 7: görsel içerik kullanımı', REG]],
     },
     {
+      id: 'platform-secimi',
+      kicker: 'Platform',
+      title: 'Sağlık turizminde hangi sosyal medya platformu kullanılmalı?',
+      text: [
+        'Hepsini açmanız gerekmez. Hedef ülkedeki hastanın baktığı ve ekibinizin düzenli cevap verebildiği bir platformla başlayın; ikincisini ilki oturunca ekleyin.',
+        'Aynı videoyu her yere kopyalamayın: süre, altyazı dili ve ilk cümle platforma göre değişir. Hesapları kliniğin e-postasıyla açın, iki yönetici tanımlayın ve iki adımlı girişi kurun; çalışan ayrılınca veya hesap kısıtlanınca erişim sizde kalır.',
+      ],
+      table: {
+        head: ['Platform', 'Ne işe yarar?', 'Ne zaman seçilir?'],
+        rows: [
+          ['Instagram', 'Hekimi, kliniği ve süreci kısa biçimde tanıtır', 'Hasta yazmadan önce hesabınızı kontrol ediyorsa'],
+          ['YouTube', 'Tedaviyi uzun anlatır; video aramada da bulunabilir', 'Hekim kamera karşısında soru cevaplayabiliyorsa'],
+          ['Facebook', 'Mesaj ve reklam için kullanılır', 'Hedef ülkedeki hasta grubunuz orada yazıyorsa'],
+          ['TikTok', 'Sizi tanımayan kişiye kısa videoyla ulaşır', 'Düzenli kısa video çekebiliyorsanız'],
+          ['LinkedIn', 'Kurumlara, iş ortaklarına ve hekimlere ulaşır', 'Hasta değil iş birliği arıyorsanız'],
+        ],
+      },
+    },
+    {
       id: 'icerik-plani',
       kicker: 'İçerik',
       title: 'Klinik Instagram ve YouTube hesabında ne paylaşılır?',
@@ -142,6 +161,25 @@ export const SOCIAL_MEDIA_EN = {
         'Images cannot be retouched, and patients cannot receive payment, discounts or gifts for their consent. Images of a patient during surgery or a medical procedure cannot be shared. The regulation also requires comments and likes to be switched off on visual content.',
       ],
       sources: [['Official Gazette 33075, article 7: use of visual content (in Turkish)', REG]],
+    },
+    {
+      id: 'platform-secimi',
+      kicker: 'Platform',
+      title: 'Which social media platform suits health tourism?',
+      text: [
+        'You do not need all of them. Start with one platform that patients in the target country use and your team can answer on regularly. Add a second once the first is running well.',
+        'Do not copy the same video everywhere: length, subtitle language and opening line change by platform. Open accounts with the clinic’s own email, name two administrators and turn on two-step login, so you keep access if someone leaves or an account is restricted.',
+      ],
+      table: {
+        head: ['Platform', 'What is it for?', 'When should you choose it?'],
+        rows: [
+          ['Instagram', 'Introduces the doctor, clinic and process in short form', 'Patients check your account before they write'],
+          ['YouTube', 'Explains a treatment at length; videos can also be found in search', 'Your doctor can answer questions on camera'],
+          ['Facebook', 'Used for messages and ads', 'Your patient group in the target country writes there'],
+          ['TikTok', 'Reaches people who do not know you, with short video', 'You can film short videos regularly'],
+          ['LinkedIn', 'Reaches institutions, partners and doctors', 'You are looking for partnerships, not patients'],
+        ],
+      },
     },
     {
       id: 'icerik-plani',

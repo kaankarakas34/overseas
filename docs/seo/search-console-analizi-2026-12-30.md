@@ -62,6 +62,37 @@ Kullanıcı 30.12'de sırayı belirledi: önce İstanbul, sonra başka iller.
 - Filtresiz raporda 11 form başlatma ve 5 başvuru görünür; fark yerel testlerden. Testler 28.12'den beri sayılmıyor (`c3925fb`).
 - Eksik: yalnız yüzen WhatsApp düğmesi sayılıyordu. Artık bütün WhatsApp ve telefon bağlantıları sayılıyor (`whatsapp_click`, `phone_click`, `cta_location`). Aralık rakamıyla Ocak rakamı bu yüzden doğrudan kıyaslanmaz.
 
+## Hizmet rakipleri (30.12.2026)
+
+Dokuz aramanın masaüstü ilk sayfası ve 12 rakip sayfası okundu; geoajansi.com.tr otomatik okumayı engelledi. Rakip beyanları doğrulanmadı.
+
+| Hizmet | İlk sayfada kim var | Rakipte olup bizde eksik | Karar |
+|---|---|---|---|
+| İstanbul ajans | Konuya özel ajans siteleri, harita kutusu | Hizmet listesi, hasta kazanımı bölümü | Eklendi (30.12) |
+| Sosyal medya | projemed, healthup, alitarhan | Platform seçimi, hesap güvenliği | Eklendi (30.12) |
+| SEO | saglikturizmajansi, projemed, alitarhan | Soruların çoğu bizde de var; fark isimli iş örneği ve dış bağlantı | Metin eklenmez, 04.01 ve 11.01'de izlenir |
+| Google Ads | projemed, alitarhan, collified | Mevcut hesabın devralınması, negatif kelime yönetimi, ülkeye göre kampanya ayrımı | D6 bitince, 28.01 |
+| CRM | Yazılım firmaları: metocrm, onecrm, iricrm | Bağlantılar (Meta form, WhatsApp, web formu), branşa göre kullanım | D6 bitince, 28.01. Ürün olmayan özellik yazılmaz |
+| GEO | Alan adı "geo ajansı" olan siteler, metafor | İsimli sonuç örneği | D8 bitince, 28.01 |
+| Web sitesi | Resmî kurumlar; tek ajans sayfası | Arayan ajans değil, resmî site arıyor | "Web tasarım ajansı" aramasına odaklanılır |
+| Dijital pazarlama | saglikturizmajansi, peganom, alitarhan | Hesap devri ve ekip düzeni | 04.01 raporundan sonra |
+
+Ortak fark metin uzunluğu değil: rakip sayfalarda isimli müşteri işi görünüyor. Bizde klinik adı ve sonucu başka sayfaya taşımak için izin bekleniyor.
+
+## Sıraya giren sayfalar nasıl yükselir
+
+| Öncelik | Sayfa ve arama | Şimdi | Yapılacak | Ne zaman |
+|--:|---|---|---|---|
+| 1 | İstanbul ajans sayfası | 37–40 | Bölümler ve bağlantılar eklendi; yeniden okuma istenir | 28.01 |
+| 2 | "Hasta bulma" yazısı | 14 | Üç bağlantı eklendi; yeniden okuma istenir | 11.01 |
+| 3 | Google Ads yazısı, "sağlık turizmi google ads" | 15 | Yazı önde, hizmet sayfası 56'da. Yazıdan hizmete bağlantı var; ikinci değişiklik yok | 28.01 |
+| 4 | Saç ekimi ajans sayfası, "saç ekimi reklam ajansı" | 19 | Birleştirme etkisi beklenir | 28.01 |
+| 5 | CRM kurulum yazısı, "sağlık turizmi crm" | 22 | Hizmet sayfasına bağlantı var | 28.01 |
+| 6 | Klinik reklam ajansı, "klinik reklam ajansı" | 30 | Bağlantı eklendi | 28.01 |
+| 7 | Chatbot yazısı, "sağlık turizminde chatbot" | 28 | Eski sitede 17,4 idi; yazının kaybettiği konular karşılaştırılır | Ocak ilk yarı |
+| 8 | "Performans pazarlama" ve "reklam bütçesi" yazıları | 7 ve 13 | İlk sayfaya yakın; gösterim az, izlenir | 11.01 |
+| 9 | "Sağlık turizmi acentaları" | 54–94, dört sayfa | Arayan firma listesi istiyor; hizmetimiz değil, emek harcanmaz | – |
+
 ## Yapılacaklar
 
 | Sıra | İş | Neden | Durum |
