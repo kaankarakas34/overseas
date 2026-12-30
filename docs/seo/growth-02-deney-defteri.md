@@ -1,0 +1,37 @@
+# GROWTH-02 · Deney defteri
+
+Açılış: 30.12.2026. Amaç: hangi değişikliğin işe yaradığını tahminle değil, önceden yazılmış ölçü ve tarihle görmek.
+
+## Kurallar
+
+1. Büyük bir değişiklikten **önce** buraya hipotez, başlangıç rakamı, bakma tarihi ve karar kuralı yazılır.
+2. Aynı sayfada ölçüm süresi dolmadan ikinci bir büyük değişiklik yapılmaz. Hata, yanlış bilgi ve mevzuat düzeltmesi bunun dışındadır.
+3. Karar en az 28 tam günlük veriyle verilir. Sayfa bu sürede 100 gösterimden az aldıysa sonuç "belirsiz"dir.
+4. Google çekirdek güncellemesi sürerken alınan ölçüm ayrıca işaretlenir ve tek başına karar sebebi olmaz.
+5. Sonuç üç durumdan biridir: koru, düzelt, bırak. Olumsuz sonuç silinmez.
+6. Menü, header, ana sayfa, yeni yönlendirme ve site dışı işler kendi onay kurallarına bağlıdır.
+
+## Açık deneyler
+
+Başlangıç rakamları 22–28.12.2026 haftalık raporundan, adres bazında (Türkçe ve İngilizce birlikte).
+
+| No | Hipotez | Değişiklik | Başlangıç (gösterim / tıklama / sıra) | Bakma tarihi | Karar kuralı |
+|---|---|---|---|---|---|
+| D1 | Kaynaklı, iki dilli ülke sayfaları yapay zekâ yanıtlarına girer ve başvuru getirir | Ülke sayfaları yeniden yazıldı (24–25.12) | Almanya: 2 / 2 / 4,0; ikisi de yapay zekâ yanıtından; 1 nitelikli başvuru | 28.01.2027 | Aynı yoldan en az bir nitelikli başvuru daha gelirse öbür ülke sayfaları öne alınır; gelmezse öncelik değişmez |
+| D2 | Kısa, tek soruluk hekim yazıları ilk sayfaya çıkar | Hekim rehberleri yenilendi (25–27.12) | Hasta yorumu 8 / 0 / 7,6; öncesi-sonrası 7 / 0 / 9,9; Instagram 9 / 0 / 11,7; Google Ads 8 / 1 / 15,1 | 28.01.2027 | Dördünün en az üçü ilk 10'daysa biçim korunur; gösterim var tıklama yoksa yalnız başlık ve açıklama denenir |
+| D3 | Benzer branş sayfalarını birleştirmek kalan sayfayı güçlendirir | Altı sayfa birleştirildi (27.12) | Saç ekimi 17 / 0 / 33,4; diş kliniği 10 / 0 / 39,2; plastik cerrahi 4 / 0 / 20,8 | 28.01.2027 | Sıra iyileşir ve birleşen kelimeler görünmeye devam ederse koru; kelimeler kaybolursa metne geri ekle |
+| D4 | Yetki belgesi başvuru formları yazısı ilk sayfaya girebilir | Yeni değişiklik yapılmadı; izleniyor | 29 / 1 / 10,7 | 28.01.2027 | Sıra 8–15 arasında kalırsa tek değişiklik olarak içerik eksiği incelenir |
+| D5 | Yeni tasarım mobil gösterimi düşürdü | Tasarım 23.12 akşamı canlıya çıktı | Mobil günlük gösterim: 85, 76, 19, 23, 19, 30, 32 | 04.01 ve 11.01.2027 | İki hafta günlük ortalama 40'ın altında kalırsa aynı sayfaların cihaz bazında sırası incelenir; tek başına tasarım geri alınmaz |
+
+## Şimdiden kapatılanlar
+
+| Hipotez | Sonuç | Karar |
+|---|---|---|
+| Hizmetler sayfasına uzun metin eklemek görünürlük getirir | Sayfa 3 gösterim aldı; desteklenmedi | Bırakıldı |
+| Bütün bölümlerin yerleşimini ertelemek zararsız hız kazandırır | Sayfa içi bağlantılar yanlış yerde durdu | Yalnız kart listesi ve sayfa altında kullanılıyor |
+
+## Döngü
+
+- **Her pazartesi:** otomatik rapor; başvuru, yapay zekâ görünürlüğü, hata.
+- **Her ayın 28'i dolayında:** bu defterdeki deneylere karar, sonraki en çok üç deneyin seçimi.
+- **Ay sonu:** öz denetim (DENETIM-07).
