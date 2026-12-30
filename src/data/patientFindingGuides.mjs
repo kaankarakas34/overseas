@@ -519,6 +519,7 @@ const PLAN_GUIDE = {
   path: PLAN,
   tr: {
     ...TR,
+    updated: '2026-12-30',
     serviceName: 'Sağlık turizmi pazarlama planı',
     title: 'Sağlık Turizmi Pazarlaması Nasıl Yapılır? 90 Günlük Plan',
     description: 'Sağlık turizmi pazarlaması nasıl yapılır? Pazar seçimi puanı, B2B ve B2C farkı, 90 günlük plan, SEO, GEO, reklam, CRM ve takip edilecek göstergeler.',
@@ -614,6 +615,22 @@ const PLAN_GUIDE = {
         outro: `Ucuz form tek başına başarı değildir. Örnek: 10 avroya alınan 100 formdan kimse gelmeyebilir, 80 avroya alınan 10 başvurudan üç kişi gelebilir. Hesabı [hasta kazanma maliyeti](${COST}) yazısıyla yapın.`,
       },
       {
+        id: 'strateji',
+        title: 'Sağlık turizmi pazarlama stratejileri neden sonuç vermez?',
+        intro: 'Sorun çoğu zaman reklamın kendisinde değil, plandaki eksik bir halkadadır. Belirtiyi bulun, önce ona ait kaydı kontrol edin.',
+        table: {
+          head: ['Belirti', 'Olası neden', 'Kontrol', 'Düzeltme'],
+          rows: [
+            ['Ziyaret var, başvuru yok', 'Sayfa hastanın sorusunu yanıtlamıyor veya form çalışmıyor', 'Telefondan deneme başvurusu gönderin', 'Süreç, hekim ve kalış süresini ekleyin; formu onarın'],
+            ['Başvuru var, görüşme yok', 'Geç yanıt veya hastanın dilini bilen kişinin olmaması', 'İlk yanıt saatlerine bakın', 'Mesaiyi hedef ülkenin saatine göre kurun'],
+            ['Görüşme var, gelen yok', 'Teklif belirsiz veya takip edilmiyor', 'Son 20 teklifin ret nedenini okuyun', 'Fiyata dahil olanları yazın, takip gününü belirleyin'],
+            ['Başvurular tedaviye uymuyor', 'Hedefleme veya arama terimi çok geniş', 'Arama terimlerini ve ret nedenlerini karşılaştırın', 'İlgisiz terimleri kapatın, sayfada kime uygun olduğunu açıklayın'],
+            ['Hangi kanalın işe yaradığı bilinmiyor', 'Kaynak ve sonuç ayrı yerlerde duruyor', 'Bir hastayı geriye doğru izleyin', 'Kaynağı her başvuru kaydına yazın'],
+          ],
+        },
+        outro: 'Aynı anda tek halkayı değiştirin; yoksa sonucu neyin düzelttiğini göremezsiniz. Kapasite yoksa stratejiyi değiştirmek de çözmez: önce ekibi ve takvimi düzeltin.',
+      },
+      {
         id: 'gorev',
         title: 'Kim neyi yapar?',
         bullets: [
@@ -638,6 +655,7 @@ const PLAN_GUIDE = {
   },
   en: {
     ...EN,
+    updated: '2026-12-30',
     serviceName: 'Health tourism marketing plan',
     title: 'How to Do Health Tourism Marketing: A 90-Day Plan',
     description: 'How to do health tourism marketing: scoring markets, B2B and B2C, a 90-day plan, the role of SEO, GEO, ads and CRM, and the indicators to follow.',
@@ -731,6 +749,22 @@ const PLAN_GUIDE = {
           ],
         },
         outro: `Cheap forms alone are not success. For example, 100 forms at 10 euros each may bring nobody, while 10 enquiries at 80 euros may bring three people. Do the sums with our [patient acquisition cost](${COST}) guide.`,
+      },
+      {
+        id: 'strateji',
+        title: 'Why do health tourism marketing strategies fail?',
+        intro: 'The problem is often not the ad itself but a missing link in the plan. Find the symptom, then check the record that belongs to it first.',
+        table: {
+          head: ['Symptom', 'Possible cause', 'Check', 'Fix'],
+          rows: [
+            ['Visits but no enquiries', 'The page does not answer the patient’s question, or the form is broken', 'Send a test enquiry from a phone', 'Add the process, doctor and length of stay; repair the form'],
+            ['Enquiries but no conversations', 'Slow replies, or nobody who speaks the patient’s language', 'Look at first response times', 'Set working hours around the target country’s time'],
+            ['Conversations but no arrivals', 'The quote is unclear or nobody follows it up', 'Read the reasons for rejection on the last 20 quotes', 'Write what the price includes and set a follow-up day'],
+            ['Enquiries do not match the treatment', 'Targeting or search terms are too broad', 'Compare search terms with reasons for rejection', 'Exclude irrelevant terms and explain on the page who it suits'],
+            ['Nobody knows which channel works', 'Source and outcome are kept in different places', 'Trace one patient backwards', 'Record the source on every enquiry'],
+          ],
+        },
+        outro: 'Change one link at a time, or you will not see what improved the result. If there is no capacity, a new strategy will not help either: fix the team and the schedule first.',
       },
       {
         id: 'gorev',
