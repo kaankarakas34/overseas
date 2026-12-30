@@ -1,0 +1,239 @@
+{
+ "month": "2026-12",
+ "createdOn": "2026-12-30",
+ "complete": false,
+ "searchPeriod": [
+  "2026-12-22",
+  "2026-12-28"
+ ],
+ "measured": [
+  {
+   "date": "2026-12-26",
+   "tool": "ChatGPT",
+   "session": "kapalı",
+   "generic": {
+    "asked": 15,
+    "mentioned": 0,
+    "cited": 0,
+    "citedUnknown": 0
+   },
+   "brand": {
+    "asked": 5,
+    "mentioned": 4,
+    "cited": 3,
+    "citedUnknown": 0
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "tool": "Gemini",
+   "session": "açık",
+   "generic": {
+    "asked": 15,
+    "mentioned": 1,
+    "cited": 0,
+    "citedUnknown": 0
+   },
+   "brand": {
+    "asked": 5,
+    "mentioned": 5,
+    "cited": 5,
+    "citedUnknown": 0
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "tool": "Perplexity",
+   "session": "kapalı",
+   "generic": {
+    "asked": 1,
+    "mentioned": 0,
+    "cited": 0,
+    "citedUnknown": 0
+   },
+   "brand": {
+    "asked": 0,
+    "mentioned": 0,
+    "cited": 0,
+    "citedUnknown": 0
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "tool": "ChatGPT",
+   "session": "kapalı",
+   "generic": {
+    "asked": 1,
+    "mentioned": 0,
+    "cited": 0,
+    "citedUnknown": 0
+   },
+   "brand": {
+    "asked": 5,
+    "mentioned": 4,
+    "cited": 3,
+    "citedUnknown": 1
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "tool": "Gemini",
+   "session": "kapalı",
+   "generic": {
+    "asked": 1,
+    "mentioned": 0,
+    "cited": 0,
+    "citedUnknown": 1
+   },
+   "brand": {
+    "asked": 5,
+    "mentioned": 5,
+    "cited": 0,
+    "citedUnknown": 5
+   }
+  }
+ ],
+ "google": {
+  "all": [
+   649,
+   8
+  ],
+  "ai": [
+   36,
+   3
+  ],
+  "pages": [
+   [
+    "/blog/doktor-google-ads-verebilir-mi",
+    2,
+    1
+   ],
+   [
+    "/almanya-saglik-turizmi-reklamlari",
+    1,
+    1
+   ],
+   [
+    "/almanya-saglik-turizmi-reklamlari?lang=en",
+    1,
+    1
+   ],
+   [
+    "/",
+    4,
+    0
+   ],
+   [
+    "/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari",
+    4,
+    0
+   ],
+   [
+    "/blog/geo-ile-seo-arasindaki-fark",
+    3,
+    0
+   ],
+   [
+    "/sozluk",
+    3,
+    0
+   ],
+   [
+    "/blog/doktor-instagram-reklami-verebilir-mi",
+    2,
+    0
+   ],
+   [
+    "/blog/doktor-oncesi-sonrasi-fotograf",
+    2,
+    0
+   ],
+   [
+    "/blog/saglik-turizminde-lead-kalitesi",
+    2,
+    0
+   ],
+   [
+    "http://overseas.marketing/",
+    1,
+    0
+   ],
+   [
+    "/blog/doktor-hasta-yorumu-paylasabilir-mi",
+    1,
+    0
+   ],
+   [
+    "/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir",
+    1,
+    0
+   ],
+   [
+    "/blog/reklam-vermeden-doktor-googleda-nasil-gorunur",
+    1,
+    0
+   ],
+   [
+    "/blog/saglik-turizmi-icin-google-ads-nasil-yapilir",
+    1,
+    0
+   ],
+   [
+    "/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir",
+    1,
+    0
+   ],
+   [
+    "/blog/saglik-turizminde-hasta-kazanma-maliyeti",
+    1,
+    0
+   ],
+   [
+    "/dermatoloji-reklam-ajansi",
+    1,
+    0
+   ],
+   [
+    "/doktor-reklam-yonetmeligi",
+    1,
+    0
+   ],
+   [
+    "/ekip/kaan-karakas",
+    1,
+    0
+   ],
+   [
+    "/hakkimizda?lang=en",
+    1,
+    0
+   ],
+   [
+    "/hizmetler/geo-generative-engine-optimization",
+    1,
+    0
+   ],
+   [
+    "/plastik-cerrahi-reklam-ajansi",
+    1,
+    0
+   ],
+   [
+    "/saglik-turizmi-reklami-nasil-verilir",
+    1,
+    0
+   ],
+   [
+    "/sozluk?lang=en",
+    1,
+    0
+   ]
+  ]
+ },
+ "assistantVisits": [],
+ "leads": {
+  "total": 2,
+  "ai": 1,
+  "aiQualified": 1
+ }
+}
