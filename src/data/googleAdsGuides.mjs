@@ -20,6 +20,8 @@ const ENHANCED = `${H}/15713840`;
 const CONVERSIONS = `${H}/1722054`;
 const LEARNING = `${H}/13020501`;
 const DAILY = `${H}/2375423`;
+const PAID_ORGANIC = `${H}/3097241`;
+const NEED_SEO = 'https://developers.google.com/search/docs/fundamentals/do-i-need-seo';
 const CLAIMS = 'https://support.google.com/adspolicy/answer/6020955';
 const HEALTH = 'https://support.google.com/adspolicy/answer/176031';
 
@@ -31,6 +33,7 @@ const LEADS = '/blog/saglik-turizminde-lead-kalitesi';
 const LANDING = '/blog/saglik-turizmi-landing-page-nasil-olmali';
 const RULES = '/blog/saglik-turizmi-reklam-mevzuati-2026';
 const SERVICE = '/saglik-turizmi-google-ads';
+const SEO = '/saglik-turizmi-seo';
 
 const TR = { guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-25', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar' };
 const EN = { guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-25', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources' };
@@ -273,6 +276,7 @@ const KEYWORD_GUIDE = {
   path: KEYWORDS,
   tr: {
     ...TR,
+    updated: '2026-12-30',
     serviceName: 'Google Ads anahtar kelime seçimi',
     title: 'Sağlık Turizmi Google Ads Anahtar Kelime Seçimi',
     description: 'Sağlık turizmi Google Ads kelimeleri nasıl seçilir? Hedef dilde kelime bulma, eşleme türleri, negatif kelime listesi ve arama terimleri raporunu okuma.',
@@ -367,6 +371,21 @@ const KEYWORD_GUIDE = {
         },
         outro: `Rapor bütün aramaları göstermez. Google, az kişinin yaptığı aramaları gizlilik nedeniyle listeye koymaz. Kararı yalnız form sayısına göre vermeyin; [uygun başvuru ölçütünüzle](${LEADS}) karşılaştırın.`,
       },
+      {
+        id: 'seo-ile',
+        title: 'SEO ve Google Ads birlikte nasıl çalışır?',
+        intro: 'Google Ads ve SEO farkı kısaca şudur: reklam bütçe sürdükçe görünür, organik sayfa her tıklama için ödeme istemez ama yer edinmesi zaman alır. Reklam vermek organik sıranızı yükseltmez; Google bunu açıkça yazar. İki kanalın birbirine faydası, paylaştıkları bilgidir.',
+        table: {
+          head: ['Gördüğünüz', 'SEO’da yapılacak', 'Google Ads’te yapılacak'],
+          rows: [
+            ['Reklamda uygun başvuru getiren arama', 'Bu soruya cevap veren kalıcı bir sayfa hazırlayın', 'Kelimeyi ayrı reklam grubunda izleyin'],
+            ['Organikte görünen ama tıklanmayan sayfa', 'Başlığı ve açıklamayı aramaya göre düzeltin', 'Aynı aramada farklı reklam başlıkları deneyin'],
+            ['İki kanalda da görünen arama', 'Sayfayı güncel tutun', 'Reklamı kısa süre kısıp toplam başvuruyu karşılaştırın'],
+            ['Yalnız bilgi arayan kişi', 'Rehber yazısıyla cevaplayın', 'Başvuru getirmiyorsa kelimeyi durdurun'],
+          ],
+        },
+        outro: `Search Console hesabınızı Google Ads’e bağlarsanız ücretli ve organik sonuçları aynı raporda görürsünüz. Organik tarafı nasıl yürüttüğümüz [sağlık turizmi SEO](${SEO}) sayfasındadır.`,
+      },
     ],
     faq: [
       ['Sağlık turizmi için en iyi Google Ads kelimesi hangisi?', 'Herkes için geçerli tek bir kelime yoktur. Tedaviyi ve Türkiye’yi birlikte anlatan, sayfanızın cevap verdiği arama iyi bir başlangıçtır.'],
@@ -379,6 +398,8 @@ const KEYWORD_GUIDE = {
       ['Google: negatif anahtar kelimeler (İngilizce)', NEGATIVE],
       ['Google: arama terimleri raporu (İngilizce)', TERMS],
       ['Google: Anahtar Kelime Planlayıcı (İngilizce)', PLANNER],
+      ['Google: ücretli ve organik arama raporu (İngilizce)', PAID_ORGANIC],
+      ['Google: SEO’ya ihtiyacınız var mı? (İngilizce)', NEED_SEO],
       ['Resmî Gazete 33075, madde 8: yurt dışına yönelik tanıtım', PROMOTION],
     ],
     related: { title: 'Kelimelerden sonra', text: `Kampanyanın geri kalanı için [Google Ads kurulum rehberine](${SETUP}), tutar için [reklam bütçesi hesabına](${BUDGET}) bakın. Bizim çalışma biçimimiz [sağlık turizmi Google Ads](${SERVICE}) sayfasındadır.` },
@@ -386,6 +407,7 @@ const KEYWORD_GUIDE = {
   },
   en: {
     ...EN,
+    updated: '2026-12-30',
     serviceName: 'Google Ads keyword selection',
     title: 'Google Ads Keywords for Medical Tourism',
     description: 'How to choose Google Ads keywords for medical tourism: finding terms in the target language, match types, negative keywords and the search terms report.',
@@ -480,6 +502,21 @@ const KEYWORD_GUIDE = {
         },
         outro: `The report does not show every search. Google leaves out searches made by few people for privacy reasons. Do not decide on form numbers alone; compare them with [your definition of a suitable inquiry](${LEADS}).`,
       },
+      {
+        id: 'seo-ile',
+        title: 'How do SEO and Google Ads work together?',
+        intro: 'The difference in short: an ad shows while the budget lasts, while an organic page costs nothing per click but takes time to earn its place. Advertising does not raise your organic ranking; Google says so plainly. What the two channels give each other is information.',
+        table: {
+          head: ['What you see', 'What to do in SEO', 'What to do in Google Ads'],
+          rows: [
+            ['A search that brings suitable enquiries from ads', 'Prepare a lasting page that answers the question', 'Track the keyword in its own ad group'],
+            ['A page that shows organically but gets no clicks', 'Rewrite the title and description to match the search', 'Test different ad headlines on the same search'],
+            ['A search where both channels show', 'Keep the page up to date', 'Reduce the ad briefly and compare total enquiries'],
+            ['People who only want information', 'Answer them with a guide', 'Pause the keyword if it brings no enquiries'],
+          ],
+        },
+        outro: `If you link Search Console to Google Ads, you can see paid and organic results in one report. How we handle the organic side is on our [health tourism SEO](${SEO}) page.`,
+      },
     ],
     faq: [
       ['What is the best Google Ads keyword for medical tourism?', 'No single keyword works for everyone. A search that names both the treatment and Türkiye, and that your page answers, is a good place to start.'],
@@ -492,6 +529,8 @@ const KEYWORD_GUIDE = {
       ['Google: negative keywords', NEGATIVE],
       ['Google: search terms report', TERMS],
       ['Google: Keyword Planner', PLANNER],
+      ['Google: measuring paid and organic search results', PAID_ORGANIC],
+      ['Google: do you need an SEO?', NEED_SEO],
       ['Official Gazette 33075, article 8: promotion aimed abroad (in Turkish)', PROMOTION],
     ],
     related: { title: 'After the keywords', text: `See the [Google Ads setup guide](${SETUP}) for the rest of the campaign and the [budget calculation](${BUDGET}) for the amount. Our [Google Ads service page](${SERVICE}) explains how we work.` },
