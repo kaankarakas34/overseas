@@ -12,6 +12,7 @@ const WHATSAPP = `${B}/447934475640650`;
 const AUDIENCE = `${B}/273363992030035`;
 const PROHIBITED = `${B}/361948878201809`;
 const ATTRIBUTES = 'https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/';
+const STANDARDS = 'https://transparency.meta.com/policies/ad-standards/';
 const HEALTH = 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/';
 
 const INSTAGRAM = '/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir';
@@ -24,8 +25,8 @@ const RULES = '/blog/saglik-turizmi-reklam-mevzuati-2026';
 const SERVICE = '/saglik-turizmi-meta-reklamlari';
 const CRM = '/hizmetler/saglik-turizmi-crm-yazilimi';
 
-const TR = { guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-25', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar' };
-const EN = { guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-25', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources' };
+const TR = { guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-30', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar' };
+const EN = { guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-30', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources' };
 
 const INSTAGRAM_GUIDE = {
   path: INSTAGRAM,
@@ -98,6 +99,19 @@ const INSTAGRAM_GUIDE = {
         outro: 'Bu cümleler onay garantisi vermez; kararı Meta verir. Reklam reddedilirse gerekçeyi okuyun, metni ve açılan sayfayı birlikte düzeltin. Aynı reklamı yeni hesapla yeniden göndermeyin.',
       },
       {
+        id: 'ret',
+        title: 'Instagram reklamı neden reddedildi, ne yapmalı?',
+        intro: 'Meta reklamları yayından önce çoğunlukla otomatik inceler. İnceleme genellikle 24 saat içinde biter; yayına giren reklam da sonradan yeniden incelenip reddedilebilir.',
+        steps: [
+          ['Gerekçeyi okuyun', 'Hangi kuralın ihlal edildiğini Reklam Yöneticisi’nde bulun. Tahminle değişiklik yapmayın.'],
+          ['Bütün parçaları kontrol edin', 'Meta yalnız metne bakmaz; görsel, video, hedefleme ve reklamın açtığı sayfa da incelenir. Sorun açılış sayfasındaki bir cümle olabilir.'],
+          ['Hata sizdeyse düzeltin', 'Reklamı kurala uygun hâle getirip kaydedin. Düzenlenen reklam yeni reklam sayılır ve yeniden incelenir.'],
+          ['Hata Meta’daysa itiraz edin', 'Hesap Kalitesi bölümünden kararın yeniden değerlendirilmesini isteyin.'],
+          ['Kaydını tutun', 'Reddedilen cümleyi, gerekçeyi ve kabul edilen hâlini yazın. Aynı hatayı ikinci kez yapmazsınız.'],
+        ],
+        outro: 'Meta’nın onaylaması reklamın Türkiye’deki yönetmeliğe uygun olduğu anlamına gelmez. İki kontrolü ayrı yapın. Tekrarlayan ihlaller reklam hesabının kısıtlanmasına da yol açabilir.',
+      },
+      {
         id: 'deneme',
         title: 'Reklamlar hangi sırayla denenir?',
         intro: 'Bir seferde tek şeyi değiştirin. Aksi halde sonucu neyin değiştirdiğini anlayamazsınız.',
@@ -135,6 +149,7 @@ const INSTAGRAM_GUIDE = {
       ['Meta: Advantage+ hedef kitle (İngilizce)', AUDIENCE],
       ['Meta: gizlilik ihlalleri ve kişisel nitelikler (İngilizce)', ATTRIBUTES],
       ['Meta: sağlık ve zindelik reklamları (İngilizce)', HEALTH],
+      ['Meta: Reklam Standartları, inceleme ve itiraz', STANDARDS],
       ['Meta: paylaşılması yasak bilgiler (İngilizce)', PROHIBITED],
     ],
     related: { title: 'Bundan sonra', text: `Reklamı bizim yönetmemizi isterseniz [sağlık turizmi Meta reklamları](${SERVICE}) sayfasına bakın. Tutarı hesaplamak için [reklam bütçesi rehberini](${BUDGET}) kullanabilirsiniz. Hekimin kendi hesabı için kurallar farklıdır: [doktorlar Instagram’da reklam verebilir mi](/blog/doktor-instagram-reklami-verebilir-mi).` },
@@ -209,6 +224,19 @@ const INSTAGRAM_GUIDE = {
         outro: 'These sentences do not guarantee approval; Meta decides. If an ad is rejected, read the reason and correct both the text and the landing page. Do not resubmit the same ad from a new account.',
       },
       {
+        id: 'ret',
+        title: 'Why was my Instagram ad rejected, and what should I do?',
+        intro: 'Meta reviews ads before they run, mostly automatically. The review usually finishes within 24 hours, and a running ad can be reviewed again and rejected later.',
+        steps: [
+          ['Read the reason', 'Find out in Ads Manager which rule was broken. Do not make changes by guesswork.'],
+          ['Check every part', 'Meta looks beyond the text: the image, video, targeting and the page the ad opens are reviewed too. The problem may be a sentence on the landing page.'],
+          ['If the mistake is yours, fix it', 'Bring the ad in line with the rule and save it. An edited ad counts as a new ad and is reviewed again.'],
+          ['If the mistake is Meta’s, appeal', 'Ask for the decision to be reviewed in Account Quality.'],
+          ['Keep a record', 'Write down the rejected sentence, the reason and the version that was accepted, so the mistake is not repeated.'],
+        ],
+        outro: 'Approval by Meta does not mean the ad complies with the Turkish regulation. Check the two separately. Repeated violations can also lead to restrictions on the ad account.',
+      },
+      {
         id: 'deneme',
         title: 'In what order should you test ads?',
         intro: 'Change one thing at a time. Otherwise you cannot tell what made the difference.',
@@ -245,6 +273,7 @@ const INSTAGRAM_GUIDE = {
       ['Official Gazette 33075, articles 5, 7 and 8 (in Turkish)', PROMOTION],
       ['Meta: Advantage+ audience', AUDIENCE],
       ['Meta: privacy violations and personal attributes', ATTRIBUTES],
+      ['Meta: Advertising Standards, review and appeal', STANDARDS],
       ['Meta: health and wellness advertising', HEALTH],
       ['Meta: prohibited information', PROHIBITED],
     ],
@@ -305,11 +334,11 @@ const FORM_GUIDE = {
       {
         id: 'saglik-bilgisi',
         title: 'İlk temasta hangi bilgi istenmez?',
-        intro: 'İlk temasın amacı kişiye ulaşmaktır. Tıbbi değerlendirme daha sonra, sağlık ekibinin yönettiği güvenli bir yoldan yapılır.',
+        intro: 'Meta, önceden izin almadan reklam formunda sağlık bilgisi sorulmasına izin vermez; tıbbi tedaviler ve hastalıklar da buna girer. İlk temasın amacı zaten kişiye ulaşmaktır. Tıbbi değerlendirme daha sonra, sağlık ekibinin yönettiği güvenli bir yoldan yapılır.',
         table: {
           head: ['Sorulabilir', 'İlk formda istenmez'],
           rows: [
-            ['Ad ve iletişim bilgisi', 'Hastalık geçmişi ve kullanılan ilaçlar'],
+            ['Ad ve iletişim bilgisi', 'Hastalık geçmişi, istenen tedavi ve kullanılan ilaçlar'],
             ['Ülke ve görüşme dili', 'Röntgen, rapor ve vücut fotoğrafı'],
             ['Düşünülen dönem', 'Pasaport veya kimlik numarası'],
             ['Aranmak istenen saat', 'Ödeme bilgisi'],
@@ -353,6 +382,7 @@ const FORM_GUIDE = {
       ['Başvuruya ne kadar sürede dönülmeli?', 'Herkes için geçerli bir dakika sınırı veremeyiz. Tutabileceğiniz bir süre belirleyin, bunu kişiye yazın ve ekibin bu süreye uyup uymadığını ölçün.'],
     ],
     sources: [
+      ['Meta: Reklam Standartları, potansiyel müşteri reklamları', STANDARDS],
       ['Meta: lead reklamları (İngilizce)', LEAD_ADS],
       ['Meta: anlık formlu lead reklamları (İngilizce)', INSTANT],
       ['Meta: WhatsApp’a yönlendiren reklamlar (İngilizce)', WHATSAPP],
@@ -411,11 +441,11 @@ const FORM_GUIDE = {
       {
         id: 'saglik-bilgisi',
         title: 'What should you not ask at first contact?',
-        intro: 'First contact is about reaching the person. The medical assessment comes later, through a secure route managed by the medical team.',
+        intro: 'Without prior permission, Meta does not allow ad forms to ask for health information, and that includes medical treatments and conditions. First contact is about reaching the person anyway. The medical assessment comes later, through a secure route managed by the medical team.',
         table: {
           head: ['Fine to ask', 'Not on the first form'],
           rows: [
-            ['Name and contact details', 'Medical history and medication'],
+            ['Name and contact details', 'Medical history, the treatment wanted and medication'],
             ['Country and preferred language', 'X-rays, reports and body photos'],
             ['Preferred period', 'Passport or identity number'],
             ['Best time to call', 'Payment details'],
@@ -459,6 +489,7 @@ const FORM_GUIDE = {
       ['How quickly should we reply?', 'We cannot give a number of minutes that suits everyone. Choose a time you can keep, tell the person and measure whether the team meets it.'],
     ],
     sources: [
+      ['Meta: Advertising Standards, lead ads', STANDARDS],
       ['Meta: lead ads', LEAD_ADS],
       ['Meta: lead ads with instant form', INSTANT],
       ['Meta: ads that click to WhatsApp', WHATSAPP],
