@@ -5,7 +5,7 @@ export const HEALTH_GEO_PAGE = {
   path: '/saglik-turizmi-geo',
   serviceName: 'Sağlık Turizmi GEO Ajansı',
   serviceCategory: 'Sağlık turizmi GEO',
-  updated: '2026-12-23',
+  updated: '2026-12-30',
   title: 'Sağlık Turizmi GEO Ajansı | ChatGPT Görünürlüğü | Overseas',
   description: 'İstanbul merkezli Overseas, kliniklerin ChatGPT, Gemini, Perplexity ve Google yapay zekâ yanıtlarında doğru bilgiyle yer alması için çalışır ve sonucu ölçer.',
   h1: 'Sağlık turizmi GEO ajansı: kliniklerin yapay zekâ görünürlüğü',
@@ -29,7 +29,7 @@ export const HEALTH_GEO_PAGE = {
           ['Ameliyattan sonra sorun yaşarsam ne olur?', 'Takip, iletişim ve kontrol düzeni', 'Tedavi sonrası bilgi sayfası'],
         ],
       },
-      outro: 'Bu tablodaki sorular örnektir. Çalışmaya başlarken soruları hedef ülkenize, dilinize ve tedavinize göre birlikte yazarız. Araçların farklarını [Perplexity’de klinik görünürlüğü](/blog/perplexityde-klinik-nasil-gorunur), [Gemini’de klinik görünürlüğü](/blog/geminide-klinik-nasil-gorunur) ve [Google AI Overviews](/blog/google-ai-overviews-saglik-turizmini-nasil-degistiriyor) yazılarında anlattık.',
+      outro: 'Bu tablodaki sorular örnektir. Çalışmaya başlarken soruları hedef ülkenize, dilinize ve tedavinize göre birlikte yazarız. ChatGPT’nin yanıtı nasıl kurduğunu [ChatGPT klinik önerileri](/blog/chatgpt-klinik-onerilerini-nasil-olusturur) yazısında, öteki araçların farklarını [Perplexity’de klinik görünürlüğü](/blog/perplexityde-klinik-nasil-gorunur), [Gemini’de klinik görünürlüğü](/blog/geminide-klinik-nasil-gorunur) ve [Google AI Overviews](/blog/google-ai-overviews-saglik-turizmini-nasil-degistiriyor) yazılarında anlattık.',
     },
     {
       id: 'kapsam',

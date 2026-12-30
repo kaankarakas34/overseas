@@ -704,7 +704,8 @@ export const GEO_GUIDES = [
     cta: { title: 'Let us build your record', text: 'We will compare the names on your site, map and certificate and mark the lines that conflict.' },
   }),
 
-  guide(SCHEMA, ['google', 'sd', 'org'], {
+  guide(SCHEMA, ['google', 'sd', 'org', 'gptBots'], {
+    updated: '2026-12-30',
     serviceName: 'Schema ve yapay zekâ görünürlüğü',
     title: 'Schema Markup Yapay Zekâ Görünürlüğünü Etkiler mi?',
     description: 'Schema markup yapay zekâ görünürlüğü sağlar mı? Google’ın resmî açıklaması, klinik sitesinde kullanılacak türler, sık hatalar ve test adımları.',
@@ -717,6 +718,13 @@ export const GEO_GUIDES = [
         ['Zengin sonuca uygunluk verir', 'Zengin sonucun çıkacağını garanti etmez'],
         ['Yazar, tarih ve logo bilgisini düzenler', 'Olmayan yazarı veya incelemeyi gerçek yapmaz'],
       ] } },
+      { id: 'llms-schema-bot', title: 'llms.txt, schema ve bot izni: hangisi gerçekten gerekli?', table: { head: ['Ne?', 'Gerekli mi?', 'Neden?'], rows: [
+        ['Arama botlarına izin', 'Evet', 'OpenAI’ye göre OAI-SearchBot’u engelleyen site ChatGPT arama yanıtlarında gösterilmez'],
+        ['GPTBot izni', 'Sizin kararınız', 'Model eğitimi içindir; aramadan ayrı bir ayardır'],
+        ['Schema', 'Şart değil, yararlı', 'Google’da zengin sonuçlara uygunluk sağlar'],
+        ['llms.txt', 'Google için hayır', 'Google bu dosyayı kullanmaz; olması zarar da vermez'],
+        ['Yapay zekâ için ayrı metin', 'Google için hayır', 'Google özel dosya veya işaretleme istemez'],
+      ] }, outro: `Önce robots.txt dosyanızı ve güvenlik duvarınızı kontrol edin. Botu yanlışlıkla engelleyen bir sitede schema eklemek ChatGPT’deki sorunu çözmez. İzinden sonra yanıtın nasıl kurulduğunu [ChatGPT klinik önerilerini nasıl oluşturur](${HOW_ANSWER}) yazısında okuyabilirsiniz.` },
       { id: 'turler', title: 'Klinik sitesinde hangi türler kullanılabilir?', table: { head: ['Sayfa', 'Tür', 'Dikkat'], rows: [
         ['Ana sayfa', 'Organization veya gerçek kurum türü', 'Ad ve adres görünen metinle aynı olsun'],
         ['Rehber yazısı', 'Article', 'Gerçek yazar ve tarih'],
@@ -745,6 +753,7 @@ export const GEO_GUIDES = [
     related: { title: 'Kurum bilgisini düzenleyin', text: `Koda yazılacak bilgiyi önce [klinik entity SEO](${CLINIC}) yazısındaki kayıtla netleştirin. Hangi botun ne yaptığını [GEO hizmeti](${GEO}) sayfasındaki tabloda bulabilirsiniz.` },
     cta: { title: 'Kodunuzu kontrol edelim', text: 'Site adresinizi yazın; görünen bilgi ile koddaki bilginin uyuşup uyuşmadığına bakalım.' },
   }, {
+    updated: '2026-12-30',
     serviceName: 'Schema and AI visibility',
     title: 'Does Schema Markup Affect AI Visibility?',
     description: 'Does schema markup improve AI visibility? What Google officially says, which types suit a clinic’s site, common mistakes and simple steps for testing.',
@@ -757,6 +766,13 @@ export const GEO_GUIDES = [
         ['Make a page eligible for rich results', 'Guarantee that a rich result appears'],
         ['Organise author, date and logo details', 'Make an invented author or review real'],
       ] } },
+      { id: 'llms-schema-bot', title: 'llms.txt, schema and crawler access: which do you really need?', table: { head: ['What?', 'Do you need it?', 'Why?'], rows: [
+        ['Access for search crawlers', 'Yes', 'OpenAI says sites that block OAI-SearchBot are not shown in ChatGPT search answers'],
+        ['Access for GPTBot', 'Your choice', 'It is for model training and is set separately from search'],
+        ['Schema', 'Not required, but useful', 'It makes pages eligible for rich results on Google'],
+        ['llms.txt', 'Not for Google', 'Google does not use this file; having one does no harm'],
+        ['Separate text for AI', 'Not for Google', 'Google asks for no special files or markup'],
+      ] }, outro: `Check your robots.txt file and firewall first. If a site blocks the crawler by mistake, adding schema will not fix the problem in ChatGPT. To see what happens once access is open, read [how ChatGPT recommends clinics](${HOW_ANSWER}).` },
       { id: 'turler', title: 'Which types suit a clinic’s site?', table: { head: ['Page', 'Type', 'Take care'], rows: [
         ['Homepage', 'Organization or the real type of organisation', 'Name and address match the visible text'],
         ['Guide', 'Article', 'Real author and date'],
