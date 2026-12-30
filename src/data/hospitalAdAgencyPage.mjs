@@ -96,7 +96,7 @@ export const HOSPITAL_AD_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Yurt dışından hasta kabul etmek için gereken belgeyi [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) rehberinde, birimin nasıl kurulacağını [uluslararası hasta departmanı](/blog/uluslararasi-hasta-departmani-nasil-kurulur) rehberinde okuyabilirsiniz. İstanbul’daki hastaneler için [şehre özel reklam planını](/istanbul-saglik-turizmi-reklam-ajansi) ayrıca hazırladık.',
+    text: 'Yurt dışından hasta kabul etmek için gereken belgeyi [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) rehberinde, birimin nasıl kurulacağını [uluslararası hasta departmanı](/blog/uluslararasi-hasta-departmani-nasil-kurulur) rehberinde okuyabilirsiniz. İstanbul’daki hastaneler için [şehre özel reklam planını](/istanbul-saglik-turizmi-reklam-ajansi) ayrıca hazırladık. Aracı kuruluşla çalışacaksanız önce [aracı kurumların hastaneyle nasıl çalıştığını](/saglik-turizmi/araci-kurumlar) okuyun.',
   },
   cta: {
     title: 'Pilot branşı birlikte seçelim',

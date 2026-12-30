@@ -134,7 +134,7 @@ export const AGENCY_GUIDE_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Yurt dışı tanıtımın sınırlarını [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026), kurumunuza göre değişen kuralları [sağlık reklam ajansı](/saglik-reklam-ajansi) sayfasında okuyabilirsiniz. Bu rehber genel bilgidir, hukuki görüş yerine geçmez.',
+    text: 'Yurt dışı tanıtımın sınırlarını [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026), kurumunuza göre değişen kuralları [sağlık reklam ajansı](/saglik-reklam-ajansi) sayfasında okuyabilirsiniz. Bu rehber genel bilgidir, hukuki görüş yerine geçmez. Nasıl bir firma aradığınızdan emin değilseniz [sağlık turizmi firmaları](/saglik-turizmi/firmalari), reklam yerine danışmanlık arıyorsanız [danışmanlık şirketi seçimi](/saglik-turizmi/danismanlik-sirketleri) rehberine bakın.',
   },
   cta: {
     title: '15 soruyu bize de sorun',

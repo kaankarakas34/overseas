@@ -13,7 +13,7 @@ export const INTERNATIONAL_SEO_TR = {
       text: [
         'Uluslararası SEO, bir sitenin birden çok ülkede veya dilde doğru sayfayla bulunması için yapılan çalışmadır. Hangi ülkeye hangi dilde sayfa açılacağını, adres yapısını, dil sürümlerinin birbirine bağlanmasını ve sonucun ülke ülke ölçülmesini kapsar.',
         'Türkiye’de iyi sıralanan bir sayfa, Almanya’da aynı sonucu kendiliğinden vermez. Orada arama ifadesi de rakip de farklıdır.',
-        'Tek ülkeye odaklanan bir klinik veya hastaneyseniz [sağlık turizmi SEO ajansı](/saglik-turizmi-seo) sayfası size daha uygundur. Bu sayfa, birden çok ülke ve dilin aynı sitede yönetilmesini anlatır.',
+        'Tek ülkeye odaklanan bir klinik veya hastaneyseniz [sağlık turizmi SEO ajansı](/saglik-turizmi-seo) sayfası size daha uygundur. Bu sayfa, birden çok ülke ve dilin aynı sitede yönetilmesini anlatır. Konuya yeni giriyorsanız [yurtdışı SEO nedir](/blog/yurtdisi-seo-nedir) rehberiyle başlayın.',
       ],
     },
     {
@@ -121,7 +121,7 @@ export const INTERNATIONAL_SEO_EN = {
       text: [
         'International SEO helps a website be found in more than one country or language with the right page. It covers which country gets which language, the URL structure, how language versions are connected and how results are measured country by country.',
         'A page that ranks well in Türkiye does not automatically do the same in Germany. Search terms and competitors are different there.',
-        'If you are a clinic or hospital focused on a single market, our [medical tourism SEO](/saglik-turizmi-seo) page is a better starting point. This page covers managing several countries and languages on one website.',
+        'If you are a clinic or hospital focused on a single market, our [medical tourism SEO](/saglik-turizmi-seo) page is a better starting point. This page covers managing several countries and languages on one website. If the subject is new to you, start with [what international SEO is](/blog/yurtdisi-seo-nedir).',
       ],
     },
     {

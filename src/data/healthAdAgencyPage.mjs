@@ -92,7 +92,7 @@ export const HEALTH_AD_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Yurt dışına yönelik tanıtımın kurallarını [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) rehberinde okuyabilirsiniz. Şehirdeki rekabeti ve ofisimizi [İstanbul sağlık turizmi reklam ajansı](/istanbul-saglik-turizmi-reklam-ajansi) sayfasında anlattık.',
+    text: 'Yurt dışına yönelik tanıtımın kurallarını [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) rehberinde okuyabilirsiniz. Şehirdeki rekabeti ve ofisimizi [İstanbul sağlık turizmi reklam ajansı](/istanbul-saglik-turizmi-reklam-ajansi) sayfasında anlattık. Hangi kuralın yürürlükte olduğunu [2026 sağlık turizmi mevzuatı](/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026), hasta hakları ve kayıt tarafını [sağlık turizmi hukuku](/saglik-turizmi-hukuku) rehberinde bulabilirsiniz. Teklif topluyorsanız [ajans fiyatları](/blog/saglik-turizmi-reklam-ajansi-fiyatlari) rehberi iki teklifi nasıl karşılaştıracağınızı anlatır.',
   },
   cta: {
     title: 'Kurumunuz için hangi iletişim mümkün, birlikte bakalım',

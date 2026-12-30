@@ -165,7 +165,7 @@ export const DOCTOR_BRAND_TR = {
   ],
   related: {
     title: 'İlgili sayfalar',
-    text: 'Yeni muayenehane açıyorsanız [muayenehane dijital kimlik rehberi](/blog/muayenehane-dijital-kimlik-yonetimi) ile başlayın. Klinik veya hastane adını öne çıkaracaksanız [sağlık turizminde markalaşma](/blog/saglik-turizminde-markalasma) rehberine geçin. Reklam ajansından ne beklenebileceği [doktor reklam ajansı](/doktor-reklam-ajansi) sayfasında, bu hizmetin bağlı olduğu alan [içerik ve marka yönetimi](/hizmetler/icerik-marka-yonetimi) sayfasında.',
+    text: 'Yeni muayenehane açıyorsanız [muayenehane dijital kimlik rehberi](/blog/muayenehane-dijital-kimlik-yonetimi) ile başlayın. Klinik veya hastane adını öne çıkaracaksanız [sağlık turizminde markalaşma](/blog/saglik-turizminde-markalasma) rehberine geçin. Reklam ajansından ne beklenebileceği [doktor reklam ajansı](/doktor-reklam-ajansi) sayfasında, bu hizmetin bağlı olduğu alan [içerik ve marka yönetimi](/hizmetler/icerik-marka-yonetimi) sayfasında. Kendiniz başlamak isterseniz [doktor reklamı nasıl yapılır](/doktor-reklami-nasil-yapilir) ve [reklam vermeden Google’da görünme](/blog/reklam-vermeden-doktor-googleda-nasil-gorunur) rehberlerini, paylaşım yapmadan önce [öncesi-sonrası fotoğraf](/blog/doktor-oncesi-sonrasi-fotograf) ve [hasta yorumu](/blog/doktor-hasta-yorumu-paylasabilir-mi) kurallarını okuyun.',
   },
   cta: { title: 'Adınız arandığında ne çıkıyor?', text: 'Adınızı, uzmanlığınızı ve çalıştığınız kurumu yazın. İlk sonuçlara birlikte bakıp nereden başlanacağını konuşalım.', button: 'Ön Görüşme Al' },
 };
@@ -325,7 +325,7 @@ export const DOCTOR_BRAND_EN = {
   ],
   related: {
     title: 'Related pages',
-    text: 'Opening a new practice? Start with our [digital identity guide](/blog/muayenehane-dijital-kimlik-yonetimi). Building the name of a clinic or hospital? See [branding in health tourism](/blog/saglik-turizminde-markalasma). See what to expect from a [doctor advertising agency](/doktor-reklam-ajansi), or the wider [content and brand management](/hizmetler/icerik-marka-yonetimi) service.',
+    text: 'Opening a new practice? Start with our [digital identity guide](/blog/muayenehane-dijital-kimlik-yonetimi). Building the name of a clinic or hospital? See [branding in health tourism](/blog/saglik-turizminde-markalasma). See what to expect from a [doctor advertising agency](/doktor-reklam-ajansi), or the wider [content and brand management](/hizmetler/icerik-marka-yonetimi) service. To start on your own, read [how doctors can promote themselves](/doktor-reklami-nasil-yapilir) and [how to appear on Google without ads](/blog/reklam-vermeden-doktor-googleda-nasil-gorunur). Before you post, check the rules on [before and after photos](/blog/doktor-oncesi-sonrasi-fotograf) and [patient reviews](/blog/doktor-hasta-yorumu-paylasabilir-mi).',
   },
   cta: { title: 'What appears when people search your name?', text: 'Tell us your name, specialty and workplace. We will look at the first results together and discuss where to start.', button: 'Request a Consultation' },
 };

@@ -13,7 +13,7 @@ export const WEB_DESIGN_TR = {
       alt: 'Dizüstü bilgisayar ve telefonda açık örnek sağlık turizmi web sitesi tasarımı',
       text: [
         'Sağlık turizmi web sitesi, yurt dışındaki bir hastanın tedaviyi, hekimi ve süreci kendi dilinde anlayıp kuruma ulaşabildiği sitedir. Görünüm önemlidir ama tek başına yetmez; hasta aradığı cevabı bulamazsa çıkar.',
-        'Sağlık turizmi web sitesi tasarımı hizmetimiz sayfa planını, tasarımı, kodlamayı, çok dilli yapıyı, form bağlantısını ve ölçümü kapsar. Tıbbi metni kurumunuzun hekimi onaylar. Yalnız kendi adınıza bir site istiyorsanız [doktor web sitesi tasarımı](/doktor-web-sitesi-tasarimi) sayfasına bakın.',
+        'Sağlık turizmi web sitesi tasarımı hizmetimiz sayfa planını, tasarımı, kodlamayı, çok dilli yapıyı, form bağlantısını ve ölçümü kapsar. Tıbbi metni kurumunuzun hekimi onaylar. Yalnız kendi adınıza bir site istiyorsanız [doktor web sitesi tasarımı](/doktor-web-sitesi-tasarimi) sayfasına bakın. Sitede hangi sayfaların bulunması gerektiğini [sağlık turizmi web sitesi nasıl olmalı](/saglik-turizmi-web-sitesi) rehberinde sıraladık.',
       ],
     },
     {
@@ -126,7 +126,7 @@ export const WEB_DESIGN_EN = {
       image: 'web_landing_page_design',
       text: [
         'A medical tourism website lets a patient abroad understand the treatment, the physician and the process in their own language and contact the clinic. Looks matter, but they are not enough: visitors leave if they cannot find their answer.',
-        'Our service covers the page plan, design, development, multilingual structure, form connection and measurement. Your own physician approves the medical text. For a site in a doctor’s own name, see [doctor website design](/doktor-web-sitesi-tasarimi).',
+        'Our service covers the page plan, design, development, multilingual structure, form connection and measurement. Your own physician approves the medical text. For a site in a doctor’s own name, see [doctor website design](/doktor-web-sitesi-tasarimi). Our guide to [health tourism websites](/saglik-turizmi-web-sitesi) lists the pages a site needs.',
       ],
     },
     {

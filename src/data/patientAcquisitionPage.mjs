@@ -51,6 +51,7 @@ export const PATIENT_ACQUISITION_TR = {
       text: [
         'Geçerli [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi), yanıt verebilen bir ekip ve en az bir hedef dil gerekir. Başvuruyu karşılayacak kişi yoksa önce o düzeni kurarız; reklam bütçesini artırmak bu sorunu çözmez.',
         'Hasta sayısı sözü vermeyiz. İlk ülkeyi seçerken [hedef ülke seçimi](/blog/uluslararasi-seo-hedef-ulke-secimi) ve [yurt dışından hasta bulma](/blog/yurt-disindan-hasta-nasil-bulunur) rehberleri işinize yarayabilir.',
+        'Kendi reklamınızla acente anlaşması arasında kaldıysanız [hasta bulma yöntemlerini](/blog/saglik-turizminde-hasta-nasil-bulunur) karşılaştırın. İşe yeni başlıyorsanız [sağlık turizmi nasıl yapılır](/saglik-turizmi/nasil-yapilir) rehberi adımları, [başvuru formları](/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari) yazısı belgeleri anlatır. Teklif göndermeden önce [fiyat listesini](/saglik-turizmi-fiyat-listesi) hazırlayın. Pazarın büyüklüğünü [Türkiye’ye gelen sağlık turisti sayısı](/saglik-turizmi/gelen-turist-sayisi) ve [dünyada sağlık turizmi](/saglik-turizmi/dunyada) yazılarında görebilirsiniz.',
       ],
     },
   ],
@@ -106,6 +107,7 @@ export const PATIENT_ACQUISITION_EN = {
       text: [
         'You need a valid [health tourism certificate](/saglik-turizmi-yetki-belgesi), a team that can reply and at least one target language. If nobody can handle enquiries, we set that up first; a bigger ad budget does not solve it.',
         'We do not promise patient numbers. Our guides on [choosing a target country](/blog/uluslararasi-seo-hedef-ulke-secimi) and [finding patients abroad](/blog/yurt-disindan-hasta-nasil-bulunur) can help you pick the first market.',
+        'If you are choosing between your own ads and agency agreements, compare the [ways to find patients](/blog/saglik-turizminde-hasta-nasil-bulunur). If you are new to the field, [how to start in health tourism](/saglik-turizmi/nasil-yapilir) covers the steps and the [application forms](/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari) guide covers the paperwork. Prepare your [price list](/saglik-turizmi-fiyat-listesi) before sending quotes. For the size of the market, see [how many health tourists come to Türkiye](/saglik-turizmi/gelen-turist-sayisi) and [health tourism worldwide](/saglik-turizmi/dunyada).',
       ],
     },
   ],

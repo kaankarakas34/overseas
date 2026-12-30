@@ -200,7 +200,7 @@ export const HOSPITAL_AD_PAGE_EN = {
   sources: PROMOTION_RULE,
   related: {
     title: 'Read further',
-    text: 'The certificate you need to receive patients from abroad is covered in the [health tourism authorisation](/saglik-turizmi-yetki-belgesi) guide, and how to set up the unit in the [international patient department](/blog/uluslararasi-hasta-departmani-nasil-kurulur) guide. For hospitals in Istanbul, we have a separate [advertising plan for the city](/istanbul-saglik-turizmi-reklam-ajansi).',
+    text: 'The certificate you need to receive patients from abroad is covered in the [health tourism authorisation](/saglik-turizmi-yetki-belgesi) guide, and how to set up the unit in the [international patient department](/blog/uluslararasi-hasta-departmani-nasil-kurulur) guide. For hospitals in Istanbul, we have a separate [advertising plan for the city](/istanbul-saglik-turizmi-reklam-ajansi). If you plan to work with a facilitator, read [how facilitators work with hospitals](/saglik-turizmi/araci-kurumlar) first.',
   },
   cta: {
     title: 'Let’s choose the pilot department together',
@@ -337,7 +337,7 @@ export const AGENCY_GUIDE_PAGE_EN = {
   ],
   related: {
     title: 'Read further',
-    text: 'The limits on promotion abroad are in [health tourism advertising law](/blog/saglik-turizmi-reklam-mevzuati-2026), and the rules for each type of organisation on the [healthcare advertising agency](/saglik-reklam-ajansi) page. This guide is general information and does not replace legal advice.',
+    text: 'The limits on promotion abroad are in [health tourism advertising law](/blog/saglik-turizmi-reklam-mevzuati-2026), and the rules for each type of organisation on the [healthcare advertising agency](/saglik-reklam-ajansi) page. This guide is general information and does not replace legal advice. If you are still deciding what kind of company you need, see [types of health tourism companies](/saglik-turizmi/firmalari); if you want advice rather than advertising, see [how to choose a consultancy](/saglik-turizmi/danismanlik-sirketleri).',
   },
   cta: {
     title: 'Ask us the 15 questions too',
@@ -432,7 +432,7 @@ export const HEALTH_AD_PAGE_EN = {
   sources: PROMOTION_RULE,
   related: {
     title: 'Read further',
-    text: 'The rules on promotion abroad are in our guide to [health tourism advertising law](/blog/saglik-turizmi-reklam-mevzuati-2026). We describe competition in the city and our office on the [Istanbul health tourism advertising agency](/istanbul-saglik-turizmi-reklam-ajansi) page.',
+    text: 'The rules on promotion abroad are in our guide to [health tourism advertising law](/blog/saglik-turizmi-reklam-mevzuati-2026). We describe competition in the city and our office on the [Istanbul health tourism advertising agency](/istanbul-saglik-turizmi-reklam-ajansi) page. To see which rules are in force, read the [2026 health tourism legislation](/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026) guide; for patient rights and records, read [health tourism law](/saglik-turizmi-hukuku). If you are collecting quotes, our [agency pricing](/blog/saglik-turizmi-reklam-ajansi-fiyatlari) guide explains how to compare two of them.',
   },
   cta: {
     title: 'Let’s look at which communication is possible for you',

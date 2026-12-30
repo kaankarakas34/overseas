@@ -5,9 +5,10 @@ import { SEOHead } from './SEOHead';
 import { JsonLdSchema } from './JsonLdSchema';
 import { useLanguage } from '../context/LanguageContext';
 import familyData from '../data/serviceFamilies.json';
+import { splitLinks } from '../data/healthTourismSeoPage.mjs';
 
 type Copy = {tr: string; en: string};
-type Family = {id: string; url: string; name: Copy; description: Copy; need: Copy; links: {url: string; label: Copy}[]; hub?: {intro: Copy; steps: Copy[]; outputs: Copy[]; boundary: Copy}};
+type Family = {id: string; url: string; name: Copy; description: Copy; need: Copy; links: {url: string; label: Copy}[]; hub?: {intro: Copy; steps: Copy[]; outputs: Copy[]; guides: Copy; boundary: Copy}};
 const families: Family[] = familyData;
 const domain = 'https://www.overseas.marketing';
 function track(name: string, familyId: string, path: string, language: string) {
@@ -113,7 +114,7 @@ export function ServicesDirectoryPage({familyId, onOpenConsultation}: {familyId?
             <div className="bg-white border border-[#DDE2E8] rounded-3xl p-8"><h2 className="text-2xl font-bold mb-5">{isEn ? 'How we structure the work' : 'Çalışmayı nasıl kurguluyoruz?'}</h2><ol className="list-decimal pl-5 space-y-4 text-[#595F69] leading-relaxed">{family.hub.steps.map(step => <li key={step.tr}>{copy(step)}</li>)}</ol></div>
             <div className="bg-white border border-[#DDE2E8] rounded-3xl p-8"><h2 className="text-2xl font-bold mb-5">{isEn ? 'Outputs we plan together' : 'Birlikte planladığımız çıktılar'}</h2><ul className="space-y-4 text-[#595F69]">{family.hub.outputs.map(output => <li key={output.tr} className="flex items-start gap-3"><CheckCircle2 className="w-5 h-5 text-[#446CB5] shrink-0" aria-hidden="true" />{copy(output)}</li>)}</ul></div>
           </section>
-          <section className="mb-12"><h2 className="text-2xl font-bold mb-5">{isEn ? 'Explore the related services' : 'İlgili alt hizmetleri inceleyin'}</h2><div className="grid sm:grid-cols-2 gap-4">{family.links.map(link => <Link key={link.url} to={href(link.url)} className="bg-white border border-[#DDE2E8] rounded-2xl p-5 font-semibold text-[#446CB5] flex items-center justify-between gap-4 hover:underline">{copy(link.label)}<ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" /></Link>)}</div></section>
+          <section className="mb-12"><h2 className="text-2xl font-bold mb-5">{isEn ? 'Explore the related services' : 'İlgili alt hizmetleri inceleyin'}</h2><div className="grid sm:grid-cols-2 gap-4">{family.links.map(link => <Link key={link.url} to={href(link.url)} className="bg-white border border-[#DDE2E8] rounded-2xl p-5 font-semibold text-[#446CB5] flex items-center justify-between gap-4 hover:underline">{copy(link.label)}<ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" /></Link>)}</div><p className="mt-6 max-w-4xl text-[#595F69] leading-relaxed">{(splitLinks(copy(family.hub.guides)) as {text: string; href?: string}[]).map(part => part.href ? <Link key={part.href} to={href(part.href)} className="font-semibold text-[#446CB5] underline underline-offset-4">{part.text}</Link> : part.text)}</p></section>
           <section className="mb-12 max-w-4xl"><h2 className="text-2xl font-bold mb-4">{isEn ? 'Scope and working boundaries' : 'Kapsam ve çalışma sınırları'}</h2><p className="text-[#595F69] leading-relaxed">{copy(family.hub.boundary)}</p></section>
           <section className="bg-white border border-[#DDE2E8] rounded-3xl p-6 sm:p-8 mb-12">
             <h2 className="text-xl font-bold mb-4">{isEn ? 'Specialty & Market Integrations' : 'Bağlantılı Klinik Branşlar ve Hedef Pazarlar'}</h2>

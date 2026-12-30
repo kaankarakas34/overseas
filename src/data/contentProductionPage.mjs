@@ -62,7 +62,7 @@ export const CONTENT_PRODUCTION_TR = {
       title: 'Aynı video başka bir ülkede nasıl kullanılır?',
       text: [
         'Çoğu zaman altyazı yeterlidir; hekimin kendi sesi korunur. Altyazıyı o dili bilen biri kontrol eder, tıbbi terimler hekime sorulur. Yalnız çeviri yetmiyorsa giriş cümlesini ve örnekleri hedef ülkeye göre yeniden yazarız.',
-        'Yurt dışına dönük sponsorlu tanıtım için hazırlanan parçalar Türkçe dışındaki dillerde çıkar. Hangi içeriğin hangi hesapta kullanılacağını [sağlık turizmi sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi) sayfasında anlattık.',
+        'Yurt dışına dönük sponsorlu tanıtım için hazırlanan parçalar Türkçe dışındaki dillerde çıkar. Hangi içeriğin hangi hesapta kullanılacağını [sağlık turizmi sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi) sayfasında anlattık. Paylaşımları kendi ekibiniz yürütüyorsa [klinik sosyal medya kontrol listesi](/blog/klinik-sosyal-medya-yonetimi-nasil-yapilir) ve [doktorlar için içerik takvimi](/blog/doktor-sosyal-medya-icerik-takvimi) işinizi kolaylaştırır.',
       ],
     },
     {
@@ -139,7 +139,7 @@ export const CONTENT_PRODUCTION_EN = {
       title: 'How can the same video work in another country?',
       text: [
         'Subtitles are often enough and keep the physician’s own voice. Someone who speaks the language checks them, and medical terms are confirmed with the physician. When translation is not enough, we rewrite the opening and examples for the target country.',
-        'Pieces for sponsored promotion abroad are produced in languages other than Turkish. Our [social media management](/hizmetler/sosyal-medya-yonetimi) page explains which content belongs on which account.',
+        'Pieces for sponsored promotion abroad are produced in languages other than Turkish. Our [social media management](/hizmetler/sosyal-medya-yonetimi) page explains which content belongs on which account. If your own team publishes, our [clinic social media checklist](/blog/klinik-sosyal-medya-yonetimi-nasil-yapilir) and [content calendar for doctors](/blog/doktor-sosyal-medya-icerik-takvimi) will help.',
       ],
     },
     {

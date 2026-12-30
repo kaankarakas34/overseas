@@ -308,6 +308,8 @@ export const dictionaryGuides = [
   { url: '/blog/geo-ile-seo-arasindaki-fark', title: ['GEO ile SEO arasındaki fark', 'GEO and SEO compared'] },
   { url: '/saglik-turizmi/nedir', title: ['Sağlık turizmi nedir?', 'What is health tourism?'] },
   { url: '/uluslararasi-saglik-turizmi-yonetmeligi', title: ['Sağlık turizmi yönetmeliği', 'Turkey’s health tourism regulation'] },
+  { url: '/saglik-turizmi/sorular', title: ['Sağlık turizmi hakkında sık sorulan sorular', 'Health tourism questions and answers'] },
+  { url: '/saglik-turizmi-isletmeciligi', title: ['Sağlık turizmi işletmeciliği nedir?', 'What is health tourism management?'] },
 ];
 
 export const DICTIONARY_SOURCES = [

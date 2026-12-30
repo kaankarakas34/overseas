@@ -354,7 +354,7 @@ const ANT_TR = {
       title: 'Antalya sağlık turizmi danışmanlığı hangi noktada gerekir?',
       text: [
         'Reklam çalıştığı hâlde teklif kabul edilmiyorsa sorun çoğu zaman tık sayısında değildir. Cevap süresine, teklif metnine ve doktorun incelemesine birlikte bakarız.',
-        'Sağlık turizmi danışmanlığı Antalya için üç ayrı işi anlatır. Antalya klinik danışmanlığı alırken hangisini satın aldığınızı sözleşmede yazdırın. Şehrin genel anlatımı [Antalya sağlık turizmi](/antalya-saglik-turizmi) sayfasındadır.',
+        'Sağlık turizmi danışmanlığı Antalya için üç ayrı işi anlatır. Antalya klinik danışmanlığı alırken hangisini satın aldığınızı sözleşmede yazdırın. Şehrin genel anlatımı [Antalya sağlık turizmi](/antalya-saglik-turizmi) sayfasındadır. Hastanın doğrudan kliniğe mi, acentaya mı gittiğini [klinik mi, acenta mı](/antalya-saglik-turizmi/acenta-klinik) yazısında karşılaştırdık.',
       ],
       table: {
         head: ['Danışmanlık türü', 'Ne yapar?', 'Biz veriyor muyuz?'],
@@ -467,7 +467,7 @@ const ANT_EN = {
       title: 'When does an Antalya clinic need consulting?',
       text: [
         'If ads work but quotes are not accepted, the number of clicks is rarely the problem. We look at reply time, the wording of the quote and the doctor’s review together.',
-        'Consulting can mean three different jobs, so have the contract state which one you are buying. A general view of the city is on the [Antalya health tourism](/antalya-saglik-turizmi) page.',
+        'Consulting can mean three different jobs, so have the contract state which one you are buying. A general view of the city is on the [Antalya health tourism](/antalya-saglik-turizmi) page. We compare going straight to the clinic with using an agency in [clinic or agency](/antalya-saglik-turizmi/acenta-klinik).',
       ],
       table: {
         head: ['Type of consulting', 'What it covers', 'Do we offer it?'],
@@ -664,7 +664,7 @@ const ANK_TR = {
       id: 'ankara-yetkili-hastane-sayisi',
       kicker: 'Şehrin verisi',
       title: 'Ankara’yı diğer şehirlerden ayıran ne?',
-      text: ['Yetkili listelerinde Ankara için 334 tesis saydık ve bunların 52’si hastane. Antalya’da toplam tesis daha çok olduğu hâlde hastane sayısı 33. Yani Ankara’da hastane ağırlığı daha yüksek.'],
+      text: ['Yetkili listelerinde Ankara için 334 tesis saydık ve bunların 52’si hastane. Antalya’da toplam tesis daha çok olduğu hâlde hastane sayısı 33. Yani Ankara’da hastane ağırlığı daha yüksek. Hastayı doğru bölüme ulaştırmayı ve refakatçi planını [Ankara sağlık turizmi rehberinde](/ankara-saglik-turizmi), yakındaki Konya’nın durumunu [Konya yazısında](/konya-saglik-turizmi-dernegi) anlattık.'],
       table: {
         caption: 'Hesap: Bakanlık listelerinden kendi sayımımız, 27 Aralık 2026. Oranlar yuvarlandı.',
         head: ['Tür', 'Ankara', 'Şehir içindeki pay', 'Kararı kim verir?'],
@@ -755,7 +755,7 @@ const ANK_EN = {
       id: 'ankara-yetkili-hastane-sayisi',
       kicker: 'City data',
       title: 'What makes Ankara different from other cities?',
-      text: ['We counted 334 Ankara facilities in the authorised lists, 52 of them hospitals. Antalya has more facilities in total but 33 hospitals, so hospitals carry more weight in Ankara.'],
+      text: ['We counted 334 Ankara facilities in the authorised lists, 52 of them hospitals. Antalya has more facilities in total but 33 hospitals, so hospitals carry more weight in Ankara. Our [Ankara health tourism guide](/ankara-saglik-turizmi) covers reaching the right department and planning for companions; nearby Konya has [its own guide](/konya-saglik-turizmi-dernegi).'],
       table: {
         caption: 'Our own count of the ministry’s lists, 27 December 2026. Shares are rounded.',
         head: ['Type', 'Ankara', 'Share within the city', 'Who decides?'],

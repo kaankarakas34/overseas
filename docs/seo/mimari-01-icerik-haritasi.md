@@ -87,3 +87,13 @@ Her küme bir hizmet sayfasına (merkez) bağlanan rehberlerden oluşur. Küme l
 | 8 | CNT-27 B2B | Arama verisi yok |
 
 Ölçümdeki sayfalara (Google Ads, CRM, genel GEO, İstanbul, klinik, diş, saç, plastik, Almanya) 28.01.2027'den önce bağlantı eklenmez.
+
+## Uygulama · 30.12.2026
+
+Yukarıdaki tablo ilk durumu gösterir. Ölçümde olmayan merkez sayfalar, altlarındaki rehberlere metin içinden bağlandı (İngilizce metni olanlarda iki dilde):
+
+- Tamamlanan: dijital pazarlama 8/8, hasta kazanımı 8/8, doktor marka 9/9, aracı kuruluş 8/8, sağlık reklam ajansı 4/4, reklam yönetimi 4/4, ajans seçimi 3/3, sözlük 3/3, hastane 2/2, göz 2/2, yüz 2/2, Antalya 2/2, Ankara 2/2, uluslararası SEO 2/2, web sitesi 2/2, içerik-marka 2/2, CRM ve otomasyon 2/2, prodüksiyon 2/2.
+- 28.01.2027'yi bekleyen: diş 2/6, İstanbul 1/4, Almanya 2/4, klinik 0/2, sağlık turizmi Google Ads 3/4. Bu sayfalar D1, D3, D6 ve D7 ölçümünde.
+- B2B LinkedIn 0/3: sayfa CNT-27'de yeniden ele alınacak; şu an sağlık dışındaki şirketlere sesleniyor.
+
+Bakma tarihi: 28.01.2027. Ölçü: bu merkezlerin ve bağlandıkları rehberlerin sırası ve gösterimi, dizinde olmayan sayfaların durumu. Aynı gün çok sayfaya bağlantı eklendiği için etki tek bir bağlantıya yazılamaz.

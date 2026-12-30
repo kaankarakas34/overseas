@@ -24,7 +24,7 @@ export const FACE_TR = {
       title: 'Yüz cerrahisi reklam ajansı ne yapar?',
       text: [
         'Yüz cerrahisi reklam ajansı; burun, yüz germe ve göz kapağı gibi ameliyatları yapan kliniğin yurt dışındaki hastaya doğru bilgiyle ulaşmasını sağlar. Cerrahın tanıtımını, ameliyat sayfalarını, reklamı ve başvuru takibini tek düzende yürütür.',
-        'Meme ve vücut ameliyatları için [plastik cerrahi reklam ajansı](/plastik-cerrahi-reklam-ajansi) sayfasına bakın. Yurt dışına ücretli tanıtım, [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) olan tesis adına yapılır.',
+        'Meme ve vücut ameliyatları için [plastik cerrahi reklam ajansı](/plastik-cerrahi-reklam-ajansi) sayfasına bakın. Yurt dışına ücretli tanıtım, [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) olan tesis adına yapılır. Sayfa metnini kendi ekibiniz yazacaksa [estetik ameliyat sayfası nasıl olmalı](/blog/estetik-ameliyat-sayfasi-nasil-olmali) rehberini, hastanın ilk mesajdan dönüşe kadarki yolunu görmek için [medikal turizm süreci](/saglik-turizmi/medikal) yazısını kullanın.',
       ],
     },
     {
@@ -102,7 +102,7 @@ export const FACE_EN = {
       title: 'What does a facial surgery marketing agency do?',
       text: [
         'It helps clinics that perform rhinoplasty, facelift and eyelid surgery reach patients abroad with correct information. The surgeon’s profile, operation pages, ads and inquiry tracking work as one system.',
-        'For breast and body surgery, see [plastic surgery advertising](/plastik-cerrahi-reklam-ajansi). Paid promotion abroad is run for facilities with a [health tourism authorisation](/saglik-turizmi-yetki-belgesi).',
+        'For breast and body surgery, see [plastic surgery advertising](/plastik-cerrahi-reklam-ajansi). Paid promotion abroad is run for facilities with a [health tourism authorisation](/saglik-turizmi-yetki-belgesi). If your own team writes the pages, use our guide to [cosmetic surgery pages](/blog/estetik-ameliyat-sayfasi-nasil-olmali). To see the patient’s path from first message to follow-up, read [how medical tourism works](/saglik-turizmi/medikal).',
       ],
     },
     {

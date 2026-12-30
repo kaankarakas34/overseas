@@ -133,7 +133,7 @@ export const DIGITAL_MARKETING_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Kanalları tek tek öğrenmek istiyorsanız [sağlık turizminde dijital pazarlama rehberi](/blog/saglik-turizminde-dijital-pazarlama-rehberi) uygun. Ajansları karşılaştırıyorsanız [ajans seçme rehberindeki](/saglik-turizmi-ajansi) 15 soruyu kullanabilirsiniz.',
+    text: 'Kanalları tek tek öğrenmek istiyorsanız [sağlık turizminde dijital pazarlama rehberi](/blog/saglik-turizminde-dijital-pazarlama-rehberi) uygun. Ajansları karşılaştırıyorsanız [ajans seçme rehberindeki](/saglik-turizmi-ajansi) 15 soruyu kullanabilirsiniz. Planı kendiniz kuracaksanız [sağlık turizmi pazarlaması nasıl yapılır](/blog/saglik-turizmi-pazarlamasi-nasil-yapilir) rehberindeki 90 günlük planla başlayın. Tanıtımdan önce [yetki belgesi](/saglik-turizmi-yetki-belgesi) şartlarına, [belge ücretine](/blog/saglik-turizmi-yetki-belgesi-ucreti) ve reklam giderleri için [teşviklere](/saglik-turizmi-tesvikleri) bakın. Pazarı tanımak için [Türkiye’de sağlık turizmi](/blog/turkiyede-saglik-turizmi) ve [ülkelerin resmî istatistikleri](/saglik-turizmi/istatistikler) yazıları, termal tesisler için [termal turizm](/saglik-turizmi/termal-turizm) yazısı var.',
   },
   cta: {
     title: 'İlk ülkenizi ve branşınızı birlikte seçelim',

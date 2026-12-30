@@ -42,7 +42,7 @@ export const FACILITATOR_TR = {
       title: 'Reklamdan önce hangi bilgiler gerekir?',
       text: [
         'Geçerli [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi), protokol imzaladığınız tesisler, hedef ülke ve yanıt verebildiğiniz diller. Bunlardan biri eksikse önce onu tamamlamanızı öneririz.',
-        'Belge sürecindeyseniz [aracı kuruluş yetki belgesi şartlarına](/blog/saglik-turizmi-araci-kurulus-yetki-belgesi), [başvuru formlarına](/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari) ve [TÜRSAB belgesiyle farkına](/blog/tursab-saglik-turizmi-belgesi-farki) bakın. İşe yeni başlıyorsanız [acenta nasıl kurulur](/saglik-turizmi-acentesi-acmak) rehberi, belgeli kuruluşları görmek için [sorgulama rehberi](/blog/turkiyede-saglik-turizmi-yapan-acentalar) yardımcı olur. İşin günlük akışı ve gelir modeli [sağlık turizmi acentaları nasıl çalışır](/saglik-turizmi/acentalari) yazısında.',
+        'Belge sürecindeyseniz [aracı kuruluş yetki belgesi şartlarına](/blog/saglik-turizmi-araci-kurulus-yetki-belgesi), [başvuru formlarına](/blog/saglik-turizmi-yetki-belgesi-basvuru-formlari) ve [TÜRSAB belgesiyle farkına](/blog/tursab-saglik-turizmi-belgesi-farki) bakın. İşe yeni başlıyorsanız [acenta nasıl kurulur](/saglik-turizmi-acentesi-acmak) rehberi, belgeli kuruluşları görmek için [sorgulama rehberi](/blog/turkiyede-saglik-turizmi-yapan-acentalar) yardımcı olur. İşin günlük akışı ve gelir modeli [sağlık turizmi acentaları nasıl çalışır](/saglik-turizmi/acentalari) yazısında. Hangi belgenin size gerektiğini [seyahat acentası ile aracı kuruluş farkında](/saglik-turizmi/acente-araci-kurum-farki), gider ve gelir hesabını [sağlık turizmi şirketi kurmak](/blog/saglik-turizmi-sirketi-kurmak) rehberinde bulabilirsiniz. Antalya’da çalışıyorsanız [Antalya acentaları](/antalya-saglik-turizmi/acentalari) yazısı kliniklerin sizde neyi kontrol ettiğini gösterir.',
       ],
     },
     {
@@ -105,7 +105,7 @@ export const FACILITATOR_EN = {
       id: 'baslamadan-once',
       kicker: 'Preparation',
       title: 'What do you need before advertising?',
-      text: ['A valid health tourism authorisation, facilities with a signed protocol, a target country and the languages you can reply in. If one of these is missing, we recommend completing it first. For the daily workflow and revenue model, read [how health tourism agencies work](/saglik-turizmi/acentalari).'],
+      text: ['A valid health tourism authorisation, facilities with a signed protocol, a target country and the languages you can reply in. If one of these is missing, we recommend completing it first. For the daily workflow and revenue model, read [how health tourism agencies work](/saglik-turizmi/acentalari). To see which licence you need, read [travel agency or facilitator](/saglik-turizmi/acente-araci-kurum-farki); for costs and income, read [starting a health tourism company](/blog/saglik-turizmi-sirketi-kurmak). If you work in Antalya, our guide to [agencies in Antalya](/antalya-saglik-turizmi/acentalari) shows what clinics check about you.'],
     },
     {
       id: 'acente-crm',

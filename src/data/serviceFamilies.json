@@ -162,6 +162,7 @@
           "en": "Measurement plan for qualified enquiries and follow-up"
         }
       ],
+      "guides": {"tr": "Kurulumu kendi ekibinizle yapacaksanız [sağlık turizmi CRM nasıl kurulur](/blog/saglik-turizmi-crm-nasil-kurulur) rehberi kayıt alanlarını ve görev dağılımını, [WhatsApp otomasyonu](/blog/saglik-turizmi-whatsapp-otomasyonu) rehberi hangi mesajın otomatik gidebileceğini anlatır.", "en": "If your own team will do the setup, [how to set up a health tourism CRM](/blog/saglik-turizmi-crm-nasil-kurulur) covers record fields and task ownership, and the [WhatsApp automation](/blog/saglik-turizmi-whatsapp-otomasyonu) guide explains which messages can be sent automatically."},
       "boundary": {
         "tr": "Yeni bir CRM gerekip gerekmediği mevcut sistem incelenerek belirlenir. AI Call Agent ve mesaj otomasyonlarında cevap sınırları ile insan devri tanımlanır; tıbbi değerlendirme veya sonuç garantisi verilmez. Entegrasyon kapsamı kullanılan araçlar ve erişim izinlerine göre netleştirilir.",
         "en": "Review the current system before choosing a new CRM. Define answer boundaries and human handoff for AI agents and messaging automation; they do not provide medical assessments or guaranteed outcomes. Integration scope depends on tools and access permissions."
@@ -247,6 +248,7 @@
           "en": "Source, permission and publication checklist"
         }
       ],
+      "guides": {"tr": "Önce kurumunuzun neyle ayrıştığını netleştirmek için [sağlık turizminde markalaşma](/blog/saglik-turizminde-markalasma) rehberini okuyun. Başka sitelerde adınızın nasıl geçtiğini izlemek için [brand mention](/blog/saglik-markalari-icin-brand-mention-stratejisi) rehberindeki takip tablosunu kullanabilirsiniz.", "en": "To decide what sets your organisation apart, start with [branding in health tourism](/blog/saglik-turizminde-markalasma). To follow how other websites mention you, use the tracking table in our [brand mention](/blog/saglik-markalari-icin-brand-mention-stratejisi) guide."},
       "boundary": {
         "tr": "Organik sosyal medya ve marka iletişimi, ücretli Meta reklam yönetiminin yerine geçmez. Yayımlanacak uzmanlık bilgileri ve görseller kurum tarafından doğrulanır; izin gerektiren materyaller onay sürecinden geçirilir. Plan ve üretim kapsamı mevcut ekip ve içerik kaynaklarına göre belirlenir.",
         "en": "Organic publishing and brand communication do not replace paid Meta campaign management. The organisation verifies expertise statements and visuals, and materials requiring permission pass through approval. Planning and production scope depend on the team and available sources."

@@ -34,7 +34,7 @@ export const AD_MANAGEMENT_TR = {
       alt: 'Estetik klinik ekibi dijital masada tedavi planı üzerinde çalışıyor',
       text: [
         'Google’da kişi zaten arıyordur; reklam onun sorusuna cevap verir. Instagram ve Facebook’ta ise henüz aramayan kişiye kliniği, hekimi ve süreci tanıtırsınız. İkisinin başarısı aynı ölçüyle değerlendirilmez.',
-        'Yalnız birini istiyorsanız ayrıntı için [Google Ads yönetimi](/saglik-turizmi-google-ads) ve [Meta reklamları](/saglik-turizmi-meta-reklamlari) sayfalarına bakabilirsiniz. Bu sayfa, reklam platformlarının tek bütçeyle birlikte yönetilmesini anlatır. ChatGPT için durum farklıdır; [ChatGPT’de sağlık reklamı](/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi) yazısında açıkladık.',
+        'Yalnız birini istiyorsanız ayrıntı için [Google Ads yönetimi](/saglik-turizmi-google-ads) ve [Meta reklamları](/saglik-turizmi-meta-reklamlari) sayfalarına bakabilirsiniz. Bu sayfa, reklam platformlarının tek bütçeyle birlikte yönetilmesini anlatır. Google hesabını kendiniz kuracaksanız [Google Ads nasıl yapılır](/blog/saglik-turizmi-icin-google-ads-nasil-yapilir) rehberi ilk dört haftayı anlatır. ChatGPT için durum farklıdır; [ChatGPT’de sağlık reklamı](/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi) yazısında açıkladık.',
       ],
       table: {
         head: ['Platform', 'Ne zaman seçeriz?', 'Neye dikkat ederiz?'],
@@ -142,7 +142,7 @@ export const AD_MANAGEMENT_EN = {
       image: 'aesthetic_case_visual',
       text: [
         'On Google, people are already searching and the ad answers their question. On Instagram and Facebook, you introduce the clinic, the physician and the process to people who are not searching yet. The two should not be judged by the same measure.',
-        'If you only need one of them, see [Google Ads management](/saglik-turizmi-google-ads) or [Meta Ads](/saglik-turizmi-meta-reklamlari). This page covers managing the platforms together under one budget.',
+        'If you only need one of them, see [Google Ads management](/saglik-turizmi-google-ads) or [Meta Ads](/saglik-turizmi-meta-reklamlari). This page covers managing the platforms together under one budget. If you will set up the Google account yourself, our [Google Ads guide](/blog/saglik-turizmi-icin-google-ads-nasil-yapilir) covers the first four weeks.',
       ],
       table: {
         head: ['Platform', 'When we choose it', 'What we watch'],

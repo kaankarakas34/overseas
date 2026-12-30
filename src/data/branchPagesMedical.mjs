@@ -163,7 +163,7 @@ export const EYE_TR = {
       title: 'Göz kliniği reklam ajansı ne yapar?',
       text: [
         'Göz kliniği reklam ajansı, lazer, lens ve katarakt gibi farklı ihtiyaçları ayırır, her biri için doğru sayfayı ve kanalı hazırlar, gelen kişinin muayeneye uygun olup olmadığını takip eder.',
-        'Göz sağlık turizmi için ücretli tanıtım, [yetki belgesi](/saglik-turizmi-yetki-belgesi) olan tesisler adına ve yurt dışına yönelik yapılır. Bütçe düzenini [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasında anlattık.',
+        'Göz sağlık turizmi için ücretli tanıtım, [yetki belgesi](/saglik-turizmi-yetki-belgesi) olan tesisler adına ve yurt dışına yönelik yapılır. Bütçe düzenini [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasında anlattık. Yabancı hasta kabulüne yeni başlıyorsanız önce [medikal turizm sürecini](/saglik-turizmi/medikal) ve kliniğinize uyan [sağlık turizmi çeşidini](/saglik-turizmi/cesitleri) okuyun.',
       ],
     },
     {
@@ -230,7 +230,7 @@ export const EYE_EN = {
       title: 'What does an eye clinic advertising agency do?',
       text: [
         'It separates needs such as laser, lens and cataract surgery, prepares the right page and channel for each, and tracks whether people who inquire are suitable for an examination.',
-        'Paid promotion is run abroad on behalf of facilities in Türkiye with a [health tourism authorisation](/saglik-turizmi-yetki-belgesi). We explain budgets on the [advertising management](/hizmetler/performans-pazarlama) page.',
+        'Paid promotion is run abroad on behalf of facilities in Türkiye with a [health tourism authorisation](/saglik-turizmi-yetki-belgesi). We explain budgets on the [advertising management](/hizmetler/performans-pazarlama) page. If receiving foreign patients is new to you, start with [how medical tourism works](/saglik-turizmi/medikal) and the [types of health tourism](/saglik-turizmi/cesitleri).',
       ],
     },
     {

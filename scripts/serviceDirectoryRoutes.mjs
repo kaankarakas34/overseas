@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { splitLinks } from '../src/data/healthTourismSeoPage.mjs';
 const families = JSON.parse(fs.readFileSync(new URL('../src/data/serviceFamilies.json', import.meta.url), 'utf8'));
 const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const p = value => `<p>${escape(value)}</p>`;
@@ -19,6 +20,6 @@ export const serviceDirectoryRoutes = [
     title: `${family.name.tr} Hizmetleri | Overseas Marketing`,
     description: family.description.tr,
     h1: family.name.tr,
-    content: `${link('/hizmetler', 'Tüm hizmet aileleri')}${p(family.hub.intro.tr)}<section><h2>Çalışmayı nasıl kurguluyoruz?</h2>${list(family.hub.steps,true)}</section><section><h2>Birlikte planladığımız çıktılar</h2>${list(family.hub.outputs)}</section><section><h2>İlgili alt hizmetleri inceleyin</h2><ul>${family.links.map(item => `<li>${link(item.url,item.label.tr)}</li>`).join('')}</ul></section><section><h2>Kapsam ve çalışma sınırları</h2>${p(family.hub.boundary.tr)}</section>${ecosystemLinks}${analysis}`,
+    content: `${link('/hizmetler', 'Tüm hizmet aileleri')}${p(family.hub.intro.tr)}<section><h2>Çalışmayı nasıl kurguluyoruz?</h2>${list(family.hub.steps,true)}</section><section><h2>Birlikte planladığımız çıktılar</h2>${list(family.hub.outputs)}</section><section><h2>İlgili alt hizmetleri inceleyin</h2><ul>${family.links.map(item => `<li>${link(item.url,item.label.tr)}</li>`).join('')}</ul><p>${splitLinks(family.hub.guides.tr).map(part => part.href ? link(part.href, part.text) : escape(part.text)).join('')}</p></section><section><h2>Kapsam ve çalışma sınırları</h2>${p(family.hub.boundary.tr)}</section>${ecosystemLinks}${analysis}`,
   })),
 ];
