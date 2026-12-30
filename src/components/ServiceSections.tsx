@@ -18,7 +18,9 @@ interface ServiceSection {
 const Rich = ({ text }: { text: string }) => (
   <>
     {(splitLinks(text) as { text: string; href?: string }[]).map((part, i) => part.href
-      ? <Link key={i} to={part.href} className="font-semibold text-om-blue underline underline-offset-4">{part.text}</Link>
+      ? part.href.startsWith('/')
+        ? <Link key={i} to={part.href} className="font-semibold text-om-blue underline underline-offset-4">{part.text}</Link>
+        : <a key={i} href={part.href} {...(part.href.startsWith('#') ? {} : { target: '_blank', rel: 'noopener noreferrer' })} className="font-semibold text-om-blue underline underline-offset-4">{part.text}</a>
       : part.text)}
   </>
 );

@@ -29,7 +29,9 @@ function Rich({ text }: { text: string }) {
   return (
     <>
       {splitLinks(text).map((part: { text: string; href?: string }, index: number) => part.href
-        ? <Link key={index} to={part.href} className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">{part.text}</Link>
+        ? part.href.startsWith('/')
+          ? <Link key={index} to={part.href} className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">{part.text}</Link>
+          : <a key={index} href={part.href} {...(part.href.startsWith('#') ? {} : { target: '_blank', rel: 'noopener noreferrer' })} className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">{part.text}</a>
         : <React.Fragment key={index}>{part.text}</React.Fragment>)}
     </>
   );

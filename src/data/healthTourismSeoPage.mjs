@@ -119,11 +119,11 @@ export const HEALTH_SEO_PAGE = {
   },
 };
 
-/** "[metin](/adres)" içeren cümleyi metin ve bağlantı parçalarına ayırır. */
+/** "[metin](/adres)" içeren cümleyi metin ve bağlantı parçalarına ayırır. "#bölüm" ve "https://" adresleri de tanınır. */
 export function splitLinks(text) {
   const parts = [];
   let last = 0;
-  for (const match of text.matchAll(/\[([^\]]+)\]\((\/[^)]*)\)/g)) {
+  for (const match of text.matchAll(/\[([^\]]+)\]\(((?:\/|#|https:\/\/)[^)]*)\)/g)) {
     if (match.index > last) parts.push({ text: text.slice(last, match.index) });
     parts.push({ text: match[1], href: match[2] });
     last = match.index + match[0].length;
