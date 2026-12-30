@@ -3,6 +3,7 @@
 
 import { CLINIC_AD_PAGE } from './clinicAdAgencyPage.mjs';
 import { HEALTH_AD_PAGE } from './healthAdAgencyPage.mjs';
+import { HEALTH_SEO_PAGE } from './healthTourismSeoPage.mjs';
 import { HOSPITAL_AD_PAGE } from './hospitalAdAgencyPage.mjs';
 import { AGENCY_GUIDE_PAGE } from './agencySelectionGuide.mjs';
 
@@ -441,4 +442,124 @@ export const HEALTH_AD_PAGE_EN = {
 };
 
 /** Anahtarlar HealthTourismSeoPage içindeki konu adlarıdır. */
-export const AGENCY_PAGES_EN = { ad: HEALTH_AD_PAGE_EN, clinic: CLINIC_AD_PAGE_EN, hospital: HOSPITAL_AD_PAGE_EN, guide: AGENCY_GUIDE_PAGE_EN };
+export const HEALTH_SEO_PAGE_EN = {
+  ...HEALTH_SEO_PAGE,
+  ...EN,
+  updated: '2026-12-30',
+  serviceName: 'Health Tourism SEO Agency',
+  serviceCategory: 'Health tourism SEO',
+  title: 'Health Tourism SEO Agency | Clinics and Hospitals | Overseas',
+  description: 'Istanbul-based Overseas works on treatment pages, multilingual content and technical SEO so clinics and hospitals can be found on Google in their target countries.',
+  h1: 'Health tourism SEO agency: organic search for clinics and hospitals',
+  lede: 'A patient abroad searches separately for the treatment, the price, the doctor and the country. We make sure your clinic’s website answers each of these searches in the right language, on the right page.',
+  answer: {
+    title: 'What is a health tourism SEO service?',
+    text: 'Health tourism SEO is the work that helps a clinic or hospital appear in organic results when patients search in its target countries. It covers treatment pages, multilingual site structure, doctor information, technical set-up and enquiry measurement together. Overseas provides this service from Istanbul, as a digital marketing and advertising agency focused on health tourism.',
+  },
+  sections: [
+    {
+      id: 'hasta-aramalari',
+      title: 'What do patients search for while deciding?',
+      intro: 'Focusing on a single keyword is not enough in health tourism. Patients ask different questions as they decide, and each question needs a different page.',
+      table: {
+        head: ['The patient’s question', 'Example search', 'The page that answers it'],
+        rows: [
+          ['Is this treatment right for me?', 'who is suitable for all-on-4', 'A treatment guide written with input from a doctor'],
+          ['What does it cost and what is included?', 'hair transplant Turkey cost', 'A treatment page that explains what affects the price'],
+          ['Who is the doctor?', 'name of the doctor or clinic', 'A doctor profile with training and specialty that can be verified'],
+          ['How many days should I stay?', 'Zahnimplantate Türkei Ablauf', 'A schedule for travel, accommodation and check-ups'],
+          ['What happens when I get home?', 'aftercare following surgery abroad', 'The follow-up process and contact details'],
+        ],
+      },
+      outro: 'We group keyword research around these questions. We do not open two pages for the same question, because when pages compete it is unclear which one Google will show. The basics of searching in another language are in [what is international SEO](/blog/yurtdisi-seo-nedir).',
+    },
+    {
+      id: 'kapsam',
+      title: 'What our clinic SEO work covers',
+      outro: 'Examples by specialty: [hair transplant SEO and GEO](/blog/sac-ekimi-seo-ve-geo-stratejisi) and [dental clinic SEO and GEO](/blog/dis-klinigi-seo-ve-geo-stratejisi).',
+      items: [
+        ['Treatment and specialty pages', 'We bring the process, suitability, risks, recovery and price factors of each treatment together on one page. The clinic’s doctor approves the medical information. You can see our approach to dentistry on the [dental advertising agency](/dis-klinigi-reklam-ajansi) page.'],
+        ['Multilingual site structure', 'We set up a separate address for each language and link the versions with hreflang. Instead of translating word for word, we find the phrases patients in that country use. The structure is explained in our [multilingual website guide](/saglik-turizmi/cok-dilli-web-sitesi).'],
+        ['Doctor and facility information', 'We make the doctor’s specialty, the facility’s address and its authorisation details clear and consistent across the site. For work on the doctor’s side, see [SEO and GEO for doctors](/doktorlar-icin-seo-ve-geo).'],
+        ['Technical set-up', 'We check crawling, indexing, speed and mobile use. If the site is being rebuilt, we prepare the redirect plan for old addresses during [website design](/hizmetler/web-sitesi-landing-page).'],
+        ['AI search', 'Answers from ChatGPT and Google’s AI features also rely on content that can be crawled and has a clear source. We measure this separately; details are on the [health tourism GEO](/saglik-turizmi-geo) page.'],
+      ],
+    },
+    {
+      id: 'seo-hatalari',
+      title: 'Which SEO mistakes should you check on a clinic website?',
+      intro: 'Check these eight points before writing new content. You can see most of them yourself with Search Console and a phone.',
+      table: {
+        head: ['Mistake', 'How to spot it', 'What to do'],
+        rows: [
+          ['A treatment page is not indexed', 'Inspect the address in Search Console; it says “URL is not on Google”', 'Remove crawl blocks and the noindex tag, and link to the page from the menu or related articles'],
+          ['A foreign-language page names the Turkish page as the main address', 'Look at the canonical tag in the page source', 'The canonical tag of each language version points to its own address'],
+          ['Language tags are not mutual', 'The English page points to the German one, but the German page does not point back', 'Link all language versions to each other with hreflang'],
+          ['Old addresses closed when the site was rebuilt', 'The “Not found (404)” list in Search Console grows', 'Permanently redirect each old address to the new page on the same topic'],
+          ['Two pages cover the same treatment', 'Impressions for one search are split between two addresses', 'Merge the pages and redirect the closed address to the one that stays'],
+          ['It is unclear who approved the treatment text', 'The page has no doctor’s name, specialty or update date', 'A doctor checks the text; the name and date are added to the page'],
+          ['The page opens slowly on a phone', 'Check the mobile result in PageSpeed Insights', 'Reduce large images and remove unnecessary code'],
+          ['Form and WhatsApp are not measured', 'Reports do not show which page brings enquiries', 'Record form submissions and WhatsApp clicks as events in Analytics'],
+        ],
+      },
+      outro: 'Start with indexing and redirect problems; improving the text has no effect on search if Google cannot see the page. If the site will be rebuilt, prepare the address plan during [doctor and clinic website design](/doktor-web-sitesi-tasarimi).',
+    },
+    {
+      id: 'surec',
+      title: 'How does health tourism SEO consultancy work?',
+      steps: [
+        ['We measure the current situation', 'We look at Search Console, a crawl of the site and enquiry records. Before work starts, we record which pages are indexed and which searches they appear in.'],
+        ['We choose country, language and treatment', 'We set priorities together, based on your capacity, the languages your team speaks and search demand. We do not enter every country at once.'],
+        ['We draw up the page plan', 'We write down which page will answer which search. The plan separates pages to merge, update and create.'],
+        ['We write, your doctor approves, we publish', 'We prepare the draft. Your doctor checks medical accuracy, and your facility’s responsible person checks it against the promotion rules. No page goes live without approval.'],
+        ['We measure and correct', 'We follow impressions, clicks and enquiries page by page. If a page is seen but not clicked, we work on its title; if it is clicked but brings no enquiries, we work on its content.'],
+      ],
+    },
+    {
+      id: 'olcum',
+      title: 'How are health tourism SEO results measured?',
+      intro: 'A ranking alone is not a result. We follow organic traffic through to the qualified enquiry that reaches the clinic.',
+      table: {
+        head: ['What we measure', 'Where it is read', 'What it shows'],
+        rows: [
+          ['Indexed pages', 'Search Console', 'Whether Google includes the page in search results'],
+          ['Impressions and clicks', 'Search Console, by country and query', 'Which searches you appear in within the target country'],
+          ['Form, phone and WhatsApp', 'Analytics and site events', 'Which page starts the contact'],
+          ['Qualified enquiries', 'The clinic’s CRM record', 'Whether the enquiry is suitable for the treatment'],
+        ],
+      },
+      outro: 'For the last row, the clinic needs to record the outcome of each enquiry. Without that record we cannot say how SEO affects patient numbers, so we set up the record first.',
+    },
+    {
+      id: 'sinirlar',
+      title: 'What do we not promise?',
+      bullets: [
+        'We do not guarantee first place on Google, a ranking by a certain date or a number of patients. Google decides rankings.',
+        'We do not write about medical results the clinic cannot deliver, or produce content that promises a treatment outcome.',
+        'We do not multiply copied pages by changing only the country or city name.',
+      ],
+      outro: 'If you need enquiries quickly, SEO on its own is not the right choice. In that case we start with paid campaigns through our [health tourism ad management](/hizmetler/performans-pazarlama) service and build SEO at the same time.',
+    },
+  ],
+  faq: [
+    ['How long does health tourism SEO take to show results?', 'We cannot give a fixed period. The site’s history, competition, number of languages and speed of approval all change it. The effect of technical fixes may be visible before that of new treatment pages. That is why the first report looks at whether pages are indexed and which searches they start to appear in, not at rankings.'],
+    ['What affects the price of health tourism SEO?', 'The number of languages and countries, the treatment pages to be written, the technical state of the site and the competition. We therefore do not quote a figure before looking at the site. When you ask for a proposal, get it in writing which pages will be written, who will do the technical work and what will be delivered at the end of each month. If you are choosing between SEO and advertising, we explain [which should come first](/saglik-turizmi-dijital-pazarlama).'],
+    ['Is Google optimisation for health tourism the same as SEO?', 'Yes. In everyday use both mean the work done so that a site is found in Google’s unpaid results. Paid results are a separate job, explained on the [health tourism Google Ads](/saglik-turizmi-google-ads) page.'],
+    ['What does a clinic SEO service include?', 'A technical check, treatment and doctor pages, content in the target language and a monthly report. Clinics have few pages, so we start with the page for the treatment you most want enquiries for.'],
+    ['What is medical SEO?', 'Medical SEO is the work done so that the websites of healthcare facilities and doctors are found in search results. It differs from other sectors because the text must pass a doctor’s approval and the promotion rules. Health tourism SEO is the same work done for patients abroad and in more than one language.'],
+    ['Is it enough to translate our Turkish website?', 'Usually not. The words patients use, the topics they ask about and the information they trust change from country to country. A translation can be a good first draft; before publishing, search in that language and edit the text accordingly.'],
+    ['How is this different from your international SEO service?', 'This page is for clinics, hospitals and doctors, where patient questions, doctor approval and enquiry tracking are part of the job. For companies in other sectors, our work on target countries and languages is on the [international SEO service](/hizmetler/uluslararasi-seo-hizmeti) page.'],
+    ['Do you work with clinics outside Istanbul?', 'Yes. Our team is in Istanbul; meetings and reporting can be handled online. For how we work in the city, see [health tourism advertising agency in Istanbul](/istanbul-saglik-turizmi-reklam-ajansi).'],
+  ],
+  related: {
+    title: 'Read more on this topic',
+    text: 'Our article on [the difference between GEO and SEO](/blog/geo-ile-seo-arasindaki-fark) explains where search and AI visibility part ways and which to start with. For multi-specialty organisations we prepared a guide to [hospital SEO and GEO](/blog/hastane-seo-geo-stratejisi). Our [multilingual SEO work](/basari-hikayeleri#global-medical-care) for four European countries is in our success stories.',
+  },
+  cta: {
+    title: 'Let’s look at which searches your website appears in',
+    text: 'Bring your website address, your priority treatment and your target country to the meeting. That is all we need.',
+    button: 'Plan a strategy meeting',
+  },
+};
+
+export const AGENCY_PAGES_EN = { seo: HEALTH_SEO_PAGE_EN, ad: HEALTH_AD_PAGE_EN, clinic: CLINIC_AD_PAGE_EN, hospital: HOSPITAL_AD_PAGE_EN, guide: AGENCY_GUIDE_PAGE_EN };
