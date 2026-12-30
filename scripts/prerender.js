@@ -765,10 +765,11 @@ const ROUTES = [
       <section style="margin-top: 24px;">
         <h2>Temel Editoryal İlkelerimiz</h2>
         <ul>
-          <li><strong>Mevzuat ve Tanıtım İlkelerine Uyum:</strong> 1219 ve 3359 sayılı Kanunlara tam uyum; kanıtsız üstünlük veya garanti vaatlerinden uzak durma.</li>
-          <li><strong>Birincil Kaynak Doğrulaması:</strong> Resmî Gazete, USHAŞ, Ticaret Bakanlığı ve hedef ülke sağlık otoritelerinin doğrulanmış verileri.</li>
-          <li><strong>Sorumlu Yapay Zekâ Kullanımı:</strong> AI araçlarının insan denetimi ve uzman editör süzgecinden geçirilmesi.</li>
-          <li><strong>Şeffaf Düzeltme Politikası:</strong> İçerik güncellemelerinin açık tarih damgasıyla kullanıcılara sunulması.</li>
+          <li><strong>Mevzuat ve Tanıtım İlkelerine Uyum:</strong> Rehberlerde kuralı, dayandığı kanun veya yönetmelikle birlikte yazarız. Tıbbi tavsiye vermez, tedavi sonucu vaat etmeyiz.</li>
+          <li><strong>Birincil ve Resmî Kaynak Doğrulaması:</strong> Önce Resmî Gazete, Sağlık Bakanlığı, USHAŞ ve Ticaret Bakanlığı gibi resmî kaynaklara bakarız. Kaynakları rehberin sonunda bağlantısıyla veririz.</li>
+          <li><strong>Yapay Zekâ Kullanımı:</strong> Araştırma, taslak ve çeviride yapay zekâ araçlarından yararlanabiliriz. Yapay zekâ yanıtı kaynak sayılmaz.</li>
+          <li><strong>Yazar Adı ve Hukuki İnceleme:</strong> Her rehberde hazırlayanın adı yazar. Bir rehberi hukukçu okuduysa adı, yazarın yanında yer alır.</li>
+          <li><strong>Güncelleme ve Düzeltme:</strong> Kural veya rakam değiştiğinde rehberi düzeltiriz; tarih başlığın altında yazar.</li>
         </ul>
       </section>
     `

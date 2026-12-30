@@ -9,7 +9,9 @@ Tarih: 28.12.2026. Canlı sürüm: `a7f4f05`.
 - Denetim: 124 rehberin canlı ham HTML'inde satır ve iki tarih doğrulandı. Üç rehber, üç genişlik ve iki dilde açıldı; taşma veya hata yok.
 - Eski makale şablonunda "kamu kurumlarından doğrulanmıştır" cümlesi "yararlanılan kaynaklar" oldu; her kaynağın resmî kurum olduğu kanıtlı değildi.
 - Kaynağı olmayan rehber: `/blog/saglik-turizmi-reklam-ajansi-fiyatlari`. Dış kaynağa dayanan bir iddia taşımıyorsa eklenmesi gerekmez; ayrıca incelenmedi.
-- Açık: gerçek kişi adıyla yazar ve inceleyen. Ad kullanıcıdan gelmeden yazılmaz.
+- 30.12.2026: yazar Kaan Karakaş oldu (kullanıcı belirledi). KVKK ve GDPR rehberine "Hukuki inceleme: Irmak Gürer Aksöz, IGA Law Firm" satırı eklendi (kullanıcı onayladığını bildirdi). Satır, rehber verisindeki `legalReview` alanından gelir; onay olmayan sayfaya yazılmaz.
+- 30.12.2026 ölçümü (yerel derleme): 127 rehberin 127'sinde yazar ve tarih, 126'sında kaynak listesi var. Fiyat rehberi okundu: dış kaynağa dayanan iddia yok, kaynak gerekmiyor.
+- Yayın ilkeleri sayfasındaki kanıtsız cümleler ("kıdemli stratejistler satır satır denetler", "altı ayda bir gözden geçirilir") gerçek uygulamaya göre yazıldı.
 
 ## GEO-08 · Article görseli
 

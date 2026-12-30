@@ -23,29 +23,29 @@ export const EditorialPolicyPage: React.FC = () => {
       icon: <ShieldCheck className="w-6 h-6 text-[#446CB5]" />,
       title: isEn ? "Healthcare & Regulatory Compliance" : "Mevzuat ve Tanıtım İlkelerine Uyum",
       desc: isEn
-        ? "We review provider credentials, target market regulations, creatives, and landing pages against applicable healthcare rules prior to launch. We never make therapeutic promises, guarantee medical outcomes, or present marketing claims as clinical facts."
-        : "Her yayında ve kampanyada kuruluşun yetkisini, hedef ülkeyi, kreatifleri ve açılış sayfasını yürürlükteki kurallara göre kontrol ederek planlarız. Tıbbi tavsiye verilmez, tedavi garantisi vaat edilmez ve pazarlama argümanları klinik gerçeklik gibi sunulmaz."
+        ? "When a guide explains a rule, it names the law or regulation behind it. We give no medical advice, promise no treatment results and never present a marketing claim as a clinical fact."
+        : "Rehberlerde kuralı, dayandığı kanun veya yönetmelikle birlikte yazarız. Tıbbi tavsiye vermez, tedavi sonucu vaat etmez ve pazarlama cümlesini tıbbi gerçek gibi sunmayız."
     },
     {
       icon: <Search className="w-6 h-6 text-[#446CB5]" />,
       title: isEn ? "Primary Source Verification" : "Birincil ve Resmî Kaynak Doğrulaması",
       desc: isEn
-        ? "Data, statistics, and regulatory interpretations are cross-referenced with primary sources such as official government gazettes, Ministry of Trade export guides, and recognized academic literature. Unverified third-party claims are discarded."
-        : "İstatistikler, pazar büyüklükleri ve mevzuat yorumları T.C. Resmî Gazete, Ticaret Bakanlığı ihracat ve sağlık turizmi destek rehberleri ve akademik literatür gibi resmî kaynaklarla çapraz doğrulanır. Kaynağı teyit edilemeyen sayılar kullanılmaz."
+        ? "For rules and figures we go first to official sources such as the Official Gazette, the Ministry of Health, USHAŞ and the Ministry of Trade. The sources we use are linked at the end of the guide. When an example calculation is an assumption, we say so."
+        : "Mevzuat ve rakamlarda önce Resmî Gazete, Sağlık Bakanlığı, USHAŞ ve Ticaret Bakanlığı gibi resmî kaynaklara bakarız. Kullandığımız kaynakları rehberin sonunda bağlantısıyla veririz. Örnek hesaplar varsayımsa bunu yazarız."
     },
     {
       icon: <Cpu className="w-6 h-6 text-[#446CB5]" />,
-      title: isEn ? "Responsible AI & Human-in-the-Loop" : "Yapay Zekâ ve İnsan Denetimi Dengesi",
+      title: isEn ? "Use of AI Tools" : "Yapay Zekâ Kullanımı",
       desc: isEn
-        ? "When generative AI tools are utilized for preliminary research, data clustering, or drafting, every piece of output goes through comprehensive human verification by senior growth strategists before publication."
-        : "Yapay zekâ araçları veri kümeleme, ön araştırma veya taslak hazırlama süreçlerinde yardımcı olarak kullanılabilir; ancak her içerik yayına girmeden önce kıdemli büyüme ve SEO stratejistleri tarafından satır satır denetlenir ve doğrulanır."
+        ? "We may use AI tools for research, drafting and translation. An AI answer is not a source: rules and figures are tied to the original document, not to what a tool says."
+        : "Araştırma, taslak ve çeviride yapay zekâ araçlarından yararlanabiliriz. Yapay zekâ yanıtı kaynak sayılmaz; kural ve rakamı aracın söylediğine değil, asıl belgeye bağlarız."
     },
     {
       icon: <RefreshCw className="w-6 h-6 text-[#446CB5]" />,
-      title: isEn ? "Editorial Independence & Corrections" : "Düzeltme ve Düzenli Güncellik Politikası",
+      title: isEn ? "Updates & Corrections" : "Güncelleme ve Düzeltme",
       desc: isEn
-        ? "We review published guides semi-annually. When regulatory guidelines change or numerical data requires revision, articles are transparently updated with explicit dateModified timestamps and revision notes."
-        : "Kılavuz ve analizlerimiz düzenli aralıklarla gözden geçirilir. Mevzuat değiştiğinde veya yeni veriler yayımlandığında içerikler güncellenir ve son güncelleme tarihi (dateModified) açıkça kullanıcıya ve arama motorlarına sunulur."
+        ? "When a rule or figure changes, we correct the guide. The publication date and, if the guide has changed, the last update date are shown under its title."
+        : "Kural veya rakam değiştiğinde rehberi düzeltiriz. Yayın tarihi ve sonradan değiştiyse son güncelleme tarihi, rehberin başlığının altında yazar."
     }
   ];
 
@@ -59,24 +59,24 @@ export const EditorialPolicyPage: React.FC = () => {
     },
     {
       step: "02",
-      title: isEn ? "Data Collection & Fact-Checking" : "Veri Toplama ve Çapraz Kontrol",
+      title: isEn ? "Reading the Source" : "Kaynağı Okuma",
       desc: isEn 
-        ? "Verifiable data is gathered from primary institutions: Ministry of Health, USHAŞ, Ministry of Trade, and target market healthcare authorities (e.g. NHS, JCI)."
-        : "Resmî kurumlar, Sağlık Bakanlığı, USHAŞ, Ticaret Bakanlığı ve hedef pazar sağlık kuruluşlarının (NHS, JCI) güncel raporları incelenir."
+        ? "We read the relevant text from the Ministry of Health, USHAŞ, the Ministry of Trade and, where needed, the target country’s own authority."
+        : "Sağlık Bakanlığı, USHAŞ, Ticaret Bakanlığı ve gerekiyorsa hedef ülkenin kendi kurumunun ilgili metni okunur."
     },
     {
       step: "03",
-      title: isEn ? "Senior Practitioner Authorship" : "Uzman Tarafından Hazırlanma",
+      title: isEn ? "Named Author" : "Yazar Adı",
       desc: isEn 
-        ? "Drafts are authored by verified growth leads and medical SEO practitioners with genuine domain experience."
-        : "İçerikler, sağlık turizmi ve dijital büyüme alanında doğrudan saha tecrübesine sahip stratejistler tarafından kaleme alınır."
+        ? "Each guide carries the name of the person who prepared it. The name links to that person’s profile page."
+        : "Her rehberde hazırlayanın adı yazar. Ada tıklayınca kişinin tanıtım sayfası açılır."
     },
     {
       step: "04",
-      title: isEn ? "Legal & Ethical Review" : "Hukuki ve Etik Son Okuma",
+      title: isEn ? "Legal Review" : "Hukuki İnceleme",
       desc: isEn 
-        ? "Final scrutiny ensures no superlative claims ('the best', '#1'), no misleading patient guarantees, and complete KVKK/GDPR transparency."
-        : "Kanıtsız üstünlük iddiaları ('en iyi', '1 numara'), garanti vaatleri ve yanıltıcı yönlendirmeler son okumada tamamen ayıklanır."
+        ? "If a lawyer has read a guide, their name appears next to the author. Guides without that line are general information; ask your own adviser before you decide."
+        : "Bir rehberi hukukçu okuduysa adı, yazarın yanında yer alır. Bu satırın olmadığı rehberler genel bilgidir; karar vermeden önce danışmanınıza sorun."
     }
   ];
 
@@ -99,7 +99,7 @@ export const EditorialPolicyPage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-16">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#EEF3FB] border border-[#446CB5]/20 text-xs font-semibold text-[#446CB5] mb-4">
           <BookOpen className="w-3.5 h-3.5" />
-          <span>{isEn ? "Editorial Integrity & E-E-A-T" : "Editoryal Güvenilirlik & E-E-A-T"}</span>
+          <span>{isEn ? "Editorial Policy" : "Yayın İlkeleri"}</span>
         </div>
         <h1 className="font-['Inter_Tight'] text-3xl sm:text-5xl font-extrabold text-[#16202E] tracking-tight leading-tight mb-6 max-w-4xl">
           {isEn ? (
@@ -110,8 +110,8 @@ export const EditorialPolicyPage: React.FC = () => {
         </h1>
         <p className="text-lg text-[#595F69] max-w-3xl leading-relaxed">
           {isEn
-            ? "Healthcare marketing and international patient acquisition touch sensitive decisions. At Overseas Marketing, we hold our educational guides, industry benchmarks, and strategic frameworks to the highest editorial standards."
-            : "Sağlık turizmi ve hekim iletişimi, hem etik hem de yasal açıdan en yüksek hassasiyet gerektiren alanlardandır. Overseas Marketing olarak yayımladığımız her rehber, vaka analizi ve stratejik içerikte şeffaf, doğrulanabilir ve mevzuat/politika denetiminden geçen bir editoryal süreç işletiyoruz."}
+            ? "Health tourism and physician communication are sensitive, both ethically and legally. This page explains how we prepare our guides, which sources we use and how we correct mistakes."
+            : "Sağlık turizmi ve hekim iletişimi, hem etik hem de yasal açıdan en yüksek hassasiyet gerektiren alanlardandır. Bu sayfada rehberlerimizi nasıl hazırladığımızı, hangi kaynaklara baktığımızı ve hataları nasıl düzelttiğimizi anlatıyoruz."}
         </p>
       </section>
 
@@ -155,7 +155,7 @@ export const EditorialPolicyPage: React.FC = () => {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-20">
         <div className="bg-white rounded-3xl border border-[#DDE2E8] p-8 sm:p-12 shadow-sm">
           <h2 className="font-['Inter_Tight'] text-2xl sm:text-3xl font-bold text-[#16202E] mb-8">
-            {isEn ? "How an Article Is Authored & Verified" : "Bir İçerik Nasıl Hazırlanır ve Denetlenir?"}
+            {isEn ? "How a Guide Is Prepared" : "Bir Rehber Nasıl Hazırlanır?"}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {editorialSteps.map((s, idx) => (
@@ -184,15 +184,15 @@ export const EditorialPolicyPage: React.FC = () => {
             </h2>
             <p className="text-slate-300 text-sm max-w-2xl leading-relaxed">
               {isEn
-                ? "We take factual accuracy seriously. If you identify an outdated citation, a legal change, or an unclear statement, please notify our editorial board at info@overseas.marketing."
-                : "Bilgi doğruluğuna azami önem veriyoruz. Rehberlerimizde güncelliğini yitirmiş bir kaynak, değişen bir yönetmelik maddesi veya düzeltilmesi gereken bir veri tespit ederseniz lütfen editoryal birimimize info@overseas.marketing üzerinden bildirin."}
+                ? "We take factual accuracy seriously. If you identify an outdated citation, a legal change, or an unclear statement, please write to us at info@overseas.marketing."
+                : "Bilgi doğruluğuna azami önem veriyoruz. Rehberlerimizde güncelliğini yitirmiş bir kaynak, değişen bir yönetmelik maddesi veya düzeltilmesi gereken bir veri tespit ederseniz lütfen info@overseas.marketing adresine yazın."}
             </p>
           </div>
           <Link
             to="/iletisim"
             className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#446CB5] hover:bg-[#355694] text-white font-semibold text-sm transition-colors shrink-0"
           >
-            <span>{isEn ? "Contact Editorial Board" : "Editoryal İletişim"}</span>
+            <span>{isEn ? "Contact Us" : "Bize Yazın"}</span>
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>
