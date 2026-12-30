@@ -30,4 +30,4 @@ GEO ve yapay zekâ adresli 21 sayfanın 20'si dizinde. `/blog/chatgpt-klinik-one
 ## Açık
 
 - İnsan editör kontrolü ve gerçek inceleyen adı.
-- Dizin dışındaki yazının durumu: 04.01.2027 haftalık raporunda bakılır.
+- Dizin dışındaki yazı için 30.12.2026'da Search Console'dan dizine ekleme istendi, istek kabul edildi. Durumu: 04.01.2027 haftalık raporunda bakılır.
