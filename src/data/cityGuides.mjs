@@ -867,7 +867,7 @@ const ANTALYA_CHOICE_GUIDE = {
         ],
       },
       {
-        id: 'sorular',
+        id: 'gorusme-sorulari',
         title: 'İkisine de sorulacak sorular',
         bullets: [
           'Yetki belgenizi ve tam ticari unvanınızı gönderir misiniz?',
@@ -938,7 +938,7 @@ const ANTALYA_CHOICE_GUIDE = {
         ],
       },
       {
-        id: 'sorular',
+        id: 'gorusme-sorulari',
         title: 'What should you ask both?',
         bullets: [
           'Can you send your authorisation and full legal name?',

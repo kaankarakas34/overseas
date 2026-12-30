@@ -109,9 +109,9 @@ export const TeamPage: React.FC<TeamPageProps> = ({ onOpenConsultation }) => {
               <div>
                 <div className="flex items-start justify-between gap-4 mb-4">
                   <div>
-                    <h3 className="font-['Inter_Tight'] text-2xl font-bold text-[#16202E]">
+                    <h2 className="font-['Inter_Tight'] text-2xl font-bold text-[#16202E]">
                       {m.name}
-                    </h3>
+                    </h2>
                     <div className="text-sm font-semibold text-[#446CB5] mt-1">
                       {m.role}
                     </div>

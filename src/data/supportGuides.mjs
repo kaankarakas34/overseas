@@ -212,7 +212,7 @@ const CONSULTANTS_GUIDE = {
         },
       },
       {
-        id: 'sorular',
+        id: 'gorusme-sorulari',
         title: 'İlk görüşmede ne sorulmalı?',
         bullets: [
           'Bizimle görüşmelere kim katılacak, işi kim yapacak?',
@@ -286,7 +286,7 @@ const CONSULTANTS_GUIDE = {
         },
       },
       {
-        id: 'sorular',
+        id: 'gorusme-sorulari',
         title: 'What should you ask in the first meeting?',
         bullets: [
           'Who will attend meetings and who will do the work?',

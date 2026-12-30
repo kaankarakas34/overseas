@@ -91,10 +91,10 @@ export const ReferencesPage: React.FC<ReferencesPageProps> = ({ onOpenConsultati
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-20">
         <div className="p-8 rounded-3xl bg-[#EEF3FB] border border-[#446CB5]/20 flex flex-col md:flex-row items-center gap-6 justify-between">
           <div className="space-y-2 max-w-2xl">
-            <h3 className="font-['Inter_Tight'] text-xl font-bold text-[#16202E] flex items-center gap-2">
+            <h2 className="font-['Inter_Tight'] text-xl font-bold text-[#16202E] flex items-center gap-2">
               <ShieldCheck className="w-5 h-5 text-[#446CB5]" />
               <span>{isEn ? "Confidentiality & Privacy Standards" : "Gizlilik ve Veri Güvenliği Standardı"}</span>
-            </h3>
+            </h2>
             <p className="text-sm text-[#595F69] leading-relaxed">
               {isEn
                 ? "Healthcare institution data and patient metrics are strictly protected under confidentiality agreements and KVKK/GDPR standards. Case studies reflect aggregated or anonymized verified figures."
