@@ -60,7 +60,7 @@ const TR = {
           ['İlk bakılacak yer', 'Arama terimleri raporu', 'Başvuruların kaçına ulaşıldığı'],
         ],
       },
-      outro: 'İkisini ilk günden birlikte açmak zorunda değilsiniz. Bütçe küçükse bir platformla öğrenip diğerini sonra ekleyin.',
+      outro: 'İkisini ilk günden birlikte açmak zorunda değilsiniz. Bütçe küçükse bir platformla öğrenip diğerini sonra ekleyin. Meta tarafını bir ajansa bırakacaksanız [sağlık turizmi Meta reklamları](/saglik-turizmi-meta-reklamlari) sayfasında kapsamı görebilirsiniz.',
     },
     {
       id: 'google-ads',
@@ -212,7 +212,7 @@ const EN = {
           ['Look here first', 'Search terms report', 'How many enquirers were reached'],
         ],
       },
-      outro: 'You do not have to open both on day one. With a small budget, learn on one platform and add the other later.',
+      outro: 'You do not have to open both on day one. With a small budget, learn on one platform and add the other later. If you want an agency to run Meta, our [Meta Ads for medical tourism](/saglik-turizmi-meta-reklamlari) page shows the scope.',
     },
     {
       id: 'google-ads',

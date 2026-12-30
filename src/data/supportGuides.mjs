@@ -397,7 +397,7 @@ const COMPANIES_GUIDE = {
           'Sıralama ölçütü açık mı?',
           'Tedavi veren kuruluş ile reklam ajansı aynı listede mi? Öyleyse liste ayırt etmeye yaramaz.',
         ],
-        outro: 'Bu yüzden bu sayfada firma adı vermiyoruz. Overseas bir reklam ajansıdır ve böyle bir sıralamada tarafsız olamaz.',
+        outro: 'Bu yüzden bu sayfada firma adı vermiyoruz. Overseas bir [sağlık turizmi reklam ajansıdır](/) ve böyle bir sıralamada tarafsız olamaz.',
       },
     ],
     faq: [
@@ -469,7 +469,7 @@ const COMPANIES_GUIDE = {
           'Are the ranking criteria clear?',
           'Are treatment providers and marketing agencies on the same list? Then it does not help you tell them apart.',
         ],
-        outro: 'This is why we do not name companies here. Overseas is a marketing agency and could not rank them impartially.',
+        outro: 'This is why we do not name companies here. Overseas is a [medical tourism advertising agency](/) and could not rank them impartially.',
       },
     ],
     faq: [

@@ -651,7 +651,9 @@ export const MASTER_SERVICES: ServiceItem[] = [
     faq: [
       { q: 'Meta sağlık reklamları neden reddedilir?', a: 'Kişinin sağlık durumuna gönderme yapan cümleler, görünümü aşağılayan ifadeler ve abartılı sonuç vaatleri sık karşılaşılan nedenlerdir. Metni ve görseli yayından önce kontrol ederiz.' },
       { q: 'Hekimin kişisel hesabından reklam verilir mi?', a: 'Yurt dışına sponsorlu tanıtım, yetki belgeli sağlık tesisi ve aracı kuruluşlar için düzenlenmiştir. Hekimin kişisel hesabı için önce hukuk danışmanınıza sorun.' },
-      { q: 'Kaç reklam fikriyle başlanır?', a: 'Bütçeye bağlıdır. Az bütçeyle çok fikir denemek hiçbirine yeterli veri bırakmaz; bu durumda iki veya üç fikirle başlarız.' }
+      { q: 'Kaç reklam fikriyle başlanır?', a: 'Bütçeye bağlıdır. Az bütçeyle çok fikir denemek hiçbirine yeterli veri bırakmaz; bu durumda iki veya üç fikirle başlarız.' },
+      { q: 'Sağlık turizmi Instagram reklamı Türkçe verilebilir mi?', a: 'Hayır. Yetkili kurumların yurt dışına yönelik sponsorlu tanıtımı Türkçe dışındaki dillerde yapılır ve hedef kitle olarak Türkiye seçilmez.' },
+      { q: 'Google Ads mi, Meta reklamları mı ile başlanmalı?', a: 'Hedef ülkede tedaviniz aranıyorsa Google daha anlaşılır bir başlangıçtır. Aranmıyorsa veya önce hekimi ve süreci tanıtmak gerekiyorsa Meta öne geçer. Bütçe küçükse ikisini aynı gün açmayız.' }
     ]
   },
   {

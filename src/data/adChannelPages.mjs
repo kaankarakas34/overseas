@@ -7,6 +7,7 @@ const REG = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
 const G_LOC = 'https://support.google.com/google-ads/answer/1722038';
 const G_HEALTH = 'https://support.google.com/adspolicy/answer/176031';
 const M_ATTR = 'https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/';
+const M_REVIEW = 'https://transparency.meta.com/policies/ad-standards/';
 const M_HEALTH = 'https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/';
 
 export const GOOGLE_ADS_TR = {
@@ -168,6 +169,19 @@ export const META_ADS_TR = {
       ],
     },
     {
+      id: 'ajans-ne-yapar',
+      kicker: 'Kapsam',
+      title: 'Sağlık turizmi Meta reklam ajansı ne yapar?',
+      text: ['Reklamı yayına almak işin küçük parçasıdır. Asıl iş, doğru ülkede doğru şeyi anlatmak ve gelen kişiyi takip etmektir. Google tarafıyla birlikte yürütülecekse [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasına bakın.'],
+      steps: [
+        ['Yetkiyi ve hesabı kontrol ederiz', 'Kurumun yetki belgesine, reklamın çıkacağı Instagram ve Facebook hesabına ve açılacak sayfaya bakarız.'],
+        ['Ülkeyi ve dili ayırırız', 'Her ülke kendi reklam setinde kalır. Metni o dilde yeniden yazarız; Türkçe metni kelime kelime çevirmeyiz.'],
+        ['Videoyu ve metni hazırlarız', 'Hekim anlatımı, süreç videosu ve klinik turuyla başlarız. Tıbbi bilgiyi hekiminiz onaylar.'],
+        ['Başvuru yolunu kurarız', 'Formu, WhatsApp’ı veya açılış sayfasını başvuru kaydına bağlar, gerçek bir deneme mesajıyla sınarız.'],
+        ['Sonucu okur, reklamı değiştiririz', 'Hangi reklamın görüşülebilen başvuru getirdiğine bakar, zayıf olanı kapatırız.'],
+      ],
+    },
+    {
       id: 'kurallar',
       kicker: 'Kurallar',
       title: 'Meta sağlık reklamlarında neye izin veriyor?',
@@ -197,6 +211,33 @@ export const META_ADS_TR = {
         'Kişiyi değil, hizmeti anlatın. “Saçlarınız mı dökülüyor?” sorusu kişinin sağlık durumuna gönderme yapar. “Saç ekimi süreci İstanbul’da nasıl ilerliyor?” ise süreci anlatır. Onayı yine Meta verir; hiçbir ajans bunu garanti edemez.',
         'Bedeninden utandıran veya kesin sonuç vadeden metin kullanmayız. Yönetmelik genel tanıtımda fiyatı yasaklar, yetkili kurumların yurt dışına dönük tanıtımında ise fiyat ve indirim duyurusuna izin verir. Fiyat yazılacaksa neyi kapsadığını da yazarız.',
       ],
+    },
+    {
+      id: 'reddedilen-reklam',
+      kicker: 'Reddedilen reklam',
+      title: 'Meta sağlık reklamı neden reddedilir?',
+      text: [
+        'Meta yalnız metne bakmaz. Görseli, videoyu, hedeflemeyi ve reklamın açtığı sayfayı da inceler. Reklam metni doğru olsa bile açılış sayfasındaki “garantili sonuç” cümlesi sorun çıkarabilir.',
+        'Reddedilen reklamı yeni hesapla yeniden göndermeyiz. Gerekçeyi okur, metni ve sayfayı birlikte düzeltir, hata Meta’daysa itiraz ederiz. Tekrarlayan ihlaller reklam hesabının kısıtlanmasına yol açabildiği için reddedilen cümlelerin kaydını tutarız. Adımları [Instagram reklamları rehberinde](/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir#ret) bulabilirsiniz.',
+      ],
+      sources: [['Meta: reklam standartları ve inceleme (İngilizce)', M_REVIEW]],
+    },
+    {
+      id: 'branslar',
+      kicker: 'Branşlar',
+      title: 'Hangi branşta reklam neyi anlatmalı?',
+      text: ['Akışta gezinen kişi henüz karar vermemiştir. Bu yüzden ilk reklam fiyat veya sonuç değil, o branşta en çok merak edilen soruyu cevaplar.'],
+      table: {
+        head: ['Branş', 'İlk reklamın konusu', 'Kaçınılacak anlatım'],
+        rows: [
+          ['Saç ekimi', 'Ekimi kimin yaptığı ve ilk ayların nasıl geçtiği', 'Kesin greft sayısı veya yoğunluk sözü'],
+          ['Diş', 'Kaç ziyaret gerektiği ve kontrolün nasıl yapılacağı', 'Muayene olmadan kesin plan'],
+          ['Estetik cerrahi', 'Cerrahın kim olduğu ve kararın nasıl verildiği', 'Bedeni kusurlu gösteren cümle'],
+          ['Yüz cerrahisi', 'İyileşme sürecinin gerçek görünümü', 'Kısa sürede bitecekmiş izlenimi'],
+          ['Göz', 'Uygunluğun hangi muayeneyle belli olduğu', 'Herkese uygunmuş gibi anlatım'],
+          ['Tüp bebek', 'Sürecin adımları ve mahremiyetin nasıl korunduğu', 'Başarı oranı veya gebelik vaadi'],
+        ],
+      },
     },
     {
       id: 'form-mu-whatsapp-mi',
@@ -240,6 +281,19 @@ export const META_ADS_EN = {
       ],
     },
     {
+      id: 'ajans-ne-yapar',
+      kicker: 'Scope',
+      title: 'What does a medical tourism Meta Ads agency do?',
+      text: ['Publishing the ad is the small part. The real work is saying the right thing in the right country and following up with the people who reply. If Google runs alongside it, see our [advertising management](/hizmetler/performans-pazarlama) page.'],
+      steps: [
+        ['Check the authorisation and account', 'We look at the organisation’s certificate, the Instagram and Facebook account that will run the ad, and the page it opens.'],
+        ['Separate countries and languages', 'Each country has its own ad set. We rewrite the text in that language instead of translating it word for word.'],
+        ['Prepare the videos and text', 'We start with a physician explaining, a process video and a clinic tour. Your physician approves medical information.'],
+        ['Set up the inquiry route', 'We connect the form, WhatsApp or landing page to your inquiry records and check it with a real test message.'],
+        ['Read the results and change the ads', 'We look at which ad brings inquiries your team can speak to, and switch off the weak ones.'],
+      ],
+    },
+    {
       id: 'kurallar',
       kicker: 'Rules',
       title: 'What does Meta allow in health advertising?',
@@ -268,6 +322,33 @@ export const META_ADS_EN = {
         'Describe the service, not the person. “Are you losing your hair?” refers to someone’s health. “How does a hair transplant in Istanbul work?” explains the process. Meta still makes the decision, and no agency can guarantee approval.',
         'We do not use text that shames people or promises certain results. The Turkish regulation bans prices in general promotion, but allows price and discount announcements in promotion aimed abroad by authorised organisations. If a price is shown, we also state what it covers.',
       ],
+    },
+    {
+      id: 'reddedilen-reklam',
+      kicker: 'Rejected ads',
+      title: 'Why does Meta reject health ads?',
+      text: [
+        'Meta does not only read the text. It also reviews the image, video, targeting and the page the ad opens. Even if the ad is fine, a “guaranteed results” line on the landing page can cause a problem.',
+        'We do not resubmit a rejected ad from a new account. We read the reason, correct the text and page together, and ask for a review if Meta made the mistake. Repeated violations can lead to a restricted ad account, so we keep a record of rejected wording. The steps are in our [Instagram ads guide](/blog/saglik-turizmi-icin-instagram-reklamlari-nasil-verilir#ret).',
+      ],
+      sources: [['Meta: advertising standards and review', M_REVIEW]],
+    },
+    {
+      id: 'branslar',
+      kicker: 'Specialties',
+      title: 'What should the ad explain in each specialty?',
+      text: ['People scrolling through their feed have not decided yet. The first ad should answer the most common question in that specialty, not lead with a price or result.'],
+      table: {
+        head: ['Specialty', 'Topic of the first ad', 'What to avoid'],
+        rows: [
+          ['Hair transplant', 'Who performs it and what the first months are like', 'Promising a fixed graft count or density'],
+          ['Dental', 'How many visits are needed and how follow-up works', 'A final plan without an examination'],
+          ['Plastic surgery', 'Who the surgeon is and how the decision is made', 'Wording that presents the body as flawed'],
+          ['Facial surgery', 'What recovery really looks like', 'Suggesting it will be over quickly'],
+          ['Eye care', 'Which examination shows whether it is suitable', 'Suggesting it suits everyone'],
+          ['IVF', 'The steps and how privacy is protected', 'Success rates or promises of pregnancy'],
+        ],
+      },
     },
     {
       id: 'form-mu-whatsapp-mi',

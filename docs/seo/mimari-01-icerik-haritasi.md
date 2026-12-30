@@ -97,3 +97,16 @@ Yukarıdaki tablo ilk durumu gösterir. Ölçümde olmayan merkez sayfalar, altl
 - B2B LinkedIn 0/3: sayfa CNT-27'de yeniden ele alınacak; şu an sağlık dışındaki şirketlere sesleniyor.
 
 Bakma tarihi: 28.01.2027. Ölçü: bu merkezlerin ve bağlandıkları rehberlerin sırası ve gösterimi, dizinde olmayan sayfaların durumu. Aynı gün çok sayfaya bağlantı eklendiği için etki tek bir bağlantıya yazılamaz.
+
+## Üç öncelikli konu: GEO, Meta reklamları, sağlık turizmi reklam ajansı · 30.12.2026
+
+Search Console, 22–30.12.2026 (gösterim / tıklama / ortalama sıra). Dokuz günlük az veridir; yön gösterir, kesin sonuç değildir.
+
+| Konu | Hedef sayfa | Durum | Gereken | Gerekmeyen |
+|---|---|---|---|---|
+| Genel GEO | `/hizmetler/geo-generative-engine-optimization` | “geo hizmeti” 46 / 0 / 86; “geo danışmanlığı” 6 / 0 / 8 | 28.01'e kadar beklemek (D8), site dışı kaynak | Yeni GEO sayfası |
+| Sağlık turizmi GEO | `/saglik-turizmi-geo` | 7 / 0 / 9,6; 40 sayfadan bağlantı alıyor | İzlemek | Yeni metin veya bağlantı |
+| Meta reklamları | `/saglik-turizmi-meta-reklamlari` | Dizinde ama 0 gösterim; 775 kelime, 12 sayfadan bağlantı | Rakiplerin cevapladığı sorular ve metin içi bağlantı (yapıldı, D9) | İkinci Meta veya Instagram hizmet sayfası |
+| Sağlık turizmi reklam ajansı | `/` | Tam ifade sorgu listesinde yok; “medikal turizm reklam ajansı” 27. sıra | Ana sayfaya bu ifadeyle iç bağlantı (yapıldı, D10), site dışı kaynak | Aynı ifadeye ikinci sayfa; eski `/saglik-turizmi-reklam-ajansi` ana sayfaya yönleniyor |
+
+Ana sayfa bu ifadeyle yalnız dört metin içi bağlantı alıyordu; menü ve sayfa yolu bağlantıları sayılmadı. İncelenen dört ajans sayfası (Projemed, Dakika Reklam, One Click Works, Prismind) hedef ifadeyi başlıkta kullanıyor; biz de kullanıyoruz. Fark metin uzunluğundan ve sitemiz dışındaki kaynaklardan gelebilir; kesin nedeni bu veri göstermez. Site dışı çalışma kullanıcı onayı olmadan başlamaz.

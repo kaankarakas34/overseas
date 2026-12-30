@@ -120,6 +120,8 @@ const ROOT_SERVICES_EN: ServiceItem[] = [
     subChannels: ['Instagram Reels', 'Instagram Stories', 'Facebook Feed', 'Click-to-WhatsApp'],
     faq: [
       { q: 'Why are health ads rejected on Meta?', a: 'Text that refers directly to a person’s health condition and unsuitable images are common reasons. We check both before submitting an ad.' },
+      { q: 'Can health tourism ads on Instagram be in Turkish?', a: 'No. Sponsored promotion abroad by authorised organisations must be in languages other than Turkish, and Türkiye cannot be selected as the audience.' },
+      { q: 'Should we start with Google Ads or Meta Ads?', a: 'If people in the target country already search for your treatment, Google is an easier start. If they do not, or you first need to introduce the physician and process, Meta comes first. With a small budget we do not open both on the same day.' },
     ],
   },
   {

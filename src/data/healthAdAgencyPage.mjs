@@ -84,7 +84,7 @@ export const HEALTH_AD_PAGE = {
     ['Sağlık turizmi yetki belgemiz yok, sizinle çalışabilir miyiz?', 'Evet, ama ücretli yurt dışı kampanyası olmadan. Web sitesi, tedavi bilgisi, hekim profili ve organik arama üzerinde çalışabiliriz.'],
     ['Sosyal medyada öncesi ve sonrası fotoğraf paylaşılabilir mi?', 'Koşulları vardır: hastanın açık rızası, aynı çekim koşulları ve tarih bilgisi gerekir, görsel üzerinde düzeltme yapılamaz ve paylaşım yoruma kapatılır. Yurt içinde bu görseller ücretli olarak öne çıkarılamaz. Ayrıntı için [öncesi-sonrası fotoğraf rehberine](/blog/doktor-oncesi-sonrasi-fotograf) bakın.'],
     ['Kurallara uyulmazsa ajans mı, kurum mu sorumlu olur?', 'Yönetmelik, aykırı tanıtımı yapanı ve paylaşanı aynı derecede sorumlu tutar. Görselin başkası tarafından paylaşılması da sağlık tesisinin sorumluluğunu kaldırmaz. Bu yüzden son onay adımını atlamayız.'],
-    ['Bu sayfanın sağlık turizmi reklam ajansı hizmetinden farkı nedir?', 'Bu sayfa, sağlık alanındaki bir kurumun hangi iletişimi yapabileceğini ve hangi hizmete ihtiyacı olduğunu anlatır. Yurt dışındaki hastaya yönelik ücretli kampanyaların kapsamı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasındadır.'],
+    ['Bu sayfanın sağlık turizmi reklam ajansı hizmetinden farkı nedir?', 'Bu sayfa, sağlık alanındaki bir kurumun hangi iletişimi yapabileceğini ve hangi hizmete ihtiyacı olduğunu anlatır. Yurt dışından hasta almak isteyen kurumlar için [sağlık turizmi reklam ajansı](/) sayfamızdan başlayın. Yurt dışındaki hastaya yönelik ücretli kampanyaların kapsamı [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfasındadır.'],
   ],
   sourcesTitle: 'Kaynak',
   sources: [

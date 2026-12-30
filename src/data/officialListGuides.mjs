@@ -149,7 +149,7 @@ const RULES_2026 = {
       ['2023 tarihli tanıtım yönetmeliği hâlâ geçerli mi?', 'Hayır. 12 Kasım 2025’te yayımlanan yeni yönetmelikle yürürlükten kaldırıldı.'],
       ['2026’da yeni bir sağlık turizmi yönetmeliği çıktı mı?', '25 Aralık 2026’da yaptığımız aramada 2025 metinlerinin yerine geçen yeni bir yönetmelik bulmadık. İşlem yapmadan önce Resmî Gazete’den yeniden kontrol edin.'],
       ['Yurt dışına reklam hedeflemesinde Türkiye’yi seçmemek yeterli mi?', 'Hayır. Yetki belgesi, ayrı mecra, Türkçe dışındaki dil ve zorunlu bilgiler de gerekir.'],
-      ['Reklam ajansının yetki belgesi olması gerekir mi?', 'Yalnız kuruma tanıtım hizmeti veriyorsa gerekmez. Hastaya tedavi organizasyonu, konaklama veya transfer sunuyorsa durum değişir.'],
+      ['Reklam ajansının yetki belgesi olması gerekir mi?', 'Yalnız kuruma tanıtım hizmeti veriyorsa gerekmez; [sağlık turizmi reklam ajansı](/) olarak biz bu gruptayız. Hastaya tedavi organizasyonu, konaklama veya transfer sunuyorsa durum değişir.'],
     ],
     sources: [
       ['Resmî Gazete 32882, 26 Nisan 2025: Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik', RULE],
@@ -272,7 +272,7 @@ const RULES_2026 = {
       ['Is the 2023 promotion regulation still in force?', 'No. The new regulation published on 12 November 2025 repealed it.'],
       ['Was a new health tourism regulation issued in 2026?', 'Our search on 25 December 2026 found none replacing the 2025 texts. Check the Official Gazette again before you act.'],
       ['Is it enough not to select Turkey in ad targeting?', 'No. You also need the certificate, a separate channel, a language other than Turkish and the required information.'],
-      ['Does an advertising agency need an authorisation certificate?', 'Not if it only provides promotion for the organisation. If it offers patients treatment organisation, accommodation or transfer, the situation changes.'],
+      ['Does an advertising agency need an authorisation certificate?', 'Not if it only provides promotion for the organisation; as a [medical tourism advertising agency](/), we are in this group. If it offers patients treatment organisation, accommodation or transfer, the situation changes.'],
     ],
     sources: [
       ['Official Gazette 32882, 26 April 2025: Regulation on International Health Tourism and Tourist Health (Turkish)', RULE],

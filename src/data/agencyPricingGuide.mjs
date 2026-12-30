@@ -114,7 +114,7 @@ const PRICING_GUIDE = {
       ['Ajans ücreti için devlet desteği alınabilir mi?', `Reklam ve tanıtım giderleri için hizmet ihracatı destekleri vardır. Ajans ücretinin hangi kalemde değerlendirileceğini başvurudan önce doğrulayın. Şartları [sağlık turizmi teşvikleri](${SUPPORT}) sayfasında anlattık.`],
       ['Hasta başına toplam maliyetimi nasıl bulurum?', `Ajans ücretini, reklam bütçesini ve ek giderleri toplayıp gelen hasta sayısına bölün. Ayrıntılı hesap [hasta kazanma maliyeti](${COST}) rehberinde.`],
     ],
-    related: { title: 'Bundan sonra', text: `Ajans türlerini ve ücret modellerini yan yana görmek için [sağlık turizmi ajansı nasıl seçilir](${AGENCY}) sayfasına geçin.` },
+    related: { title: 'Bundan sonra', text: `Ajans türlerini ve ücret modellerini yan yana görmek için [sağlık turizmi ajansı nasıl seçilir](${AGENCY}) sayfasına geçin. Bizim ne yaptığımızı [sağlık turizmi reklam ajansı](/) sayfamızda görebilirsiniz.` },
     cta: { title: 'Kapsamınızı yazın, teklif hazırlayalım', text: 'Tedavinizi, hedef ülkenizi ve ekibinizin konuştuğu dilleri yazın. Size aylık iş listesini ve ücreti ayrı satırlarda gönderelim.', button: 'Teklif İste' },
   },
   en: {
@@ -217,7 +217,7 @@ const PRICING_GUIDE = {
       ['Is it wrong to choose the cheapest agency?', 'Not if the scope is the same. Add the excluded work first, then compare.'],
       ['How do I work out my total cost per patient?', `Add the agency fee, advertising budget and extra costs, then divide by the number of patients who came. See our guide to [patient acquisition cost](${COST}).`],
     ],
-    related: { title: 'What comes next', text: `If you have a budget in mind, check it with our [advertising budget guide](${BUDGET}) before you ask for quotes.` },
+    related: { title: 'What comes next', text: `If you have a budget in mind, check it with our [advertising budget guide](${BUDGET}) before you ask for quotes. What we do ourselves is on our [medical tourism advertising agency](/) page.` },
     cta: { title: 'Send us your scope for a quote', text: 'Tell us your treatment, target country and the languages your team speaks. We will send the monthly work list and the fee on separate lines.', button: 'Request a Quote' },
   },
 };

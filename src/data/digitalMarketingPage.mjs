@@ -65,7 +65,7 @@ export const DIGITAL_MARKETING_PAGE = {
       intro: 'Sağlık turizmi pazarlama ajansı ile çalışırken en çok burada zaman kaybedilir: her kanaldan aynı sonuç beklenir. Oysa görevleri farklıdır.',
       items: [
         ['Arama reklamı', 'Tedaviyi şimdi arayan kişiye ulaşır. Bütçe durunca görünürlük de durur.'],
-        ['Sosyal medya reklamı', 'Henüz aramayan kişiye kurumu tanıtır. Doğrudan başvurudan önce tanınma ve yeniden ulaşma için kullanılır.'],
+        ['Sosyal medya reklamı', 'Henüz aramayan kişiye kurumu tanıtır. Doğrudan başvurudan önce tanınma ve yeniden ulaşma için kullanılır. Bu işi [sağlık turizmi Instagram ve Meta reklamları](/saglik-turizmi-meta-reklamlari) sayfasında anlattık.'],
         ['Organik arama', 'Hastanın sorularını kalıcı sayfalarla karşılar. Sonuç vermesi zaman ister; ayrıntısı [sağlık turizmi SEO ajansı](/saglik-turizmi-seo) sayfasındadır.'],
         ['Yapay zekâ yanıtları', 'Kurum bilgisinin ChatGPT ve benzeri araçlarda doğru anlatılmasına çalışır. Bu işi [sağlık turizmi GEO ajansı](/saglik-turizmi-geo) olarak ayrı ölçeriz.'],
         ['Web sitesi', 'Bütün kanalların vardığı yerdir. Zayıfsa diğer harcamaların etkisi düşer. Yaklaşımımız [web sitesi ve landing page](/hizmetler/web-sitesi-landing-page) hizmetindedir.'],

@@ -88,7 +88,7 @@ const WHAT_GUIDE = {
             ['Reklam ajansı', 'Kurumun tanıtımı ve başvuru takibi', 'Yalnız kuruma hizmet veriyorsa yetki belgesi aranmaz'],
           ],
         },
-        outro: `Firma türlerini ve nasıl kontrol edileceklerini [sağlık turizmi firmaları](${COMPANIES}) sayfasında anlattık.`,
+        outro: `Firma türlerini ve nasıl kontrol edileceklerini [sağlık turizmi firmaları](${COMPANIES}) sayfasında anlattık. Overseas, son satırdaki [sağlık turizmi reklam ajansı](/) grubundadır.`,
       },
       {
         id: 'klinik',
@@ -159,7 +159,7 @@ const WHAT_GUIDE = {
             ['Marketing agency', 'Promotion and inquiry tracking for the institution', 'No authorisation if it only serves institutions'],
           ],
         },
-        outro: `Our guide to [health tourism companies](${COMPANIES}) explains each type and how to check it.`,
+        outro: `Our guide to [health tourism companies](${COMPANIES}) explains each type and how to check it. Overseas is in the last group, as a [medical tourism advertising agency](/).`,
       },
       {
         id: 'klinik',
