@@ -937,6 +937,7 @@ export const GEO_GUIDES = [
   }),
 
   guide(AUDIT, ['gscAi', 'bing', 'gptSearch', 'gemini'], {
+    updated: '2026-12-30',
     serviceName: 'Yapay zekâ görünürlük analizi',
     title: 'Yapay Zekâ Görünürlük Analizi Nasıl Yapılır?',
     description: 'ChatGPT, Gemini, Perplexity ve Copilot için yapay zekâ görünürlük analizi: soru listesi, kayıt tablosu, hazır raporlar ve sonucu doğru okuma.',
@@ -970,6 +971,19 @@ export const GEO_GUIDES = [
         ['Kaynak hep başka site', 'Bilginizi başkaları anlatıyor', 'Kendi sayfanızı güçlendirin'],
         ['Sonuç sıfır', 'Soruldu ve çıkmadı', '“Ölçülmedi” ile karıştırmayın'],
       ] } },
+      { id: 'kaynak-ornegi', title: 'Gerçek örnek: ChatGPT ajans sorusunda hangi sayfaları gösterdi?', intro: '26 Aralık 2026’da ChatGPT’ye sağlık turizmi ajansı arayan birinin sorabileceği altı soru sorduk. Yanıtlarda 23 farklı siteye giden 39 kaynak bağlantısı saydık. Bizim sitemiz bunların arasında yoktu.', items: [
+        ['22 bağlantı bir iç sayfaya gitti', 'Adreslerine göre 21’i sağlık turizmi veya sağlık pazarlaması konusundaydı; biri “hakkımızda” sayfasıydı.'],
+        ['17 bağlantı ana sayfaya gitti', 'Yani yalnız iç sayfalar değil, ajansların ana sayfaları da kaynak gösterildi.'],
+        ['Resmî konuda kaynak değişti', '“Yetki belgesi nasıl alınır?” sorusunda bağlantıların çoğu Sağlık Bakanlığı, USHAŞ ve mevzuat sitelerindendi.'],
+      ], outro: 'Kendimiz için çıkardığımız iş: her önemli hizmeti kendi sayfasında açıkça anlatmak ve resmî konularda asıl belgeye bağlantı vermek. Sorular Türkiye’den, oturum açmadan ve birer kez soruldu. Sayfaların içeriğini tek tek incelemedik; bu sayım, bir sayfanın neden seçildiğini göstermez.' },
+      { id: 'vaka-kaydi', title: 'Ölçüm sonucu vakaya nasıl çevrilir?', intro: 'Bir vaka yalnız iyi sonucu anlatırsa kanıt sayılmaz. Biz altı satır yazıyoruz. Aşağıdaki kayıt kendi markamıza ait.', items: [
+        ['1. Başlangıç', '26 Aralık: Gemini, adımız sorulduğunda eski adresimizi söyledi.'],
+        ['2. Nedeni', 'Eski adres kendi sitemizde duruyordu.'],
+        ['3. Yapılan iş', 'Adresi, şirket tanımını ve hizmet bölgesini aynı gün düzelttik.'],
+        ['4. Yeniden ölçüm', '30 Aralık: okuduğumuz yanıtlarda eski adres yoktu.'],
+        ['5. Değişmeyen', 'ChatGPT “Overseas Marketing nedir?” sorusunda bizi yine tanımadı.'],
+        ['6. Sınır', 'İlk ölçümde Gemini oturumu açıktı, ikincisinde kapalıydı. Değişimin tek nedeninin düzeltme olduğunu söyleyemeyiz.'],
+      ], outro: `Müşteri vakasında bunlara yazılı yayın izni de eklenir. Ölçümün bütün sonuçları [GEO hizmeti](${GEO}#kendi-olcumumuz) sayfasındadır.` },
     ],
     faq: [
       ['Ne sıklıkla ölçmeli?', 'Ayda bir çoğu işletme için yeterlidir. Yanıtlar kendiliğinden değişebildiği için günlük iniş çıkışa göre karar vermeyin.'],
@@ -979,6 +993,7 @@ export const GEO_GUIDES = [
     related: { title: 'Sonuçtan işe geçin', text: `Yanlış bilgi için [yapay zekânın kaynakları](${SOURCES}), hiç çıkmayan marka için [ChatGPT markamı neden tanımıyor](${UNKNOWN}) yazısını kullanın. Ölçümü bizim yapmamızı isterseniz [GEO hizmeti](${GEO}) sayfasına bakın.` },
     cta: { title: 'İlk yirmi sorunuzu yazalım', text: 'Müşterinizin sorularını getirin; ölçüm tablosunu birlikte kuralım.' },
   }, {
+    updated: '2026-12-30',
     serviceName: 'AI visibility analysis',
     title: 'How to Do an AI Visibility Analysis',
     description: 'AI visibility analysis for ChatGPT, Gemini, Perplexity and Copilot: a list of questions, a record table, ready-made reports and how to read the results.',
@@ -1012,6 +1027,19 @@ export const GEO_GUIDES = [
         ['The source is always another site', 'Others tell your story', 'Strengthen your own page'],
         ['Zero', 'It was asked and you did not appear', 'Do not confuse this with “not measured”'],
       ] } },
+      { id: 'kaynak-ornegi', title: 'A real example: which pages did ChatGPT show for agency questions?', intro: 'On 26 December 2026 we asked ChatGPT six questions, in Turkish, that someone looking for a health tourism agency might ask. We counted 39 source links to 23 different sites. Ours was not among them.', items: [
+        ['22 links led to an inner page', 'Judging by their addresses, 21 were about health tourism or healthcare marketing; one was an “about us” page.'],
+        ['17 links led to a home page', 'So agencies’ home pages were cited too, not only their inner pages.'],
+        ['Official topics had other sources', 'For “How do I get the authorisation certificate?”, most links led to the Ministry of Health, USHAŞ and legislation sites.'],
+      ], outro: 'What we took from this: explain each important service clearly on its own page, and link to the original document on official topics. Each question was asked once, from Türkiye and signed out. We did not review the content of each page, and this count does not show why a page was chosen.' },
+      { id: 'vaka-kaydi', title: 'How do you turn a measurement into a case?', intro: 'A case that reports only good results is not evidence. We write six lines. Here is the record for our own brand.', items: [
+        ['1. Starting point', '26 December: asked about us by name, Gemini gave our old address.'],
+        ['2. Cause', 'The old address was still on our own site.'],
+        ['3. Work done', 'We corrected the address, company description and service area the same day.'],
+        ['4. Second measurement', '30 December: the old address was absent from the answers we read.'],
+        ['5. What did not change', 'ChatGPT still did not recognise us when asked “Overseas Marketing nedir?” (“What is Overseas Marketing?”).'],
+        ['6. Limits', 'Gemini was signed in for the first measurement and signed out for the second. We cannot say the correction was the only cause.'],
+      ], outro: `A client case also needs written permission to publish. All results are on our [GEO service](${GEO}#kendi-olcumumuz) page.` },
     ],
     faq: [
       ['How often should we measure?', 'Once a month is enough for most businesses. Answers can change by themselves, so do not decide based on daily changes.'],
