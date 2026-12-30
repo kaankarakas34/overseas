@@ -24,8 +24,8 @@ const token = await (await call('https://oauth2.googleapis.com/token', { method:
 if (!token.access_token) throw new Error(`Google girişi başarısız: ${token.error}`);
 const headers = { Authorization: `Bearer ${token.access_token}`, 'Content-Type': 'application/json' };
 
-const query = async (startDate, endDate, dimensions) => {
-  const response = await call(`https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE)}/searchAnalytics/query`, { method: 'POST', headers, body: JSON.stringify({ startDate, endDate, dimensions, rowLimit: 25000 }) });
+const query = async (startDate, endDate, dimensions, extra = {}) => {
+  const response = await call(`https://www.googleapis.com/webmasters/v3/sites/${encodeURIComponent(SITE)}/searchAnalytics/query`, { method: 'POST', headers, body: JSON.stringify({ startDate, endDate, dimensions, rowLimit: 25000, ...extra }) });
   const data = await response.json();
   if (data.error) throw new Error(data.error.message);
   return data.rows ?? [];
@@ -49,6 +49,15 @@ const [totals, queries, pages, pairs, prevTotals, prevQueries, prevPages] = awai
 
 const byDevice = await query(start, last, ['date', 'device']);
 
+// Google'ın yapay zekâ yanıtları (GEO-11): bu veride arama metni ve sıra yoktur. Okunamazsa rapor yine yazılır.
+let googleAi;
+let googleAiError = '';
+try {
+  const scope = { scope: 'generativeAi' };
+  const [total, byPage] = await Promise.all([query(start, last, [], scope), query(start, last, ['page'], scope)]);
+  googleAi = { impressions: total[0]?.impressions ?? 0, clicks: total[0]?.clicks ?? 0, pages: byPage.map(row => [row.keys[0].replace(BASE, ''), row.impressions, row.clicks]) };
+} catch (error) { googleAiError = error.message.slice(0, 160); }
+
 // Analytics (TECH-11): bugünden önceki 7 tam gün. Yalnız canlı alan adı sayılır; okunamazsa rapor yine yazılır.
 const GA = '440460658';
 const gaStart = shift(today, -7);
@@ -59,16 +68,18 @@ const report = async (dimensions, metrics, extra = []) => {
   if (data.error) throw new Error(data.error.message);
   return (data.rows ?? []).map(row => [...(row.dimensionValues ?? []).map(item => item.value), ...row.metricValues.map(item => +item.value)]);
 };
+const AI_SOURCES = '.*(chatgpt|openai|perplexity|gemini|copilot|claude|deepseek|grok|mistral|meta\\.ai).*';
 let analytics;
 let analyticsError = '';
 try {
-  const [leads, visits, google, missing] = await Promise.all([
-    report(['date', 'eventName', 'landingPage', 'pagePath', 'sessionSource'], ['eventCount'], [{ filter: { fieldName: 'eventName', inListFilter: { values: ['generate_lead', 'whatsapp_click'] } } }]),
+  const [leads, visits, google, missing, assistants] = await Promise.all([
+    report(['date', 'eventName', 'landingPagePlusQueryString', 'pagePath', 'sessionSource'], ['eventCount'], [{ filter: { fieldName: 'eventName', inListFilter: { values: ['generate_lead', 'whatsapp_click'] } } }]),
     report(['country'], ['sessions', 'engagedSessions']),
     report(['landingPage'], ['sessions', 'engagedSessions'], [exact('sessionSource', 'google'), exact('sessionMedium', 'organic')]),
     report(['pagePath'], ['screenPageViews'], [{ filter: { fieldName: 'pageTitle', stringFilter: { matchType: 'BEGINS_WITH', value: '404' } } }]),
+    report(['sessionSource', 'landingPage'], ['sessions', 'engagedSessions', 'eventCount'], [{ filter: { fieldName: 'sessionSource', stringFilter: { matchType: 'FULL_REGEXP', value: AI_SOURCES } } }]),
   ]);
-  analytics = { period: [gaStart, gaEnd], leads: leads.sort(), visits, google, missing };
+  analytics = { period: [gaStart, gaEnd], leads: leads.sort(), visits, google, missing, assistants };
 } catch (error) { analyticsError = error.message.slice(0, 160); }
 
 const sitemap = [...fs.readFileSync('public/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)/g)].map(match => match[1]);
@@ -99,7 +110,7 @@ await Promise.all(Array.from({ length: 24 }, async () => {
 fs.mkdirSync(OUT, { recursive: true });
 const before = fs.readdirSync(OUT).filter(name => /^\d{4}-\d\d-\d\d\.json$/.test(name) && name < `${today}.json`).sort().at(-1);
 const previous = before && JSON.parse(fs.readFileSync(`${OUT}/${before}`, 'utf8'));
-const snapshot = { date: today, period: [start, last], days, totals: totals[0], queries: queries.map(row => [row.keys[0], row.impressions, row.clicks, +row.position.toFixed(1)]), pages: pages.map(row => [strip(row.keys[0]), row.impressions, row.clicks, +row.position.toFixed(1)]), index, analytics };
+const snapshot = { date: today, period: [start, last], days, totals: totals[0], queries: queries.map(row => [row.keys[0], row.impressions, row.clicks, +row.position.toFixed(1)]), pages: pages.map(row => [strip(row.keys[0]), row.impressions, row.clicks, +row.position.toFixed(1)]), index, analytics, googleAi };
 fs.writeFileSync(`${OUT}/${today}.json`, `${JSON.stringify(snapshot)}\n`);
 
 const num = value => value.toFixed(1).replace('.', ',');
@@ -131,6 +142,13 @@ ${list(analytics.google.filter(row => row[2]).sort((a, b) => b[2] - a[2]).slice(
 404 görülen adresler:
 
 ${list(analytics.missing.sort((a, b) => b[1] - a[1]).slice(0, 20).map(row => `\`${row[0]}\`: ${row[1]} görüntüleme`))}` : `Okunamadı: ${analyticsError}`;
+const aiText = `${googleAi ? `Google yapay zekâ yanıtlarında (${start} – ${last}): ${googleAi.impressions} gösterim, ${googleAi.clicks} tıklama. Google bu veride arama metnini ve sırayı vermez; tıklamalar yukarıdaki Google toplamının içindedir.
+
+${list(googleAi.pages.sort((a, b) => b[2] - a[2] || b[1] - a[1]).slice(0, 15).map(row => `\`${row[0]}\`: ${row[1]} gösterim, ${row[2]} tıklama`))}` : `Google yapay zekâ verisi okunamadı: ${googleAiError}`}
+
+ChatGPT, Gemini, Perplexity, Copilot ve benzeri araçlardan gelen ziyaretler (Analytics, kaynağını bildirenler):
+
+${analytics ? list(analytics.assistants.map(row => `${row[0]} → \`${row[1]}\`: ${row[2]} oturum, ${row[3]} etkileşimli`)) : `Okunamadı: ${analyticsError}`}`;
 const known = new Set(prevQueries.map(row => row.keys[0]));
 const seen = new Set(pages.map(row => strip(row.keys[0])));
 const ranked = queries.filter(row => row.position >= 4 && row.position <= 15).sort((a, b) => b.impressions - a.impressions);
@@ -145,6 +163,10 @@ Dönem: ${start} – ${last} (${length} gün). Kaynak: Search Console, \`node sc
 ## Başvuru ve ziyaret (Analytics)
 
 ${analyticsText}
+
+## Yapay zekâ görünürlüğü
+
+${aiText}
 
 ## Gün ve cihaz
 
