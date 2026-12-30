@@ -1,6 +1,6 @@
 # Google İşletme Profili taslağı (30.12.2026)
 
-Kullanıcı 30.12.2026'da başlanmasını onayladı. Haritada Overseas Marketing adına profil bulunamadı. Profil henüz açılmadı.
+Durum: ertelendi. Kullanıcı 30.12.2026'da profili kendisi açıp vereceğini söyledi; o zamana kadar profil açılmaz. Haritada Overseas Marketing adına profil bulunamadı.
 
 ## Neden gerekli
 

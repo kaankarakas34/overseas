@@ -103,7 +103,7 @@ Ortak fark metin uzunluğu değil: rakip sayfalarda isimli müşteri işi görü
 | 4 | "Dijital pazarlama rehberi"ne 4–5 bağlantı | 13,5. sıra | İstanbul sayfasından 1 bağlantı eklendi; kalanı sonra |
 | 5 | SEO sayfasını izle | En büyük talep; dizine yeni girdi | 04.01 ve 11.01 |
 | 6 | D2, D3, D4, D6, D8 kararları | Erken müdahale ölçümü bozar | 28.01.2027 |
-| 7 | Google İşletme Profili ve sektör sitelerinden bağlantı | 5 site bağlantı veriyor; ajans aramalarında harita kutusu var | Site dışı; kullanıcı söylemeden başlanmaz |
+| 7 | Google İşletme Profili ve sektör sitelerinden bağlantı | 5 site bağlantı veriyor; ajans aramalarında harita kutusu var | Profil ertelendi: kullanıcı açıp verecek ([taslak](google-isletme-profili.md)). Diğer site dışı işler kullanıcı söylemeden başlamaz |
 | 8 | İstanbul ajans sayfasına hizmet tablosu ve hasta kazanımı bölümü | Rakipte var, bizde yoktu | Yapıldı; D7 ile 28.01'de bakılır |
 | 9 | İstanbul rehberi için dizine ekleme isteği | Google 14.10 kopyasını gösteriyor | İstek 30.12'de gönderildi |
 | 10 | WhatsApp ve telefon tıklamalarının hepsini say | Yalnız yüzen düğme sayılıyordu | Yapıldı |
