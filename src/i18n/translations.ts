@@ -197,7 +197,7 @@ export const translations = {
       directContactTitle: 'Doğrudan İletişim',
       phoneText: '0536 319 76 97',
       addressText: 'Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / İstanbul',
-      hoursText: 'Pzt - Cmt: 09:00 - 19:00'
+      hoursText: 'Pzt - Cuma: 09:00 - 19:00'
     },
     // Consultation Modal
     modal: {
@@ -441,7 +441,7 @@ export const translations = {
       directContactTitle: 'Direct Contact',
       phoneText: '+90 536 319 76 97',
       addressText: 'Çeliktepe Mah. İsmet İnönü Cd. No:11/501, 34413 Kağıthane / Istanbul, Türkiye',
-      hoursText: 'Mon - Sat: 09:00 - 19:00 (GMT+3)'
+      hoursText: 'Mon - Fri: 09:00 - 19:00 (GMT+3)'
     },
     // Consultation Modal
     modal: {

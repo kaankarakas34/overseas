@@ -17,7 +17,7 @@ Durum: ertelendi. Kullanıcı 30.12.2026'da profili kendisi açıp vereceğini s
 | Hizmet bölgesi | İstanbul | Google sınırı yaklaşık iki saatlik yol sayıyor; Antalya eklenmez |
 | Telefon | +90 536 319 76 97 | Hazır |
 | Site | `https://www.overseas.marketing/?utm_source=google&utm_medium=organic&utm_campaign=isletme-profili` | Hazır. Analytics'te profilden gelen ziyaret ayrı görünür |
-| Çalışma saatleri | – | Kullanıcıya sorulacak: iletişim sayfası Pazartesi–Cuma, İngilizce ana sayfa Pazartesi–Cumartesi 09:00–19:00 yazıyor |
+| Çalışma saatleri | Pazartesi–Cuma 09:00–19:00 | Hazır. Kullanıcı 30.12.2026'da doğruladı; sitede de aynı |
 
 Google'ın adres koşulu: adres görünecekse orada kalıcı tabela olmalı ve çalışma saatlerinde ekip bulunmalı. Müşteri ofiste kabul edilmiyorsa adres gizlenir, yalnız hizmet bölgesi gösterilir. Sanal ofisle profil açılamaz.
 
