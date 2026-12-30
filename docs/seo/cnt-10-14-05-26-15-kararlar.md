@@ -58,7 +58,7 @@ Kararlar 24.12.2026'da verildi ve yazılar yayında. Yeni bulgu: "sağlık turiz
 
 Merkez sayfa `/saglik-turizmi-geo`; 38 sayfadan bağlantı alıyor. Diş kliniği SEO/GEO yazısı ve doktorlar için SEO/GEO sayfası merkeze bağlı değildi; bağlantı eklendi (Türkçe ve İngilizce).
 
-Merkez sayfanın metninde bağlantısı olmayan yazılar: ChatGPT SEO nedir, ChatGPT markamı neden tanımıyor, yapay zekâ bilgiyi nereden alır, doktor ChatGPT'de nasıl görünür, ChatGPT reklamı, schema ve yapay zekâ, hastane, saç ekimi ve diş SEO/GEO yazıları. Sayfa D8 ölçümünde olduğu için 28.01.2027'den sonra eklenecek.
+Düzeltme: D8 ölçümü bu sayfaya değil `/hizmetler/geo-generative-engine-optimization` sayfasına aittir. Bu yüzden merkez sayfadaki yedi eksik yazı bağlantısı aynı gün eklendi. Bütün harita: [mimari-01-icerik-haritasi.md](mimari-01-icerik-haritasi.md).
 
 ## Açık
 

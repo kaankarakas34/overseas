@@ -110,7 +110,7 @@ export const HEALTH_GEO_PAGE = {
   ],
   related: {
     title: 'Konuyu derinleştirin',
-    text: 'Kendi sorularınızı nasıl seçip kaydedeceğinizi [yapay zekâ görünürlük analizi](/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir) rehberinde okuyabilirsiniz.',
+    text: 'Kendi sorularınızı nasıl seçip kaydedeceğinizi [yapay zekâ görünürlük analizi](/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir) rehberinde okuyabilirsiniz. Temel kavram için [ChatGPT SEO nedir](/blog/chatgpt-seo-nedir), araçların bilgiyi nereden aldığı için [yapay zekânın klinik kaynakları](/blog/ai-sistemleri-klinik-bilgilerini-nereden-alir) yazısına bakın. Kliniğinizin adı hiç geçmiyorsa [ChatGPT markamı neden tanımıyor](/blog/chatgpt-markami-neden-tanimiyor), sitenizdeki kod işaretlemesini soruyorsanız [schema ve yapay zekâ](/blog/schema-markup-ai-gorunurlugunu-etkiler-mi) yazısı yanıt verir. Hekim adına çalışıyorsanız [doktor ChatGPT’de nasıl görünür](/blog/doktor-chatgptde-nasil-gorunur) ve [doktor entity SEO](/blog/doktor-entity-seo-nedir) yazılarından başlayın. Ücretli tarafın sınırlarını [ChatGPT reklamı](/blog/saglik-turizminde-chatgpt-reklami-verilebilir-mi) yazısında anlattık.',
   },
   cta: {
     title: 'Yapay zekâ kliniğiniz hakkında ne söylüyor, birlikte bakalım',
