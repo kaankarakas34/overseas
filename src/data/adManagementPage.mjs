@@ -60,7 +60,7 @@ export const AD_MANAGEMENT_TR = {
         rows: [
           ['İngiltere, diş implantı', 'Kaç kez gelmem gerekiyor, sonrasında kime ulaşırım?', 'Tedavi aşamaları, hekim bilgisi, dönüş sonrası iletişim', 'Form ve WhatsApp başlangıcı'],
           ['Almanya, saç ekimi', 'İşlemi kim yapıyor?', 'Hekimin ve ekibin görevi, tesis bilgisi, Almanca iletişim', 'Ön değerlendirme formu'],
-          ['Körfez ülkeleri, obezite cerrahisi', 'Hangi hastanede, takip nasıl olacak?', 'Hastane ve hekim bilgisi, takip planı, refakatçi bilgisi', 'Form ve telefon araması'],
+          ['Körfez ülkeleri, estetik cerrahi', 'Hangi hastanede, takip nasıl olacak?', 'Hastane ve hekim bilgisi, takip planı, refakatçi bilgisi', 'Form ve telefon araması'],
         ],
       },
     },
@@ -168,7 +168,7 @@ export const AD_MANAGEMENT_EN = {
         rows: [
           ['United Kingdom, dental implants', 'How many visits do I need, and who do I contact afterwards?', 'Treatment stages, dentist information, contact after returning home', 'Form and WhatsApp start'],
           ['Germany, hair transplant', 'Who performs the procedure?', 'Role of the physician and team, facility information, contact in German', 'First assessment form'],
-          ['Gulf countries, bariatric surgery', 'Which hospital, and how does follow-up work?', 'Hospital and surgeon information, follow-up plan, companion information', 'Form and phone call'],
+          ['Gulf countries, plastic surgery', 'Which hospital, and how does follow-up work?', 'Hospital and surgeon information, follow-up plan, companion information', 'Form and phone call'],
         ],
       },
     },
