@@ -122,15 +122,11 @@ export const GEO_AGENCY_PAGE = {
       id: 'kendi-olcumumuz',
       title: 'Kendi markamızda yaptığımız ölçüm ne gösterdi?',
       intro: 'Aynı yöntemi önce kendimize uyguladık. 26 ve 30 Aralık 2026’da ChatGPT ve Gemini’ye Türkiye’den, her soruyu yeni sohbette sorarak Overseas hakkında ne söylediklerini kaydettik.',
-      table: {
-        head: ['Ne sorduk?', 'ChatGPT', 'Gemini'],
-        rows: [
-          ['26 Aralık: marka adı geçen 5 soruda doğru tanınma', '5 sorunun 4’ü', '5 sorunun 5’i'],
-          ['26 Aralık: marka adı geçmeyen 15 soruda anılma', '15 sorunun 0’ı', '15 sorunun 1’i'],
-          ['30 Aralık: marka adı geçen 5 soruda doğru tanınma', '5 sorunun 4’ü', '5 sorunun 5’i'],
-          ['30 Aralık: marka adı geçmeyen 1 soruda anılma', 'Anılmadı', 'Anılmadı'],
-        ],
-      },
+      items: [
+        ['Marka adı geçen 5 soru', 'Bizi doğru tanıma sayısı iki ölçümde de aynı: ChatGPT 4, Gemini 5.'],
+        ['Marka adı geçmeyen 15 soru', '26 Aralık’ta ChatGPT bizi hiç anmadı, Gemini 1 soruda andı.'],
+        ['Tekrar sorulan ajans sorusu', 'Bu 15 sorudan birini 30 Aralık’ta yeniden sorduk. İkisi de bizi anmadı.'],
+      ],
       bullets: [
         'Bulgu: ChatGPT “Overseas Marketing nedir?” sorusunda şirketi değil, yurt dışı pazarlama kavramını anlattı.',
         'Bulgu: Gemini ilk ölçümde eski bir adres verdi. Sitedeki şirket tanımını ve hizmet bölgesini 26 Aralık’ta netleştirdik; 30 Aralık’ta okuduğumuz yanıtlarda eski adres yoktu.',

@@ -143,19 +143,12 @@ export const GEO_SERVICE_EN = {
       title: 'What did we find when we measured our own brand?',
       text: [
         'We applied the method to ourselves first. On 26 and 30 December 2026 we asked ChatGPT and Gemini about Overseas from Türkiye, with each question in a new chat.',
+        'Questions naming the brand (5): in both measurements ChatGPT recognised us correctly in 4 and Gemini in 5.',
+        'Questions not naming the brand (15): on 26 December ChatGPT never mentioned us and Gemini did once. We repeated one of them on 30 December, and neither tool mentioned us.',
         'ChatGPT answered “Overseas Marketing nedir?” (“What is Overseas Marketing?”) by explaining the general concept of marketing abroad, not the company. Gemini gave an old address in the first measurement. We clarified the company description and service area on our site on 26 December, and the old address was absent from the answers we read on 30 December.',
         'We almost never appear when people look for an agency without naming us. We do not present that as a success; we keep tracking it.',
         'Gemini was signed in for the first measurement and signed out for the second, so the two results are not a like-for-like comparison. Two measurements four days apart do not prove a lasting change either.',
       ],
-      table: {
-        head: ['What we asked', 'ChatGPT', 'Gemini'],
-        rows: [
-          ['26 December: recognised correctly in 5 questions naming the brand', '4 of 5', '5 of 5'],
-          ['26 December: mentioned in 15 questions not naming the brand', '0 of 15', '1 of 15'],
-          ['30 December: recognised correctly in 5 questions naming the brand', '4 of 5', '5 of 5'],
-          ['30 December: mentioned in 1 question not naming the brand', 'Not mentioned', 'Not mentioned'],
-        ],
-      },
     },
     {
       id: 'sinirlar',
