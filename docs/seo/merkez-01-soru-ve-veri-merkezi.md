@@ -1,6 +1,8 @@
 # MERKEZ-01 · Soru merkezi ve veri merkezi
 
-Tarih: 30.12.2026. Durum: **öneri, kullanıcı onayı bekliyor.**
+Tarih: 30.12.2026. Durum: **veri merkezi kullanıcı kararıyla ertelendi (30.12.2026); kullanıcı veri verecek.** Soru merkezi önerisi için ayrıca onay gelmedi.
+
+Veri gelince önce kaynağı, tarihi, neyi saydığı ve yayımlama izni kontrol edilir; sonra merkez kararı yeniden ele alınır.
 
 | Merkez | Öneri | Bugün bu işi yapan sayfa |
 |---|---|---|
