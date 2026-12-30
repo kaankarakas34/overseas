@@ -69,6 +69,7 @@ const TOPICS = [
     ['/saglik-turizmi-hukuku', '/saglik-reklam-ajansi'],
     ['/saglik-turizmi-tesvikleri', '/saglik-turizmi-dijital-pazarlama'],
     ['/blog/saglik-turizmi-reklam-mevzuati-2026', '/saglik-reklam-ajansi'],
+    ['/blog/saglik-turizminde-kvkk-gdpr', '/hizmetler/crm-otomasyon'],
   ],
   // Aracı kuruluş, acenta ve danışmanlık
   [

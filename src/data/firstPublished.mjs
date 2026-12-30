@@ -70,6 +70,7 @@ export const FIRST_PUBLISHED = {
   '/blog/saglik-turizminde-hasta-kazanma-maliyeti': '2026-10-19',
   '/blog/saglik-turizminde-hasta-nasil-bulunur': '2026-10-19',
   '/blog/saglik-turizminde-is-ortakligi': '2026-12-26',
+  '/blog/saglik-turizminde-kvkk-gdpr': '2026-12-30',
   '/blog/saglik-turizminde-lead-kalitesi': '2026-10-19',
   '/blog/saglik-turizminde-markalasma': '2026-12-26',
   '/blog/schema-markup-ai-gorunurlugunu-etkiler-mi': '2026-10-19',

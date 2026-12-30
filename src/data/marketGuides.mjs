@@ -820,7 +820,7 @@ const LAW_GUIDE = {
           rows: [
             ['Yurt dışından hasta kabulü', 'Sağlık turizmi yönetmeliği', 'Yetki belgesi, birim, Portal kaydı'],
             ['Bilgilendirme ve rıza', 'Hasta Hakları Yönetmeliği', 'Sözlü anlatım ve onam formu'],
-            ['Hasta kaydı', 'Hasta hakları ve KVKK', 'Erişim sınırı, kopya verme'],
+            ['Hasta kaydı', 'Hasta hakları ve [KVKK](/blog/saglik-turizminde-kvkk-gdpr)', 'Erişim sınırı, kopya verme'],
             ['Tanıtım', 'Tanıtım ve bilgilendirme yönetmeliği', 'Site, reklam, sosyal medya'],
             ['Konaklama ve ulaşım', '1618 sayılı Kanun', 'Yetkili seyahat acentası'],
           ],
@@ -910,7 +910,7 @@ const LAW_GUIDE = {
           rows: [
             ['Accepting patients from abroad', 'Health tourism regulation', 'Authorisation, unit, Portal records'],
             ['Information and consent', 'Patient Rights Regulation', 'Spoken explanation and consent form'],
-            ['Patient records', 'Patient rights and data protection law', 'Limited access, providing copies'],
+            ['Patient records', 'Patient rights and [data protection law](/blog/saglik-turizminde-kvkk-gdpr)', 'Limited access, providing copies'],
             ['Promotion', 'Regulation on promotion and information', 'Website, advertising, social media'],
             ['Accommodation and travel', 'Law no. 1618', 'A licensed travel agency'],
           ],

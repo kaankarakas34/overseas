@@ -74,7 +74,7 @@ export const PATIENT_DEPARTMENT_GUIDE = {
       title: 'Hasta koordinatörünün görevleri nelerdir?',
       intro: 'Koordinatör hastaya tedavi önermez, süreci taşır. Görev tanımını yolculuğun aşamalarına göre yazmak en kolayıdır.',
       items: [
-        ['Başvuru geldiğinde', 'Dili, ülkeyi, istenen tedaviyi ve uygun arama saatini kaydeder. Hastanın iletişim ve veri iznini kontrol eder.'],
+        ['Başvuru geldiğinde', 'Dili, ülkeyi, istenen tedaviyi ve uygun arama saatini kaydeder. Hastanın iletişim ve [veri iznini](/blog/saglik-turizminde-kvkk-gdpr) kontrol eder.'],
         ['Değerlendirme sırasında', 'Eksik rapor ve görüntüleri ister, dosyayı hekime iletir, hekimin yanıtını hastanın dilinde aktarır.'],
         ['Teklif aşamasında', 'Tedavi planını, dahil olan ve olmayan kalemleri, kalış süresini ve iptal koşulunu yazılı gönderir.'],
         ['Hasta geldiğinde', 'Karşılama, kayıt, tercüman ve randevuları sıraya koyar. Hasta soru soracağı kişinin adını bilir.'],
@@ -241,7 +241,7 @@ export const PATIENT_DEPARTMENT_GUIDE_EN = {
       title: 'What does a patient coordinator do?',
       intro: 'A coordinator does not suggest treatment. They carry the process. The easiest way to write the job description is by stage.',
       items: [
-        ['When the enquiry arrives', 'Records language, country, requested treatment and a good time to call. Checks contact and data consent.'],
+        ['When the enquiry arrives', 'Records language, country, requested treatment and a good time to call. Checks contact and [data consent](/blog/saglik-turizminde-kvkk-gdpr).'],
         ['During assessment', 'Asks for missing reports and images, passes the file to the doctor and relays the answer in the patient’s language.'],
         ['At the quote stage', 'Sends the treatment plan, what is and is not included, length of stay and cancellation terms in writing.'],
         ['On arrival', 'Puts reception, registration, interpreter and appointments in order. The patient knows whom to ask.'],

@@ -74,7 +74,7 @@ const WHATSAPP_GUIDE = {
           ['Durdurma isteği', 'Kişi mesaj istemediğini nerede söylerse söylesin uyulur; telefonda söylemesi de yeterlidir.'],
           ['Sağlık bilgisi', 'WhatsApp, ülke kuralları izin vermiyorsa sağlık bilgisi göndermeyi ve istemeyi yasaklar. Kart ve kimlik numarası da istenmez.'],
         ],
-        outro: 'Türkiye’de sağlık verisi özel nitelikli kişisel veridir. Rapor ve fotoğraf için hangi yolun kullanılacağını, hedef ülkenin kuralını da gözeterek hukuk danışmanınızla belirleyin.',
+        outro: 'Türkiye’de sağlık verisi özel nitelikli kişisel veridir. Rapor ve fotoğraf için hangi yolun kullanılacağını, hedef ülkenin kuralını da gözeterek hukuk danışmanınızla belirleyin. Ayrıntı: [hasta verisinde KVKK ve GDPR](/blog/saglik-turizminde-kvkk-gdpr).',
       },
       {
         id: 'mesaj-ornekleri',
@@ -206,7 +206,7 @@ const WHATSAPP_GUIDE = {
           ['Requests to stop', 'Respect them wherever they are made, including over the phone.'],
           ['Health information', 'WhatsApp forbids sending or requesting it where local rules do not allow it. Do not ask for card or ID numbers either.'],
         ],
-        outro: 'Turkish law treats health data as special category data. Agree with your legal adviser how reports and photos should be sent, taking the patient’s country into account.',
+        outro: 'Turkish law treats health data as special category data. Agree with your legal adviser how reports and photos should be sent, taking the patient’s country into account. More in our guide to [patient data under KVKK and the GDPR](/blog/saglik-turizminde-kvkk-gdpr).',
       },
       {
         id: 'mesaj-ornekleri',
