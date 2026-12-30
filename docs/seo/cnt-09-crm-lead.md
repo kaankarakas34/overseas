@@ -27,6 +27,6 @@ Konuların hepsi yazılmış ve sayfalar dizinde. Kurulum rehberi ile hizmet say
 
 ## Açık
 
-- Sunulan CRM özelliklerini ve lisans modelini kullanıcının doğrulaması.
+- Lisans modeli. (Hizmet sayfasındaki özelliklerin hepsini kullanıcı 30.12.2026'da doğruladı.)
 - Veri koruma bölümünün hukuk kontrolü.
 - İnsan editör kontrolü ve gerçek inceleyen adı.

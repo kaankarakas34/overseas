@@ -45,8 +45,8 @@ export const MethodologyPage: React.FC<MethodologyPageProps> = ({ onOpenConsulta
       num: "03",
       title: isEn ? "Phase 3: Technical Setup, Landing Pages & CRM" : "3. Aşama: Teknik Kurulum, Web/Landing Page ve CRM",
       desc: isEn 
-        ? "We deploy sub-2-second multilingual landing pages, WhatsApp routing webhooks, CRM pipelines, and GA4/Offline conversion tracking." 
-        : "2 saniyenin altında açılan çok dilli açılış sayfaları, WhatsApp satış yönlendirmeleri, özel hasta CRM paneli ve GA4 offline dönüşüm takipleri kurulur.",
+        ? "We build multilingual landing pages and test their speed on mobile, then set up WhatsApp routing webhooks, CRM pipelines, and GA4/Offline conversion tracking." 
+        : "Mobil hızı ölçülen çok dilli açılış sayfaları, WhatsApp satış yönlendirmeleri, özel hasta CRM paneli ve GA4 offline dönüşüm takipleri kurulur.",
       deliverable: isEn ? "Production Launch & Webhook Tracking Test" : "Canlıya Geçiş & Dönüşüm Doğrulama Testi"
     },
     {
