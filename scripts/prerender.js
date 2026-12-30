@@ -1267,7 +1267,7 @@ ${indexableRoutes.map(r => {
   const changefreq = r.path === '/' ? 'weekly' : 'monthly';
   return `  <url>
     <loc>${loc}</loc>${alternateLinks(r)}
-    <lastmod>${r.lastmod ?? (r.isAuthorProfile ? '2026-12-12' : today)}</lastmod>
+    <lastmod>${r.lastmod ?? (r.isAuthorProfile ? '2026-12-30' : today)}</lastmod>
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>
   </url>`;
