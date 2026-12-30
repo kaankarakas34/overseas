@@ -62,7 +62,7 @@ const SETUP_GUIDE = {
             ['Açılan sayfa', 'Aynı tedavi, aynı dil', 'İngilizce implant sayfası; ana sayfa değil'],
           ],
         },
-        outro: `Her ülkeyi ilk gün açmayın. Bir ülkede başvuruyu karşılayabildiğinizi görünce ikincisini ekleyin. Hangi aramalarla başlayacağınızı [anahtar kelime rehberinde](${KEYWORDS}) ayrıca anlattık.`,
+        outro: `Her ülkeyi ilk gün açmayın. Bir ülkede başvuruyu karşılayabildiğinizi görünce ikincisini ekleyin. Hangi aramalarla başlayacağınızı [anahtar kelime rehberinde](${KEYWORDS}) ayrıca anlattık. Kurulumu kendiniz yapmayacaksanız hangi işleri üstlendiğimiz [sağlık turizmi Google Ads yönetimi](${SERVICE}) sayfasında yazıyor.`,
       },
       {
         id: 'konum-dil',
@@ -177,7 +177,7 @@ const SETUP_GUIDE = {
             ['Landing page', 'Same treatment, same language', 'The English implant page, not the homepage'],
           ],
         },
-        outro: `Do not open every country on the first day. Add a second one once you know you can handle the inquiries from the first. Our [keyword guide](${KEYWORDS}) explains which searches to start with.`,
+        outro: `Do not open every country on the first day. Add a second one once you know you can handle the inquiries from the first. Our [keyword guide](${KEYWORDS}) explains which searches to start with. If you would rather not set it up yourself, our [health tourism Google Ads management](${SERVICE}) page lists what we take on.`,
       },
       {
         id: 'konum-dil',

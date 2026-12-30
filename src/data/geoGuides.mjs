@@ -204,7 +204,7 @@ export const GEO_GUIDES = [
     lede: 'Aynı adla iki ayrı iş satılıyor: ChatGPT’de görünmek ve ChatGPT ile SEO metni yazmak. Bu yazı ilkini anlatıyor.',
     answer: { title: 'Kısa cevap', text: 'ChatGPT SEO, bir sitenin ChatGPT aramasında bulunabilmesi ve yanıtta doğru anlatılması için yapılan çalışmadır. Resmî bir ürün veya kayıt sistemi değildir. Tarayıcı erişimi, açık cevap veren sayfalar, tutarlı marka bilgisi ve düzenli ölçümden oluşur. Geniş adıyla GEO’nun ChatGPT’ye bakan parçasıdır.' },
     sections: [
-      { id: 'iki-anlam', title: 'İki ayrı iş, tek ad', table: { head: ['', 'ChatGPT’de görünmek', 'ChatGPT ile SEO yapmak'], rows: [
+      { id: 'iki-anlam', title: 'İki ayrı iş, tek ad', outro: `Klinik sitesinde bu çalışmayı bir ekibe vermek isterseniz kapsamı [GEO ajansı](${GEO}) sayfasında bulabilirsiniz.`, table: { head: ['', 'ChatGPT’de görünmek', 'ChatGPT ile SEO yapmak'], rows: [
         ['Amaç', 'Yanıtta doğru yer almak', 'Araştırma ve metin taslağını hızlandırmak'],
         ['Yapılan iş', 'Erişim, içerik, marka bilgisi, ölçüm', 'Konu listesi, taslak, kontrol'],
         ['Başlıca risk', 'Garanti vaadi', 'Kontrol edilmeden yayınlanan yanlış bilgi'],
@@ -239,7 +239,7 @@ export const GEO_GUIDES = [
     lede: 'Two different services share this name: appearing in ChatGPT, and using ChatGPT to write SEO text. This guide is about the first.',
     answer: { title: 'Short answer', text: 'ChatGPT SEO is the work that helps a site be found in ChatGPT search and described correctly in answers. It is not an official product or registration system. It combines crawler access, pages with clear answers, consistent brand details and regular measurement. It is the ChatGPT part of a wider field called GEO.' },
     sections: [
-      { id: 'iki-anlam', title: 'One name, two services', table: { head: ['', 'Appearing in ChatGPT', 'Using ChatGPT for SEO'], rows: [
+      { id: 'iki-anlam', title: 'One name, two services', outro: `If you would like a team to do this work on your clinic site, the scope is on our [GEO agency](${GEO}) page.`, table: { head: ['', 'Appearing in ChatGPT', 'Using ChatGPT for SEO'], rows: [
         ['Goal', 'Be described correctly in answers', 'Speed up research and drafts'],
         ['Work', 'Access, content, brand details, measurement', 'Topic lists, drafts, checks'],
         ['Main risk', 'Promises of guaranteed results', 'Wrong information published without checking'],
@@ -276,7 +276,7 @@ export const GEO_GUIDES = [
     lede: 'SEO sayfanızın aramada bulunmasını, GEO yapay zekâ yanıtında doğru anlatılmanızı hedefler. İşin büyük bölümü ortaktır.',
     answer: { title: 'Kısa cevap', text: 'SEO, sayfanızın arama sonuçlarında bulunup tıklanması için yapılır. GEO, ChatGPT, Gemini veya Google’ın yapay zekâ yanıtlarında markanızın doğru geçmesi ve kaynak gösterilmesi için yapılır. Google, kendi yapay zekâ özelliklerinde de temel SEO kurallarının geçerli olduğunu söyler. Bu yüzden önce SEO temeli kurulur.' },
     sections: [
-      { id: 'tablo', title: 'SEO ve GEO karşılaştırması', table: { head: ['Konu', 'SEO', 'GEO'], rows: [
+      { id: 'tablo', title: 'SEO ve GEO karşılaştırması', outro: `GEO tarafını bizimle yürütmek isterseniz yapılan işler ve ölçüm yöntemi [GEO hizmeti](${GEO}) sayfasında.`, table: { head: ['Konu', 'SEO', 'GEO'], rows: [
         ['Görünen yer', 'Arama sonucu listesi', 'Yazılı yapay zekâ yanıtı'],
         ['Soru biçimi', '“diş implantı İstanbul”', '“Tek dişim eksik, Almanya’dan gelsem kaç gün kalırım?”'],
         ['Başarı', 'Gösterim, tıklama, başvuru', 'Anılma, doğruluk, kaynak bağlantısı, başvuru'],
@@ -317,7 +317,7 @@ export const GEO_GUIDES = [
     lede: 'SEO helps people find your page in search; GEO helps AI answers describe you correctly. Most of the work is shared.',
     answer: { title: 'Short answer', text: 'SEO helps your page appear in search results and earn clicks. GEO helps your brand be mentioned correctly and cited in answers from ChatGPT, Gemini or Google’s AI features. Google says the basics of SEO also apply to its own AI features, so the SEO foundation comes first.' },
     sections: [
-      { id: 'tablo', title: 'SEO and GEO side by side', table: { head: ['Topic', 'SEO', 'GEO'], rows: [
+      { id: 'tablo', title: 'SEO and GEO side by side', outro: `If you would like us to handle the GEO side, the work and the way we measure it are on our [GEO service](${GEO}) page.`, table: { head: ['Topic', 'SEO', 'GEO'], rows: [
         ['Where you appear', 'List of search results', 'Written AI answer'],
         ['Type of question', '“dental implant Istanbul”', '“I am missing one tooth. How long would I stay if I came from Germany?”'],
         ['Success', 'Impressions, clicks, inquiries', 'Mentions, accuracy, source links, inquiries'],

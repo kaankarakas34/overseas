@@ -53,7 +53,7 @@ const SETUP_GUIDE = {
             ['Sonraki iş ve tarihi', 'Takibi hafızaya bırakmamak', 'Koordinatör'],
           ],
         },
-        outro: 'Rapor, görüntü ve tanı bu listede yok. Tıbbi belge hastanenin kendi sisteminde durur; CRM’e yalnız “belge geldi” veya “hekim değerlendirmesi bekleniyor” gibi bir durum yazılır.',
+        outro: `Rapor, görüntü ve tanı bu listede yok. Tıbbi belge hastanenin kendi sisteminde durur; CRM’e yalnız “belge geldi” veya “hekim değerlendirmesi bekleniyor” gibi bir durum yazılır. Bu alanlarla çalışan bir sistemi birlikte kurmak isterseniz [sağlık turizmi CRM yazılımı](${CRM}) sayfasına bakın.`,
       },
       {
         id: 'cift-kayit',
@@ -197,7 +197,7 @@ const SETUP_GUIDE = {
             ['Next task and date', 'Not relying on memory for follow-up', 'Coordinator'],
           ],
         },
-        outro: 'Reports, scans and diagnoses are not on this list. Medical documents stay in the hospital’s own system. The CRM only holds a status such as “document received” or “waiting for medical assessment”.',
+        outro: `Reports, scans and diagnoses are not on this list. Medical documents stay in the hospital’s own system. The CRM only holds a status such as “document received” or “waiting for medical assessment”. If you would like to set up such a system with us, see the [health tourism CRM software](${CRM}) page.`,
       },
       {
         id: 'cift-kayit',
