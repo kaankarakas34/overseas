@@ -99,12 +99,17 @@ Ortak fark metin uzunluğu değil: rakip sayfalarda isimli müşteri işi görü
 |--:|---|---|---|
 | 1 | Dört sayfada düz yazı görünen bağlantı kodunu düzelt | Antalya, plastik cerrahi, yetki belgesi, şirket kurma; Türkçe ve İngilizce | Yapıldı |
 | 2 | Antalya ajans sayfasına ilgili sayfalardan 5–8 doğal bağlantı | Yakın sıra, ticari arama, az iç bağlantı | Ertelendi: önce İstanbul |
-| 3 | "Hasta bulma" yazısı için dizine ekleme isteği ve 3–4 bağlantı | İlk sayfada; Google eski hâlini gösteriyor | 3 bağlantı eklendi (İstanbul, Almanya, İngiltere); istek gönderilecek |
+| 3 | "Hasta bulma" yazısı için dizine ekleme isteği ve 3–4 bağlantı | İlk sayfada; Google eski hâlini gösteriyor | 3 bağlantı eklendi (İstanbul, Almanya, İngiltere); istek 30.12'de gönderildi |
 | 4 | "Dijital pazarlama rehberi"ne 4–5 bağlantı | 13,5. sıra | İstanbul sayfasından 1 bağlantı eklendi; kalanı sonra |
 | 5 | SEO sayfasını izle | En büyük talep; dizine yeni girdi | 04.01 ve 11.01 |
 | 6 | D2, D3, D4, D6, D8 kararları | Erken müdahale ölçümü bozar | 28.01.2027 |
 | 7 | Google İşletme Profili ve sektör sitelerinden bağlantı | 5 site bağlantı veriyor; ajans aramalarında harita kutusu var | Site dışı; kullanıcı söylemeden başlanmaz |
 | 8 | İstanbul ajans sayfasına hizmet tablosu ve hasta kazanımı bölümü | Rakipte var, bizde yoktu | Yapıldı; D7 ile 28.01'de bakılır |
-| 9 | İstanbul rehberi için dizine ekleme isteği | Google 14.10 kopyasını gösteriyor | İstek gönderilecek |
+| 9 | İstanbul rehberi için dizine ekleme isteği | Google 14.10 kopyasını gösteriyor | İstek 30.12'de gönderildi |
 | 10 | WhatsApp ve telefon tıklamalarının hepsini say | Yalnız yüzen düğme sayılıyordu | Yapıldı |
 | 11 | `generate_lead` temel etkinlik işareti | Analytics'te kullanıcı yapar | Kullanıcıda |
+| 12 | Sosyal medya sayfasına platform seçimi | Rakipte var, bizde yoktu | Yapıldı; istek 30.12'de gönderildi |
+| 13 | Google Ads ve CRM sayfalarındaki eksikler | Hesap devri, ülkeye göre kampanya; form ve WhatsApp bağlantıları | D6 bitince, 28.01.2027 |
+| 14 | Ana sayfaya `WebSite` işaretlemesi | Google site adı için kullanır | Kullanıcı onayı bekliyor |
+
+Kullanılan ücretsiz araçlar: [GitHub araçları](github-seo-araclari-2026-12-30.md).
