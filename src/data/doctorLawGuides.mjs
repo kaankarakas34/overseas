@@ -26,6 +26,7 @@ const TR = { guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber
 const EN = { guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-25', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources' };
 const RULE_TR = ['Resmî Gazete 33075: Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği', RULE];
 const RULE_EN = ['Official Gazette 33075: regulation on health promotion and information (Turkish)', RULE];
+const RATE = 'https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm';
 const FORMS_TR = ['Yönetmeliğin ekleri: onam formu, yaptırım formu, taahhütname (PDF)', FORMS];
 const FORMS_EN = ['Annexes: consent form, sanctions form, undertaking (Turkish, PDF)', FORMS];
 const AUTH_TR = ['Resmî Gazete 32882: Uluslararası Sağlık Turizmi ve Turistin Sağlığı Yönetmeliği', AUTH];
@@ -776,7 +777,7 @@ export const DOCTOR_REGULATION_EN = {
 };
 
 export const DOCTOR_PENALTY_TR = {
-  ...TR, path: FINE,
+  ...TR, updated: '2026-12-30', path: FINE,
   serviceName: 'Doktor Reklam Cezası',
   title: 'Doktor Reklam Cezası Ne Kadar? Resmî Tablo | Overseas',
   description: 'Doktor reklam cezası ne kadar? Resmî yaptırım formundaki oranlar, ikinci ve üçüncü tespit, muayenehane ve kurum farkı, tebligat gelince yapılacaklar.',
@@ -784,7 +785,7 @@ export const DOCTOR_PENALTY_TR = {
   lede: 'Ceza, reklamı kimin yaptığına ve kaçıncı tespit olduğuna göre değişir. Rakamlar yönetmeliğin kendi formundan.',
   answer: {
     title: 'Doktor reklam cezası ne kadar?',
-    text: 'Sağlık tesisinde ilk tespitte ceza, bir önceki ayın brüt hizmet gelirinin yüzde 1’i veya yüzde 2’sidir; formda alt sınır 100.000 TL’dir ve bu tutar her yıl artırılır. İkinci tespitte ceza bir kat artar, üçüncüsünde poliklinik durdurulur. Serbest çalışmayan hekime 1219 sayılı Kanun uygulanır.',
+    text: 'Sağlık tesisinde ilk tespitte ceza, bir önceki ayın brüt hizmet gelirinin yüzde 1’i veya yüzde 2’sidir; Kasım 2025 tarihli formda alt sınır 100.000 TL’dir ve bu tutar her yıl başında artar. İkinci tespitte ceza bir kat artar, üçüncüsünde poliklinik durdurulur. Serbest çalışmayan hekime 1219 sayılı Kanun uygulanır.',
   },
   sections: [
     {
@@ -814,7 +815,7 @@ export const DOCTOR_PENALTY_TR = {
           ['40.000.000 TL', '400.000 TL', '800.000 TL'],
         ],
       },
-      outro: 'Alt sınır her takvim yılının başında yeniden değerleme oranında artar. Güncel tutarı il sağlık müdürlüğünden veya avukatınızdan öğrenin.',
+      outro: '100.000 TL, formun yayımlandığı Kasım 2025’teki tutardır. Alt sınır her takvim yılının başında yeniden değerleme oranında artar; bu yüzden bugün uygulanan tutar daha yüksektir. 1 Ocak 2027’den önce ilan edilen son oran yüzde 27,83’tür. Güncel tutarı il sağlık müdürlüğünden veya avukatınızdan öğrenin.',
     },
     {
       id: 'hekim',
@@ -853,13 +854,13 @@ export const DOCTOR_PENALTY_TR = {
     ['Şikâyet kaç günde sonuçlanır?', 'Dosya komisyona ulaştıktan sonra en geç 45 gün içinde karara bağlanır. Komisyon öncesindeki inceleme için maddede süre yazmaz.'],
     ['Hekim meslekten men edilir mi?', 'Yönetmelik meslek kuruluşuna bildirim yapılacağını söyler, disiplin cezasının türünü yazmaz. Bunu tabip odası veya avukatınızla görüşün.'],
   ],
-  sources: [FORMS_TR, RULE_TR],
+  sources: [FORMS_TR, RULE_TR, ['Resmî Gazete 33440, 24 Kasım 2026: yeniden değerleme oranı yüzde 27,83', RATE]],
   related: { title: 'İlgili sayfalar', text: NOTE_TR + ' Kuralların özeti [doktor reklam yasağı](' + BAN + '), madde açıklamaları [doktor reklam yönetmeliği](' + TEXT + ') sayfasında.' },
   cta: { title: 'Riskli içeriği önceden bulalım', text: 'Site ve hesap adresinizi yazın. Kurala aykırı görünebilecek yerleri listeleyelim.', button: 'Ön Görüşme Al' },
 };
 
 export const DOCTOR_PENALTY_EN = {
-  ...EN, path: FINE,
+  ...EN, updated: '2026-12-30', path: FINE,
   serviceName: 'Penalties for Doctor Advertising in Turkey',
   title: 'Penalties for Doctor Advertising in Turkey | Overseas',
   description: 'How much is the fine for medical advertising in Turkey? Rates from the official form, repeat breaches, employed doctors and what to do after a notice.',
@@ -867,7 +868,7 @@ export const DOCTOR_PENALTY_EN = {
   lede: 'The penalty depends on who advertised and how many breaches have been found. The figures come from the regulation’s own form.',
   answer: {
     title: 'How much is the fine?',
-    text: 'For a first breach, a health facility pays 1 or 2 per cent of its gross service income in the previous month. The form sets a minimum of TRY 100,000, which rises every year. The fine doubles for a second breach, and the outpatient clinic is closed after a third. Law no. 1219 applies to doctors who are not self-employed.',
+    text: 'For a first breach, a health facility pays 1 or 2 per cent of its gross service income in the previous month. The form of November 2025 sets a minimum of TRY 100,000, which rises at the start of each year. The fine doubles for a second breach, and the outpatient clinic is closed after a third. Law no. 1219 applies to doctors who are not self-employed.',
   },
   sections: [
     {
@@ -897,7 +898,7 @@ export const DOCTOR_PENALTY_EN = {
           ['TRY 40,000,000', 'TRY 400,000', 'TRY 800,000'],
         ],
       },
-      outro: 'The minimum rises at the start of each calendar year by the official revaluation rate. Ask the provincial health directorate or your lawyer for the current amount.',
+      outro: 'TRY 100,000 is the amount from November 2025, when the form was published. The minimum rises at the start of each calendar year by the official revaluation rate, so the amount applied today is higher. The last rate announced before 1 January 2027 is 27.83 per cent. Ask the provincial health directorate or your lawyer for the current amount.',
     },
     {
       id: 'hekim',
@@ -936,7 +937,7 @@ export const DOCTOR_PENALTY_EN = {
     ['How long does a complaint take?', 'The commission decides within 45 days of receiving the file. The article sets no period for the inspection before that.'],
     ['Can a doctor be suspended?', 'The regulation says the professional body is notified but does not list disciplinary penalties. Ask your medical chamber or lawyer.'],
   ],
-  sources: [FORMS_EN, RULE_EN],
+  sources: [FORMS_EN, RULE_EN, ['Official Gazette 33440, 24 November 2026: revaluation rate of 27.83 per cent (Turkish)', RATE]],
   related: { title: 'Related pages', text: NOTE_EN + ' The rules are summarised in [the doctor advertising ban](' + BAN + ') and [the regulation, article by article](' + TEXT + ').' },
   cta: { title: 'Let us find risky content first', text: 'Send us your site and accounts. We will list what might appear to break the rules.', button: 'Request a Consultation' },
 };

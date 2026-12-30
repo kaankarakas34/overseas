@@ -19,7 +19,7 @@ const AI = '/hizmetler/yapay-zeka-otomasyon';
 const WHATSAPP_GUIDE = {
   path: '/blog/saglik-turizmi-whatsapp-otomasyonu',
   tr: {
-    guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-27', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar',
+    guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-30', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar',
     serviceName: 'WhatsApp otomasyonu rehberi',
     title: 'Sağlık Turizmi WhatsApp Otomasyonu Nasıl Kurulur?',
     description: 'Klinikte WhatsApp otomasyonu: hangi mesaj otomatik gider, 24 saat kuralı, şablon ve ücret, çok dilli mesaj örnekleri ve CRM entegrasyonu.',
@@ -108,7 +108,7 @@ const WHATSAPP_GUIDE = {
       {
         id: 'ucret',
         title: 'WhatsApp mesajları ücretli mi?',
-        intro: 'Platform’da Meta, teslim edilen mesaj başına ücret alır. Tutar mesajın türüne ve alıcının ülkesine göre değişir. 27 Aralık 2026’da okuduğumuz kurallar şöyle:',
+        intro: 'Platform’da Meta, teslim edilen mesaj başına ücret alır. Tutar mesajın türüne ve alıcının ülkesine göre değişir. 30 Aralık 2026’da okuduğumuz kurallar şöyle:',
         table: {
           head: ['Mesaj', 'Ücret'],
           rows: [
@@ -119,7 +119,7 @@ const WHATSAPP_GUIDE = {
             ['WhatsApp’a yönlendiren reklamdan açılan yazışma', '24 saat içinde cevap verirseniz en fazla 7 gün ücretsiz'],
           ],
         },
-        outro: 'Normal cevapların ücretlendirilmesi 1 Ekim 2026’da yeniden başladı; eski yazılarda “cevaplar ücretsizdir” diye geçebilir. Meta tarifeyi üç ayda bir değiştirebilir, bu yüzden bütçeden önce güncel listeye bakın. Yazılım ve kurulum bedeli ayrıdır.',
+        outro: 'Normal cevapların ücretlendirilmesi 1 Ekim 2026’da yeniden başladı; eski yazılarda “cevaplar ücretsizdir” diye geçebilir. Yeni tarife 1 Ocak 2027’de başlıyor. Meta’nın özetine göre dolar tarifesinde Hindistan ve Endonezya’ya giden mesajlar ucuzluyor, Kolombiya’da bazı mesajlar pahalanıyor; Türkiye için bir değişiklik yazmıyor. Meta tarifeyi üç ayda bir değiştirebilir, bu yüzden bütçeden önce güncel listeye bakın. Yazılım ve kurulum bedeli ayrıdır.',
       },
       {
         id: 'olcum',
@@ -151,7 +151,7 @@ const WHATSAPP_GUIDE = {
     cta: { title: 'Yazışma akışınızı birlikte çizelim', text: 'Kaç kişinin hangi dillerde yazıştığını ve en çok nerede geciktiğinizi yazın. Hasta yazışması veya bilgisi göndermeyin.', button: 'Ön Görüşme Al' },
   },
   en: {
-    guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-27', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources',
+    guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-30', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources',
     serviceName: 'WhatsApp automation guide',
     title: 'WhatsApp Automation for Medical Tourism: Setup Guide',
     description: 'WhatsApp automation for clinics: which messages to automate, the 24-hour rule, templates and costs, multilingual examples and CRM integration.',
@@ -240,7 +240,7 @@ const WHATSAPP_GUIDE = {
       {
         id: 'ucret',
         title: 'Do WhatsApp messages cost money?',
-        intro: 'On the Platform, Meta charges per delivered message. The rate depends on the type of message and the recipient’s country. These are the rules we read on 27 December 2026:',
+        intro: 'On the Platform, Meta charges per delivered message. The rate depends on the type of message and the recipient’s country. These are the rules we read on 30 December 2026:',
         table: {
           head: ['Message', 'Charge'],
           rows: [
@@ -251,7 +251,7 @@ const WHATSAPP_GUIDE = {
             ['A chat opened from an ad that clicks to WhatsApp', 'Free for up to 7 days if you reply within 24 hours'],
           ],
         },
-        outro: 'Charges for normal replies resumed on 1 October 2026, so older articles may still say replies are free. Meta may change its rates every quarter; check the current list before you set a budget. Software and setup are separate costs.',
+        outro: 'Charges for normal replies resumed on 1 October 2026, so older articles may still say replies are free. New rates start on 1 January 2027. In Meta’s summary of the US dollar rates, messages to India and Indonesia get cheaper and some messages to Colombia cost more; it lists no change for Turkey. Meta may change its rates every quarter; check the current list before you set a budget. Software and setup are separate costs.',
       },
       {
         id: 'olcum',

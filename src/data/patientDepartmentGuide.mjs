@@ -148,7 +148,7 @@ export const PATIENT_DEPARTMENT_GUIDE = {
           ['Her hastaya sorumlu personel atanıp portala işlenmiş mi?', 'Personel bildirimiyle aynı oran ve alt sınır', 'On beş gün'],
         ],
       },
-      outro: 'İkinci tespitte ceza bir kat artırılır, üçüncüde yetki belgesi iptal edilir. Tutarlar 29 Aralık 2026’da yenilenen formdandır ve her yıl artar. Yönetmeliğin bazı hükümleri Danıştay’da dava konusu oldu; işlem yapmadan önce güncel metni ve tutarı kontrol edin.',
+      outro: 'İkinci tespitte ceza bir kat artırılır, üçüncüde yetki belgesi iptal edilir. Tutarlar 29 Aralık 2026’da yenilenen formdandır ve her takvim yılı başında yeniden değerleme oranında artar; 1 Ocak 2027’den önce ilan edilen son oran yüzde 27,83’tür. Yönetmeliğin bazı hükümleri Danıştay’da dava konusu oldu; işlem yapmadan önce güncel metni ve tutarı kontrol edin.',
     },
   ],
   faqTitle: 'Sık sorulan sorular',
@@ -165,6 +165,7 @@ export const PATIENT_DEPARTMENT_GUIDE = {
     ['Resmî Gazete 33475, 29 Aralık 2026: yönetmelikte değişiklik yapan metin', AMENDMENT],
     ['29 Aralık 2026’da yenilenen ekler: EK-1/A, EK-1/B, EK-3/B, EK-4 ve EK-5', NEW_ANNEXES],
     ['Yönetmeliğin 2025’teki ekleri: kaldırılan EK-2 performans kriterleri', ANNEXES],
+    ['Resmî Gazete 33440, 24 Kasım 2026: yeniden değerleme oranı yüzde 27,83', 'https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm'],
   ],
   related: {
     title: 'Konuyu derinleştirin',
@@ -315,7 +316,7 @@ export const PATIENT_DEPARTMENT_GUIDE_EN = {
           ['Is a named contact assigned to each patient and entered on the portal?', 'Same rate and floor as staff notification', 'Fifteen days'],
         ],
       },
-      outro: 'A second finding doubles the fine and a third cancels the certificate. The amounts come from the form renewed on 29 December 2026 and rise every year. Some provisions have been challenged before the Council of State, so check the current text and amounts before you act.',
+      outro: 'A second finding doubles the fine and a third cancels the certificate. The amounts come from the form renewed on 29 December 2026 and rise at the start of each calendar year by the official revaluation rate; the last rate announced before 1 January 2027 is 27.83 per cent. Some provisions have been challenged before the Council of State, so check the current text and amounts before you act.',
     },
   ],
   faqTitle: 'Frequently asked questions',
@@ -332,6 +333,7 @@ export const PATIENT_DEPARTMENT_GUIDE_EN = {
     ['Official Gazette 33475, 29 December 2026: amendment to the regulation (Turkish)', AMENDMENT],
     ['Annexes renewed on 29 December 2026: 1/A, 1/B, 3/B, 4 and 5 (Turkish)', NEW_ANNEXES],
     ['The 2025 annexes: repealed Annex 2 performance criteria (Turkish)', ANNEXES],
+    ['Official Gazette 33440, 24 November 2026: revaluation rate of 27.83 per cent (Turkish)', 'https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm'],
   ],
   related: {
     title: 'Read more',

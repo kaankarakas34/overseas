@@ -140,7 +140,7 @@ const RULES_2026 = {
             ['Belgesiz aracıyla çalışan tesis, ilk tespit', 'Sağlık turizmi faaliyeti üç ay durdurulur'],
           ],
         },
-        outro: 'Tutarlar 29 Aralık 2026’da yenilenen formlardaki alt sınırdır ve her yıl artar. Güncel rakamı İl Sağlık Müdürlüğü’nden veya avukatınızdan öğrenin.',
+        outro: 'Tutarlar 29 Aralık 2026’da yenilenen formlardaki alt sınırdır ve her takvim yılı başında yeniden değerleme oranında artar. 1 Ocak 2027’den önce ilan edilen son oran yüzde 27,83’tür. Güncel rakamı İl Sağlık Müdürlüğü’nden veya avukatınızdan öğrenin.',
       },
       {
         id: 'takip',
@@ -166,6 +166,7 @@ const RULES_2026 = {
       ['29 Aralık 2026’da yenilenen ekler: EK-1/A, EK-1/B, EK-3/B, EK-4 ve EK-5', NEW_ANNEXES],
       ['Resmî Gazete 33475, 29 Aralık 2026: Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik', INSPECTION],
       ['Resmî Gazete 33075, 12 Kasım 2025: Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği', PROMO],
+      ['Resmî Gazete 33440, 24 Kasım 2026: yeniden değerleme oranı yüzde 27,83', 'https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm'],
     ],
     related: { title: 'Ayrıntıya geçin', text: `Maddelerin açıklaması [sağlık turizmi yönetmeliği](${DETAIL}) rehberinde, reklamın bütün şartları [reklam mevzuatı](${AD_RULES}) yazısında.` },
     cta: { title: 'Tanıtımınızı bu listeyle birlikte kontrol edelim', text: 'Yetki belgenizi, sitenizi ve yayındaki reklamlarınızı getirin; eksik görünen yeri işaretleyelim. Son hukuki kontrol avukatınızındır.', button: 'Strateji görüşmesi planla' },
@@ -271,7 +272,7 @@ const RULES_2026 = {
             ['Facility working with an unauthorised facilitator, first finding', 'Health tourism activity suspended for three months'],
           ],
         },
-        outro: 'The amounts are the minimums in the forms renewed on 29 December 2026 and rise every year. Ask the Provincial Health Directorate or your lawyer for the current figure.',
+        outro: 'The amounts are the minimums in the forms renewed on 29 December 2026 and rise at the start of each calendar year by the official revaluation rate. The last rate announced before 1 January 2027 is 27.83 per cent. Ask the Provincial Health Directorate or your lawyer for the current figure.',
       },
       {
         id: 'takip',
@@ -297,6 +298,7 @@ const RULES_2026 = {
       ['Annexes renewed on 29 December 2026: 1/A, 1/B, 3/B, 4 and 5 (Turkish)', NEW_ANNEXES],
       ['Official Gazette 33475, 29 December 2026: regulation on the inspection of health services (Turkish)', INSPECTION],
       ['Official Gazette 33075, 12 November 2025: Regulation on Promotion and Information in Health Services (Turkish)', PROMO],
+      ['Official Gazette 33440, 24 November 2026: revaluation rate of 27.83 per cent (Turkish)', 'https://www.resmigazete.gov.tr/eskiler/2026/11/20261124-3.htm'],
     ],
     related: { title: 'Go into detail', text: `Articles are explained in the [health tourism regulation](${DETAIL}) guide, and all advertising conditions in [advertising rules](${AD_RULES}).` },
     cta: { title: 'Let’s check your promotion against this list', text: 'Bring your certificate, website and current ads and we will mark what looks missing. The final legal check is your lawyer’s.', button: 'Plan a strategy call' },

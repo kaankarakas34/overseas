@@ -53,7 +53,7 @@ const PROMO_EN = ['Official Gazette 33075: rules on promoting health services (T
 const FAIRS_GUIDE = {
   path: FAIRS,
   tr: {
-    ...TR,
+    ...TR, updated: '2026-12-30',
     serviceName: 'Sağlık turizmi fuarı rehberi',
     title: 'Sağlık Turizmi Fuarı 2027: Tarihler ve Hazırlık',
     description: '2027 sağlık turizmi fuarları: Stuttgart, Lahey, Londra ve İstanbul tarihleri, Antalya’daki durum, fuar desteği ve klinikler için hazırlık planı.',
@@ -115,7 +115,7 @@ const FAIRS_GUIDE = {
       {
         id: 'destek',
         title: 'Sağlık turizmi teşvikleri fuarı karşılar mı?',
-        intro: 'Yurt dışı fuar ve kongre katılımında temel destek oranı yüzde 50’dir. 2026 üst limiti etkinlik başına 1.500.000 TL idi. Bazı etkinliklerde Bakanlığın listesinde olma şartı aranır.',
+        intro: 'Yurt dışı fuar ve kongre katılımında temel destek oranı yüzde 50’dir. 2026 üst limiti etkinlik başına 1.500.000 TL’dir; 30 Aralık 2026’da 2027 limiti henüz yayımlanmamıştı. Bazı etkinliklerde Bakanlığın listesinde olma şartı aranır.',
         outro: `Sözleşme imzalamadan önce fuarın destek kapsamında olup olmadığını sorun. Şartların tamamı [sağlık turizmi teşvikleri](${INCENTIVES}) sayfasında.`,
       },
     ],
@@ -138,7 +138,7 @@ const FAIRS_GUIDE = {
     cta: { title: 'Fuar öncesi hazırlığınızı birlikte yapalım', text: 'Hangi fuarı düşündüğünüzü, hedef ülkenizi ve hazır olan dilleri yazın.', button: 'Ön Görüşme Al' },
   },
   en: {
-    ...EN,
+    ...EN, updated: '2026-12-30',
     serviceName: 'Health tourism fair guide',
     title: 'Health Tourism Fairs 2027: Dates and Preparation',
     description: 'Health tourism fairs in 2027: dates in Stuttgart, The Hague, London and Istanbul, the situation in Antalya, fair support and a plan for clinics.',
@@ -200,7 +200,7 @@ const FAIRS_GUIDE = {
       {
         id: 'destek',
         title: 'Do Turkish incentives cover fairs?',
-        intro: 'The basic support rate for fairs and congresses abroad is 50 percent. The 2026 ceiling was TRY 1,500,000 per event. Some events must be on the Ministry’s list.',
+        intro: 'The basic support rate for fairs and congresses abroad is 50 percent. The 2026 ceiling is TRY 1,500,000 per event; on 30 December 2026 the 2027 ceiling had not been published yet. Some events must be on the Ministry’s list.',
         outro: `Ask whether the fair is covered before you sign. All conditions are on our [government incentives](${INCENTIVES}) page.`,
       },
     ],
