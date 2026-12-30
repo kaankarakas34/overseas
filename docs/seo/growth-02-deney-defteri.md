@@ -17,7 +17,7 @@ Başlangıç rakamları 22–28.12.2026 haftalık raporundan, adres bazında (T�
 
 | No | Hipotez | Değişiklik | Başlangıç (gösterim / tıklama / sıra) | Bakma tarihi | Karar kuralı |
 |---|---|---|---|---|---|
-| D1 | Kaynaklı, iki dilli ülke sayfaları yapay zekâ yanıtlarına girer ve başvuru getirir | Ülke sayfaları yeniden yazıldı (24–25.12) | Almanya: 2 / 2 / 4,0; ikisi de yapay zekâ yanıtından; 1 nitelikli başvuru | 28.01.2027 | Aynı yoldan en az bir nitelikli başvuru daha gelirse öbür ülke sayfaları öne alınır; gelmezse öncelik değişmez |
+| D1 | Kaynaklı, iki dilli ülke sayfaları yapay zekâ yanıtlarına girer ve başvuru getirir | Ülke sayfaları yeniden yazıldı (24–25.12) | Almanya: 2 / 2 / 4,0; ikisi de yapay zekâ yanıtından; 1 nitelikli başvuru (`basvuru-kaydi.md`) | 28.01.2027 | Aynı yoldan en az bir nitelikli başvuru daha gelirse öbür ülke sayfaları öne alınır; gelmezse öncelik değişmez |
 | D2 | Kısa, tek soruluk hekim yazıları ilk sayfaya çıkar | Hekim rehberleri yenilendi (25–27.12) | Hasta yorumu 8 / 0 / 7,6; öncesi-sonrası 7 / 0 / 9,9; Instagram 9 / 0 / 11,7; Google Ads 8 / 1 / 15,1 | 28.01.2027 | Dördünün en az üçü ilk 10'daysa biçim korunur; gösterim var tıklama yoksa yalnız başlık ve açıklama denenir |
 | D3 | Benzer branş sayfalarını birleştirmek kalan sayfayı güçlendirir | Altı sayfa birleştirildi (27.12) | Saç ekimi 17 / 0 / 33,4; diş kliniği 10 / 0 / 39,2; plastik cerrahi 4 / 0 / 20,8 | 28.01.2027 | Sıra iyileşir ve birleşen kelimeler görünmeye devam ederse koru; kelimeler kaybolursa metne geri ekle |
 | D4 | Yetki belgesi başvuru formları yazısı ilk sayfaya girebilir | Yeni değişiklik yapılmadı; izleniyor | 29 / 1 / 10,7 | 28.01.2027 | Sıra 8–15 arasında kalırsa tek değişiklik olarak içerik eksiği incelenir |

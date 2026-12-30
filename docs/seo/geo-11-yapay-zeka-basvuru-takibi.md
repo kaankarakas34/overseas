@@ -16,7 +16,7 @@ Tarih: 30.12.2026. Kaynak: Search Console yapay zekâ raporu (`scope: generative
 
 Sayfanın bütün dönemde aldığı tek Google tıklaması budur. İki araç kişi düzeyinde birleştirilemez; bu yüzden kesin kanıt değil, güçlü eşleşmedir. Sayfanın iki dildeki metni 24.12.2026'da yazıldı (`da9ba31`). Kullanıcı başvurunun uygun olduğunu bildirdi.
 
-Aynı gün 18.40'ta ikinci bir form `/basari-hikayeleri` sayfasından gönderildi. Kaynağı bilinmiyor (doğrudan giriş), niteliği doğrulanmadı.
+Aynı gün 18.40'ta ikinci bir form `/basari-hikayeleri` sayfasından gönderildi. Kaynağı bilinmiyor (doğrudan giriş). Kullanıcı bunun da uygun olduğunu bildirdi. Bundan sonraki başvurular `docs/seo/basvuru-kaydi.md` dosyasında.
 
 ## Başlangıç ölçümü (22–28.12.2026)
 

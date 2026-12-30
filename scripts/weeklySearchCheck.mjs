@@ -151,6 +151,11 @@ ChatGPT, Gemini, Perplexity, Copilot ve benzeri araçlardan gelen ziyaretler (An
 ${analytics ? list(analytics.assistants.map(row => `${row[0]} → \`${row[1]}\`: ${row[2]} oturum, ${row[3]} etkileşimli`)) : `Okunamadı: ${analyticsError}`}`;
 const known = new Set(prevQueries.map(row => row.keys[0]));
 const seen = new Set(pages.map(row => strip(row.keys[0])));
+// Google az aranan sorguların metnini gizler; bu yüzden marka + marka dışı, toplamdan küçük çıkar.
+const isBrand = text => /over\s?seas|kaan karaka[sş]/i.test(text);
+const split = (rows, brand) => rows.filter(row => isBrand(row.keys[0]) === brand).reduce(([impressions, clicks], row) => [impressions + row.impressions, clicks + row.clicks], [0, 0]);
+const splitText = rows => [['marka', true], ['marka dışı', false]].map(([label, brand]) => { const [impressions, clicks] = split(rows, brand); return `${label} ${impressions} gösterim, ${clicks} tıklama`; }).join('; ');
+const top = limit => queries.filter(row => !isBrand(row.keys[0]) && row.position <= limit).length;
 const ranked = queries.filter(row => row.position >= 4 && row.position <= 15).sort((a, b) => b.impressions - a.impressions);
 
 fs.writeFileSync(`${OUT}/${today}.md`, `# Haftalık arama kontrolü · ${today}
@@ -159,6 +164,9 @@ Dönem: ${start} – ${last} (${length} gün). Kaynak: Search Console, \`node sc
 
 - Bu dönem: ${line(totals[0])}
 - Önceki eşit dönem: ${comparable ? line(prevTotals[0]) : `karşılaştırılamaz; mülkte veri ${days[0].date} tarihinde başlıyor`}
+- Arama metni görünenler: ${splitText(queries)}. Kalanını Google gizliyor.
+- Önceki eşit dönemde: ${comparable ? splitText(prevQueries) : 'veri yok'}
+- Marka dışı arama sayısı: ilk 3'te ${top(3)}, ilk 10'da ${top(10)}, ilk 20'de ${top(20)}
 
 ## Başvuru ve ziyaret (Analytics)
 
