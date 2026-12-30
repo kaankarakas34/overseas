@@ -1,3 +1,4 @@
+import { articleAuthor } from './articleAuthor.mjs';
 // /saglik-turizmi-ajansi rehberinin tek kaynağı: React sayfası ve scripts/prerender.js aynı metni buradan okur.
 // Aracı kuruluş cümlelerinin dayanağı: 26.04.2025 tarihli Resmî Gazete'deki yönetmelik, madde 4, 5, 6 ve 13.
 
@@ -155,7 +156,7 @@ export const guideArticleSchema = page => ({
   dateModified: page.updated,
   mainEntityOfPage: `https://www.overseas.marketing${page.path}`,
   image: articleImage(page) && `https://www.overseas.marketing/images/${articleImage(page)}-1200.webp`,
-  author: { '@type': 'Organization', '@id': 'https://www.overseas.marketing/#organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
+  author: articleAuthor(page.lang),
   publisher: { '@type': 'Organization', '@id': 'https://www.overseas.marketing/#organization', name: 'Overseas Marketing', url: 'https://www.overseas.marketing' },
 });
 

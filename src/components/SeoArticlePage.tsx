@@ -18,6 +18,7 @@ import {
   Share2
 } from 'lucide-react';
 import type { SeoArticleItem } from '../data/seoArticlesData';
+import { AUTHOR_PATHS } from '../data/articleAuthor.mjs';
 import { NOINDEX_URLS } from '../data/noindexUrls.mjs';
 import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
@@ -144,7 +145,7 @@ export const SeoArticlePage: React.FC<SeoArticlePageProps> = ({ article, onOpenC
             <div className="flex flex-wrap items-center gap-4">
               <div className="flex items-center gap-1.5">
                 <UserCheck className="w-4 h-4 text-om-blue" />
-                <span>Hazırlayan: <strong>{article.author}</strong></span>
+                <span>Hazırlayan: <Link to={AUTHOR_PATHS.tr} className="font-semibold text-om-blue underline underline-offset-4">{article.author}</Link></span>
               </div>
               {article.reviewer && (
                 <>

@@ -2,6 +2,7 @@ import React from 'react';
 import { ArrowRight, Plus } from 'lucide-react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
+import { AUTHOR_NAME, AUTHOR_PATHS } from '../data/articleAuthor.mjs';
 import { AGENCY_GUIDE_PAGE, guideArticleSchema, guideBreadcrumbSchema } from '../data/agencySelectionGuide.mjs';
 import { DIGITAL_MARKETING_PAGE } from '../data/digitalMarketingPage.mjs';
 import { GEO_AGENCY_PAGE } from '../data/geoAgencyPage.mjs';
@@ -45,7 +46,7 @@ function Byline({ path, updated, lang }: { path: string; updated: string; lang: 
   );
   return (
     <p className="mt-6 flex flex-wrap gap-x-5 gap-y-1 text-[15px] leading-[1.6] text-[var(--om-muted)]">
-      <span>{lang === 'en' ? 'Prepared by' : 'Hazırlayan'}: <Link to="/hakkimizda" className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">Overseas Marketing</Link></span>
+      <span>{lang === 'en' ? 'Prepared by' : 'Hazırlayan'}: <Link to={AUTHOR_PATHS[lang]} className="om-focus font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">{AUTHOR_NAME}</Link></span>
       {published && <span>{lang === 'en' ? 'Published' : 'Yayın'}: {day(published)}</span>}
       {updated !== published && <span>{lang === 'en' ? 'Last updated' : 'Son güncelleme'}: {day(updated)}</span>}
     </p>

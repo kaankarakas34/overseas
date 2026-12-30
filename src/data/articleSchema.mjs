@@ -1,3 +1,5 @@
+import { articleAuthor } from './articleAuthor.mjs';
+
 const months = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 
 function publicationDay(value) {
@@ -23,11 +25,7 @@ export function buildArticleSchema(article) {
     headline: article.h1,
     description: article.metaDesc,
     inLanguage: 'tr-TR',
-    author: {
-      '@type': 'Organization',
-      name: article.author || 'Overseas Marketing Editör Ekibi',
-      url: 'https://www.overseas.marketing'
-    },
+    author: articleAuthor(),
     publisher: {
       '@type': 'Organization',
       name: 'Overseas Marketing',

@@ -39,6 +39,7 @@ import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
 import { NOINDEX_URLS } from '../src/data/noindexUrls.mjs';
+import { AUTHOR_PATHS } from '../src/data/articleAuthor.mjs';
 import { loadContent } from './contentChunks.mjs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
@@ -1053,7 +1054,7 @@ const bylineHtml = page => {
   const article = (page?.schemas ?? []).map(json => JSON.parse(json)).find(schema => schema['@type'] === 'Article');
   if (!article?.dateModified) return '';
   const day = iso => `<time datetime="${iso}">${new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso))}</time>`;
-  return `<p>Hazırlayan: <a href="/hakkimizda">${navEscape(article.author.name)}</a> · Yayın: ${day(article.datePublished)}${article.dateModified === article.datePublished ? '' : ` · Son güncelleme: ${day(article.dateModified)}`}</p>`;
+  return `<p>Hazırlayan: <a href="${AUTHOR_PATHS.tr}">${navEscape(article.author.name)}</a> · Yayın: ${day(article.datePublished)}${article.dateModified === article.datePublished ? '' : ` · Son güncelleme: ${day(article.dateModified)}`}</p>`;
 };
 
 // Rehberin metni asıl sayfayla aynı sırada durur: başlık, giriş, yazar satırı, bölümler. Sıra farklı olunca
@@ -1185,7 +1186,7 @@ for (const route of ROUTES) {
         <h1>${route.h1}</h1>
         ${guide ? guide.lede : `<p style="color: #595F69; margin-bottom: 24px;">${route.description}</p>`}
         <div style="${guide ? '' : 'margin-top: 24px; '}line-height: 1.6; color: #222222;">
-          ${route.article ? `<p>Hazırlayan: ${navEscape(route.article.author)}${route.article.reviewer ? ` · İnceleyen: ${navEscape(route.article.reviewer)}` : ''} · Yayın: ${navEscape(route.article.publishedDate)}</p>` : ''}
+          ${route.article ? `<p>Hazırlayan: <a href="${AUTHOR_PATHS.tr}">${navEscape(route.article.author)}</a>${route.article.reviewer ? ` · İnceleyen: ${navEscape(route.article.reviewer)}` : ''} · Yayın: ${navEscape(route.article.publishedDate)}</p>` : ''}
           ${guide ? `${guide.byline}${guide.rest}<p style="color: #595F69;">${route.description}</p>` : `${bylineHtml(page)}${route.content}`}
           ${route.article ? `<section><h2>Kaynaklar</h2><ul>${route.article.officialSources
             .filter(source => /^https?:\/\//i.test(source.url))
