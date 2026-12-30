@@ -48,7 +48,7 @@ function DoctorLeadForm() {
         selectedServices: form.selectedServices,
         message: `[DOKTOR REKLAM AJANSI FORMU]\nBranş: ${form.specialty}\nKurum Türü: ${form.institutionType}\nNotlar: ${form.notes}`,
         formType: 'Doktor Reklam Ajansı Başvuru Formu',
-      });
+      }, { event_category: 'Doctor' });
       confetti({ particleCount: 80, spread: 70, origin: { y: 0.6 } });
       setForm(EMPTY);
       setStatus('sent');

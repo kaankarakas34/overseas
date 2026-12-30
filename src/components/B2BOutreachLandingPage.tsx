@@ -54,7 +54,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
           targetCountries: formData.targetAudience,
           message: formData.message,
           formType: 'B2B LinkedIn Outreach Landing Page'
-        });
+        }, { event_category: 'B2B Outreach' });
       setSubmitted(true);
       confetti({
         particleCount: 120,

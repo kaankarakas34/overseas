@@ -9,6 +9,7 @@ import { placePage, withPlacePage } from '../data/placePages.mjs';
 import { PlacePageBody } from './PlacePageBody';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { Breadcrumbs } from './ui/breadcrumbs';
+import { sendLead } from '../lib/sendLead';
 
 interface CityDetailPageProps {
   slug: string;
@@ -50,25 +51,16 @@ export const CityDetailPage: React.FC<CityDetailPageProps> = ({
     }
     setFormLoading(true);
     try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      await sendLead({
           fullName: formData.fullName,
           clinicName: formData.clinicName,
           email: formData.email,
           phone: formData.phone,
           message: formData.message,
           formType: `City Form (${city.cityName})`
-        })
-      });
-      const data = await response.json();
-      if (data.success) {
-        setFormSubmitted(true);
-        confetti({ particleCount: 80, spread: 60, origin: { y: 0.6 } });
-      } else {
-        alert(data.error || (isEn ? 'An error occurred.' : 'Gönderim sırasında hata oluştu.'));
-      }
+      }, { event_category: 'City' });
+      setFormSubmitted(true);
+      confetti({ particleCount: 80, spread: 60, origin: { y: 0.6 } });
     } catch {
       alert(isEn ? 'Connection error occurred.' : 'Gönderim sırasında bağlantı hatası oluştu.');
     } finally {

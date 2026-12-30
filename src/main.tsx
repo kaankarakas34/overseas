@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { LanguageProvider } from './context/LanguageContext';
 import App from './App';
+import './lib/leadSource';
 import './index.css';
 import './components/AuthorProfilePage.css';
 

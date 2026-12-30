@@ -47,15 +47,9 @@ export const ContactPage: React.FC = () => {
         message: formData.message,
         formType: 'İletişim Sayfası Formu',
         sourcePage: '/iletisim'
-      });
+      }, { event_category: 'Contact', event_label: formData.serviceNeed });
 
       setStatus('success');
-      if (typeof window !== 'undefined' && (window as any).gtag) {
-        (window as any).gtag('event', 'generate_lead', {
-          event_category: 'Contact',
-          event_label: formData.serviceNeed
-        });
-      }
     } catch {
       setStatus('error');
     }

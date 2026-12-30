@@ -8,6 +8,7 @@ import {
 import confetti from 'canvas-confetti';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../i18n/translations';
+import { sendLead } from '../lib/sendLead';
 
 interface ConsultationModalProps {
   isOpen: boolean;
@@ -60,10 +61,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
     setSubmitError(false);
 
     try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      await sendLead({
           fullName: formData.fullName,
           clinicName: formData.clinicName,
           email: formData.email,
@@ -78,18 +76,13 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
             formData.notes && `Not: ${formData.notes}`
           ].filter(Boolean).join('\n'),
           formType: isEn ? 'B2B Healthcare Strategy & Eligibility Review' : 'Sağlık Turizmi Yetki & Pazar Uygunluk Değerlendirmesi'
-        })
+      }, {
+        event_category: 'ConsultationModal',
+        service_group: 'Healthcare Strategy Review',
+        content_id: 'om-b2b-modal'
       });
-      if (!response.ok) throw new Error('Contact request failed');
       setSubmitted(true);
       try {
-        if (typeof window !== 'undefined' && (window as any).gtag) {
-          (window as any).gtag('event', 'generate_lead', {
-            event_category: 'ConsultationModal',
-            service_group: 'Healthcare Strategy Review',
-            content_id: 'om-b2b-modal'
-          });
-        }
         confetti({
           particleCount: 90,
           spread: 60,

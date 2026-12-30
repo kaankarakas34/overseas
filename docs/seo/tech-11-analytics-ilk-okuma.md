@@ -28,3 +28,17 @@ Tarih: 28.12.2026. Kaynak: GA4 Data API, salt okunur hizmet hesabı. Dönem aksi
 
 - `generate_lead` Analytics'te "önemli etkinlik" olarak işaretli değil; bunu yalnız düzenleme yetkisi olan kullanıcı yapabilir.
 - CRM bağlantısı yok; başvurunun müşteriye dönüşüp dönüşmediği ölçülemiyor.
+
+## Başvuru kaynağı ve eksik ölçüm (30.12.2026)
+
+**Bulgu:** Yayındaki on başvuru formundan yalnız üçü (`/iletisim`, `/teklif-al`, strateji görüşmesi penceresi) Analytics'e `generate_lead` yazıyordu. Hizmet, doktor, B2B, branş, şehir, ülke ve İngilizce ana sayfa formları yazmıyordu. Bu tarihten önceki başvuru sayısı eksik olabilir; e-posta kutusu esastır.
+
+**Yapılan:**
+
+- Bütün formlar `src/lib/sendLead.ts` üzerinden gider; sunucu onaylarsa tek `generate_lead` yazılır. Bileşenler kendi başına bu olayı göndermez.
+- Başvuru e-postasına dört satır eklendi: geldiği yer, ilk açtığı sayfa, formu gönderdiği sayfa, kampanya (`utm_*` veya reklam bağlantısı). Boş olan satır yazılmaz.
+- Bilgi yalnız sayfa açıkken bellekte tutulur. Çerez, kalıcı kayıt, tıklama numarası veya kimlik numarası yoktur. Aydınlatma metni "yönlendiren URL" verisini zaten sayıyor.
+
+**Sınır:** Ziyaretçi sayfayı yenilerse veya birkaç gün sonra geri gelirse ilk kaynak görünmez. Uygulama içi tarayıcılar kaynağı gizleyebilir; "Doğrudan veya bilinmiyor" yazar. Görünürlük testi formu (`/api/geo-visibility`) bu sayıya girmez.
+
+**CRM alanlarının karşılığı:** `first_touch_source` = Geldiği Yer; `landing_page` = İlk Açtığı Sayfa; UTM = Kampanya. `lead_status`, `qualified_at` ve `closed_at` için CRM yok; bilinen sonuç `basvuru-kaydi.md` dosyasına yazılır.

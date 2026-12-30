@@ -103,7 +103,7 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
           message: formData.message,
           serviceInterest: service.title,
           formType: `Hizmet Özel Teklif Formu: ${service.title}`
-        });
+        }, { event_category: 'Service', event_label: service.title });
       setFormSubmitted(true);
       confetti({
         particleCount: 80,

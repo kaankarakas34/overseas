@@ -33,7 +33,8 @@ export default async function handler(
       selectedServices = [], 
       targetCountries = '', 
       preferredTime = '',
-      serviceInterest = ''
+      serviceInterest = '',
+      source = {}
     } = req.body || {};
 
     if (!fullName || !email || !phone) {
@@ -65,6 +66,15 @@ export default async function handler(
     const formattedServices = Array.isArray(selectedServices) && selectedServices.length > 0 
       ? selectedServices.join(', ') 
       : 'Belirtilmedi';
+
+    // Başvurunun geldiği yer (src/lib/leadSource.ts). Dışarıdan gelen metin olduğu için kısaltılır ve HTML'den arındırılır.
+    const plain = (value: unknown) => (typeof value === 'string' ? value : '').replace(/[<>&"'`\r\n]/g, ' ').trim().slice(0, 200);
+    const sourceRows = ([
+      ['Geldiği Yer', plain(source?.referrer)],
+      ['İlk Açtığı Sayfa', plain(source?.entryPage)],
+      ['Formu Gönderdiği Sayfa', plain(source?.formPage)],
+      ['Kampanya', plain(source?.campaign)]
+    ]).filter(([, value]) => value);
 
     const htmlTemplate = `
       <!DOCTYPE html>
@@ -141,6 +151,11 @@ export default async function handler(
                 <td class="label">Tarih / Saat:</td>
                 <td class="value">${now}</td>
               </tr>
+              ${sourceRows.map(([label, value]) => `
+              <tr>
+                <td class="label">${label}:</td>
+                <td class="value">${value}</td>
+              </tr>`).join('')}
             </table>
 
             ${message ? `
@@ -161,7 +176,7 @@ export default async function handler(
       to: recipient,
       replyTo: email,
       subject: `[Yeni Form] ${formType} - ${fullName} (${clinicName || 'Klinik'})`,
-      text: `Yeni Form Bildirimi (${formType}):\n\nAd Soyad: ${fullName}\nKlinik: ${clinicName || '-'}\nE-posta: ${email}\nTelefon: ${phone}\nNot: ${message || '-'}\nTarih: ${now}`,
+      text: `Yeni Form Bildirimi (${formType}):\n\nAd Soyad: ${fullName}\nKlinik: ${clinicName || '-'}\nE-posta: ${email}\nTelefon: ${phone}\nNot: ${message || '-'}\nTarih: ${now}${sourceRows.map(([label, value]) => `\n${label}: ${value}`).join('')}`,
       html: htmlTemplate
     };
 

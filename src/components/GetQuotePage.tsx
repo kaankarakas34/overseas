@@ -14,6 +14,7 @@ import { SEOHead } from './SEOHead';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
 import { JsonLdSchema } from './JsonLdSchema';
 import { useLanguage } from '../context/LanguageContext';
+import { sendLead } from '../lib/sendLead';
 
 export const GetQuotePage: React.FC = () => {
   const { isEn } = useLanguage();
@@ -38,10 +39,7 @@ export const GetQuotePage: React.FC = () => {
     setStatus('loading');
 
     try {
-      const response = await fetch('/api/contact', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
+      await sendLead({
           fullName: formData.fullName,
           clinicName: formData.institution,
           email: formData.email,
@@ -56,11 +54,7 @@ export const GetQuotePage: React.FC = () => {
           formType: 'Teklif Al Formu',
           sourcePage: '/teklif-al',
           submittedAt: new Date().toISOString()
-        })
-      });
-      if (!response.ok || (await response.json())?.success !== true) {
-        throw new Error('Unconfirmed submission');
-      }
+      }, { event_category: 'Proposal', event_label: formData.specialty });
     } catch {
       submitting.current = false;
       setStatus('error');
@@ -68,12 +62,6 @@ export const GetQuotePage: React.FC = () => {
     }
 
     setStatus('success');
-    if (typeof (window as any).gtag === 'function') {
-      (window as any).gtag('event', 'generate_lead', {
-        event_category: 'Proposal',
-        event_label: formData.specialty
-      });
-    }
   };
 
   return (
