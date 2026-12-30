@@ -1050,17 +1050,17 @@ const breadcrumbHtml = page => {
 };
 
 // Rehberin yazar ve tarih satırı; değerler sayfanın kendi Article verisinden gelir (TECH-15).
-const bylineHtml = page => {
+const bylineHtml = (page, legalReview) => {
   const article = (page?.schemas ?? []).map(json => JSON.parse(json)).find(schema => schema['@type'] === 'Article');
   if (!article?.dateModified) return '';
   const day = iso => `<time datetime="${iso}">${new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso))}</time>`;
-  return `<p>Hazırlayan: <a href="${AUTHOR_PATHS.tr}">${navEscape(article.author.name)}</a> · Yayın: ${day(article.datePublished)}${article.dateModified === article.datePublished ? '' : ` · Son güncelleme: ${day(article.dateModified)}`}</p>`;
+  return `<p>Hazırlayan: <a href="${AUTHOR_PATHS.tr}">${navEscape(article.author.name)}</a>${legalReview ? ` · Hukuki inceleme: ${navEscape(legalReview)}` : ''} · Yayın: ${day(article.datePublished)}${article.dateModified === article.datePublished ? '' : ` · Son güncelleme: ${day(article.dateModified)}`}</p>`;
 };
 
 // Rehberin metni asıl sayfayla aynı sırada durur: başlık, giriş, yazar satırı, bölümler. Sıra farklı olunca
 // giriş paragrafı yer değiştiriyor ve en büyük içerik geç sayılıyordu (TECH-09). Açıklama metni sonda kalır.
 const guideBody = (route, page) => {
-  const byline = bylineHtml(page);
+  const byline = bylineHtml(page, HEALTH_TOURISM_GUIDES.find(guide => guide.path === route.path)?.tr.legalReview);
   const [, lede, rest] = ((byline || route.path.startsWith('/doktor')) && !route.article && route.content.match(/^\s*(<p>[\s\S]*?<\/p>)([\s\S]*)$/)) || [];
   return lede && { lede, byline, rest };
 };

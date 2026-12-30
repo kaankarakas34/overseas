@@ -2,7 +2,7 @@
 // Konu ayrımı: CRM yetki ayarları /blog/saglik-turizmi-crm-nasil-kurulur, reklam izni /blog/saglik-turizmi-reklam-mevzuati-2026 sayfasınındır.
 // Dayanak (30.12.2026'da okundu): 6698 sayılı Kanun madde 6, 7, 9, 10, 11, 12, 13, 16; Kurul kararları 2018/10, 2019/10, 2025/1572;
 // Kurum'un özel nitelikli veri rehberi; Kişisel Sağlık Verileri Hakkında Yönetmelik; GDPR madde 3, 9, 27, 33.
-// Hukuki destek bilgisi kullanıcı beyanıdır (30.12.2026). Metnin tek tek incelendiği söylenmedi; öyle yazılmaz.
+// Hukuki inceleme: kullanıcı 30.12.2026'da Irmak Gürer Aksöz'ün metni okuyup onayladığını bildirdi. Metin değişirse yeniden okunmalı.
 const PATH = '/blog/saglik-turizminde-kvkk-gdpr';
 const CRM = '/blog/saglik-turizmi-crm-nasil-kurulur';
 const WHATSAPP = '/blog/saglik-turizmi-whatsapp-otomasyonu';
@@ -25,7 +25,7 @@ export const PATIENT_DATA_GUIDES = [
   {
     path: PATH,
     tr: {
-      path: PATH, guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-30', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar',
+      path: PATH, guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-30', legalReview: 'Irmak Gürer Aksöz, IGA Law Firm', faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar',
       serviceName: 'Sağlık turizminde KVKK ve GDPR',
       title: 'Sağlık Turizminde KVKK ve GDPR: Hasta Verisi | Overseas',
       description: 'Sağlık turizminde KVKK ve GDPR: hasta onam formu, aydınlatma metni, yurt dışına veri aktarımı, WhatsApp, VERBİS ve veri ihlalinde yapılacaklar.',
@@ -94,7 +94,7 @@ export const PATIENT_DATA_GUIDES = [
       cta: { title: 'Başvuru yolunuzu birlikte inceleyelim', text: 'Reklam formundan CRM’e kadar hangi bilgiyi nerede topladığınızı çıkaralım. Gereksiz alanları birlikte azaltalım.', button: 'Görüşme Talep Edin' },
     },
     en: {
-      path: PATH, guide: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-30', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources',
+      path: PATH, guide: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-30', legalReview: 'Irmak Gürer Aksöz, IGA Law Firm (Turkish text)', faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources',
       serviceName: 'Patient data in health tourism',
       title: 'KVKK and GDPR in Health Tourism: Patient Data | Overseas',
       description: 'Patient data in health tourism under Turkish law (KVKK) and the GDPR: consent, privacy notices, transfers abroad, WhatsApp, registration and breaches.',
