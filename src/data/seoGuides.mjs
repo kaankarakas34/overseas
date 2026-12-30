@@ -261,6 +261,7 @@ const ABROAD_GUIDE = {
   path: ABROAD,
   tr: {
     ...TR,
+    updated: '2026-12-30',
     serviceName: 'Yurt dışı SEO rehberi',
     title: 'Yurtdışı SEO Nedir? Uluslararası SEO Rehberi',
     description: 'Yurtdışı SEO nedir, yerel SEO’dan farkı ne? Hedef ülke ve dil seçimi, kelime araştırması, yerelleştirme, rakip analizi ve sonucun ölçümü.',
@@ -297,6 +298,21 @@ const ABROAD_GUIDE = {
           ['Teknik bağlantıyı kurun', 'Her dile ayrı adres verin ve dil sürümlerini birbirine bağlayın.'],
           ['Ülke ülke ölçün', 'Search Console’da ülke filtresiyle bakın, başvuruları CRM ile eşleştirin.'],
         ],
+      },
+      {
+        id: 'ulke-dil',
+        title: 'Ülke hedefli SEO mu, dil hedefli SEO mu?',
+        intro: 'Hedefiniz bir ülkeyse sayfayı o ülkedeki kişiye, bir dilse o dili konuşan herkese yazarsınız.',
+        table: {
+          head: ['Durum', 'Dil hedefi', 'Ülke hedefi'],
+          rows: [
+            ['Örnek', 'Almanca konuşan herkes', 'Yalnız Almanya'],
+            ['Hreflang kodu', 'de', 'de-DE'],
+            ['Sayfada değişen', 'Yalnız dil', 'Dil, para birimi, uçuş, kurallar ve örnekler'],
+            ['Ne zaman seçilir?', 'Başlangıçta; ülkeler arasında cevap değişmiyorsa', 'Aynı dilde iki ülkeye farklı cevap veriyorsanız'],
+          ],
+        },
+        outro: `Çoğu klinik dille başlayabilir. Google ülkeyi alan adından (.de gibi), hreflang etiketinden, sayfadaki yerel adres ve para biriminden, o ülkedeki sitelerin verdiği bağlantılardan anlamaya çalışır. Alt klasör, alt alan adı ve ülke alan adını [çok dilli site yazısında](${SITE_PLAN}) karşılaştırdık.`,
       },
       {
         id: 'kelime',
@@ -346,6 +362,7 @@ const ABROAD_GUIDE = {
   },
   en: {
     ...EN,
+    updated: '2026-12-30',
     serviceName: 'International SEO guide',
     title: 'What Is International SEO? A Practical Guide',
     description: 'What is international SEO and how does it differ from local SEO? Choosing a country and language, keyword research, localisation, competitors and tracking.',
@@ -382,6 +399,21 @@ const ABROAD_GUIDE = {
           ['Set up the technical links', 'Give each language its own address and connect the versions.'],
           ['Measure by country', 'Use the country filter in Search Console and match inquiries with your CRM.'],
         ],
+      },
+      {
+        id: 'ulke-dil',
+        title: 'Should you target a country or a language?',
+        intro: 'If you target a country, you write for people who live there. If you target a language, you write for everyone who speaks it.',
+        table: {
+          head: ['Topic', 'Language target', 'Country target'],
+          rows: [
+            ['Example', 'Everyone who speaks German', 'Germany only'],
+            ['Hreflang code', 'de', 'de-DE'],
+            ['What changes on the page', 'Only the language', 'Language, currency, flights, rules and examples'],
+            ['When to choose it', 'At the start, if the answer is the same in each country', 'When two countries share a language but need different answers'],
+          ],
+        },
+        outro: `Most clinics can start with a language. Google looks for the country in the domain (such as .de), hreflang tags, local addresses and currency on the page, and links from sites in that country. Our [multilingual website guide](${SITE_PLAN}) compares subfolders, subdomains and country domains.`,
       },
       {
         id: 'kelime',
