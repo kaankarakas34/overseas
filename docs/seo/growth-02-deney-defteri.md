@@ -32,6 +32,8 @@ Başlangıç rakamları 22–28.12.2026 haftalık raporundan, adres bazında (T�
 
 **Mevzuat düzeltmesi (30.12):** 29 Aralık 2026 tarihli yönetmelik değişikliği nedeniyle belge rehberleri, D4 ve D11 sayfaları dahil düzeltildi. Bu bir deney değil, bilgi düzeltmesidir; 28.01 kararında dikkate alınır.
 
+**30.12'de ayrıca değişenler (deney değil, aynı gün bakılır):** `/blog/saglik-turizmi-sirketi-kurmak` 16 / 0 / 21,0; `/saglik-turizmi-tesvikleri` 17 / 0 / 69,8; `/tup-bebek-reklam-ajansi`, `/goz-klinigi-reklam-ajansi` ve `/ulkeler` 0 / 0 / yok.
+
 ## Şimdiden kapatılanlar
 
 | Hipotez | Sonuç | Karar |
