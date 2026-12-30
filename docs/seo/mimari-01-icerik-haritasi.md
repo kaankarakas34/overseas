@@ -71,7 +71,7 @@ Her küme bir hizmet sayfasına (merkez) bağlanan rehberlerden oluşur. Küme l
 - Diş: `/saglik-turizmi/dental`, `/dis-saglik-turizmi`, `/dis-klinikleri`, `/dis-fiyatlari`. Dördü de gösterim almamış (D3 sürüyor).
 - Danışmanlık: `/saglik-turizmi-danismanlik` ve `/saglik-turizmi/danismanlik-sirketleri`.
 - Acenta: dört ayrı acenta sayfası aynı aramada görünüyor.
-- İnce sayfalar: `/hizmetler/crm-otomasyon`, `/hizmetler/icerik-marka-yonetimi` (225 kelime), `/b2b-linkedin-outreach` (268 kelime).
+- İnce sayfa: `/b2b-linkedin-outreach` (268 kelime). `/hizmetler/crm-otomasyon` ve `/hizmetler/icerik-marka-yonetimi` 30.12'de “hangisi gerekli?” sayfası olarak güçlendirildi (D12).
 
 ## Yeni görev sırası
 

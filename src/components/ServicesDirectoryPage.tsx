@@ -8,7 +8,7 @@ import familyData from '../data/serviceFamilies.json';
 import { splitLinks } from '../data/healthTourismSeoPage.mjs';
 
 type Copy = {tr: string; en: string};
-type Family = {id: string; url: string; name: Copy; description: Copy; need: Copy; links: {url: string; label: Copy}[]; hub?: {intro: Copy; steps: Copy[]; outputs: Copy[]; guides: Copy; boundary: Copy}};
+type Family = {id: string; url: string; name: Copy; description: Copy; need: Copy; links: {url: string; label: Copy}[]; hub?: {title: Copy; h1: Copy; description: Copy; choose: {title: Copy; text: Copy; head: Copy[]; rows: Copy[][]}; faq: Copy[][]; intro: Copy; steps: Copy[]; outputs: Copy[]; guides: Copy; boundary: Copy}};
 const families: Family[] = familyData;
 const domain = 'https://www.overseas.marketing';
 function track(name: string, familyId: string, path: string, language: string) {
@@ -24,8 +24,8 @@ export function ServicesDirectoryPage({familyId, onOpenConsultation}: {familyId?
   const family = families.find(item => item.id === familyId);
   const path = family?.url || '/hizmetler';
   const href = (url: string) => isEn ? `${url}?lang=en` : url;
-  const title = family ? `${copy(family.name)} ${isEn ? 'Services' : 'Hizmetleri'} | Overseas Marketing` : isEn ? 'Marketing & Growth Services | Overseas Marketing' : 'Dijital Pazarlama ve Büyüme Hizmetleri | Overseas Marketing';
-  const description = family ? copy(family.description) : isEn ? 'Explore six service families: performance marketing, international SEO, GEO, web, CRM automation and brand content. Find the right starting point for your organisation.' : 'Performans pazarlama, uluslararası SEO, GEO, web, CRM otomasyonu ve içerik-markayı altı hizmet ailesinde inceleyin. Kurumunuz için doğru başlangıç alanını seçin.';
+  const title = family?.hub ? copy(family.hub.title) : isEn ? 'Marketing & Growth Services | Overseas Marketing' : 'Dijital Pazarlama ve Büyüme Hizmetleri | Overseas Marketing';
+  const description = family?.hub ? copy(family.hub.description) : isEn ? 'Explore six service families: performance marketing, international SEO, GEO, web, CRM automation and brand content. Find the right starting point for your organisation.' : 'Performans pazarlama, uluslararası SEO, GEO, web, CRM otomasyonu ve içerik-markayı altı hizmet ailesinde inceleyin. Kurumunuz için doğru başlangıç alanını seçin.';
   const lastView = useRef('');
   useEffect(() => {
     const key = `${path}:${language}`;
@@ -37,6 +37,8 @@ export function ServicesDirectoryPage({familyId, onOpenConsultation}: {familyId?
     track('growth_analysis_open', family?.id || 'all', path, language);
     onOpenConsultation();
   };
+  const rich = (value: Copy) => (splitLinks(copy(value)) as {text: string; href?: string}[]).map(part => part.href
+    ? <Link key={part.href} to={href(part.href)} className="font-semibold text-[#446CB5] underline underline-offset-4">{part.text}</Link> : part.text);
   const familyLink = (item: Family) => (
     <Link to={href(item.url)} onClick={() => track('service_family_select', item.id, path, language)} className="inline-flex items-center gap-2 font-semibold text-[#446CB5] hover:underline py-2">
       {copy(item.name)} {isEn ? 'overview' : 'merkezini incele'} <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -68,7 +70,7 @@ export function ServicesDirectoryPage({familyId, onOpenConsultation}: {familyId?
         </nav>
         <section className="max-w-4xl mb-14">
           <p className="text-sm font-semibold tracking-wide text-[#446CB5] mb-4">{isEn ? 'OVERSEAS MARKETING · SERVICE DIRECTORY' : 'OVERSEAS MARKETING · HİZMETLER'}</p>
-          <h1 className="font-['Inter_Tight'] text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-6">{family ? copy(family.name) : isEn ? 'Marketing & growth services' : 'Dijital pazarlama ve büyüme hizmetleri'}</h1>
+          <h1 className="font-['Inter_Tight'] text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-6">{family?.hub ? copy(family.hub.h1) : isEn ? 'Marketing & growth services' : 'Dijital pazarlama ve büyüme hizmetleri'}</h1>
           <p className="text-lg text-[#595F69] leading-relaxed mb-6">{family?.hub ? copy(family.hub.intro) : isEn ? 'Choose a starting point by the problem your organisation needs to solve. Advertising, search visibility, web, communication workflows and content are connected parts of the same growth plan.' : 'Kurumunuzun çözmek istediği soruna göre başlangıç alanını seçin. Reklam, arama görünürlüğü, web, iletişim akışları ve içerik aynı büyüme planının birbirine bağlı parçalarıdır.'}</p>
           <button onClick={openAnalysis} className="inline-flex items-center gap-2 rounded-xl bg-[#446CB5] hover:bg-[#345999] text-white px-6 py-3.5 font-semibold cursor-pointer">{isEn ? 'Get a Growth Analysis' : 'Büyüme Analizi Al'}<ArrowRight className="w-4 h-4" aria-hidden="true" /></button>
         </section>
@@ -110,12 +112,17 @@ export function ServicesDirectoryPage({familyId, onOpenConsultation}: {familyId?
             </div>
           </section>
         </> : family.hub && <>
+          <section className="mb-12" aria-labelledby="hangisi"><h2 id="hangisi" className="text-2xl font-bold mb-4">{copy(family.hub.choose.title)}</h2><p className="mb-6 max-w-4xl text-[#595F69] leading-relaxed">{copy(family.hub.choose.text)}</p>
+            <div className="overflow-x-auto bg-white border border-[#DDE2E8] rounded-3xl" tabIndex={0} role="region" aria-labelledby="hangisi"><table className="w-full min-w-[640px] text-left leading-relaxed"><thead><tr>{family.hub.choose.head.map(cell => <th key={cell.tr} scope="col" className="px-6 py-4 font-bold">{copy(cell)}</th>)}</tr></thead>
+              <tbody>{family.hub.choose.rows.map(row => <tr key={row[0].tr} className="border-t border-[#DDE2E8] align-top">{row.map((cell, index) => <td key={cell.tr} className={`px-6 py-4 ${index ? 'text-[#595F69]' : 'font-semibold'}`}>{rich(cell)}</td>)}</tr>)}</tbody></table></div>
+          </section>
           <section className="grid lg:grid-cols-2 gap-8 mb-12">
             <div className="bg-white border border-[#DDE2E8] rounded-3xl p-8"><h2 className="text-2xl font-bold mb-5">{isEn ? 'How we structure the work' : 'Çalışmayı nasıl kurguluyoruz?'}</h2><ol className="list-decimal pl-5 space-y-4 text-[#595F69] leading-relaxed">{family.hub.steps.map(step => <li key={step.tr}>{copy(step)}</li>)}</ol></div>
             <div className="bg-white border border-[#DDE2E8] rounded-3xl p-8"><h2 className="text-2xl font-bold mb-5">{isEn ? 'Outputs we plan together' : 'Birlikte planladığımız çıktılar'}</h2><ul className="space-y-4 text-[#595F69]">{family.hub.outputs.map(output => <li key={output.tr} className="flex items-start gap-3"><CheckCircle2 className="w-5 h-5 text-[#446CB5] shrink-0" aria-hidden="true" />{copy(output)}</li>)}</ul></div>
           </section>
-          <section className="mb-12"><h2 className="text-2xl font-bold mb-5">{isEn ? 'Explore the related services' : 'İlgili alt hizmetleri inceleyin'}</h2><div className="grid sm:grid-cols-2 gap-4">{family.links.map(link => <Link key={link.url} to={href(link.url)} className="bg-white border border-[#DDE2E8] rounded-2xl p-5 font-semibold text-[#446CB5] flex items-center justify-between gap-4 hover:underline">{copy(link.label)}<ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" /></Link>)}</div><p className="mt-6 max-w-4xl text-[#595F69] leading-relaxed">{(splitLinks(copy(family.hub.guides)) as {text: string; href?: string}[]).map(part => part.href ? <Link key={part.href} to={href(part.href)} className="font-semibold text-[#446CB5] underline underline-offset-4">{part.text}</Link> : part.text)}</p></section>
+          <section className="mb-12"><h2 className="text-2xl font-bold mb-5">{isEn ? 'Explore the related services' : 'İlgili alt hizmetleri inceleyin'}</h2><div className="grid sm:grid-cols-2 gap-4">{family.links.map(link => <Link key={link.url} to={href(link.url)} className="bg-white border border-[#DDE2E8] rounded-2xl p-5 font-semibold text-[#446CB5] flex items-center justify-between gap-4 hover:underline">{copy(link.label)}<ArrowRight className="w-4 h-4 shrink-0" aria-hidden="true" /></Link>)}</div><p className="mt-6 max-w-4xl text-[#595F69] leading-relaxed">{rich(family.hub.guides)}</p></section>
           <section className="mb-12 max-w-4xl"><h2 className="text-2xl font-bold mb-4">{isEn ? 'Scope and working boundaries' : 'Kapsam ve çalışma sınırları'}</h2><p className="text-[#595F69] leading-relaxed">{copy(family.hub.boundary)}</p></section>
+          <section className="mb-12 max-w-4xl"><h2 className="text-2xl font-bold mb-5">{isEn ? 'Frequently asked questions' : 'Sık sorulan sorular'}</h2><div className="space-y-6">{family.hub.faq.map(([question, answer]) => <div key={question.tr}><h3 className="text-lg font-bold mb-2">{copy(question)}</h3><p className="text-[#595F69] leading-relaxed">{copy(answer)}</p></div>)}</div></section>
           <section className="bg-white border border-[#DDE2E8] rounded-3xl p-6 sm:p-8 mb-12">
             <h2 className="text-xl font-bold mb-4">{isEn ? 'Specialty & Market Integrations' : 'Bağlantılı Klinik Branşlar ve Hedef Pazarlar'}</h2>
             <div className="grid sm:grid-cols-2 gap-4">

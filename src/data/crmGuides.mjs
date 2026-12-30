@@ -406,7 +406,7 @@ const LEADS_GUIDE = {
           ['Gündüzü ve geceyi ayırın', 'Hastanın ülkesindeki saate göre bakın. Gece gelen başvuru birikiyorsa vardiyayı veya ilk mesajdaki süre bilgisini değiştirin.'],
           ['Geciken payı izleyin', 'Kendi hedefinizi aşan başvuruların oranı, ortancanın gizlediği sorunu gösterir.'],
         ],
-        outro: `Yetki belgeli kuruluşlar için resmî bir sınır da var: değerlendirmede “yeterli” sayılmak için taleplerin %90’ından fazlası iki iş günü (48 saat) içinde yanıtlanmalıdır. Bütün ölçütler [uluslararası hasta departmanı rehberinde](${UNIT}). 48 saati hedef olarak almayın; kişi aynı gün başka kliniklere de yazıyor olabilir.`,
+        outro: `USHAŞ, yetki belgeli kuruluşların yanıt süresini de izler. Eski EK-2’de “yeterli” sayılmak için taleplerin %90’ından fazlasının iki iş günü (48 saat) içinde yanıtlanması gerekiyordu; ek 29 Aralık 2026’da kalktı, yeni ölçütler portalda ilan edilecek. Ayrıntısı [uluslararası hasta departmanı rehberinde](${UNIT}). 48 saati hedef olarak almayın; kişi aynı gün başka kliniklere de yazıyor olabilir.`,
       },
       {
         id: 'reklam-ve-sayfa',
@@ -455,7 +455,8 @@ const LEADS_GUIDE = {
       ['Kalite verisini reklam platformuna gönderebilir miyiz?', 'Tedavi, tanı veya hastayla ilgili sağlık bilgisi göndermeyin. Toplam sayıları kendi raporunuzda reklam harcamasıyla karşılaştırmak daha güvenli bir başlangıçtır.'],
     ],
     sources: [
-      ['Resmî Gazete 32882, yönetmelik ekleri (EK-2 değerlendirme ölçütleri)', EK2],
+      ['Resmî Gazete 33475, 29 Aralık 2026: EK-2’yi kaldıran değişiklik', 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm'],
+      ['Resmî Gazete 32882, yönetmelik ekleri (kaldırılan EK-2 ölçütleri)', EK2],
       ['Google Analytics: kişisel bilgi göndermeme (İngilizce)', PII],
       ['KVKK: 6698 sayılı Kanun, madde 6 ve 11 (İngilizce metin)', KVKK],
     ],
@@ -551,7 +552,7 @@ const LEADS_GUIDE = {
           ['Separate day and night', 'Look at the time in the patient’s country. If night inquiries pile up, change the shift or state the expected reply time in the first message.'],
           ['Watch the late share', 'The share of inquiries that miss your own target reveals problems the median hides.'],
         ],
-        outro: `Authorised providers also have an official limit. To be rated “sufficient”, they must answer more than 90% of requests within two working days (48 hours). All the criteria are in our [international patient department guide](${UNIT}). Do not treat 48 hours as a goal; the person may be writing to other clinics the same day.`,
+        outro: `USHAŞ also monitors the response time of authorised providers. The old Annex 2 asked for more than 90% of requests to be answered within two working days (48 hours). It was repealed on 29 December 2026, and new criteria will be announced on the portal. Details are in our [international patient department guide](${UNIT}). Do not treat 48 hours as a goal; the person may be writing to other clinics the same day.`,
       },
       {
         id: 'reklam-ve-sayfa',
@@ -600,7 +601,8 @@ const LEADS_GUIDE = {
       ['Can we send quality data to ad platforms?', 'Do not send treatments, diagnoses or other patient health information. Comparing totals with ad spend in your own report is a safer place to start.'],
     ],
     sources: [
-      ['Official Gazette 32882, annexes to the regulation (Annex 2, Turkish)', EK2],
+      ['Official Gazette 33475, 29 December 2026: amendment that repealed Annex 2 (Turkish)', 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm'],
+      ['Official Gazette 32882, annexes to the regulation (repealed Annex 2, Turkish)', EK2],
       ['Google Analytics: avoid sending personal information', PII],
       ['Turkish data protection law no. 6698, articles 6 and 11', KVKK],
     ],

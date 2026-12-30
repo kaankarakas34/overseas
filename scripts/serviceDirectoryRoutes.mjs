@@ -5,6 +5,7 @@ const escape = value => value.replaceAll('&', '&amp;').replaceAll('<', '&lt;').r
 const p = value => `<p>${escape(value)}</p>`;
 const list = (items, ordered = false) => `<${ordered ? 'ol' : 'ul'}>${items.map(item => `<li>${escape(item.tr)}</li>`).join('')}</${ordered ? 'ol' : 'ul'}>`;
 const link = (url, label) => `<a href="${escape(url)}">${escape(label)}</a>`;
+const rich = value => splitLinks(value).map(part => part.href ? link(part.href, part.text) : escape(part.text)).join('');
 const ecosystemLinks = `<section><h2>Entegre Ekosistem: Klinik Branşlar ve Hedef Pazarlar</h2><p>Hizmetlerimiz; hedeflediğiniz klinik branş ve coğrafi pazar regülasyonlarına göre uçtan uca uyarlanır.</p><p>${link('/sektorler', 'Klinik Branşlar Merkezi (altı branş)')} | ${link('/ulkeler', 'Hedef Pazarlar ve Ülke Koridorları')} | ${link('/blog', 'Bilgi Merkezi ve Rehberler')}</p></section>`;
 const analysis = `<section><h2>Kurumunuzun başlangıç noktasını birlikte belirleyelim</h2>${p('Hedef pazarlarınızı, mevcut kanallarınızı ve başvuru takip sürecinizi paylaşın. Mevcut durumunuza göre hizmet kapsamını ve öncelikleri birlikte değerlendirelim.')}${link('/teklif-al', 'Büyüme Analizi Al')}</section>`;
 export const serviceDirectoryRoutes = [
@@ -17,9 +18,9 @@ export const serviceDirectoryRoutes = [
   },
   ...families.filter(family => family.hub).map(family => ({
     path: family.url,
-    title: `${family.name.tr} Hizmetleri | Overseas Marketing`,
-    description: family.description.tr,
-    h1: family.name.tr,
-    content: `${link('/hizmetler', 'Tüm hizmet aileleri')}${p(family.hub.intro.tr)}<section><h2>Çalışmayı nasıl kurguluyoruz?</h2>${list(family.hub.steps,true)}</section><section><h2>Birlikte planladığımız çıktılar</h2>${list(family.hub.outputs)}</section><section><h2>İlgili alt hizmetleri inceleyin</h2><ul>${family.links.map(item => `<li>${link(item.url,item.label.tr)}</li>`).join('')}</ul><p>${splitLinks(family.hub.guides.tr).map(part => part.href ? link(part.href, part.text) : escape(part.text)).join('')}</p></section><section><h2>Kapsam ve çalışma sınırları</h2>${p(family.hub.boundary.tr)}</section>${ecosystemLinks}${analysis}`,
+    title: family.hub.title.tr,
+    description: family.hub.description.tr,
+    h1: family.hub.h1.tr,
+    content: `${link('/hizmetler', 'Tüm hizmet aileleri')}${p(family.hub.intro.tr)}<section><h2>${escape(family.hub.choose.title.tr)}</h2>${p(family.hub.choose.text.tr)}<table><thead><tr>${family.hub.choose.head.map(cell => `<th scope="col">${escape(cell.tr)}</th>`).join('')}</tr></thead><tbody>${family.hub.choose.rows.map(row => `<tr>${row.map(cell => `<td>${rich(cell.tr)}</td>`).join('')}</tr>`).join('')}</tbody></table></section><section><h2>Çalışmayı nasıl kurguluyoruz?</h2>${list(family.hub.steps,true)}</section><section><h2>Birlikte planladığımız çıktılar</h2>${list(family.hub.outputs)}</section><section><h2>İlgili alt hizmetleri inceleyin</h2><ul>${family.links.map(item => `<li>${link(item.url,item.label.tr)}</li>`).join('')}</ul><p>${rich(family.hub.guides.tr)}</p></section><section><h2>Kapsam ve çalışma sınırları</h2>${p(family.hub.boundary.tr)}</section><section><h2>Sık sorulan sorular</h2>${family.hub.faq.map(([question, answer]) => `<h3>${escape(question.tr)}</h3>${p(answer.tr)}`).join('')}</section>${ecosystemLinks}${analysis}`,
   })),
 ];

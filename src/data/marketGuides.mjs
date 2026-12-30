@@ -505,7 +505,7 @@ const WORLD_GUIDE = {
 const DIFFERENCE_GUIDE = {
   path: DIFFERENCE,
   tr: {
-    ...TR,
+    ...TR, updated: '2026-12-30',
     serviceName: 'Acenta ve aracı kuruluş farkı',
     title: 'Seyahat Acentası ile Aracı Kuruluş Farkı Nedir?',
     description: 'Seyahat acentası ile sağlık turizmi aracı kuruluşu arasındaki fark: hangi belge ne için gerekir, kim neyi yapabilir, klinik neyi kontrol etmeli?',
@@ -552,7 +552,7 @@ const DIFFERENCE_GUIDE = {
         steps: [
           ['Unvanı alın', 'Marka adı yetmez. Belgedeki ticari unvanı isteyin.'],
           ['Belgeyi listeden doğrulayın', 'Aracı kuruluş için USHAŞ’ın, seyahat acentası için TÜRSAB’ın kaydına bakın.'],
-          ['Şubeyi sorun', 'Her şube için ayrı yetki belgesi gerekir.'],
+          ['Şubeyi sorun', 'Aracı kuruluşun belgesi şubelerini de kapsar. Görüştüğünüz şubenin gerçekten o şirkete ait olduğunu sicil kaydından kontrol edin.'],
           ['Teklifi okuyun', 'Tedavi, konaklama ve danışmanlık ayrı kalemlerde mi?'],
           ['Sözleşmeye yazın', 'Belge askıya alınırsa iş birliği ne olacak?'],
         ],
@@ -578,7 +578,7 @@ const DIFFERENCE_GUIDE = {
     cta: { title: 'İş bölümünüzü birlikte netleştirelim', text: 'Klinik, acenta veya aracı kuruluş olduğunuzu ve bugün hangi işi yaptığınızı yazın.', button: 'Ön Görüşme Al' },
   },
   en: {
-    ...EN,
+    ...EN, updated: '2026-12-30',
     serviceName: 'Travel agency or health tourism facilitator',
     title: 'Travel Agency or Health Tourism Facilitator?',
     description: 'How a travel agency differs from a health tourism facilitator in Turkey: which document covers what, who may do which job and what clinics should check.',
@@ -625,7 +625,7 @@ const DIFFERENCE_GUIDE = {
         steps: [
           ['Get the legal name', 'A brand name is not enough. Ask for the title on the document.'],
           ['Verify it on the list', 'Check USHAŞ for facilitators and TÜRSAB for travel agencies.'],
-          ['Ask about branches', 'Each branch needs its own authorisation.'],
+          ['Ask about branches', 'A facilitator’s authorisation also covers its branches. Check in the trade registry that the branch really belongs to that company.'],
           ['Read the quote', 'Are treatment, accommodation and advice separate items?'],
           ['Put it in the contract', 'What happens if the authorisation is suspended?'],
         ],
@@ -655,7 +655,7 @@ const DIFFERENCE_GUIDE = {
 const TRAVEL_GUIDE = {
   path: TRAVEL,
   tr: {
-    ...TR,
+    ...TR, updated: '2026-12-30',
     serviceName: 'Seyahat acentaları için sağlık turizmi rehberi',
     title: 'Seyahat Acentaları Sağlık Turizmine Nasıl Girer?',
     description: 'Seyahat acentaları için sağlık turizmi: ortak olarak mı, aracı kuruluş olarak mı çalışmalı? Gereken hazırlık, ekip, riskler ve ilk 90 gün planı.',
@@ -719,14 +719,14 @@ const TRAVEL_GUIDE = {
     faq: [
       ['Seyahat acentası belgemiz sağlık turizmi için yeterli mi?', `Yalnız seyahat hizmeti satıyorsanız evet. Hastayı tesisle buluşturuyorsanız aracı kuruluş belgesi gerekir. İki belgenin farkı [burada](${DIFFERENCE}).`],
       ['Klinikle komisyonla mı çalışmalıyız?', 'Hizmetinizin bedelini açık bir kalem olarak yazmak daha güvenlidir. Hasta yönlendirme karşılığı ödeme için önce hukuk danışmanınıza sorun.'],
-      ['Sağlık turizmi için ayrı site açmalı mıyız?', 'Aracı kuruluş olursanız yabancı dil seçeneği olan ve unvanı belgeyle uyumlu bir site zorunludur. Tur satışından ayrı bir bölüm de hastanın işini kolaylaştırır.'],
+      ['Sağlık turizmi için ayrı site açmalı mıyız?', 'Yurt dışına sağlık turizmi tanıtımı ayrı bir site veya sosyal medya hesabı ister. Aracı kuruluşun internet adresi ticari unvanını veya işletme adını taşımalı, yetki belgesi de yayımlanmalıdır. Tur satışından ayrı bir bölüm de hastanın işini kolaylaştırır.'],
     ],
     sources: src('tr', 'reg', 'law'),
     related: { title: 'Bundan sonra', text: `Bir aracı kuruluşun günlük işini [sağlık turizmi acentaları](${AGENCIES}) sayfasında, tanıtımını [aracı kuruluş pazarlama](${FACILITATOR_MARKETING}) sayfasında bulabilirsiniz.` },
     cta: { title: 'Acentanız için ilk adımı konuşalım', text: 'Belgenizi, çalıştığınız ülkeleri ve bugün bir klinikle iş yapıp yapmadığınızı yazın.', button: 'Ön Görüşme Al' },
   },
   en: {
-    ...EN,
+    ...EN, updated: '2026-12-30',
     serviceName: 'Health tourism for travel agencies',
     title: 'Health Tourism for Travel Agencies in Turkey',
     description: 'Health tourism for travel agencies in Turkey: work as a partner or become an authorised facilitator? Preparation, staff, risks and a 90-day plan.',
@@ -790,7 +790,7 @@ const TRAVEL_GUIDE = {
     faq: [
       ['Is our travel agency licence enough?', `Yes, if you only sell travel services. If you connect patients with a facility, you need a facilitator authorisation. See [how the two differ](${DIFFERENCE}).`],
       ['Should we work with the clinic on commission?', 'It is safer to show the price of your service as a clear item. Ask your legal adviser before accepting payment for referrals.'],
-      ['Do we need a separate website?', 'A facilitator must have a website with a foreign language option and a name that matches the authorisation. A section separate from tours also helps patients.'],
+      ['Do we need a separate website?', 'Promoting health tourism abroad requires a separate website or social media account. A facilitator’s web address must carry its trade or business name, and the authorisation must be published. A section separate from tours also helps patients.'],
     ],
     sources: src('en', 'reg', 'law'),
     related: { title: 'What comes next', text: `See the daily work of a facilitator in [health tourism agencies](${AGENCIES}) and its promotion in [facilitator marketing](${FACILITATOR_MARKETING}).` },

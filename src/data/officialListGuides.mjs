@@ -5,6 +5,9 @@
 
 const RULE = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm';
 const ANNEX = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2-1.pdf';
+const AMENDMENT = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm';
+const INSPECTION = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-2.htm';
+const NEW_ANNEXES = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3-1.pdf';
 const PROMO = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
 const FACILITIES = 'https://shgmturizmdb.saglik.gov.tr/TR-76664/yetkili-saglik-tesisleri.html';
 const AGENTS = 'https://healthturkiye.gov.tr/tr/agency';
@@ -37,15 +40,15 @@ const EN = { guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide'
 const RULES_2026 = {
   path: '/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026',
   tr: {
-    ...TR,
+    ...TR, updated: '2026-12-30',
     serviceName: 'Sağlık turizmi mevzuatı 2026 özeti',
     title: 'Sağlık Bakanlığı Sağlık Turizmi Mevzuatı 2026 Özeti',
-    description: 'Sağlık Bakanlığı sağlık turizmi mevzuatı 2026: yürürlükteki iki yönetmelik, kalkan eski kurallar, hangi işte hangi madde ve yıl sonu kontrol listesi.',
+    description: 'Sağlık Bakanlığı sağlık turizmi mevzuatı 2026: yürürlükteki iki yönetmelik, kalkan eski kurallar, 29 Aralık değişikliği ve hangi işte hangi madde geçerli.',
     h1: 'Sağlık Bakanlığı sağlık turizmi mevzuatı 2026: hangi kural geçerli?',
-    lede: 'İnternette hâlâ 2017 ve 2023 tarihli kuralları anlatan sayfalar var. İkisi de yürürlükten kalktı.',
+    lede: 'İnternette hâlâ 2017 ve 2023 tarihli kuralları anlatan sayfalar var. İkisi de yürürlükten kalktı. Son değişiklik ise 29 Aralık 2026’da yayımlandı.',
     answer: {
       title: 'Kısa cevap',
-      text: 'Sağlık turizminde 2026’da iki temel yönetmelik geçerlidir. 26 Nisan 2025 tarihli yönetmelik yetki belgesini, sağlık turizmi birimini, kaydı ve denetimi düzenler. 12 Kasım 2025 tarihli yönetmelik sağlıkta tanıtımı düzenler. 2017 tarihli sağlık turizmi ve 2023 tarihli tanıtım yönetmelikleri yürürlükten kalkmıştır.',
+      text: 'Sağlık turizminde 2026’da iki temel yönetmelik geçerlidir. 26 Nisan 2025 tarihli yönetmelik yetki belgesini, sağlık turizmi birimini, kaydı ve denetimi düzenler; 29 Aralık 2026’da değiştirildi. 12 Kasım 2025 tarihli yönetmelik sağlıkta tanıtımı düzenler. 2017 tarihli sağlık turizmi ve 2023 tarihli tanıtım yönetmelikleri yürürlükten kalkmıştır.',
     },
     sections: [
       {
@@ -54,7 +57,8 @@ const RULES_2026 = {
         table: {
           head: ['Konu', 'Artık geçerli olmayan', 'Bugün geçerli olan'],
           rows: [
-            ['Sağlık turizmi faaliyeti', '13 Temmuz 2017 tarihli yönetmelik', '26 Nisan 2025, sayı 32882'],
+            ['Sağlık turizmi faaliyeti', '13 Temmuz 2017 tarihli yönetmelik', '26 Nisan 2025, sayı 32882; 29 Aralık 2026 değişikliğiyle'],
+            ['Sağlık tesisi ve aracı kuruluş denetimi', '17 Kasım 2023 tarihli yönetmelik (31 Aralık 2026’ya kadar)', '29 Aralık 2026, sayı 33475; 1 Ocak 2027’de yürürlüğe giriyor'],
             ['Sağlıkta tanıtım ve bilgilendirme', '29 Temmuz 2023 tarihli yönetmelik', '12 Kasım 2025, sayı 33075'],
           ],
         },
@@ -93,15 +97,18 @@ const RULES_2026 = {
       },
       {
         id: 'yil-sonu',
-        title: '31 Aralık 2026’dan önce ne kontrol edilmeli?',
-        intro: 'Hastane, tıp merkezi, tıbbi laboratuvar ve diyaliz merkezi için TÜSKA akreditasyonu; diğer tesisler için Bakanlık sertifikası aranıyor. Metindeki son tarih 31 Aralık 2026.',
-        bullets: [
-          'Akreditasyon veya sertifikanız tamam mı, belgesi elinizde mi?',
-          'Tamam değilse başvurunuzun hangi aşamada olduğunu gösteren yazı var mı?',
-          'Bakanlığın süre uzatımı duyurusu yayımlandı mı? 26 Aralık 2026’da baktığımızda böyle bir duyuru görmedik.',
-          'Belge askıya alınırsa randevusu olan hastalara ne söyleyeceksiniz?',
-          'Reklamlarınız, yetkinizin sürdüğü günlerle sınırlı mı?',
-        ],
+        title: '29 Aralık 2026 değişikliğinden sonra hangi tarihler önemli?',
+        intro: 'Akreditasyon için yıl sonunda dolacak süre uzatıldı. Takviminize yazılacak tarihler bunlar:',
+        table: {
+          head: ['Tarih', 'Kim?', 'Ne yapılmalı?'],
+          rows: [
+            ['1 Ocak 2027', 'Tesis ve aracı kuruluş', 'Yeni denetim yönetmeliği yürürlüğe giriyor'],
+            ['1 Temmuz 2027', 'Bugün belgesi olan tesis ve aracı kuruluş', 'Kayıtlı elektronik posta (KEP) adresi alıp portala bildirmek'],
+            ['1 Temmuz 2027', 'Bugün belgesi olan aracı kuruluş', 'Personel eğitimini tamamlamak; sağlık tesisi izlenimi veren adı veya markayı değiştirmek'],
+            ['1 Temmuz 2028', 'Sağlık tesisi', 'Hastane, tıp merkezi, tıbbi laboratuvar ve diyaliz merkezinde TÜSKA akreditasyonu; diğerlerinde Bakanlık sertifikası'],
+            ['1 Ocak 2032', 'Bugün belgesi olan aracı kuruluş', 'Belgeyi yenilemiş olmak; başvuru en az 60 gün önce'],
+          ],
+        },
         outro: 'Kendi durumunuzu İl Sağlık Müdürlüğü’ne yazılı sorun. Telefonla alınan bilgi dosyaya girmez.',
       },
       {
@@ -125,13 +132,13 @@ const RULES_2026 = {
         table: {
           head: ['Durum', 'Yaptırım'],
           rows: [
-            ['Belgesiz tesis, ilk tespit', 'Hizmet durdurulur; en az 250 bin TL olmak üzere önceki ayın brüt gelirinin yüzde 5’i kadar ceza ve suç duyurusu'],
+            ['Belgesiz tesis, ilk tespit', 'Hizmet durdurulur; en az 451.544 TL olmak üzere önceki ayın brüt gelirinin yüzde 5’i kadar ceza ve suç duyurusu'],
             ['Belgesiz tesis, üçüncü tespit', 'Ruhsat veya faaliyet izni iptal edilir'],
-            ['Belgesiz aracı', 'Faaliyet durdurulur, en az 250 bin TL ceza ve suç duyurusu'],
+            ['Belgesiz aracı', 'Faaliyet durdurulur, en az 451.544 TL ceza ve suç duyurusu'],
             ['Belgesiz aracıyla çalışan tesis, ilk tespit', 'Sağlık turizmi faaliyeti üç ay durdurulur'],
           ],
         },
-        outro: 'Tutarlar formdaki alt sınırdır ve her yıl artar. Güncel rakamı İl Sağlık Müdürlüğü’nden veya avukatınızdan öğrenin.',
+        outro: 'Tutarlar 29 Aralık 2026’da yenilenen formlardaki alt sınırdır ve her yıl artar. Güncel rakamı İl Sağlık Müdürlüğü’nden veya avukatınızdan öğrenin.',
       },
       {
         id: 'takip',
@@ -147,20 +154,22 @@ const RULES_2026 = {
     ],
     faq: [
       ['2023 tarihli tanıtım yönetmeliği hâlâ geçerli mi?', 'Hayır. 12 Kasım 2025’te yayımlanan yeni yönetmelikle yürürlükten kaldırıldı.'],
-      ['2026’da yeni bir sağlık turizmi yönetmeliği çıktı mı?', '25 Aralık 2026’da yaptığımız aramada 2025 metinlerinin yerine geçen yeni bir yönetmelik bulmadık. İşlem yapmadan önce Resmî Gazete’den yeniden kontrol edin.'],
+      ['2026’da yeni bir sağlık turizmi yönetmeliği çıktı mı?', `Yeni bir yönetmelik çıkmadı, 2025 metni 29 Aralık 2026’da değiştirildi. Akreditasyon süresi, aracı kuruluş belgesinin geçerliliği ve şube kuralı değişti; önceki ve yeni kuralı yan yana [yönetmelik rehberinde](${DETAIL}#degisiklik-2026) yazdık.`],
       ['Yurt dışına reklam hedeflemesinde Türkiye’yi seçmemek yeterli mi?', 'Hayır. Yetki belgesi, ayrı mecra, Türkçe dışındaki dil ve zorunlu bilgiler de gerekir.'],
       ['Reklam ajansının yetki belgesi olması gerekir mi?', 'Yalnız kuruma tanıtım hizmeti veriyorsa gerekmez; [sağlık turizmi reklam ajansı](/) olarak biz bu gruptayız. Hastaya tedavi organizasyonu, konaklama veya transfer sunuyorsa durum değişir.'],
     ],
     sources: [
       ['Resmî Gazete 32882, 26 Nisan 2025: Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik', RULE],
-      ['Aynı yönetmeliğin ekleri: belge listeleri ve denetim formları', ANNEX],
+      ['Resmî Gazete 33475, 29 Aralık 2026: yönetmelikte değişiklik yapan metin', AMENDMENT],
+      ['29 Aralık 2026’da yenilenen ekler: EK-1/A, EK-1/B, EK-3/B, EK-4 ve EK-5', NEW_ANNEXES],
+      ['Resmî Gazete 33475, 29 Aralık 2026: Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik', INSPECTION],
       ['Resmî Gazete 33075, 12 Kasım 2025: Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği', PROMO],
     ],
     related: { title: 'Ayrıntıya geçin', text: `Maddelerin açıklaması [sağlık turizmi yönetmeliği](${DETAIL}) rehberinde, reklamın bütün şartları [reklam mevzuatı](${AD_RULES}) yazısında.` },
     cta: { title: 'Tanıtımınızı bu listeyle birlikte kontrol edelim', text: 'Yetki belgenizi, sitenizi ve yayındaki reklamlarınızı getirin; eksik görünen yeri işaretleyelim. Son hukuki kontrol avukatınızındır.', button: 'Strateji görüşmesi planla' },
   },
   en: {
-    ...EN,
+    ...EN, updated: '2026-12-30',
     serviceName: 'Health tourism rules in 2026',
     title: 'Turkish Ministry of Health Tourism Rules in 2026',
     description: 'Turkish health tourism rules in 2026: the two regulations in force, the old ones they replaced, which article covers which task and a year-end checklist.',
@@ -177,7 +186,8 @@ const RULES_2026 = {
         table: {
           head: ['Topic', 'No longer in force', 'In force today'],
           rows: [
-            ['Health tourism activity', 'Regulation of 13 July 2017', '26 April 2025, no. 32882'],
+            ['Health tourism activity', 'Regulation of 13 July 2017', '26 April 2025, no. 32882, as amended on 29 December 2026'],
+            ['Inspection of facilities and facilitators', 'Regulation of 17 November 2023 (until 31 December 2026)', '29 December 2026, no. 33475; in force from 1 January 2027'],
             ['Promotion and information in healthcare', 'Regulation of 29 July 2023', '12 November 2025, no. 33075'],
           ],
         },
@@ -216,15 +226,18 @@ const RULES_2026 = {
       },
       {
         id: 'yil-sonu',
-        title: 'What should you check before 31 December 2026?',
-        intro: 'Hospitals, medical centres, medical laboratories and dialysis centres need TÜSKA accreditation; other facilities need a Ministry certificate. The deadline in the text is 31 December 2026.',
-        bullets: [
-          'Is your accreditation or certificate complete, and do you have the document?',
-          'If not, do you have a letter showing the stage of your application?',
-          'Has the Ministry announced an extension? We saw none when we checked on 26 December 2026.',
-          'If the certificate is suspended, what will you tell patients with appointments?',
-          'Do your ads run only while you are authorised?',
-        ],
+        title: 'Which dates matter after the amendment of 29 December 2026?',
+        intro: 'The accreditation deadline at the end of the year was extended. These dates belong in your calendar:',
+        table: {
+          head: ['Date', 'Who?', 'What to do'],
+          rows: [
+            ['1 January 2027', 'Facilities and facilitators', 'The new inspection regulation takes effect'],
+            ['1 July 2027', 'Facilities and facilitators authorised today', 'Get a registered e-mail (KEP) address and report it on the portal'],
+            ['1 July 2027', 'Facilitators authorised today', 'Complete staff training; change any name or brand that suggests a health facility'],
+            ['1 July 2028', 'Health facilities', 'TÜSKA accreditation for hospitals, medical centres, medical laboratories and dialysis centres; a Ministry certificate for others'],
+            ['1 January 2032', 'Facilitators authorised today', 'Have the certificate renewed; apply at least 60 days earlier'],
+          ],
+        },
         outro: 'Ask the Provincial Health Directorate about your case in writing. Information by phone leaves nothing in the file.',
       },
       {
@@ -248,13 +261,13 @@ const RULES_2026 = {
         table: {
           head: ['Case', 'Penalty'],
           rows: [
-            ['Unauthorised facility, first finding', 'Service stopped; a fine of 5 per cent of the previous month’s gross income, at least TRY 250,000, and a criminal complaint'],
+            ['Unauthorised facility, first finding', 'Service stopped; a fine of 5 per cent of the previous month’s gross income, at least TRY 451,544, and a criminal complaint'],
             ['Unauthorised facility, third finding', 'Licence or operating permit cancelled'],
-            ['Unauthorised facilitator', 'Activity stopped, a fine of at least TRY 250,000 and a criminal complaint'],
+            ['Unauthorised facilitator', 'Activity stopped, a fine of at least TRY 451,544 and a criminal complaint'],
             ['Facility working with an unauthorised facilitator, first finding', 'Health tourism activity suspended for three months'],
           ],
         },
-        outro: 'The amounts are the minimums in the forms and rise every year. Ask the Provincial Health Directorate or your lawyer for the current figure.',
+        outro: 'The amounts are the minimums in the forms renewed on 29 December 2026 and rise every year. Ask the Provincial Health Directorate or your lawyer for the current figure.',
       },
       {
         id: 'takip',
@@ -270,13 +283,15 @@ const RULES_2026 = {
     ],
     faq: [
       ['Is the 2023 promotion regulation still in force?', 'No. The new regulation published on 12 November 2025 repealed it.'],
-      ['Was a new health tourism regulation issued in 2026?', 'Our search on 25 December 2026 found none replacing the 2025 texts. Check the Official Gazette again before you act.'],
+      ['Was a new health tourism regulation issued in 2026?', `No new one, but the 2025 text was amended on 29 December 2026. The accreditation deadline, the validity of the facilitator certificate and the branch rule changed. We list the old and new rules side by side in the [regulation guide](${DETAIL}#degisiklik-2026).`],
       ['Is it enough not to select Turkey in ad targeting?', 'No. You also need the certificate, a separate channel, a language other than Turkish and the required information.'],
       ['Does an advertising agency need an authorisation certificate?', 'Not if it only provides promotion for the organisation; as a [medical tourism advertising agency](/), we are in this group. If it offers patients treatment organisation, accommodation or transfer, the situation changes.'],
     ],
     sources: [
       ['Official Gazette 32882, 26 April 2025: Regulation on International Health Tourism and Tourist Health (Turkish)', RULE],
-      ['Annexes to the same regulation: document lists and inspection forms (Turkish)', ANNEX],
+      ['Official Gazette 33475, 29 December 2026: amendment to the regulation (Turkish)', AMENDMENT],
+      ['Annexes renewed on 29 December 2026: 1/A, 1/B, 3/B, 4 and 5 (Turkish)', NEW_ANNEXES],
+      ['Official Gazette 33475, 29 December 2026: regulation on the inspection of health services (Turkish)', INSPECTION],
       ['Official Gazette 33075, 12 November 2025: Regulation on Promotion and Information in Health Services (Turkish)', PROMO],
     ],
     related: { title: 'Go into detail', text: `Articles are explained in the [health tourism regulation](${DETAIL}) guide, and all advertising conditions in [advertising rules](${AD_RULES}).` },

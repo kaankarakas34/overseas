@@ -54,16 +54,18 @@ const en = { guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide'
 const SOURCES_TR = [
   ['Resmî Gazete, 26 Nisan 2025, sayı 32882: Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik', REGULATION],
   ['Aynı yönetmeliğin ekleri: başvuru belgeleri, performans kriterleri ve denetim formları', ANNEXES],
+  ['Resmî Gazete, 29 Aralık 2026, sayı 33475: yönetmelikte ve eklerinde değişiklik', 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm'],
 ];
 const SOURCES_EN = [
   ['Official Gazette, 26 April 2025, no. 32882: Regulation on International Health Tourism and Tourist Health', REGULATION],
   ['Annexes to the same regulation: application documents, performance criteria and inspection forms', ANNEXES],
+  ['Official Gazette, 29 December 2026, no. 33475: amendment to the regulation and its annexes', 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm'],
 ];
 
 const HOW_TO = {
   path: '/saglik-turizmi/nasil-yapilir',
   tr: {
-    ...tr,
+    ...tr, updated: '2026-12-30',
     serviceName: 'Sağlık turizmi yapma adımları',
     title: 'Sağlık Turizmi Nasıl Yapılır? İzinden Hasta Kabulüne',
     description: 'Klinik ve hastaneler için sağlık turizmi adımları: yetki belgesi süreleri, sağlık turizmi birimi, hasta başvuru akışı, belgeler ve reklamın sırası.',
@@ -116,15 +118,15 @@ const HOW_TO = {
             ['Belgenin düzenlenmesi', 'Sağlık Bakanlığı', 'Uygun görülürse 15 iş günü içinde'],
           ],
         },
-        outro: 'Belge listesi ve kalite puanı şartı [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) rehberindedir.',
+        outro: 'Belge listesi ve akreditasyon şartı [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) rehberindedir.',
       },
       {
         id: 'hazirlik',
         title: 'Belgeyle birlikte neler hazır olmalı?',
         items: [
           ['Sağlık turizmi birimi', 'Hastanın kabulünden taburculuğuna kadar işi koordine eder. Nasıl kurulacağını [uluslararası hasta departmanı](/blog/uluslararasi-hasta-departmani-nasil-kurulur) rehberinde anlattık.'],
-          ['Yabancı dilde internet sitesi', 'Zorunludur. Sitedeki isim ve unvan, yetki belgesindekiyle uyumlu olmalıdır (madde 13).'],
-          ['Akreditasyon veya sertifika', 'Hastane ve tıp merkezinde TÜSKA akreditasyonu, diğer tesislerin çoğunda Bakanlık sertifikası istenir. Yönetmelikteki son tarih 31 Aralık 2026’dır.'],
+          ['Yabancı dilde internet sitesi', 'Başvuruda en az bir yabancı dilde çalışan site beyanı istenir (EK-1/A). Yurt dışına tanıtımda sitedeki isim ve unvan ruhsattakiyle uyumlu olmalı, yetki belgesi de sitede yayımlanmalıdır (tanıtım yönetmeliği, madde 8).'],
+          ['Akreditasyon veya sertifika', 'Hastane ve tıp merkezinde TÜSKA akreditasyonu, diğer tesislerin çoğunda Bakanlık sertifikası istenir. Son tarih 29 Aralık 2026’daki değişiklikle 1 Temmuz 2028’e uzatıldı.'],
           ['Kayıt sistemi', 'Bakanlığa kayıtlı bir sağlık bilgi yönetim sistemi kullanılır ve HealthTürkiye portalına veri girilir (madde 8).'],
           ['Fiyat ve fatura düzeni', 'Bakanlığın sağlık turizmi fiyat tarifesindeki kurallara uyulur. Faturaya hizmetin ayrıntılı dökümü ve birim fiyatları eklenir (madde 11 ve 12).'],
         ],
@@ -174,7 +176,7 @@ const HOW_TO = {
       ['Muayenehane sağlık turizmi yapabilir mi?', 'Yetki belgesi alırsa evet. Başvuru listesinde muayenehaneler için ruhsat yerine uygunluk belgesi sunulabileceği yazar.'],
       ['Hastayı mutlaka aracı kuruluş mu getirmeli?', 'Hayır. Yetki belgeli sağlık tesisi, doğrudan başvuran uluslararası hastayı kabul edebilir (madde 6/1-ç).'],
       ['Yetki belgesi başka bir şirkete devredilebilir mi?', 'Hayır. Yönetmelik belgenin devredilemeyeceğini açıkça yazar (madde 5/5).'],
-      ['Belge alıp hiç hasta kabul etmezsek ne olur?', 'Son bir yılda sağlık turizmi faaliyeti göstermeyen kuruluşun belgesi iptal edilir (madde 16/4). İptalden sonra bir yıl yeni belge verilmez.'],
+      ['Belge alıp hiç hasta kabul etmezsek ne olur?', 'Sağlık tesisi için bu gerekçeyle iptal kuralı 29 Aralık 2026’da kalktı. Aracı kuruluş için sürüyor: son bir yılda hiç faaliyet göstermezse belgesi iptal edilir (madde 16/4).'],
       ['Yurt dışında yaşayan Türk vatandaşı bu kapsama girer mi?', 'Evet. Sağlık amacıyla geçici süreyle gelen ve yurt dışında ikamet eden Türk vatandaşları da tanımın içindedir (madde 4).'],
     ],
     sources: [...SOURCES_TR, ['Resmî Gazete, 12 Kasım 2025, sayı 33075: Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Faaliyetleri Hakkında Yönetmelik', PROMOTION]],
@@ -182,7 +184,7 @@ const HOW_TO = {
     cta: { title: 'İlk ülkeyi birlikte seçelim', text: 'Görüşmeye yetki belgesi durumunuzu, branşınızı ve ekibinizin konuştuğu dilleri getirin.', button: 'Strateji görüşmesi planla' },
   },
   en: {
-    ...en,
+    ...en, updated: '2026-12-30',
     serviceName: 'Steps to start health tourism',
     title: 'How to Start Health Tourism in Turkey: Steps for Clinics',
     description: 'Steps for clinics and hospitals in Turkey: authorisation deadlines, the health tourism unit, a standard enquiry process, documents and when to advertise.',
@@ -235,15 +237,15 @@ const HOW_TO = {
             ['Issuing the certificate', 'Ministry of Health', 'Within 15 working days if approved'],
           ],
         },
-        outro: 'The document list and the quality score are in our [authorisation guide](/saglik-turizmi-yetki-belgesi).',
+        outro: 'The document list and the accreditation rule are in our [authorisation guide](/saglik-turizmi-yetki-belgesi).',
       },
       {
         id: 'hazirlik',
         title: 'What else must be ready?',
         items: [
           ['Health tourism unit', 'It coordinates the patient’s path from admission to discharge. See [how to set up an international patient department](/blog/uluslararasi-hasta-departmani-nasil-kurulur).'],
-          ['Website in a foreign language', 'This is mandatory. The name on the site must match the certificate (Article 13).'],
-          ['Accreditation or certificate', 'Hospitals and medical centres need TÜSKA accreditation; most other facilities need a Ministry certificate. The deadline in the regulation is 31 December 2026.'],
+          ['Website in a foreign language', 'The application asks you to declare a working site in at least one foreign language (Annex 1/A). When you promote abroad, the name on the site must match your licence and the certificate must be published there (promotion regulation, Article 8).'],
+          ['Accreditation or certificate', 'Hospitals and medical centres need TÜSKA accreditation; most other facilities need a Ministry certificate. The deadline was extended to 1 July 2028 by the amendment of 29 December 2026.'],
           ['Record system', 'Facilities use a health information system registered with the Ministry and enter data on the HealthTürkiye portal (Article 8).'],
           ['Prices and invoices', 'Facilities follow the rules of the Ministry’s health tourism tariff. An itemised list with unit prices goes with the invoice (Articles 11 and 12).'],
         ],
@@ -293,7 +295,7 @@ const HOW_TO = {
       ['Can a private practice do health tourism?', 'Yes, with the certificate. The application list lets a practice submit its certificate of conformity in place of a licence.'],
       ['Must patients come through a facilitator?', 'No. An authorised facility may accept international patients who apply directly (Article 6/1-ç).'],
       ['Can the certificate be transferred to another company?', 'No. The regulation states that it is not transferable (Article 5/5).'],
-      ['What if we hold the certificate but accept no patients?', 'The certificate is cancelled if there has been no health tourism activity in the past year (Article 16/4). No new one is issued for a year after that.'],
+      ['What if we hold the certificate but accept no patients?', 'For health facilities, the rule that cancelled the certificate for this reason ended on 29 December 2026. It still applies to facilitators with no activity in the past year (Article 16/4).'],
       ['Do Turkish citizens living abroad count?', 'Yes. Turkish citizens who live abroad and come temporarily for health care are included in the definition (Article 4).'],
     ],
     sources: [...SOURCES_EN, ['Official Gazette, 12 November 2025, no. 33075: Regulation on Promotion and Information in Health Services', PROMOTION]],
@@ -305,7 +307,7 @@ const HOW_TO = {
 const AGENCIES = {
   path: '/saglik-turizmi/acentalari',
   tr: {
-    ...tr,
+    ...tr, updated: '2026-12-30',
     serviceName: 'Sağlık turizmi acentalarının çalışma şekli',
     title: 'Sağlık Turizmi Acentaları Nasıl Çalışır? | Overseas',
     description: 'Sağlık turizmi acentası hastayı nasıl karşılar, hangi işi kendisi yapar, hangisini devreder? Çağrı, personel, ücret dökümü ve denetim kuralları.',
@@ -336,10 +338,12 @@ const AGENCIES = {
           rows: [
             ['Personel', 'Sağlık turizmi işinde görevli kişi aynı anda en fazla iki aracı kuruluşta çalışabilir', 'Madde 6/2-c'],
             ['Portal', 'En az biri sorumlu olmak üzere bütün görevli personel HealthTürkiye portalına kaydedilir', 'Madde 8/6'],
-            ['Şube', 'Her şube veya ikinci kuruluş için ayrı yetki belgesi alınır', 'Madde 5/4'],
+            ['Şube', 'Kuruluşun yetki belgesi şubelerinde de geçerlidir', 'Madde 5/4'],
+            ['Geçerlilik', 'Belge beş yıl geçerlidir; bitmeden en az 60 gün önce yenileme başvurusu yapılır', 'Madde 5/8'],
             ['Ücret', 'Hasta isterse konaklama, ulaşım, tercümanlık ve danışmanlık ücretlerinin dökümü ücretsiz verilir', 'Madde 12/1-b'],
-            ['İnternet sitesi', 'Yabancı dil seçeneği bulunur; sitedeki unvan belgedekiyle uyumludur', 'Madde 13/2'],
-            ['Değerlendirme', 'USHAŞ yılda en az bir kez memnuniyet, yanıt süresi, randevu, şikâyet ve ciro ölçütlerine bakar', 'Madde 9 ve EK-2'],
+            ['Ad', 'Unvan, işletme adı veya marka sağlık tesisi izlenimi veremez', 'Madde 5/6'],
+            ['İnternet sitesi', 'Adres ticari unvanı veya işletme adını taşır; yetki belgesi yayımlanır', 'Tanıtım yönetmeliği, madde 8'],
+            ['Değerlendirme', 'USHAŞ memnuniyet, yanıt süresi, randevu, şikâyet ve finansal performansı izler; ölçütler portalda ilan edilir', 'Madde 9'],
           ],
         },
       },
@@ -381,7 +385,7 @@ const AGENCIES = {
     cta: { title: 'Acentanız için başvuru düzenini konuşalım', text: 'Hedef ülkenizi, çağrı karşıladığınız dilleri ve bugünkü başvuru kaynağınızı getirin.', button: 'Strateji görüşmesi planla' },
   },
   en: {
-    ...en,
+    ...en, updated: '2026-12-30',
     serviceName: 'How health tourism agencies work',
     title: 'How Do Health Tourism Agencies in Turkey Work? | Overseas',
     description: 'What an authorised health tourism agency in Turkey does itself, what it hands over, and the rules on calls, staff, fee breakdowns and inspection.',
@@ -412,10 +416,12 @@ const AGENCIES = {
           rows: [
             ['Staff', 'A person working in health tourism can serve at most two facilitators at the same time', 'Article 6/2-c'],
             ['Portal', 'All assigned staff, at least one of them responsible, are recorded on HealthTürkiye', 'Article 8/6'],
-            ['Branches', 'Every branch or second organisation needs its own certificate', 'Article 5/4'],
+            ['Branches', 'The certificate also covers the company’s branches', 'Article 5/4'],
+            ['Validity', 'The certificate is valid for five years; apply for renewal at least 60 days before expiry', 'Article 5/8'],
             ['Fees', 'On request, patients get a free breakdown of accommodation, travel, interpreting and advice fees', 'Article 12/1-b'],
-            ['Website', 'It offers a foreign language, and the company name matches the certificate', 'Article 13/2'],
-            ['Assessment', 'USHAŞ reviews satisfaction, response time, appointments, complaints and turnover at least once a year', 'Article 9 and Annex 2'],
+            ['Name', 'The trade name, business name or brand may not suggest a health facility', 'Article 5/6'],
+            ['Website', 'The address carries the trade or business name, and the certificate is published', 'Promotion regulation, Article 8'],
+            ['Assessment', 'USHAŞ monitors satisfaction, response time, appointments, complaints and financial performance; the criteria are announced on the portal', 'Article 9'],
           ],
         },
       },

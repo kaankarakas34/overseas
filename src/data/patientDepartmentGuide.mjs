@@ -3,6 +3,8 @@
 // Rol dağılımı, koordinatör görevleri ve kurulum adımları Overseas önerisidir; metinde yönetmelik şartından ayrı tutulur.
 
 const REGULATION = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm';
+const AMENDMENT = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm';
+const NEW_ANNEXES = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3-1.pdf';
 const ANNEXES = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2-1.pdf';
 
 export const PATIENT_DEPARTMENT_GUIDE = {
@@ -12,7 +14,7 @@ export const PATIENT_DEPARTMENT_GUIDE = {
   lang: 'tr',
   serviceName: 'Uluslararası hasta departmanı kurma',
   serviceCategory: 'Rehber',
-  updated: '2026-12-25',
+  updated: '2026-12-30',
   title: 'Uluslararası Hasta Departmanı Nasıl Kurulur? | Overseas',
   description: 'Hastanede uluslararası hasta departmanı kurmak için yönetmelik şartları, dil belgesi, ekip rolleri, hasta koordinatörünün görevleri ve ölçülecek süreler.',
   h1: 'Hastanede uluslararası hasta departmanı nasıl kurulur?',
@@ -95,7 +97,7 @@ export const PATIENT_DEPARTMENT_GUIDE = {
     {
       id: 'olcutler',
       title: 'Birim hangi sayılarla değerlendirilir?',
-      intro: 'USHAŞ, yetki belgeli sağlık tesislerini yılda en az bir kez değerlendirir (madde 9). EK-2’deki beş ölçüt şunlardır:',
+      intro: 'USHAŞ; hasta memnuniyeti, yanıt süresi, randevu bekleme, şikâyet ve finansal performansı izler (madde 9). Bu ölçütlerin sınırları EK-2’de yazılıydı; ek 29 Aralık 2026’da kaldırıldı ve yenilerinin HealthTürkiye portalında ilan edileceği yazıldı. Yenileri çıkana kadar eski sınırları iç hedef olarak kullanabilirsiniz:',
       table: {
         head: ['Ölçüt', 'Yeterli', 'Kısmen yeterli', 'Yetersiz'],
         rows: [
@@ -106,7 +108,7 @@ export const PATIENT_DEPARTMENT_GUIDE = {
           ['Önceki yıla göre ciro', 'En az %20 artış', '%1–20 artış', 'Aynı veya daha az'],
         ],
       },
-      outro: 'Tek bir ölçütün yetersiz çıkması genel sonucu da yetersiz yapar. Memnuniyette ayrıca soru bazlı sınırlar vardır. 48 saat resmî alt sınırdır; hasta aynı anda birkaç kliniğe yazdığı için kendi hedefinizi daha kısa tutun. Başvurunun kalitesini ölçmek için [lead kalitesi rehberine](/blog/saglik-turizminde-lead-kalitesi), maliyetini hesaplamak için [hasta kazanma maliyeti rehberine](/blog/saglik-turizminde-hasta-kazanma-maliyeti) bakın.',
+      outro: 'Tablo eski EK-2’dendir, bugün bağlayıcı değildir. Hasta aynı anda birkaç kliniğe yazdığı için kendi hedefinizi daha kısa tutun. Başvurunun kalitesini ölçmek için [lead kalitesi rehberine](/blog/saglik-turizminde-lead-kalitesi), maliyetini hesaplamak için [hasta kazanma maliyeti rehberine](/blog/saglik-turizminde-hasta-kazanma-maliyeti) bakın.',
     },
     {
       id: 'kurulum',
@@ -140,13 +142,13 @@ export const PATIENT_DEPARTMENT_GUIDE = {
       table: {
         head: ['Denetim sorusu', 'İlk tespitte ceza', 'Düzeltme süresi'],
         rows: [
-          ['Birim kurulmuş mu?', 'Bir önceki ayın brüt hizmet gelirinin %1’i, en az 100.000 TL', '30 gün'],
+          ['Birim kurulmuş mu?', 'Bir önceki ayın brüt hizmet gelirinin %1’i, en az 180.617 TL', '30 gün'],
           ['En az bir çalışanın belgeli yabancı dili var mı?', 'Yukarıdakiyle aynı oran ve alt sınır', 'Otuz gün'],
-          ['Personel EKİP üzerinden bildirilmiş mi?', 'Bir önceki ayın brüt hizmet gelirinin %2’si, en az 50.000 TL', '15 gün'],
+          ['Personel EKİP üzerinden bildirilmiş mi?', 'Bir önceki ayın brüt hizmet gelirinin %2’si, en az 90.308 TL', '15 gün'],
           ['Her hastaya sorumlu personel atanıp portala işlenmiş mi?', 'Personel bildirimiyle aynı oran ve alt sınır', 'On beş gün'],
         ],
       },
-      outro: 'İkinci tespitte ceza bir kat artırılır, üçüncüde yetki belgesi iptal edilir. Tutarlar yönetmeliğin 2025’te yayımlanan metnindendir. Yönetmeliğin bazı hükümleri Danıştay’da dava konusu oldu; işlem yapmadan önce güncel metni ve tutarı kontrol edin.',
+      outro: 'İkinci tespitte ceza bir kat artırılır, üçüncüde yetki belgesi iptal edilir. Tutarlar 29 Aralık 2026’da yenilenen formdandır ve her yıl artar. Yönetmeliğin bazı hükümleri Danıştay’da dava konusu oldu; işlem yapmadan önce güncel metni ve tutarı kontrol edin.',
     },
   ],
   faqTitle: 'Sık sorulan sorular',
@@ -160,7 +162,9 @@ export const PATIENT_DEPARTMENT_GUIDE = {
   sourcesTitle: 'Kaynaklar',
   sources: [
     ['Resmî Gazete, 26 Nisan 2025, sayı 32882: Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik', REGULATION],
-    ['Aynı yönetmeliğin ekleri: başvuru belgeleri (EK-1), performans kriterleri (EK-2) ve denetim formu (EK-4)', ANNEXES],
+    ['Resmî Gazete 33475, 29 Aralık 2026: yönetmelikte değişiklik yapan metin', AMENDMENT],
+    ['29 Aralık 2026’da yenilenen ekler: EK-1/A, EK-1/B, EK-3/B, EK-4 ve EK-5', NEW_ANNEXES],
+    ['Yönetmeliğin 2025’teki ekleri: kaldırılan EK-2 performans kriterleri', ANNEXES],
   ],
   related: {
     title: 'Konuyu derinleştirin',
@@ -260,7 +264,7 @@ export const PATIENT_DEPARTMENT_GUIDE_EN = {
     {
       id: 'olcutler',
       title: 'Which numbers is the unit judged on?',
-      intro: 'The state company USHAŞ assesses certified facilities at least once a year (Article 9). Annex 2 lists five criteria:',
+      intro: 'The state company USHAŞ monitors satisfaction, response time, waiting time, complaints and financial performance (Article 9). The limits used to be in Annex 2, which was repealed on 29 December 2026; new ones will be announced on the HealthTürkiye portal. Until then you can use the old limits as internal targets:',
       table: {
         head: ['Criterion', 'Sufficient', 'Partly sufficient', 'Insufficient'],
         rows: [
@@ -271,7 +275,7 @@ export const PATIENT_DEPARTMENT_GUIDE_EN = {
           ['Turnover compared with last year', 'At least 20% higher', '1–20% higher', 'Equal or lower'],
         ],
       },
-      outro: 'One insufficient criterion makes the overall result insufficient. Satisfaction also has limits per question. The 48 hours are the official floor. Patients often write to several clinics at once, so set a shorter target. To judge enquiries, see our [lead quality guide](/blog/saglik-turizminde-lead-kalitesi); for cost, see the [patient acquisition cost guide](/blog/saglik-turizminde-hasta-kazanma-maliyeti).',
+      outro: 'The table comes from the old Annex 2 and is no longer binding. Patients often write to several clinics at once, so set a shorter target. To judge enquiries, see our [lead quality guide](/blog/saglik-turizminde-lead-kalitesi); for cost, see the [patient acquisition cost guide](/blog/saglik-turizminde-hasta-kazanma-maliyeti).',
     },
     {
       id: 'kurulum',
@@ -305,13 +309,13 @@ export const PATIENT_DEPARTMENT_GUIDE_EN = {
       table: {
         head: ['Inspection question', 'Fine at first finding', 'Time to correct'],
         rows: [
-          ['Has the unit been set up?', '1% of the previous month’s gross service revenue, at least TRY 100,000', '30 days'],
+          ['Has the unit been set up?', '1% of the previous month’s gross service revenue, at least TRY 180,617', '30 days'],
           ['Does at least one employee have documented language skills?', 'Same rate and floor as above', 'Thirty days'],
-          ['Have staff been reported through EKİP?', '2% of the previous month’s gross service revenue, at least TRY 50,000', '15 days'],
+          ['Have staff been reported through EKİP?', '2% of the previous month’s gross service revenue, at least TRY 90,308', '15 days'],
           ['Is a named contact assigned to each patient and entered on the portal?', 'Same rate and floor as staff notification', 'Fifteen days'],
         ],
       },
-      outro: 'A second finding doubles the fine and a third cancels the certificate. The amounts come from the text published in 2025. Some provisions have been challenged before the Council of State, so check the current text and amounts before you act.',
+      outro: 'A second finding doubles the fine and a third cancels the certificate. The amounts come from the form renewed on 29 December 2026 and rise every year. Some provisions have been challenged before the Council of State, so check the current text and amounts before you act.',
     },
   ],
   faqTitle: 'Frequently asked questions',
@@ -325,7 +329,9 @@ export const PATIENT_DEPARTMENT_GUIDE_EN = {
   sourcesTitle: 'Sources (in Turkish)',
   sources: [
     ['Official Gazette, 26 April 2025, no. 32882: Regulation on International Health Tourism and Tourist Health', REGULATION],
-    ['Annexes to the same regulation: application documents (1), performance criteria (2) and inspection form (4)', ANNEXES],
+    ['Official Gazette 33475, 29 December 2026: amendment to the regulation (Turkish)', AMENDMENT],
+    ['Annexes renewed on 29 December 2026: 1/A, 1/B, 3/B, 4 and 5 (Turkish)', NEW_ANNEXES],
+    ['The 2025 annexes: repealed Annex 2 performance criteria (Turkish)', ANNEXES],
   ],
   related: {
     title: 'Read more',

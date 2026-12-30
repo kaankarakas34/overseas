@@ -162,11 +162,140 @@
           "en": "Measurement plan for qualified enquiries and follow-up"
         }
       ],
-      "guides": {"tr": "Kurulumu kendi ekibinizle yapacaksanız [sağlık turizmi CRM nasıl kurulur](/blog/saglik-turizmi-crm-nasil-kurulur) rehberi kayıt alanlarını ve görev dağılımını, [WhatsApp otomasyonu](/blog/saglik-turizmi-whatsapp-otomasyonu) rehberi hangi mesajın otomatik gidebileceğini anlatır.", "en": "If your own team will do the setup, [how to set up a health tourism CRM](/blog/saglik-turizmi-crm-nasil-kurulur) covers record fields and task ownership, and the [WhatsApp automation](/blog/saglik-turizmi-whatsapp-otomasyonu) guide explains which messages can be sent automatically."},
+      "guides": {
+        "tr": "Kurulumu kendi ekibinizle yapacaksanız [sağlık turizmi CRM nasıl kurulur](/blog/saglik-turizmi-crm-nasil-kurulur) rehberi kayıt alanlarını ve görev dağılımını, [WhatsApp otomasyonu](/blog/saglik-turizmi-whatsapp-otomasyonu) rehberi hangi mesajın otomatik gidebileceğini anlatır.",
+        "en": "If your own team will do the setup, [how to set up a health tourism CRM](/blog/saglik-turizmi-crm-nasil-kurulur) covers record fields and task ownership, and the [WhatsApp automation](/blog/saglik-turizmi-whatsapp-otomasyonu) guide explains which messages can be sent automatically."
+      },
       "boundary": {
         "tr": "Yeni bir CRM gerekip gerekmediği mevcut sistem incelenerek belirlenir. AI Call Agent ve mesaj otomasyonlarında cevap sınırları ile insan devri tanımlanır; tıbbi değerlendirme veya sonuç garantisi verilmez. Entegrasyon kapsamı kullanılan araçlar ve erişim izinlerine göre netleştirilir.",
         "en": "Review the current system before choosing a new CRM. Define answer boundaries and human handoff for AI agents and messaging automation; they do not provide medical assessments or guaranteed outcomes. Integration scope depends on tools and access permissions."
-      }
+      },
+      "title": {
+        "tr": "Klinikler için CRM ve Otomasyon: Hangisi Gerekli? | Overseas",
+        "en": "CRM and Automation for Clinics: Which Do You Need? | Overseas"
+      },
+      "h1": {
+        "tr": "CRM ve otomasyon hizmetleri: kliniğinize hangisi gerekli?",
+        "en": "CRM and automation services: which one does your clinic need?"
+      },
+      "description": {
+        "tr": "CRM mi, WhatsApp otomasyonu mu, yapay zekâ asistanı mı? Kliniğinizdeki soruna göre doğru başlangıcı, sırayı ve her birinin sınırını karşılaştırın.",
+        "en": "CRM, WhatsApp automation or an AI assistant? Compare the right starting point, order and limits based on the problem in your clinic."
+      },
+      "choose": {
+        "title": {
+          "tr": "Hangi sorun için hangisiyle başlanır?",
+          "en": "Which problem calls for which tool?"
+        },
+        "text": {
+          "tr": "Kısa cevap: önce kayıt, sonra otomasyon, en son yapay zekâ asistanı. Kaydı düzensiz bir süreci otomatikleştirmek hatayı hızlandırır.",
+          "en": "Short answer: records first, then automation, and an AI assistant last. Automating a process with poor records only speeds up the mistakes."
+        },
+        "head": [
+          {
+            "tr": "Yaşadığınız sorun",
+            "en": "Your problem"
+          },
+          {
+            "tr": "Başlangıç",
+            "en": "Where to start"
+          },
+          {
+            "tr": "Henüz erkense",
+            "en": "When it is too early"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "tr": "Başvurular telefonda, formda ve WhatsApp’ta dağınık",
+              "en": "Inquiries are scattered across phones, forms and WhatsApp"
+            },
+            {
+              "tr": "[CRM ve hasta takip sistemi](/hizmetler/saglik-turizmi-crm-yazilimi)",
+              "en": "[CRM and patient tracking](/hizmetler/saglik-turizmi-crm-yazilimi)"
+            },
+            {
+              "tr": "Başvuru aşamaları ve sorumlu kişiler belli değilse",
+              "en": "If inquiry stages and owners are not defined"
+            }
+          ],
+          [
+            {
+              "tr": "Aynı bilgi ve hatırlatma mesajı her gün elle yazılıyor",
+              "en": "The same information and reminders are typed by hand every day"
+            },
+            {
+              "tr": "[WhatsApp otomasyonu](/blog/saglik-turizmi-whatsapp-otomasyonu)",
+              "en": "[WhatsApp automation](/blog/saglik-turizmi-whatsapp-otomasyonu)"
+            },
+            {
+              "tr": "Hastadan mesaj izni alınmıyorsa",
+              "en": "If patients are not asked for permission to message them"
+            }
+          ],
+          [
+            {
+              "tr": "Gece ve başka saat diliminden gelen sorular sabaha kalıyor",
+              "en": "Questions sent at night or from another time zone wait until morning"
+            },
+            {
+              "tr": "[Yapay zekâ asistanı veya AI Call Agent](/hizmetler/yapay-zeka-otomasyon)",
+              "en": "[An AI assistant or AI call agent](/hizmetler/yapay-zeka-otomasyon)"
+            },
+            {
+              "tr": "Onaylı cevap metni ve devralacak kişi yoksa",
+              "en": "If there are no approved answers and nobody to take over"
+            }
+          ],
+          [
+            {
+              "tr": "Hangi reklamın hasta getirdiği bilinmiyor",
+              "en": "You do not know which ad brings patients"
+            },
+            {
+              "tr": "[Reklam ve CRM raporu](/blog/saglik-turizmi-reklam-ve-crm-raporlama)",
+              "en": "[Ad and CRM reporting](/blog/saglik-turizmi-reklam-ve-crm-raporlama)"
+            },
+            {
+              "tr": "Başvuru kaynağı kayda yazılmıyorsa",
+              "en": "If the inquiry source is not recorded"
+            }
+          ]
+        ]
+      },
+      "faq": [
+        [
+          {
+            "tr": "CRM olmadan otomasyon kurulabilir mi?",
+            "en": "Can you set up automation without a CRM?"
+          },
+          {
+            "tr": "Kurulabilir, ama kime ne gönderildiği ve kimin cevap verdiği kaybolur. Az başvurusu olan bir klinik düzenli tutulan basit bir tabloyla başlayabilir; tablo ekibe yetmediğinde CRM’e geçer.",
+            "en": "You can, but you lose track of what was sent and who replied. A clinic with few inquiries can start with a simple, well-kept spreadsheet and move to a CRM when that is no longer enough."
+          }
+        ],
+        [
+          {
+            "tr": "Kullandığımız CRM varsa değiştirmek gerekir mi?",
+            "en": "Do we have to replace our current CRM?"
+          },
+          {
+            "tr": "Önce mevcut sisteme bakarız. Sorun çoğu zaman yazılımda değil; aşamaların, sorumluların ve kaynak bilgisinin tanımlanmamış olmasındadır.",
+            "en": "We look at the current system first. The problem is often not the software but undefined stages, owners and inquiry sources."
+          }
+        ],
+        [
+          {
+            "tr": "Yapay zekâ asistanı tıbbi soruya cevap verir mi?",
+            "en": "Can the AI assistant answer medical questions?"
+          },
+          {
+            "tr": "Hayır. Onaylı genel bilgiyi verir, başvuruyu kaydeder ve tıbbi soruyu ekibinize aktarır. Tedaviye hekim karar verir.",
+            "en": "No. It gives approved general information, records the inquiry and passes medical questions to your team. Treatment decisions belong to the physician."
+          }
+        ]
+      ]
     }
   },
   {
@@ -248,11 +377,140 @@
           "en": "Source, permission and publication checklist"
         }
       ],
-      "guides": {"tr": "Önce kurumunuzun neyle ayrıştığını netleştirmek için [sağlık turizminde markalaşma](/blog/saglik-turizminde-markalasma) rehberini okuyun. Başka sitelerde adınızın nasıl geçtiğini izlemek için [brand mention](/blog/saglik-markalari-icin-brand-mention-stratejisi) rehberindeki takip tablosunu kullanabilirsiniz.", "en": "To decide what sets your organisation apart, start with [branding in health tourism](/blog/saglik-turizminde-markalasma). To follow how other websites mention you, use the tracking table in our [brand mention](/blog/saglik-markalari-icin-brand-mention-stratejisi) guide."},
+      "guides": {
+        "tr": "Önce kurumunuzun neyle ayrıştığını netleştirmek için [sağlık turizminde markalaşma](/blog/saglik-turizminde-markalasma) rehberini okuyun. Başka sitelerde adınızın nasıl geçtiğini izlemek için [brand mention](/blog/saglik-markalari-icin-brand-mention-stratejisi) rehberindeki takip tablosunu kullanabilirsiniz.",
+        "en": "To decide what sets your organisation apart, start with [branding in health tourism](/blog/saglik-turizminde-markalasma). To follow how other websites mention you, use the tracking table in our [brand mention](/blog/saglik-markalari-icin-brand-mention-stratejisi) guide."
+      },
       "boundary": {
         "tr": "Organik sosyal medya ve marka iletişimi, ücretli Meta reklam yönetiminin yerine geçmez. Yayımlanacak uzmanlık bilgileri ve görseller kurum tarafından doğrulanır; izin gerektiren materyaller onay sürecinden geçirilir. Plan ve üretim kapsamı mevcut ekip ve içerik kaynaklarına göre belirlenir.",
         "en": "Organic publishing and brand communication do not replace paid Meta campaign management. The organisation verifies expertise statements and visuals, and materials requiring permission pass through approval. Planning and production scope depend on the team and available sources."
-      }
+      },
+      "title": {
+        "tr": "Klinik İçerik ve Marka Yönetimi: Nereden Başlanır? | Overseas",
+        "en": "Clinic Content and Brand Management: Where to Start | Overseas"
+      },
+      "h1": {
+        "tr": "Klinik içerik ve marka yönetimi: hangi işle başlamalı?",
+        "en": "Clinic content and brand management: where should you start?"
+      },
+      "description": {
+        "tr": "Sosyal medya mı, çekim mi, hekim markası mı, marka dili mi? Kliniğinizdeki soruna göre doğru içerik işini, sırasını ve hazırlığını karşılaştırın.",
+        "en": "Social media, filming, the doctor’s brand or your message? Compare the right content work, order and preparation for the problem in your clinic."
+      },
+      "choose": {
+        "title": {
+          "tr": "Hangi içerik işi önce gelir?",
+          "en": "Which content work comes first?"
+        },
+        "text": {
+          "tr": "Kısa cevap: önce ne söyleyeceğiniz, sonra kimin anlatacağı, en son ne sıklıkla paylaşacağınız. Mesaj belli değilse daha çok paylaşım dağınıklığı artırır.",
+          "en": "Short answer: first what you want to say, then who says it, and last how often you post. If the message is unclear, more posts add to the confusion."
+        },
+        "head": [
+          {
+            "tr": "Yaşadığınız sorun",
+            "en": "Your problem"
+          },
+          {
+            "tr": "Başlangıç",
+            "en": "Where to start"
+          },
+          {
+            "tr": "Önce hazırlanacak",
+            "en": "Prepare first"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "tr": "Rakiplerden farkınızı tek cümleyle anlatamıyorsunuz",
+              "en": "You cannot explain your difference in one sentence"
+            },
+            {
+              "tr": "[Markalaşma planı](/blog/saglik-turizminde-markalasma)",
+              "en": "[A branding plan](/blog/saglik-turizminde-markalasma)"
+            },
+            {
+              "tr": "Hedef ülke, tedavi ve kanıtlar",
+              "en": "Target country, treatment and proof"
+            }
+          ],
+          [
+            {
+              "tr": "Hesap var ama düzenli ve anlaşılır değil",
+              "en": "You have an account, but it is irregular or unclear"
+            },
+            {
+              "tr": "[Sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi)",
+              "en": "[Social media management](/hizmetler/sosyal-medya-yonetimi)"
+            },
+            {
+              "tr": "Hastaların en çok sorduğu sorular",
+              "en": "The questions patients ask most"
+            }
+          ],
+          [
+            {
+              "tr": "Paylaşacak gerçek fotoğraf ve video yok",
+              "en": "You have no real photos or videos to share"
+            },
+            {
+              "tr": "[İçerik ve prodüksiyon](/hizmetler/icerik-produksiyon)",
+              "en": "[Content production](/hizmetler/icerik-produksiyon)"
+            },
+            {
+              "tr": "Çekim izinleri ve konuşacak hekim",
+              "en": "Filming permissions and a doctor who will speak"
+            }
+          ],
+          [
+            {
+              "tr": "Hasta kliniği değil, hekimi araştırıyor",
+              "en": "Patients research the doctor, not the clinic"
+            },
+            {
+              "tr": "[Doktor marka yönetimi](/doktor-marka-yonetimi)",
+              "en": "[Doctor brand management](/doktor-marka-yonetimi)"
+            },
+            {
+              "tr": "Hekimin uzmanlık ve eğitim bilgisi",
+              "en": "The doctor’s specialty and education details"
+            }
+          ]
+        ]
+      },
+      "faq": [
+        [
+          {
+            "tr": "İçerik pazarlaması ile sosyal medya yönetimi aynı şey mi?",
+            "en": "Is content marketing the same as social media management?"
+          },
+          {
+            "tr": "Hayır. Sosyal medya bir yayın yeridir. İçerik çalışması; site metnini, rehber yazıları, videoyu ve hastaya gönderilen bilgiyi de kapsar.",
+            "en": "No. Social media is one place to publish. Content work also covers website text, guides, videos and the information sent to patients."
+          }
+        ],
+        [
+          {
+            "tr": "Tıbbi içeriği kim onaylar?",
+            "en": "Who approves medical content?"
+          },
+          {
+            "tr": "Metni biz hazırlarız, tıbbi doğruluğunu kurumunuzun hekimi onaylar. Onaylanmayan bilgi yayımlanmaz.",
+            "en": "We prepare the text and your physician approves its medical accuracy. Information that has not been approved is not published."
+          }
+        ],
+        [
+          {
+            "tr": "Az kaynakla hangi içerikten başlanmalı?",
+            "en": "What should we create first with few resources?"
+          },
+          {
+            "tr": "En çok yapılan tedavinin sayfasından ve hekimin beş soruyu cevapladığı kısa videolardan. Aynı cevaplar sitede, sosyal medyada ve WhatsApp’ta kullanılabilir.",
+            "en": "Start with the page for your most common treatment and short videos in which the doctor answers five questions. The same answers work on the website, social media and WhatsApp."
+          }
+        ]
+      ]
     }
   }
 ]
