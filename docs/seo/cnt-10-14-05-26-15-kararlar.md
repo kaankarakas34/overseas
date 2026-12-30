@@ -52,7 +52,13 @@ Kararlar 24.12.2026'da verildi ve yazılar yayında. Yeni bulgu: "sağlık turiz
 - `/doktor-pr-medya-tanitimi`: Google bilmiyor
 - `/doktorlar-icin-youtube-instagram-icerik-pazarlamasi`: Google bilmiyor
 
-Üçü de site haritasında ve engelsiz. Dizindeki sayfalardan bağlantı eklendi. Dizin isteği kullanıcı onayı bekliyor.
+Üçü de site haritasında ve engelsiz. Dizindeki sayfalardan bağlantı eklendi. Kullanıcı dizin isteğini 30.12.2026'da onayladı; ilk denemede Search Console "Kota Aşıldı" dedi, hiçbir istek gitmedi. 31.12.2026'da yeniden denenecek (üç sayfa ve `/saglik-turizmi-araci-kurulus-pazarlama`).
+
+## GEO sayfa kümesi (30.12.2026, yerel derlemede ölçüldü)
+
+Merkez sayfa `/saglik-turizmi-geo`; 38 sayfadan bağlantı alıyor. Diş kliniği SEO/GEO yazısı ve doktorlar için SEO/GEO sayfası merkeze bağlı değildi; bağlantı eklendi (Türkçe ve İngilizce).
+
+Merkez sayfanın metninde bağlantısı olmayan yazılar: ChatGPT SEO nedir, ChatGPT markamı neden tanımıyor, yapay zekâ bilgiyi nereden alır, doktor ChatGPT'de nasıl görünür, ChatGPT reklamı, schema ve yapay zekâ, hastane, saç ekimi ve diş SEO/GEO yazıları. Sayfa D8 ölçümünde olduğu için 28.01.2027'den sonra eklenecek.
 
 ## Açık
 

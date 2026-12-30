@@ -128,7 +128,7 @@ const DENTAL = {
     ],
     related: {
       title: 'İlgili sayfalar',
-      text: 'Reklam, başvuru süreci ve maliyet için [diş kliniği reklam ajansı](/dis-klinigi-reklam-ajansi) sayfasına, arama hizmetinin kapsamı için [sağlık turizmi SEO](/saglik-turizmi-seo) sayfasına bakın. Bu rehber genel bilgidir; tıbbi veya hukuki görüş yerine geçmez.',
+      text: 'Reklam, başvuru süreci ve maliyet için [diş kliniği reklam ajansı](/dis-klinigi-reklam-ajansi) sayfasına, arama hizmetinin kapsamı için [sağlık turizmi SEO](/saglik-turizmi-seo) sayfasına, yapay zekâ yanıtlarının ölçümü için [sağlık turizmi GEO](/saglik-turizmi-geo) sayfasına bakın. Bu rehber genel bilgidir; tıbbi veya hukuki görüş yerine geçmez.',
     },
     cta: { title: 'İlk tedaviyi birlikte seçelim', text: 'Site adresinizi ve en sık yaptığınız üç tedaviyi gönderin. Hangi sayfadan başlanacağını konuşalım.', button: 'Ön Görüşme Al' },
   },
@@ -236,7 +236,7 @@ const DENTAL = {
     ],
     related: {
       title: 'Related pages',
-      text: 'For advertising, the inquiry process and costs, see [dental advertising agency](/dis-klinigi-reklam-ajansi). The scope of our search service is on the [health tourism SEO](/saglik-turizmi-seo) page. This guide is general information, not medical or legal advice.',
+      text: 'For advertising, the inquiry process and costs, see [dental advertising agency](/dis-klinigi-reklam-ajansi). The scope of our search service is on the [health tourism SEO](/saglik-turizmi-seo) page; how we measure AI answers is on the [health tourism GEO](/saglik-turizmi-geo) page. This guide is general information, not medical or legal advice.',
     },
     cta: { title: 'Let’s choose the first treatment', text: 'Send us your website and the three treatments you perform most often. We will discuss which page to start with.', button: 'Request a Consultation' },
   },

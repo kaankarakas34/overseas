@@ -37,7 +37,7 @@ export const DOCTOR_SEO_TR = {
           ['Nasıl ölçülür?', 'Gösterim, tıklama ve aranan kelime', 'Aynı soruların düzenli tekrarı'],
         ],
       },
-      outro: 'Temel ortaktır: açık yazılmış, güncel ve taranabilen bir hekim sayfası yoksa ikisi de ilerlemez. Genel anlatım [GEO ile SEO farkı](/blog/geo-ile-seo-arasindaki-fark) yazısında.',
+      outro: 'Temel ortaktır: açık yazılmış, güncel ve taranabilen bir hekim sayfası yoksa ikisi de ilerlemez. Genel anlatım [GEO ile SEO farkı](/blog/geo-ile-seo-arasindaki-fark) yazısında, klinik ve hastaneler için kapsam [sağlık turizmi GEO hizmeti](/saglik-turizmi-geo) sayfasındadır.',
     },
     {
       id: 'seo',
@@ -166,7 +166,7 @@ export const DOCTOR_SEO_EN = {
           ['How is it measured?', 'Impressions, clicks and search terms', 'The same questions, repeated regularly'],
         ],
       },
-      outro: 'They share a foundation: neither gets far without a clear, current doctor page that can be crawled. For the general picture, read [how GEO and SEO differ](/blog/geo-ile-seo-arasindaki-fark).',
+      outro: 'They share a foundation: neither gets far without a clear, current doctor page that can be crawled. For the general picture, read [how GEO and SEO differ](/blog/geo-ile-seo-arasindaki-fark). For clinics and hospitals, see our [health tourism GEO service](/saglik-turizmi-geo).',
     },
     {
       id: 'seo',
