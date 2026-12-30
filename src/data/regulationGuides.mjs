@@ -45,7 +45,7 @@ export const REGULATION_GUIDE = {
             ['Kayıtlı elektronik posta (KEP)', 'Şart değildi', 'Zorunlu; bugünkü belge sahipleri için son gün 1 Temmuz 2027'],
           ],
         },
-        outro: `Başvuru belgeleri de değişti. Tesis listesi [yetki belgesi](${CERTIFICATE}), şirket listesi [aracı kuruluş belgesi](/blog/saglik-turizmi-araci-kurulus-yetki-belgesi) rehberinde. Aynı gün sağlık hizmetlerinin denetimi için ayrı bir yönetmelik de yayımlandı; o metin 1 Ocak 2027’de yürürlüğe giriyor ve aracı kuruluşları da kapsıyor.`,
+        outro: `Başvuru belgeleri de değişti. Tesis listesi [yetki belgesi](${CERTIFICATE}), şirket listesi [aracı kuruluş belgesi](/blog/saglik-turizmi-araci-kurulus-yetki-belgesi) rehberinde. Aynı gün sağlık hizmetlerinin denetimi için ayrı bir yönetmelik de yayımlandı; o metin 1 Ocak 2027’de yürürlüğe giriyor ve aracı kuruluşları da kapsıyor. Ne istediğini [hukuk rehberinde](/saglik-turizmi-hukuku#denetim) özetledik.`,
       },
       {
         id: 'maddeler',
@@ -178,7 +178,7 @@ export const REGULATION_GUIDE = {
             ['Registered e-mail address (KEP)', 'Not required', 'Required; current holders have until 1 July 2027'],
           ],
         },
-        outro: `The application documents changed too. See the [authorisation](${CERTIFICATE}) guide for facilities and the [facilitator certificate](/blog/saglik-turizmi-araci-kurulus-yetki-belgesi) guide for companies. A separate regulation on the inspection of health services was published the same day. It takes effect on 1 January 2027 and also covers facilitators.`,
+        outro: `The application documents changed too. See the [authorisation](${CERTIFICATE}) guide for facilities and the [facilitator certificate](/blog/saglik-turizmi-araci-kurulus-yetki-belgesi) guide for companies. A separate regulation on the inspection of health services was published the same day. It takes effect on 1 January 2027 and also covers facilitators. We summarise it in the [law guide](/saglik-turizmi-hukuku#denetim).`,
       },
       {
         id: 'maddeler',

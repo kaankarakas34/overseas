@@ -14,6 +14,9 @@ const REGULATION = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.ht
 const AGENCY_LAW = 'https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1618.pdf';
 const PATIENT_RIGHTS = 'https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4847&MevzuatTur=7&MevzuatTertip=5';
 
+const RIGHTS_CHANGE = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-2.htm';
+const INSPECTION = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-2.htm';
+
 const VISITORS = '/saglik-turizmi/gelen-turist-sayisi';
 const STATS = '/saglik-turizmi/istatistikler';
 const WORLD = '/saglik-turizmi/dunyada';
@@ -43,6 +46,8 @@ const S = {
   reg: { tr: ['Resmî Gazete 32882: Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik', REGULATION], en: ['Official Gazette 32882: Regulation on International Health Tourism and Tourist Health (Turkish)', REGULATION] },
   law: { tr: ['1618 sayılı Seyahat Acentaları ve Seyahat Acentaları Birliği Kanunu', AGENCY_LAW], en: ['Law no. 1618 on Travel Agencies and their Association (Turkish)', AGENCY_LAW] },
   rights: { tr: ['Mevzuat Bilgi Sistemi: Hasta Hakları Yönetmeliği', PATIENT_RIGHTS], en: ['Turkish Legislation System: Patient Rights Regulation (Turkish)', PATIENT_RIGHTS] },
+  rightsChange: { tr: ['Resmî Gazete 33476, 30 Aralık 2026: Hasta Hakları Yönetmeliğinde değişiklik', RIGHTS_CHANGE], en: ['Official Gazette 33476, 30 December 2026: amendment to the Patient Rights Regulation (Turkish)', RIGHTS_CHANGE] },
+  inspection: { tr: ['Resmî Gazete 33475, 29 Aralık 2026: Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik', INSPECTION], en: ['Official Gazette 33475, 29 December 2026: regulation on the inspection of health services (Turkish)', INSPECTION] },
 };
 const src = (lang, ...keys) => keys.map((key) => S[key][lang]);
 
@@ -801,7 +806,7 @@ const TRAVEL_GUIDE = {
 const LAW_GUIDE = {
   path: LAW,
   tr: {
-    ...TR,
+    ...TR, updated: '2026-12-30',
     serviceName: 'Sağlık turizmi hukuku rehberi',
     title: 'Sağlık Turizmi Hukuku: Hasta Hakları ve Sorumluluk',
     description: 'Sağlık turizmi hukuku klinikte neyi değiştirir? Hasta hakları, anlaşılır onam, kayıt ve gizlilik, sorumluluk, şikâyet ve sözleşme kontrol listesi.',
@@ -822,6 +827,7 @@ const LAW_GUIDE = {
             ['Bilgilendirme ve rıza', 'Hasta Hakları Yönetmeliği', 'Sözlü anlatım ve onam formu'],
             ['Hasta kaydı', 'Hasta hakları ve [KVKK](/blog/saglik-turizminde-kvkk-gdpr)', 'Erişim sınırı, kopya verme'],
             ['Tanıtım', 'Tanıtım ve bilgilendirme yönetmeliği', 'Site, reklam, sosyal medya'],
+            ['Denetim', 'Sağlık hizmetlerinin denetimi yönetmeliği', 'Yıllık öz denetim, savunma süresi'],
             ['Konaklama ve ulaşım', '1618 sayılı Kanun', 'Yetkili seyahat acentası'],
           ],
         },
@@ -869,6 +875,38 @@ const LAW_GUIDE = {
         outro: 'Yönetmelik tesisi ve aracı kuruluşu, sundukları hizmetin türüne göre sorumlu tutar. Hangi ülkenin mahkemesinin ve hukukunun uygulanacağı olaya göre değişir; bunu hukuk danışmanınız değerlendirmelidir.',
       },
       {
+        id: 'sikayet',
+        title: 'Hasta şikâyetinde yeni düzen ne getiriyor?',
+        intro: 'Hasta Hakları Yönetmeliği 30 Aralık 2026’da değişti. Hasta hakları birimlerinin yerini hasta ve çalışan hakları iletişim birimleri alıyor.',
+        table: {
+          head: ['Konu', 'Yeni kural'],
+          rows: [
+            ['Birim kurması gerekenler', 'Hastane, ağız ve diş sağlığı tesisi, tıp merkezi ve poliklinik'],
+            ['Birimi olmayan kuruluş', 'Başvuru ilçe sağlık müdürlüğüne veya toplum sağlığı merkezine yapılır'],
+            ['Birimde çözülemeyen başvuru', 'Hastanın başvurusu komisyona veya ildeki kurula gider; 30 gün içinde karar verilir'],
+            ['Karara itiraz', '10 gün içinde'],
+            ['Uyum süresi', '30 Haziran 2027’ye kadar; Bakanlık altı ay uzatabilir'],
+          ],
+        },
+        outro: 'Kuruluşun üst yöneticisi bu düzenden birinci derecede sorumludur. Başvurular gizlidir ve başvuran hastaya bu yüzden olumsuz davranılamaz.',
+      },
+      {
+        id: 'denetim',
+        title: '1 Ocak 2027’den sonra denetim nasıl işleyecek?',
+        intro: 'Yeni denetim yönetmeliği sağlık tesislerini ve aracı kuruluşları kapsar. Hazırlık için bilmeniz gerekenler:',
+        table: {
+          head: ['Konu', 'Sağlık tesisi', 'Aracı kuruluş'],
+          rows: [
+            ['Öz denetim', 'Her yıl, en geç mayısın son haftasına kadar', 'Her yıl, en geç mayısın son haftasına kadar'],
+            ['Olağan denetim', 'Yüksek riskte yılda en az bir; düşük riskte seçimle, en geç 36 ayda bir', 'Düşük riskte yılda en az bir, yüksek riskte en az iki'],
+            ['Şikâyet veya basına yansıyan olay', 'Ayrıca denetim yapılabilir', 'Ayrıca denetim yapılabilir'],
+            ['Site ve sosyal medya', 'Tanıtım yönetmeliğine göre denetlenir', 'Herkese açık içerik tarih ve görüntüyle tutanağa yazılır'],
+            ['Yaptırımdan önce savunma', 'Yedi gün içinde', 'Yedi gün içinde'],
+          ],
+        },
+        outro: 'Öz denetimde bulduğunuz eksik için yedi gün içinde düzeltme raporu yüklenir. Eksiği süresinde giderirseniz yaptırım uygulanmaz; hasta güvenliğini doğrudan tehlikeye atan ve suç duyurusu gerektiren durumlar bunun dışındadır. Yeni açılan kuruluş ilk öz denetimini altı ay içinde yapar. Risk puanının ayrıntılarını Bakanlık ayrı bir rehberle yayımlayacak.',
+      },
+      {
         id: 'liste',
         title: 'Sözleşme ve dosya kontrol listesi',
         bullets: [
@@ -883,15 +921,15 @@ const LAW_GUIDE = {
     ],
     faq: [
       ['Hasta kaydının kopyasını isteyebilir mi?', 'Evet. Hasta Hakları Yönetmeliği, hastanın dosyasını inceleyip bir suretini almasına izin verir (madde 16).'],
-      ['Yabancı hasta şikâyetini nereye yapabilir?', 'Önce kurumun hasta hakları veya sağlık turizmi birimine yazabilir. Yönetmelik, hak ihlalinde başvuru, şikâyet ve dava yollarını açık tutar (madde 42).'],
+      ['Yabancı hasta şikâyetini nereye yapabilir?', 'Kurumun hasta ve çalışan hakları iletişim birimine, ildeki koordinatörlüğe veya Bakanlığın Hasta ve Çalışan Hakları Başvuru Sistemi’ne yazabilir (madde 42/Ç). Dava yolu da açıktır.'],
       ['Overseas hukuki danışmanlık veriyor mu?', 'Hayır. Biz tanıtım ve başvuru sürecinde çalışırız. Bu sayfa genel bilgidir; sözleşme ve onam metni için sağlık hukuku alanında çalışan bir avukata danışın.'],
     ],
-    sources: src('tr', 'rights', 'reg', 'law'),
+    sources: src('tr', 'rights', 'rightsChange', 'inspection', 'reg', 'law'),
     related: { title: 'Bundan sonra', text: `Aracı kuruluşla sözleşmenin maddelerini [aracı kurumlar ve iş birliği](${PARTNERS}) sayfasında bulabilirsiniz.` },
     cta: { title: 'Sitenizdeki vaatleri birlikte okuyalım', text: 'Tedavi sayfanızı gönderin; yanlış anlaşılabilecek cümleleri işaretleyelim. Hukuki görüş için avukatınızla çalışın.', button: 'Ön Görüşme Al' },
   },
   en: {
-    ...EN,
+    ...EN, updated: '2026-12-30',
     serviceName: 'Health tourism law in Turkey',
     title: 'Health Tourism Law in Turkey: Rights and Liability',
     description: 'What health tourism law changes for clinics in Turkey: patient rights, clear consent, records, privacy, liability, complaints and a checklist.',
@@ -912,6 +950,7 @@ const LAW_GUIDE = {
             ['Information and consent', 'Patient Rights Regulation', 'Spoken explanation and consent form'],
             ['Patient records', 'Patient rights and [data protection law](/blog/saglik-turizminde-kvkk-gdpr)', 'Limited access, providing copies'],
             ['Promotion', 'Regulation on promotion and information', 'Website, advertising, social media'],
+            ['Inspection', 'Regulation on the inspection of health services', 'Yearly self-inspection, time to respond'],
             ['Accommodation and travel', 'Law no. 1618', 'A licensed travel agency'],
           ],
         },
@@ -959,6 +998,38 @@ const LAW_GUIDE = {
         outro: 'The regulation makes the facility and the facilitator liable according to the type of service they provide. Which country’s courts and law apply depends on the case. Leave that to your legal adviser.',
       },
       {
+        id: 'sikayet',
+        title: 'What changes for patient complaints?',
+        intro: 'The Patient Rights Regulation was amended on 30 December 2026. Patient rights units are being replaced by patient and staff rights communication units.',
+        table: {
+          head: ['Subject', 'New rule'],
+          rows: [
+            ['Who must set up a unit', 'Hospitals, oral and dental health facilities, medical centres and outpatient clinics (poliklinik)'],
+            ['Institutions without a unit', 'Complaints go to the district health directorate or community health centre'],
+            ['Complaints the unit cannot resolve', 'The patient’s complaint goes to the commission or the provincial board, which decides within 30 days'],
+            ['Objecting to a decision', 'Within 10 days'],
+            ['Time to comply', 'Until 30 June 2027; the Ministry may extend it by six months'],
+          ],
+        },
+        outro: 'The institution’s top manager is primarily responsible for this system. Complaints are confidential, and patients must not be treated worse for making one.',
+      },
+      {
+        id: 'denetim',
+        title: 'How will inspections work from 1 January 2027?',
+        intro: 'The new inspection regulation covers health facilities and facilitators. What to know as you prepare:',
+        table: {
+          head: ['Subject', 'Health facility', 'Facilitator'],
+          rows: [
+            ['Self-inspection', 'Every year, by the last week of May', 'Every year, by the last week of May'],
+            ['Routine inspection', 'High risk: at least once a year. Low risk: by selection, at most 36 months apart', 'Low risk: at least once a year. High risk: at least twice'],
+            ['Complaint or incident in the media', 'May lead to an extra inspection', 'May lead to an extra inspection'],
+            ['Website and social media', 'Inspected under the promotion regulation', 'Public content is recorded with its date and a screenshot'],
+            ['Defence before a penalty', 'Within seven days', 'Within seven days'],
+          ],
+        },
+        outro: 'For a shortcoming found in self-inspection, a correction report is uploaded within seven days. If you fix it in time, no penalty applies, except where patient safety is directly endangered or a criminal complaint is required. New institutions carry out their first self-inspection within six months. The Ministry will publish the details of the risk score in a separate guide.',
+      },
+      {
         id: 'liste',
         title: 'Checklist for contracts and files',
         bullets: [
@@ -973,10 +1044,10 @@ const LAW_GUIDE = {
     ],
     faq: [
       ['Can patients ask for a copy of their records?', 'Yes. The Patient Rights Regulation lets patients inspect their file and obtain a copy (article 16).'],
-      ['Where can a patient from abroad complain?', 'They can first write to the institution’s patient rights or health tourism unit. The regulation keeps applications, complaints and legal action open when rights are violated (article 42).'],
+      ['Where can a patient from abroad complain?', 'They can write to the institution’s patient and staff rights communication unit, the provincial coordination office or the Ministry’s online complaint system for patients and staff (article 42/Ç). Legal action is also open to them.'],
       ['Does Overseas give legal advice?', 'No. We work on promotion and inquiries. This page is general information; consult a health lawyer about contracts and consent forms.'],
     ],
-    sources: src('en', 'rights', 'reg', 'law'),
+    sources: src('en', 'rights', 'rightsChange', 'inspection', 'reg', 'law'),
     related: { title: 'What comes next', text: `See what a contract with a facilitator should cover in [facilitators and cooperation](${PARTNERS}).` },
     cta: { title: 'Let us read the promises on your website', text: 'Send us a treatment page, and we will mark sentences that may be misunderstood. For legal advice, work with your lawyer.', button: 'Request a Consultation' },
   },

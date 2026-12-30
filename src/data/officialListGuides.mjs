@@ -102,7 +102,9 @@ const RULES_2026 = {
         table: {
           head: ['Tarih', 'Kim?', 'Ne yapılmalı?'],
           rows: [
-            ['1 Ocak 2027', 'Tesis ve aracı kuruluş', 'Yeni denetim yönetmeliği yürürlüğe giriyor'],
+            ['1 Ocak 2027', 'Tesis ve aracı kuruluş', `[Yeni denetim yönetmeliği](${LEGAL}#denetim) yürürlüğe giriyor`],
+            ['Mayıs 2027’nin son haftası', 'Tesis ve aracı kuruluş', 'Yıllık öz denetimi tamamlamak'],
+            ['30 Haziran 2027', 'Hastane, diş tesisi, tıp merkezi ve poliklinik', `[Hasta ve çalışan hakları birimini](${LEGAL}#sikayet) kurmak; Bakanlık süreyi altı ay uzatabilir`],
             ['1 Temmuz 2027', 'Bugün belgesi olan tesis ve aracı kuruluş', 'Kayıtlı elektronik posta (KEP) adresi alıp portala bildirmek'],
             ['1 Temmuz 2027', 'Bugün belgesi olan aracı kuruluş', 'Personel eğitimini tamamlamak; sağlık tesisi izlenimi veren adı veya markayı değiştirmek'],
             ['1 Temmuz 2028', 'Sağlık tesisi', 'Hastane, tıp merkezi, tıbbi laboratuvar ve diyaliz merkezinde TÜSKA akreditasyonu; diğerlerinde Bakanlık sertifikası'],
@@ -231,7 +233,9 @@ const RULES_2026 = {
         table: {
           head: ['Date', 'Who?', 'What to do'],
           rows: [
-            ['1 January 2027', 'Facilities and facilitators', 'The new inspection regulation takes effect'],
+            ['1 January 2027', 'Facilities and facilitators', `The new [inspection regulation](${LEGAL}#denetim) takes effect`],
+            ['Last week of May 2027', 'Facilities and facilitators', 'Complete the yearly self-inspection'],
+            ['30 June 2027', 'Hospitals, dental facilities, medical centres and outpatient clinics', `Set up the [patient and staff rights unit](${LEGAL}#sikayet); the Ministry may extend this by six months`],
             ['1 July 2027', 'Facilities and facilitators authorised today', 'Get a registered e-mail (KEP) address and report it on the portal'],
             ['1 July 2027', 'Facilitators authorised today', 'Complete staff training; change any name or brand that suggests a health facility'],
             ['1 July 2028', 'Health facilities', 'TÜSKA accreditation for hospitals, medical centres, medical laboratories and dialysis centres; a Ministry certificate for others'],
