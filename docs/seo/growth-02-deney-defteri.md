@@ -34,6 +34,10 @@ Başlangıç rakamları 22–28.12.2026 haftalık raporundan, adres bazında (T�
 
 **30.12'de ayrıca değişenler (deney değil, aynı gün bakılır):** `/blog/saglik-turizmi-sirketi-kurmak` 16 / 0 / 21,0; `/saglik-turizmi-tesvikleri` 17 / 0 / 69,8; `/tup-bebek-reklam-ajansi`, `/goz-klinigi-reklam-ajansi` ve `/ulkeler` 0 / 0 / yok.
 
+**Ölçüm aracı (30.12, TECH-16):** `node scripts/trendReport.mjs` bütün deneyleri aynı yöntemle okur: başlangıç haftası, son 28 gün, günlük ortalama ve sıra. Türkçe ve İngilizce adres birlikte sayılır. Bu yüzden D7 İstanbul başlangıcı 3 / 0 / 27 değil **4 / 0 / 23,0**; yukarıdaki satır yalnız Türkçe adresi sayıyordu. Kararda bu raporun başlangıç rakamları kullanılır.
+
+**Beklenen veri miktarı (30.12):** Başlangıç haftasının hızı sürerse 28 günde 100 gösterimi D2 (128), D3 (124), D4 (116), D6 (104) ve D8 (216) geçer. D1 (12), D7 (36), D9 (0), D10 (76), D11 (8) ve D12 (0) geçemez. Bu bir tahmindir; tatil haftasına dayanır. Kural 3 gereği 28.01'de 100 gösterimin altında kalan satıra "belirsiz" yazılır, sıra değişiminden sonuç çıkarılmaz.
+
 ## Şimdiden kapatılanlar
 
 | Hipotez | Sonuç | Karar |
