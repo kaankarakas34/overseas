@@ -403,6 +403,7 @@ const ROUTES = [
   // 6. Şehirler (4 Şehir)
   {
     path: '/istanbul-saglik-turizmi-reklam-ajansi',
+    lastmod: '2026-12-30',
     title: 'İstanbul Sağlık Turizmi Reklam Ajansı | Küresel Merkez Stratejisi',
     description: 'İstanbul merkezli klinikler için havalimanı ve hastane altyapısını avantaja dönüştüren sağlık turizmi reklam ajansı.',
     h1: 'İstanbul Sağlık Turizmi Reklam Ajansı',

@@ -128,7 +128,7 @@ const PATIENT_GUIDE = {
       ['DVKA: Türkiye tatili sağlık sigortası broşürü, Nisan 2026 (Almanca, PDF)', DVKA],
       ['Resmî Gazete, 12 Kasım 2025, sayı 33075, madde 8', PROMOTION],
     ],
-    related: { title: 'Konuyu derinleştirin', text: `Çalışmayı bizimle yürütmek isterseniz kapsamı [Almanya sağlık turizmi reklamları](${SERVICE}) sayfasındadır. Reklam dilini seçerken [Türkçe mi, Almanca mı](${LANGUAGE}) yazısına bakın. Sigorta ve hukuk bölümleri genel bilgidir, kişiye özel görüş yerine geçmez.` },
+    related: { title: 'Konuyu derinleştirin', text: `Çalışmayı bizimle yürütmek isterseniz kapsamı [Almanya sağlık turizmi reklamları](${SERVICE}) sayfasındadır. Reklam dilini seçerken [Türkçe mi, Almanca mı](${LANGUAGE}) yazısına bakın. Ülkeden bağımsız kanallar [sağlık turizminde hasta bulma](/blog/saglik-turizminde-hasta-nasil-bulunur) rehberinde. Sigorta ve hukuk bölümleri genel bilgidir, kişiye özel görüş yerine geçmez.` },
     cta: { title: 'Almanya için ilk tedaviyi seçelim', text: 'Görüşmeye tedavi listenizi, Almanca konuşan ekibinizi ve örnek bir teklifinizi getirin.', button: 'Strateji görüşmesi planla' },
   },
   en: {
@@ -228,7 +228,7 @@ const PATIENT_GUIDE = {
       ['DVKA: health insurance leaflet for holidays in Turkey, April 2026 (German, PDF)', DVKA],
       ['Turkish Official Gazette, 12 November 2025, no. 33075, article 8 (Turkish)', PROMOTION],
     ],
-    related: { title: 'Read more', text: `Our scope of work is on the [Germany health tourism advertising](${SERVICE}) page. For the choice of ad language, see [Turkish or German](${LANGUAGE}). The insurance and legal sections are general information, not individual advice.` },
+    related: { title: 'Read more', text: `Our scope of work is on the [Germany health tourism advertising](${SERVICE}) page. For the choice of ad language, see [Turkish or German](${LANGUAGE}). Channels that work in any country are in [how to find health tourism patients](/blog/saglik-turizminde-hasta-nasil-bulunur). The insurance and legal sections are general information, not individual advice.` },
     cta: { title: 'Choose your first treatment for Germany', text: 'Bring your treatment list, your German-speaking team and a sample quote to the call.', button: 'Plan a strategy call' },
   },
 };

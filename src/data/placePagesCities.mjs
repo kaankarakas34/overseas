@@ -36,6 +36,34 @@ const IST_TR = {
       ],
     },
     {
+      id: 'istanbul-saglik-turizmi-ajansi-hizmetleri',
+      kicker: 'Hizmetler',
+      title: 'İstanbul sağlık turizmi ajansı olarak hangi işleri yapıyoruz?',
+      text: ['Hepsini birden almanız gerekmez. İlk görüşmede eksik olan halkayı buluruz; siteniz iyiyse yeniden yapmayız, başvurular cevapsız kalıyorsa reklam bütçesini artırmayız.'],
+      table: {
+        head: ['Hizmet', 'Klinikte çözdüğü sorun'],
+        rows: [
+          ['[Google ve Meta reklamları](/hizmetler/performans-pazarlama)', 'Tedaviyi arayan veya araştıran kişi sizi görmüyor'],
+          ['[Sağlık turizmi web sitesi](/saglik-turizmi-web-sitesi)', 'Hasta siteye giriyor ama kendi dilinde cevap bulamıyor'],
+          ['[SEO](/saglik-turizmi-seo) ve [GEO](/saglik-turizmi-geo)', 'Klinik Google’da ve yapay zekâ cevaplarında çıkmıyor'],
+          ['[Sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi)', 'Hesap var ama hekimi ve süreci anlatmıyor'],
+          ['[Sağlık turizmi CRM](/hizmetler/saglik-turizmi-crm-yazilimi)', 'Form, telefon ve WhatsApp başvuruları dağınık, takip eksik'],
+        ],
+      },
+    },
+    {
+      id: 'istanbul-yurt-disindan-hasta',
+      kicker: 'Hasta kazanımı',
+      title: 'İstanbul’daki bir kliniğe yurt dışından hasta nasıl gelir?',
+      text: ['Tek kanalla değil, birbirine bağlı dört adımla. Biri eksikse öbürlerinin etkisi de düşer.', 'Kanalların karşılaştırmasını [hasta bulma yolları](/blog/saglik-turizminde-hasta-nasil-bulunur) yazısında, planın tamamını [dijital pazarlama rehberinde](/blog/saglik-turizminde-dijital-pazarlama-rehberi) bulabilirsiniz.'],
+      steps: [
+        ['Ülke ve tedavi seçilir', 'Ekibinizin cevap verebildiği dilden ve hekiminizin en güçlü olduğu tedaviden başlanır.'],
+        ['O dilde bir sayfa hazırlanır', 'Hekim, kalış süresi, kontrol günleri ve havalimanından ulaşım aynı sayfada yazar.'],
+        ['Doğru kişi sayfaya getirilir', 'Arama sonuçları, Google reklamı ve sosyal medya o ülkede çalışır; Türkiye hedeflenmez.'],
+        ['Başvuruya aynı dilde dönülür', 'Her başvurunun ülkesi, tedavisi ve kaynağı kaydedilir; bütçe bu kayda göre değişir.'],
+      ],
+    },
+    {
       id: 'istanbul-ofis-adresi',
       kicker: 'Ofisimiz',
       title: 'Overseas’ın İstanbul ofisi nerede?',
@@ -127,6 +155,34 @@ const IST_EN = {
       text: [
         'It works out which countries and treatments the clinic can serve, then builds the page, the ad and the inquiry process around that. The clinic provides the treatment and signs the contract with the patient.',
         'We work in six branches: [dental](/dis-klinigi-reklam-ajansi), [hair transplant](/sac-ekimi-reklam-ajansi), [plastic surgery](/plastik-cerrahi-reklam-ajansi), [facial surgery](/yuz-cerrahisi-reklam-ajansi), [eye care](/goz-klinigi-reklam-ajansi) and [IVF](/tup-bebek-reklam-ajansi).',
+      ],
+    },
+    {
+      id: 'istanbul-saglik-turizmi-ajansi-hizmetleri',
+      kicker: 'Services',
+      title: 'What do we do as a health tourism agency in Istanbul?',
+      text: ['You do not need all of it at once. In the first meeting we look for the missing link: if your website works we do not rebuild it, and if inquiries go unanswered we do not raise the ad budget.'],
+      table: {
+        head: ['Service', 'The problem it solves'],
+        rows: [
+          ['[Google and Meta ads](/hizmetler/performans-pazarlama)', 'People searching for or researching the treatment do not see you'],
+          ['[Health tourism website](/saglik-turizmi-web-sitesi)', 'Patients visit but find no answer in their own language'],
+          ['[SEO](/saglik-turizmi-seo) and [GEO](/saglik-turizmi-geo)', 'The clinic is missing from Google and from AI answers'],
+          ['[Social media management](/hizmetler/sosyal-medya-yonetimi)', 'There is an account, but it does not explain the doctor or the process'],
+          ['[Health tourism CRM](/hizmetler/saglik-turizmi-crm-yazilimi)', 'Form, phone and WhatsApp inquiries are scattered and follow-up is patchy'],
+        ],
+      },
+    },
+    {
+      id: 'istanbul-yurt-disindan-hasta',
+      kicker: 'Patient acquisition',
+      title: 'How does a clinic in Istanbul get patients from abroad?',
+      text: ['Through four connected steps, not one channel. If one is missing, the others work less well too.', 'We compare the channels in [ways to find patients](/blog/saglik-turizminde-hasta-nasil-bulunur) and set out the whole plan in the [digital marketing guide](/blog/saglik-turizminde-dijital-pazarlama-rehberi).'],
+      steps: [
+        ['Choose the country and treatment', 'Start with a language your team can answer in and the treatment your doctor is strongest at.'],
+        ['Build one page in that language', 'Doctor, length of stay, check-up days and the trip from the airport sit on the same page.'],
+        ['Bring the right people to it', 'Search results, Google Ads and social media run in that country; Turkey is not targeted.'],
+        ['Reply in the same language', 'Record the country, treatment and source of every inquiry, then adjust the budget to that record.'],
       ],
     },
     {

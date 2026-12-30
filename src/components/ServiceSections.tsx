@@ -68,7 +68,7 @@ export function ServiceSections({ content, onOpenConsultation }: { content: { ct
                   <tbody className="divide-y divide-om-border">
                     {section.table.rows.map(row => (
                       <tr key={row[0]}>
-                        {row.map((cell, i) => <td key={cell} className={`py-3.5 px-4 align-top ${i ? 'text-om-muted' : 'font-semibold text-om-navy'}`}>{cell}</td>)}
+                        {row.map((cell, i) => <td key={cell} className={`py-3.5 px-4 align-top ${i ? 'text-om-muted' : 'font-semibold text-om-navy'}`}><Rich text={cell} /></td>)}
                       </tr>
                     ))}
                   </tbody>
@@ -77,7 +77,7 @@ export function ServiceSections({ content, onOpenConsultation }: { content: { ct
             )}
 
             {section.steps && (
-              <ol className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <ol className={`grid grid-cols-1 gap-6 ${section.steps.length === 4 ? 'md:grid-cols-2' : 'md:grid-cols-3'}`}>
                 {section.steps.map(([title, text]) => (
                   <li key={title} className="om-glass p-6 space-y-2">
                     <h3 className="text-[17px] font-semibold text-om-navy">{title}</h3>

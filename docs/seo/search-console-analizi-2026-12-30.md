@@ -42,14 +42,38 @@ CRM sayfası 38, SEO sayfası 25 sayfadan bağlantı alıyor. İç bağlantı te
 
 Kendi sayfası olmayan eski aramalar: "influencer" kümesi (236) ve "e-posta pazarlama / e-mail marketing" (205). Hizmet verilip verilmediği kullanıcıya sorulmadan sayfa açılmaz.
 
+## İstanbul (öncelik)
+
+Kullanıcı 30.12'de sırayı belirledi: önce İstanbul, sonra başka iller.
+
+- "istanbul sağlık turizmi reklam ajansı" 37, "istanbul sağlık turizmi ajansı" 40, İngilizce "health tourism agency istanbul" 11. sıra; her biri tek gösterim, yani sıra henüz oturmadı.
+- `/istanbul-saglik-turizmi-reklam-ajansi` dizinde, son okuma 22.12. Gövdeden 16 sayfa bağlantı veriyor; sorun bağlantı sayısı değil.
+- `/istanbul-saglik-turizmi` dizinde, son okuma 14.10; Google eski metni gösteriyor.
+- İlk sayfa okuması (iki arama, tek okuma): konuya özel ajans siteleri ve "İşletmeler" harita kutusu. Şehre özel sayfasıyla çıkan rakipte hizmet listesi ve "yurt dışından hasta nasıl getirilir" bölümü var; bizde yoktu, eklendi.
+- Harita kutusuna girmek Google İşletme Profili ister; site dışı iştir.
+- İngilizce aramada çıkanlar aracı kuruluşlar; arayan çoğunlukla hasta. Öncelik Türkçe aramalar.
+
+## Analytics (1–30.12.2026, yalnız www)
+
+- 568 oturum, yaklaşık 66'sı etkileşimli. Singapur 193 oturum, 0 etkileşim: bot. Türkiye 142 / 46.
+- En iyi kanal organik arama: 62 oturum, 26 etkileşimli, ortalama 134 saniye.
+- Instagram reklamı (2–6 Aralık): 29 oturum test sayfasına, yalnız 1'i etkileşimli; 3 oturum ana sayfaya, 0. Reklamın gittiği sayfa kullanıcıyla kararlaştırılacak.
+- WhatsApp tıklaması 2 (6 ve 9 Aralık). Form başlatma 2, form gönderme 2 (28 Aralık): başlayan herkes gönderdi.
+- Filtresiz raporda 11 form başlatma ve 5 başvuru görünür; fark yerel testlerden. Testler 28.12'den beri sayılmıyor (`c3925fb`).
+- Eksik: yalnız yüzen WhatsApp düğmesi sayılıyordu. Artık bütün WhatsApp ve telefon bağlantıları sayılıyor (`whatsapp_click`, `phone_click`, `cta_location`). Aralık rakamıyla Ocak rakamı bu yüzden doğrudan kıyaslanmaz.
+
 ## Yapılacaklar
 
 | Sıra | İş | Neden | Durum |
 |--:|---|---|---|
 | 1 | Dört sayfada düz yazı görünen bağlantı kodunu düzelt | Antalya, plastik cerrahi, yetki belgesi, şirket kurma; Türkçe ve İngilizce | Yapıldı |
-| 2 | Antalya ajans sayfasına ilgili sayfalardan 5–8 doğal bağlantı | Yakın sıra, ticari arama, az iç bağlantı | Öneri; yapılırsa D9 olarak yazılır |
-| 3 | "Hasta bulma" yazısı için dizine ekleme isteği ve 3–4 bağlantı | İlk sayfada; Google eski hâlini gösteriyor | Öneri |
-| 4 | "Dijital pazarlama rehberi"ne 4–5 bağlantı | 13,5. sıra | Öneri |
+| 2 | Antalya ajans sayfasına ilgili sayfalardan 5–8 doğal bağlantı | Yakın sıra, ticari arama, az iç bağlantı | Ertelendi: önce İstanbul |
+| 3 | "Hasta bulma" yazısı için dizine ekleme isteği ve 3–4 bağlantı | İlk sayfada; Google eski hâlini gösteriyor | 3 bağlantı eklendi (İstanbul, Almanya, İngiltere); istek gönderilecek |
+| 4 | "Dijital pazarlama rehberi"ne 4–5 bağlantı | 13,5. sıra | İstanbul sayfasından 1 bağlantı eklendi; kalanı sonra |
 | 5 | SEO sayfasını izle | En büyük talep; dizine yeni girdi | 04.01 ve 11.01 |
 | 6 | D2, D3, D4, D6, D8 kararları | Erken müdahale ölçümü bozar | 28.01.2027 |
 | 7 | Google İşletme Profili ve sektör sitelerinden bağlantı | 5 site bağlantı veriyor; ajans aramalarında harita kutusu var | Site dışı; kullanıcı söylemeden başlanmaz |
+| 8 | İstanbul ajans sayfasına hizmet tablosu ve hasta kazanımı bölümü | Rakipte var, bizde yoktu | Yapıldı; D7 ile 28.01'de bakılır |
+| 9 | İstanbul rehberi için dizine ekleme isteği | Google 14.10 kopyasını gösteriyor | İstek gönderilecek |
+| 10 | WhatsApp ve telefon tıklamalarının hepsini say | Yalnız yüzen düğme sayılıyordu | Yapıldı |
+| 11 | `generate_lead` temel etkinlik işareti | Analytics'te kullanıcı yapar | Kullanıcıda |

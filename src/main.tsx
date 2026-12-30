@@ -39,4 +39,15 @@ async function renderApp() {
   ));
 }
 
+// WhatsApp ve telefon bağlantıları hangi sayfada olursa olsun tek yerden sayılır.
+document.addEventListener('click', event => {
+  const link = (event.target as Element | null)?.closest?.('a[href*="wa.me/"], a[href^="tel:"]');
+  if (!link) return;
+  const name = link.getAttribute('href')!.startsWith('tel:') ? 'phone_click' : 'whatsapp_click';
+  (window as any).gtag?.('event', name, {
+    event_category: 'Contact',
+    cta_location: link.getAttribute('data-cta') ?? (link.closest('header') ? 'header' : link.closest('footer') ? 'footer' : 'page'),
+  });
+}, true);
+
 void renderApp();

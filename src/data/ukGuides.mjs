@@ -75,7 +75,7 @@ export const UK_GUIDES = [
       ],
       faq: [['İlk olarak hangi tedaviyle başlanmalı?', 'Ekibinizin İngilizce anlatabildiği ve dönüş sonrası takibini yapabildiği tedaviyle. Bütçeyi birkaç tedaviye bölmeyin.'], ['Fiyat sterlin mi yazılmalı?', 'Hastanın karşılaştırması kolaylaşır. Dahil olanları ve ek masrafı da yazın. Ödeme sırasında hangi kurun kullanılacağını belirtin.'], ['İngiltere’den hasta kaça mal olur?', 'Genel bir rakam vermiyoruz. Tedaviye, rekabete ve ekibin cevap hızına göre değişir. Kendi harcamanızı tedaviye gelen hasta sayısına bölün.']],
       sources: src(0, 'ons', 'nhsCos', 'nhsList', 'fcdo', 'remit', 'resp', 'sun'),
-      related: { title: 'Tedaviye göre devam edin', text: `Diş kliniğiyseniz [İngiltere’den diş hastası](${DENTAL}), saç ekimi yapıyorsanız [İngiltere saç ekimi reklamı](${HAIR}) rehberine geçin. ${NOTE_TR}` }, cta: CTA_TR,
+      related: { title: 'Tedaviye göre devam edin', text: `Diş kliniğiyseniz [İngiltere’den diş hastası](${DENTAL}), saç ekimi yapıyorsanız [İngiltere saç ekimi reklamı](${HAIR}) rehberine geçin. Bütün kanalları [sağlık turizminde hasta bulma](/blog/saglik-turizminde-hasta-nasil-bulunur) rehberinde karşılaştırdık. ${NOTE_TR}` }, cta: CTA_TR,
     },
     en: {
       ...EN, path: PATIENTS, serviceName: 'Finding patients in the UK',
@@ -93,7 +93,7 @@ export const UK_GUIDES = [
       ],
       faq: [['Which treatment should we start with?', 'One your team can explain in English and follow up after the patient returns home. Do not split the budget across several.'], ['Should prices be in pounds?', 'It makes comparison easier for patients. State what is included, any extra costs and which exchange rate applies at payment.'], ['What does a UK patient cost to acquire?', 'We do not give a general figure. It depends on the treatment, competition and reply speed. Divide your own spend by the number of patients treated.']],
       sources: src(1, 'ons', 'nhsCos', 'nhsList', 'fcdo', 'remit', 'resp', 'sun'),
-      related: { title: 'Continue by treatment', text: `Dental clinics can read [reaching UK dental patients](${DENTAL}); hair clinics can read [hair transplant advertising in the UK](${HAIR}). ${NOTE_EN}` }, cta: CTA_EN,
+      related: { title: 'Continue by treatment', text: `Dental clinics can read [reaching UK dental patients](${DENTAL}); hair clinics can read [hair transplant advertising in the UK](${HAIR}). We compare all channels in [how to find health tourism patients](/blog/saglik-turizminde-hasta-nasil-bulunur). ${NOTE_EN}` }, cta: CTA_EN,
     },
   },
   {
