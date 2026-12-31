@@ -3,6 +3,7 @@
 // Yalnız dist/ ve rehber verisini okur; ağa çıkmaz. HATA varsa çıkış kodu 1. UYARI insan gözü ister, yayını durdurmaz.
 import fs from 'node:fs';
 import { HEALTH_TOURISM_GUIDES } from '../src/data/healthTourismGuides.mjs';
+import { UK_PAGES } from '../src/data/ukPages.mjs';
 import { FIRST_PUBLISHED } from '../src/data/firstPublished.mjs';
 
 const only = process.argv.slice(2);
@@ -69,6 +70,19 @@ for (const guide of HEALTH_TOURISM_GUIDES) {
   const shape = content => (content?.sections ?? []).map(section => section.id).join();
   if (tr && en && shape(tr) !== shape(en)) add('HATA', page, 'Türkçe ve İngilizce bölümler farklı');
   if (tr && en && tr.updated !== en.updated) add('UYARI', page, `tarihler farklı: tr ${tr.updated}, en ${en.updated}`);
+}
+
+// İngiltere sayfaları bağımsızdır: ham HTML'i İngilizce olmalı, Türkçe sayfaya dil eşi olarak bağlanmamalı.
+for (const { path: page, sources, sections } of UK_PAGES) {
+  if (!live.has(page)) { add('HATA', page, 'İngiltere sayfası site haritasında yok'); continue; }
+  const html = fs.readFileSync(`dist${page}/index.html`, 'utf8');
+  const main = html.match(/<main[\s\S]*<\/main>/)?.[0] ?? '';
+  if (!html.includes('<html lang="en-GB"')) add('HATA', page, 'sayfa dili en-GB değil');
+  if (/<link[^>]+hreflang=/i.test(html)) add('HATA', page, 'bağımsız sayfada dil eşi bağlantısı var');
+  if (/[ğĞıİşŞ]/.test(decode(main).replaceAll('Kaan Karakaş', ''))) add('HATA', page, 'gövdede Türkçe metin var');
+  if (!sources.length || sections.length < 2) add('HATA', page, 'kaynak veya bölüm eksik');
+  if (!inbound.get(page)) add('HATA', page, 'hiçbir sayfanın ana bölümünden bağlantı almıyor');
+  for (const [, target] of main.matchAll(/<a[^>]+href="(\/[^"#?]*)/g)) if (!live.has(target)) add('HATA', page, `açık olmayan adrese bağlantı ${target}`);
 }
 
 const errors = problems.filter(([level]) => level === 'HATA');

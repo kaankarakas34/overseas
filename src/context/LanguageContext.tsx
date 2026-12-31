@@ -27,7 +27,7 @@ const languageFor = (country: string | null): Language | null => (country ? (cou
 
 function explicitLanguage(): Language | null {
   const path = window.location.pathname.replace(/\/$/, '');
-  if (path === PROFILE_PAGES.en.path) return 'en';
+  if (path.startsWith('/en/')) return 'en'; // İngilizce yazılmış bağımsız sayfalar
   if (path === PROFILE_PAGES.tr.path) return 'tr';
   const urlLang = new URLSearchParams(window.location.search).get('lang')?.toLowerCase();
   if (urlLang === 'en' || urlLang === 'tr') return urlLang;
@@ -42,7 +42,7 @@ const defaultContext: LanguageContextType = {
   isEn: false,
 };
 
-export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+export const LanguageProvider: React.FC<{ children: React.ReactNode; /** Yalnız derlemede: üretilen sayfanın dili. */ initialLanguage?: Language }> = ({ children, initialLanguage = 'tr' }) => {
   // Order: the page's own language, ?lang, a manual choice, then the country.
   const [language, setLanguageState] = useState<Language>(() => {
     try {
@@ -57,7 +57,7 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
     } catch {
       // Storage access may be restricted
     }
-    return 'tr';
+    return initialLanguage;
   });
 
   useEffect(() => {

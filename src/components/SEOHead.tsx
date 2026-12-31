@@ -12,6 +12,8 @@ interface SEOHeadProps {
   hasEnAlternate?: boolean;
   contentLanguage?: 'tr' | 'en';
   localizedUrls?: { tr: string; en: string };
+  /** Başka dilde karşılığı olmayan İngilizce sayfa: dil bağlantısı yazılmaz, standart adres kendisidir. */
+  englishOnly?: boolean;
 }
 
 const DEFAULT_DOMAIN = 'https://www.overseas.marketing';
@@ -33,6 +35,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   hasEnAlternate = true,
   contentLanguage,
   localizedUrls,
+  englishOnly = false,
 }) => {
   const { language } = useLanguage();
   const isEn = (contentLanguage ?? language) === 'en';
@@ -51,7 +54,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
 
   // Effective canonical: if isEn is true and hasEnAlternate, self-reference ?lang=en
   let effectiveCanonical = cleanBaseUrl;
-  if (isEn && hasEnAlternate) {
+  if (isEn && hasEnAlternate && !englishOnly) {
     effectiveCanonical = cleanBaseUrl.includes('?') 
       ? `${cleanBaseUrl}&lang=en` 
       : `${cleanBaseUrl}${cleanBaseUrl.endsWith('/') ? '' : ''}?lang=en`;
@@ -63,7 +66,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   return (
     <Helmet>
       {/* HTML Language */}
-      <html lang={isEn ? 'en' : 'tr'} />
+      <html lang={englishOnly ? 'en-GB' : isEn ? 'en' : 'tr'} />
 
       {/* Basic Metadata */}
       <title data-rh="true">{resolvedTitle}</title>
@@ -72,11 +75,11 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       <meta data-rh="true" name="robots" content={robots} />
 
       {/* Alternate Language Links */}
-      <link data-rh="true" rel="alternate" hrefLang="tr" href={turkishUrl} />
-      {hasEnAlternate && (
+      {!englishOnly && <link data-rh="true" rel="alternate" hrefLang="tr" href={turkishUrl} />}
+      {hasEnAlternate && !englishOnly && (
         <link data-rh="true" rel="alternate" hrefLang="en" href={englishUrl} />
       )}
-      <link data-rh="true" rel="alternate" hrefLang="x-default" href={turkishUrl} />
+      {!englishOnly && <link data-rh="true" rel="alternate" hrefLang="x-default" href={turkishUrl} />}
 
       {/* Open Graph / Facebook / WhatsApp */}
       <meta data-rh="true" property="og:type" content={ogType} />
@@ -85,7 +88,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       <meta data-rh="true" property="og:title" content={resolvedTitle} />
       <meta data-rh="true" property="og:description" content={resolvedDesc} />
       <meta data-rh="true" property="og:image" content={ogImage} />
-      <meta data-rh="true" property="og:locale" content={isEn ? 'en_US' : 'tr_TR'} />
+      <meta data-rh="true" property="og:locale" content={englishOnly ? 'en_GB' : isEn ? 'en_US' : 'tr_TR'} />
 
       {/* Twitter Card */}
       <meta data-rh="true" name="twitter:card" content="summary_large_image" />

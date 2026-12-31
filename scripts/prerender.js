@@ -39,6 +39,7 @@ import { serviceSectionsHtml } from '../src/data/serviceSectionsHtml.mjs';
 import { HEALTH_SEO_PAGE, healthSeoPageHtml } from '../src/data/healthTourismSeoPage.mjs';
 import { SERVICE_ALIASES } from '../src/data/serviceAliases.mjs';
 import { NOINDEX_URLS } from '../src/data/noindexUrls.mjs';
+import { UK_PAGES } from '../src/data/ukPages.mjs';
 import { AUTHOR_PATHS } from '../src/data/articleAuthor.mjs';
 import { loadContent } from './contentChunks.mjs';
 import path from 'path';
@@ -895,6 +896,9 @@ for (const file of ['seoArticlesData.json', 'doctorArticlesData.json']) {
   }
 }
 
+// İngiltere'deki klinikler için bağımsız İngilizce sayfalar; metin ekrandaki sayfadan okunur.
+ROUTES.push(...UK_PAGES.map(page => ({ path: page.path, h1: page.h1, lastmod: page.updated, isUk: true, language: 'en' })));
+
 console.log('🚀 2026 Statik Pre-rendering (Zengin Retrieval & Mesh Katmanı) Başlatılıyor...');
 
 // Navigation Header HTML for rich discovery
@@ -927,19 +931,20 @@ function profileHeaderHtml(language) {
 }
 
 // Footer Link Matrix for full internal link mesh
-const footerItems = (links, style) => links.map(([url, label]) => `<li><a href="${url}" style="${style}">${navEscape(label)}</a></li>`).join('');
-const navFooterHtml = `
+const footerItems = (links, style, en) => links.map(([url, tr, label]) => `<li><a href="${url}" style="${style}">${navEscape(en ? label : tr)}</a></li>`).join('');
+const footerHtml = en => `
   <footer style="margin-top: 60px; padding: 40px 24px; background: #16202E; color: #ffffff; font-family: sans-serif;">
     <div style="max-width: 1200px; margin: 0 auto; font-size: 15px;">
-      <p style="color: #CBD5E1; line-height: 1.6;">Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır. <a href="tel:+905363197697" style="color: #CBD5E1;">+90 536 319 76 97</a></p>
+      <p style="color: #CBD5E1; line-height: 1.6;">${en ? 'Overseas Marketing is a healthcare and health tourism marketing agency based in Istanbul.' : 'Overseas Marketing, İstanbul’da çalışan bir sağlık turizmi dijital pazarlama ve reklam ajansıdır.'} <a href="tel:+905363197697" style="color: #CBD5E1;">+90 536 319 76 97</a></p>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px;">
-        ${FOOTER_GROUPS.map(group => `<nav aria-label="${navEscape(group.title[0])}"><p style="font-weight: 600;">${navEscape(group.title[0])}</p><ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">${footerItems(group.links, 'color: #CBD5E1; text-decoration: none;')}</ul></nav>`).join('')}
+        ${FOOTER_GROUPS.map(group => `<nav aria-label="${navEscape(group.title[+en])}"><p style="font-weight: 600;">${navEscape(group.title[+en])}</p><ul style="list-style: none; padding: 0; margin: 0; line-height: 2;">${footerItems(group.links, 'color: #CBD5E1; text-decoration: none;', en)}</ul></nav>`).join('')}
       </div>
-      <ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px;">${footerItems(FOOTER_LEGAL, 'color: #CBD5E1; text-decoration: none;')}</ul>
-      <p style="color: #CBD5E1; line-height: 1.6;">Overseas Marketing bir sağlık hizmeti sunucusu veya aracı kuruluş değildir. Pazarlama, yazılım ve teknoloji danışmanlığı sağlar.</p>
+      <ul style="list-style: none; padding: 0; margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px;">${footerItems(FOOTER_LEGAL, 'color: #CBD5E1; text-decoration: none;', en)}</ul>
+      <p style="color: #CBD5E1; line-height: 1.6;">${en ? 'Overseas Marketing is not a healthcare provider or an intermediary. It provides marketing, software and technology consulting.' : 'Overseas Marketing bir sağlık hizmeti sunucusu veya aracı kuruluş değildir. Pazarlama, yazılım ve teknoloji danışmanlığı sağlar.'}</p>
     </div>
   </footer>
 `;
+const navFooterHtml = footerHtml(false);
 
 for (const path of EVIDENCE_PATHS) {
   const route = ROUTES.find(item => item.path === path);
@@ -960,7 +965,7 @@ const PLACE_PATHS = new Set(Object.keys(PLACE_PAGES).map(slug => `/${slug}`));
 
 function pagePreloads(route) {
   const content = contentPages.get(route.path);
-  const wanted = route.path === '/' ? ['src/components/home/GlassHome.tsx']
+  const wanted = route.isUk ? ['src/components/UkPage.tsx'] : route.path === '/' ? ['src/components/home/GlassHome.tsx']
     : content ? [`virtual:content${route.path}`, content.kind === 'guide' ? 'src/components/HealthTourismSeoPage.tsx' : 'src/components/SeoArticlePage.tsx']
     : PLACE_PATHS.has(route.path) ? ['src/routes/PlaceRoutes.tsx']
     : BRANCH_PAGES[route.path.slice(1)] ? ['src/routes/BranchRoute.tsx']
@@ -1015,7 +1020,7 @@ const dropEmpty = html => {
 };
 
 async function readPage(route) {
-  const html = await renderPage(route.path);
+  const html = await renderPage(route.path, route.isUk ? 'en' : 'tr');
   const first = (pattern, name) => {
     const found = pattern.exec(html)?.[1];
     if (!found) throw new Error(`Sayfa üretilemedi: ${route.path} (${name})`);
@@ -1160,11 +1165,17 @@ for (const route of ROUTES) {
       ].join('\n'));
   }
 
+  if (route.isUk) {
+    pageHtml = pageHtml
+      .replace('<html lang="tr"', '<html lang="en-GB"')
+      .replace('property="og:locale" content="tr_TR"', 'property="og:locale" content="en_GB"');
+  }
+
   // Inject Static Machine-Scannable Crawl Body inside <div id="root">
   const staticCrawlBody = `
     <div id="root">
       ${route.isAuthorProfile ? '' : STATIC_STYLE}
-      ${route.isAuthorProfile ? profileHeaderHtml(route.language) : navHeaderHtml}
+      ${route.isAuthorProfile || route.isUk ? profileHeaderHtml(route.language) : navHeaderHtml}
       ${route.isAuthorProfile ? `
       <main>
         <article class="author-profile" lang="${route.language}">
@@ -1178,7 +1189,7 @@ for (const route of ROUTES) {
         </article>
       </main>
       ` : page && !hasOwnBody(route) ? `
-      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 16px; line-height: 1.6; color: #222222; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;">
+      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 16px; line-height: 1.6; color: #222222; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;"${route.isUk ? ' class="rehber" lang="en"' : ''}>
         ${page.body}
       </main>
       ` : `
@@ -1195,7 +1206,7 @@ for (const route of ROUTES) {
         </div>
       </main>
       `}
-      ${navFooterHtml}
+      ${route.isUk ? footerHtml(true) : navFooterHtml}
     </div>
   `.trim();
 

@@ -12,6 +12,7 @@ import { HEALTH_AD_PAGE } from '../data/healthAdAgencyPage.mjs';
 import { HEALTH_GEO_PAGE } from '../data/healthTourismGeoPage.mjs';
 import { HEALTH_SEO_PAGE, plainText, splitLinks } from '../data/healthTourismSeoPage.mjs';
 import { PATIENT_DEPARTMENT_GUIDE, PATIENT_DEPARTMENT_GUIDE_EN } from '../data/patientDepartmentGuide.mjs';
+import { ukSchemas, ukTrail } from '../data/ukSchemas.mjs';
 import type { ServiceItem } from '../data/masterPlanData';
 import { EvidenceBox } from './EvidenceBox';
 import { JsonLdSchema } from './JsonLdSchema';
@@ -93,7 +94,8 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
     category: page.serviceCategory,
   } as unknown as ServiceItem;
   const hub = SERVICE_RELATIONS[service.id]?.parentHub;
-  const trail = [
+  const isUk = 'market' in page;
+  const trail = isUk ? ukTrail(page) : [
     { name: lang === 'en' ? 'Home' : 'Ana Sayfa', to: '/' },
     ...('guide' in page
       ? [{ name: lang === 'en' ? 'Knowledge Center' : 'Bilgi Merkezi', to: '/blog' }]
@@ -103,8 +105,12 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
   return (
     <div className="om-page  pb-20 pt-32 sm:pt-40" lang={lang}>
       <ArcticBackdrop />
-      <SEOHead title={page.title} description={page.description} canonicalUrl={url} contentLanguage={lang} hasEnAlternate={'hasEnglish' in page} />
-      {'guide' in page ? (
+      <SEOHead title={page.title} description={page.description} canonicalUrl={url} contentLanguage={lang} hasEnAlternate={'hasEnglish' in page} englishOnly={isUk} />
+      {isUk ? (
+        <Helmet>
+          {ukSchemas(page).map(schema => <script key={schema['@type']} type="application/ld+json">{JSON.stringify(schema)}</script>)}
+        </Helmet>
+      ) : 'guide' in page ? (
         <Helmet>
           <script type="application/ld+json">{JSON.stringify(guideArticleSchema(page))}</script>
           <script type="application/ld+json">{JSON.stringify(guideBreadcrumbSchema(page))}</script>

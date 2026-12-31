@@ -1,4 +1,4 @@
-// Derleme sırasında çalışır (scripts/prerender.js): adresin Türkçe sayfasını, ekrandaki bileşenlerle üretir.
+// Derleme sırasında çalışır (scripts/prerender.js): adresin kendi dilindeki sayfasını, ekrandaki bileşenlerle üretir.
 // Statik HTML böylece ayrı bir metin listesine değil, sayfanın kendisine dayanır.
 import React from 'react';
 import { prerender } from 'react-dom/static';
@@ -7,11 +7,11 @@ import { HelmetProvider } from 'react-helmet-async';
 import { LanguageProvider } from './context/LanguageContext';
 import App from './App';
 
-export async function renderPage(path: string): Promise<string> {
+export async function renderPage(path: string, language: 'tr' | 'en' = 'tr'): Promise<string> {
   const errors: unknown[] = [];
   const { prelude } = await prerender(
     <HelmetProvider>
-      <LanguageProvider>
+      <LanguageProvider initialLanguage={language}>
         <StaticRouter location={path}>
           <App />
         </StaticRouter>

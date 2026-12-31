@@ -24,6 +24,7 @@ const DoctorAdvertisingAgencyPage = lazy(() => import('./components/DoctorAdvert
 const B2BOutreachLandingPage = lazy(() => import('./components/B2BOutreachLandingPage').then(m => ({ default: m.B2BOutreachLandingPage })));
 const AgencyPagesEn = lazy(() => import('./components/AgencyPagesEn').then(m => ({ default: m.AgencyPagesEn })));
 const HealthTourismSeoPage = lazy(() => import('./components/HealthTourismSeoPage').then(m => ({ default: m.HealthTourismSeoPage })));
+const UkPage = lazy(() => import('./components/UkPage').then(m => ({ default: m.UkPage })));
 const HealthcareGeoLandingPage = lazy(() => import('./components/HealthcareGeoLandingPage').then(m => ({ default: m.HealthcareGeoLandingPage })));
 
 const ServicesDirectoryPage = lazy(() => import('./components/ServicesDirectoryPage').then(m => ({ default: m.ServicesDirectoryPage })));
@@ -214,6 +215,7 @@ export const App: React.FC<AppProps> = ({ InitialAuthorProfile }) => {
             <Route path="/ekibimiz" element={<TeamPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/ekip/kaan-karakas" element={<AuthorProfilePage language="tr" />} />
             <Route path="/en/kaan-karakas" element={<AuthorProfilePage language="en" />} />
+            <Route path="/en/:slug" element={<UkPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/yazarlar/kaan-karakas" element={<AuthorProfilePage language="tr" />} />
             <Route path="/referanslar" element={<ReferencesPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />
             <Route path="/basari-hikayeleri" element={<CaseStudiesPage onOpenConsultation={() => setIsConsultationModalOpen(true)} />} />

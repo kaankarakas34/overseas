@@ -7,6 +7,11 @@
 - Mevcut kullanıcı talimatı: Header'a şu anda hiçbir şey ekleme.
 - Onay öncesinde öneriyi somutlaştır; sayfa oluşturma iznini header izni olarak yorumlama.
 
+## Dil sürümleri
+- Hiçbir sayfa çeviri gibi olmaz. Her dildeki sayfa doğrudan o dilde üretilmiş, ayrı ve bağımsız bir sayfadır.
+- İngilizce metin Türkçenin cümle cümle çevirisi olarak yazılmaz; İngiltere’deki kliniğin arama diline, sorularına ve oradaki reklam kurallarına göre baştan yazılır.
+- Her dil sürümünün kendi hazır HTML'i, başlığı, açıklaması ve standart adresi olur.
+
 ## Butonlar
 - İçi beyaz olan tüm butonlar sheen pill olmalıdır: işlem için `SheenPillButton`, sayfa bağlantısı için `SheenPillLink` (`src/components/ui/sheen-pill-button.tsx`). Lacivert zeminde `tone="dark"` kullanılır.
 - Düz beyaz dolgulu buton (`bg-white` buton, eski `.om-btn-secondary`) yeniden eklenmez.
