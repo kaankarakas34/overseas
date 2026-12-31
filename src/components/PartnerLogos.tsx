@@ -4,27 +4,27 @@ export const PartnerLogos: React.FC = () => {
   const PARTNER_LOGOS = [
     {
       name: 'Google Partner',
-      src: '/logolar/google-partner-logo.png',
+      src: '/logolar/google-partner-logo.webp',
       alt: 'Google Partner'
     },
     {
       name: 'Meta Business Partner',
-      src: '/logolar/meta-partner-logo-84.png',
+      src: '/logolar/meta-partner-logo-84.webp',
       alt: 'Meta Business Partner'
     },
     {
       name: 'LinkedIn Marketing Partner',
-      src: '/logolar/linkedin ads partner.png',
+      src: '/logolar/linkedin-ads-partner.webp',
       alt: 'LinkedIn Certified Marketing Partner'
     },
     {
       name: 'Yandex Partner',
-      src: '/logolar/yandex-partner-logosdsddss.png',
+      src: '/logolar/yandex-partner-logo.webp',
       alt: 'Yandex Partner'
     },
     {
       name: 'TikTok Ads Partner',
-      src: '/logolar/tiktok-ads-partner.png',
+      src: '/logolar/tiktok-ads-partner.webp',
       alt: 'TikTok Ads Partner'
     }
   ];

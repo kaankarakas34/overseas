@@ -216,7 +216,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onNavigateHome, onOpenConsultati
     </svg>
     <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-3">
       <Link to="/" onClick={onNavigateHome} aria-label="Overseas Marketing" className={`om-island flex h-14 min-w-0 items-center px-5 sm:px-6 ${focus}`}>
-        <img src="/logo2/siyah.png" alt="Overseas Marketing" width={1400} height={110} className="block h-auto w-[148px] max-w-full sm:w-[180px]" />
+        <img src="/logo2/siyah.webp" alt="Overseas Marketing" width={1400} height={110} className="block h-auto w-[148px] max-w-full sm:w-[180px]" />
       </Link>
 
       <nav ref={tabs} aria-label={isEn ? 'Main navigation' : 'Ana navigasyon'} onPointerLeave={() => setHovered(null)} onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget as Node)) setHovered(null); }} className="om-island om-tabs hidden xl:flex">

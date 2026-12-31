@@ -1,7 +1,7 @@
 import { useLanguage } from '@/context/LanguageContext';
 
 // Tek kaynak: her resmin gerçek ölçüsü ve resimde görüneni anlatan alt metni.
-// Dosyalar: /images/<ad>.jpg (özgün), /images/<ad>-1200.webp ve -640.webp (sayfada kullanılan).
+// Dosyalar: /images/<ad>-1200.webp ve -640.webp. hero_health_tech.jpg yalnız paylaşım (og:image) görselidir.
 const IMAGES = {
   hero_health_tech: { w: 1200, h: 670, tr: 'Hekim ve sağlık turizmi ekibi, dijital dünya haritası üzerinde hedef ülkeleri inceliyor', en: 'A doctor and a medical tourism team reviewing target countries on a digital world map' },
   crm_ai_dashboard: { w: 1200, h: 670, tr: 'Ülkelere göre başvuruları, aday hunisini ve kanal dağılımını gösteren örnek sağlık turizmi CRM paneli', en: 'Sample medical tourism CRM dashboard with inquiries by country, lead pipeline and channel attribution' },

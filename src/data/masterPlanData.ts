@@ -702,7 +702,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       { label: 'Satışa Dönüşüm Artışı', value: '+%48', note: '90 saniye ilk temas ile' },
       { label: 'Referans Hasta Hacmi', value: '%35 Pay', note: 'Smile Ambassadorship' }
     ],
-    image: '/images/dental_case_visual.jpg',
+    image: '/images/dental_case_visual-1200.webp',
     approach: 'Çok şubeli dev zincir yapısı için yurt içi ve yurt dışı satış havuzları ayrıştırıldı, "Hospitadent Smile Journey" video prodüksiyonu ve referans hasta sistemi devreye alındı.',
     problemStatement: 'Şubeler arası lead dağılımında yaşanan iletişim kopuklukları, yurt dışı taleplerine 4 saate varan gecikmeli dönüşler ve Avrupa pazarındaki dezenformasyon nedeniyle oluşan güven bariyeri.',
     intervention: 'Yurt içi ve uluslararası ekipler ayrıştırılarak çok dilli akıllı lead yönlendirme algoritması kuruldu; WhatsApp API entegrasyonu, uluslararası JCI odaklı PR bültenleri ve Smile Ambassador referans programı hayata geçirildi.',
@@ -722,7 +722,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       { label: 'CPL Maliyet Düşüşü', value: '-%42', note: 'Filtreli video formları' },
       { label: 'Ameliyat Doluluk Oranı', value: '%92', note: '3 ay önceden rezerve' }
     ],
-    image: '/images/aesthetic_case_visual.jpg',
+    image: '/images/aesthetic_case_visual-1200.webp',
     approach: 'Saç ekimi ve plastik cerrahi branşlarında ameliyathane şeffaflığını yansıtan 4K operasyon belgeselleri ve çok dilli anket reklamları kurgulandı.',
     problemStatement: 'Aşırı doymuş saç ve estetik pazarında standart stok kolajların yarattığı güvensizlik, şişen reklam maliyetleri ve bütçesi yetersiz geçersiz form fazlalığı.',
     intervention: 'Klinik içi prodüksiyonla 1. Gün - 3. Ay - 1. Yıl gelişim serileri çekildi; greft ve bütçe seçimli çok adımlı formlar (Multi-Step Instant Forms) ile İngiltere, İtalya ve İspanya yerel dillerinde A/B testleri yürütüldü.',
@@ -762,7 +762,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       { label: 'Organik Trafik Artışı', value: '+%340', note: '9 aylık organik sıçrama' },
       { label: '1. Sayfa Kelime Sayısı', value: '450+', note: 'İmplant & estetik diş' }
     ],
-    image: '/images/web_landing_page_design.jpg',
+    image: '/images/web_landing_page_design-1200.webp',
     approach: 'Kliniğin görsel algısı uluslararası akredite bir diş merkezine dönüştürüldü; "Röntgenini Yükle, Tedavi Planını Al" conversion modülleriyle organik trafik lead\'e çevrildi.',
     problemStatement: 'Eski web sitesinin mobilde yavaş açılması, karmaşık randevu akışı ve arama motorlarında marka adı dışında hiçbir tedavide görünür olmaması.',
     intervention: 'Logodan klinik içi görsel standartlara kadar kurumsal kimlik yenilendi; mobil öncelikli hızlı web mimarisi kodlandı; 150+ hekim onaylı tedavi rehberi ve MedicalWebPage şemaları uygulandı.',
@@ -782,7 +782,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       { label: '4 Ülkede SEO Hakimiyeti', value: 'İlk 3 Sıra', note: '650+ medikal anahtar kelime' },
       { label: 'Google Ads ROAS', value: '6.4x', note: 'Ciro geri dönüş çarpanı' }
     ],
-    image: '/images/international_seo_analytics.jpg',
+    image: '/images/international_seo_analytics-1200.webp',
     approach: 'Her Avrupa ülkesinin dil, arama niyeti ve para birimine özel çok dilli SEO ve cerrahi niyetli Google Ads arama ağı kampanyaları entegre edildi.',
     problemStatement: 'Avrupa pazarlarında tık başı maliyetlerin (CPC) çok yüksek olması, genel web sayfalarına gönderilen trafiğin sıfır dönüşüm üretmesi ve bütçenin tükenmesi.',
     intervention: 'ccTLD ve alt dizin bazlı Fransızca, İngilizce, Almanca ve İspanyolca semantik SEO yapısı kuruldu; dinamik para birimli (€, £, CHF), JCI sertifikalı hızlı açılış sayfaları (landing pages) geliştirildi.',
@@ -802,7 +802,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       { label: 'İngiltere Doğrudan Lead', value: '1.000+', note: 'Yalnızca UK pazarı' },
       { label: 'Satış Kapatma Oranı', value: '%26', note: 'CRM ve hızlı takip ile' }
     ],
-    image: '/images/crm_ai_dashboard.jpg',
+    image: '/images/crm_ai_dashboard-1200.webp',
     approach: 'Niş tedavi alanlarında İngiliz hasta profiline hitap eden iki yeni marka sıfırdan kuruldu; tüm lead akışı bulut tabanlı sağlık turizmi CRM sistemine bağlandı.',
     problemStatement: 'Yüksek hacimli İngiltere başvurularının Excel ve kişisel WhatsApp hatlarında kaybolması, takip eksikliği ve kurumsal marka kimliği yetersizliği.',
     intervention: 'İngiltere tüketici psikolojisine uygun isim tescili, logo, kurumsal kimlik ve web siteleri 90 günde hayata geçirildi; +44 yerel hatlarla 5 dakikada arama ve WhatsApp karşılama protokolleri kurgulandı.',
@@ -822,7 +822,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       { label: 'UK Organik Trafik Artışı', value: '+%290', note: 'Google UK 1 yılda' },
       { label: 'Hasta Başı Sepet Tutarı', value: '£3.400', note: 'Ortalama tedavi cirosu' }
     ],
-    image: '/images/dental_case_visual.jpg',
+    image: '/images/dental_case_visual-1200.webp',
     approach: 'Google UK arama motoru niyetlerine göre yerelleştirilmiş medikal SEO ve İngiliz hastaların fiyat tereddütlerini gideren Sterlin bazlı paket açılış sayfaları inşa edildi.',
     problemStatement: 'İngiliz hastaların Türkiye kliniklerine karşı duyduğu endişeler, NHS bekleme sürelerine rağmen yerel İngiliz kliniklerinin arama sonuçlarını domine etmesi.',
     intervention: '"Dental Implants Turkey", "Veneers Turkey Cost" gibi yüksek ticari hacimli kelimelerde NHS fiyat karşılaştırmaları, Straumann ve Ivoclar garanti sertifikaları sunuldu; uçak + otel + tedavi paketleri şeffaflaştırıldı.',
@@ -842,7 +842,7 @@ export const CASE_STUDIES: CaseStudyItem[] = [
       { label: 'Ortalama Vaka Geliri', value: '€6.500+', note: 'Kombine estetik operasyon' },
       { label: 'MENA Arama Görünürlüğü', value: '1. Sıra', note: 'Arapça medikal aramalar' }
     ],
-    image: '/images/hero_health_tech.jpg',
+    image: '/images/hero_health_tech-1200.webp',
     approach: 'Avrupa\'da kombine cerrahi bütçesi onaylı hastaları hedefleyen nitelikli reklamlar ile Körfez bölgesinde Arapça SEO ve VIP hasta protokolleri birleştirildi.',
     problemStatement: 'Estetik cerrahide toplanan formların ameliyat bütçesini karşılayamaması nedeniyle satış ekiplerinin düşük kaliteli taleplerle boğuşması.',
     intervention: 'İndirim dili yerine kurul onaylı plastik cerrahlar ve hastane donanımı konumlandırıldı; ana dili Arapça uzmanlarla Kuveyt, Suudi Arabistan, BAE ve Katar için yerel medikal arama optimizasyonu yapıldı.',

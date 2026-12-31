@@ -102,7 +102,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation, onExploreService
               {/* Main High-Res Generated Visual */}
               <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white group">
                 <img 
-                  src="/images/hero_health_tech.jpg" 
+                  src="/images/hero_health_tech-1200.webp" 
+                  srcSet="/images/hero_health_tech-640.webp 640w, /images/hero_health_tech-1200.webp 1200w" 
+                  sizes="(max-width: 1023px) 100vw, 810px" 
                   alt={isEn ? "Overseas Marketing Health Tourism Growth & Tech" : "Overseas Marketing Sağlık Turizmi ve Teknoloji Yönetimi"} 
                   loading="eager"
                   fetchPriority="high"

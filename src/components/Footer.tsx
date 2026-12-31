@@ -26,7 +26,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenConsultation }) => {
         <div className="grid gap-12 border-b border-white/15 pb-12 lg:grid-cols-[1.1fr_2.4fr]">
           <div className="space-y-6">
             <Link to="/" onClick={scrollToTop} className="om-focus inline-block">
-              <img src="/logo2/siyah.png" alt="Overseas Marketing" loading="lazy" decoding="async" className="h-6 w-auto max-w-[170px] object-contain brightness-0 invert" />
+              <img src="/logo2/siyah.webp" alt="Overseas Marketing" loading="lazy" decoding="async" className="h-6 w-auto max-w-[170px] object-contain brightness-0 invert" />
             </Link>
             <p className="max-w-[420px] text-[15px] leading-relaxed text-slate-300">{t.footer.desc}</p>
             <ul className="space-y-1 text-[15px]">

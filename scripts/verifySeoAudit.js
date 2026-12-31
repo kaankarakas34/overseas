@@ -51,7 +51,7 @@ for (const check of branchAndGeoChecks) {
     assert(canonicalMatches.length === 1, `${check.path} sayfasında tam olarak 1 adet canonical etiketi var`);
 
     // Preload hero check (should NOT be preloaded on subpages)
-    const hasHeroPreload = html.includes('rel="preload" as="image" href="/images/hero_health_tech.jpg"');
+    const hasHeroPreload = html.includes('rel="preload" as="image" href="/images/hero_health_tech');
     assert(!hasHeroPreload, `${check.path} alt sayfasında gereksiz hero_health_tech preload'u kaldırılmış`);
   }
 }

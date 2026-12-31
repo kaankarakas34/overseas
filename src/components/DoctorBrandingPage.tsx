@@ -404,7 +404,9 @@ export const DoctorBrandingPage: React.FC<DoctorBrandingPageProps> = ({
           <div className="lg:col-span-6">
             <div className="rounded-2xl overflow-hidden border border-[#DDE2E8] shadow-md">
               <img 
-                src="/images/doctor_brand_hero.jpg" 
+                src="/images/doctor_brand_hero-1200.webp" 
+                srcSet="/images/doctor_brand_hero-640.webp 640w, /images/doctor_brand_hero-1200.webp 1200w" 
+                sizes="(max-width: 1023px) 100vw, 640px" 
                 alt="Doctor Profile Optimization" 
                 className="w-full h-auto object-cover"
               />
@@ -650,7 +652,9 @@ export const DoctorBrandingPage: React.FC<DoctorBrandingPageProps> = ({
             <div className="lg:col-span-5">
               <div className="rounded-2xl overflow-hidden border border-[#DDE2E8] shadow-md">
                 <img 
-                  src="/images/doctor_geo_ai.jpg" 
+                  src="/images/doctor_geo_ai-1200.webp" 
+                  srcSet="/images/doctor_geo_ai-640.webp 640w, /images/doctor_geo_ai-1200.webp 1200w" 
+                  sizes="(max-width: 1023px) 100vw, 640px" 
                   alt="Doctor SEO and GEO Visibility Analysis" 
                   className="w-full h-auto object-cover"
                 />

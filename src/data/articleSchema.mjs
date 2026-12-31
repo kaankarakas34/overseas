@@ -32,7 +32,7 @@ export function buildArticleSchema(article) {
       url: 'https://www.overseas.marketing',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://www.overseas.marketing/logo2/siyah.png'
+        url: 'https://www.overseas.marketing/logo2/siyah.webp'
       }
     },
     datePublished: publicationDay(article.publishedDate),

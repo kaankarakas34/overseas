@@ -917,7 +917,7 @@ function profileHeaderHtml(language) {
   const label = language === 'en' ? 'Main navigation' : 'Ana navigasyon';
   return `
     <header class="author-profile-static-header">
-      <a href="/"><img src="/logo2/siyah.png" alt="Overseas Marketing" width="1400" height="110"></a>
+      <a href="/"><img src="/logo2/siyah.webp" alt="Overseas Marketing" width="1400" height="110"></a>
       <details>
         <summary>${language === 'en' ? 'Menu' : 'Menü'}</summary>
         <nav aria-label="${label}">

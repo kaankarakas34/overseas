@@ -283,7 +283,9 @@ export const AiCrmShowcase: React.FC<AiCrmShowcaseProps> = ({ onOpenConsultation
             {/* Right: AI Voice Agent Visual Image (5 cols) */}
             <div className="lg:col-span-5 relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700">
               <img 
-                src="/images/ai_call_agent_mockup.jpg" 
+                src="/images/ai_call_agent_mockup-1200.webp" 
+                srcSet="/images/ai_call_agent_mockup-640.webp 640w, /images/ai_call_agent_mockup-1200.webp 1200w" 
+                sizes="(max-width: 1023px) 100vw, 640px" 
                 alt="Overseas Marketing 24/7 AI Voice & Call Agent" 
                 className="w-full h-[400px] object-cover object-center"
               />
@@ -308,7 +310,9 @@ export const AiCrmShowcase: React.FC<AiCrmShowcaseProps> = ({ onOpenConsultation
             {/* Visual Dashboard Image (8 cols) */}
             <div className="lg:col-span-8 rounded-3xl overflow-hidden shadow-2xl border border-slate-700 relative group">
               <img 
-                src="/images/crm_ai_dashboard.jpg" 
+                src="/images/crm_ai_dashboard-1200.webp" 
+                srcSet="/images/crm_ai_dashboard-640.webp 640w, /images/crm_ai_dashboard-1200.webp 1200w" 
+                sizes="(max-width: 1023px) 100vw, 640px" 
                 alt="Overseas Marketing Sağlık Turizmi Özel CRM Dashboard" 
                 className="w-full h-auto object-cover"
               />

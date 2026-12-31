@@ -91,7 +91,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
           <div className="flex items-center gap-3">
             <a href="/" className="flex items-center gap-2 group">
               <img 
-                src="/logo2/siyah.png" 
+                src="/logo2/siyah.webp" 
                 alt="Overseas Marketing" 
                 className="h-6 w-auto max-w-[160px] brightness-0 invert object-contain transition-opacity group-hover:opacity-90"
               />

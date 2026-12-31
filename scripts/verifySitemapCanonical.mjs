@@ -39,5 +39,7 @@ function walk(directory, prefix = '') {
 walk(dist);
 assert.deepEqual([...paths].sort(), [...expected].sort(), 'sitemap equals built indexable routes minus permanent redirect sources');
 assert.ok([...sources].every(src => !paths.has(src)), 'permanent redirect sources are omitted');
-assert.ok([...destinations].every(dst => paths.has(dst)), 'each local redirect destination remains listed');
+// Resim yönlendirmeleri sayfa değildir: site haritasında aranmaz, dosyanın derlemede bulunması denetlenir.
+const isImage = dst => /\.(webp|jpe?g|png|svg)$/i.test(dst);
+assert.ok([...destinations].every(dst => isImage(dst) ? fs.existsSync(path.join(dist, dst)) : paths.has(dst)), 'each local redirect destination remains listed');
 console.log('PASS: %d listed direct URLs, %d permanent sources omitted, %d destinations kept', paths.size, sources.size, destinations.size);

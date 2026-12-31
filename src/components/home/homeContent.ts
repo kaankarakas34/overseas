@@ -22,11 +22,11 @@ export const globeMarkets = [
 export const partners = {
   label: 'Reklam platformu iş ortaklıklarımız',
   logos: [
-    { src: '/logolar/google-partner-logo.png', alt: 'Google Partner', width: 300, height: 134 },
-    { src: '/logolar/meta-partner-logo-84.png', alt: 'Meta Business Partner', width: 300, height: 134 },
-    { src: '/logolar/linkedin ads partner.png', alt: 'LinkedIn Certified Marketing Partner', width: 300, height: 134 },
-    { src: '/logolar/yandex-partner-logosdsddss.png', alt: 'Yandex Partner', width: 300, height: 134 },
-    { src: '/logolar/tiktok-ads-partner.png', alt: 'TikTok Marketing Partner', width: 427, height: 142 },
+    { src: '/logolar/google-partner-logo.webp', alt: 'Google Partner', width: 300, height: 134 },
+    { src: '/logolar/meta-partner-logo-84.webp', alt: 'Meta Business Partner', width: 300, height: 134 },
+    { src: '/logolar/linkedin-ads-partner.webp', alt: 'LinkedIn Certified Marketing Partner', width: 300, height: 134 },
+    { src: '/logolar/yandex-partner-logo.webp', alt: 'Yandex Partner', width: 300, height: 134 },
+    { src: '/logolar/tiktok-ads-partner.webp', alt: 'TikTok Marketing Partner', width: 427, height: 142 },
   ],
 };
 
