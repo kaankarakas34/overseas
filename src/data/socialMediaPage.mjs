@@ -82,6 +82,23 @@ export const SOCIAL_MEDIA_TR = {
       },
     },
     {
+      id: 'branslara-gore',
+      kicker: 'Branşlar',
+      title: 'Branşa göre hangi içerikle başlanır?',
+      text: ['Her branşın hastası başka bir soruyla gelir. İlk ay tek branş ve tek dil seçin; aşağıdaki konulardan hastanızın en çok sorduğuyla başlayın.'],
+      table: {
+        head: ['Branş', 'İlk içerik konusu', 'Dikkat edilecek nokta'],
+        rows: [
+          ['[Diş kliniği](/dis-klinigi-reklam-ajansi)', 'Kaç kez gelmek gerekir, işlemi kim yapar?', 'Tedavi planı muayeneden önce kesinmiş gibi anlatılmaz'],
+          ['[Saç ekimi](/sac-ekimi-reklam-ajansi)', 'Hangi aşamayı hekim yapar, sonuç ne zaman görülür?', 'Çekim tarihi yazılır; sonuç sözü verilmez'],
+          ['[Estetik cerrahi](/plastik-cerrahi-reklam-ajansi)', 'İyileşme, kontrol ve dönüş planı', 'Ameliyat sırasındaki hasta görüntüsü paylaşılamaz'],
+          ['[Yüz cerrahisi](/yuz-cerrahisi-reklam-ajansi)', 'Cerrahın uzmanlığı ve muayenede ne konuşulduğu', 'Görselde düzeltme yapılamaz'],
+          ['[Göz kliniği](/goz-klinigi-reklam-ajansi)', 'Kimler uygun değildir, kontroller ne zaman yapılır?', 'Uygunluğa muayene sonrası hekim karar verir'],
+          ['[Tüp bebek](/tup-bebek-reklam-ajansi)', 'Yayından önce hukuk görüşü', 'Tanıtım sınırı diğer branşlardan dardır'],
+        ],
+      },
+    },
+    {
       id: 'organik-reklam',
       kicker: 'Fark',
       title: 'Sosyal medya yönetimi ile reklam aynı şey mi?',
@@ -101,6 +118,39 @@ export const SOCIAL_MEDIA_TR = {
         ['Konuları seçeriz', 'Gelen mesajlardaki soruları, hedef ülkeyi ve dili konuşur, aylık takvimi çıkarırız.'],
         ['Hazırlar, onaya sunarız', 'Metni ve görseli hazırlarız. Hekim tıbbi bilgiyi, kurum da izinleri ve son hâlini onaylar.'],
         ['Yayımlar, soruları yönlendiririz', 'Gelen mesajları hasta koordinatörüne aktarır, tekrar eden soruları gelecek ayın konusu yaparız.'],
+      ],
+    },
+    {
+      id: 'kim-ne-yapar',
+      kicker: 'Kapsam',
+      title: 'Aylık çalışmada hangi işi kim yapar?',
+      text: ['Bir sağlık turizmi sosyal medya ajansı içeriği hazırlar, ama tıbbi bilginin ve hasta izninin sorumluluğunu kurumdan devralmaz. İş paylaşımını baştan yazarız; hesap, dil ve içerik sayısı teklifte belirtilir.'],
+      table: {
+        head: ['İş', 'Biz', 'Klinik'],
+        rows: [
+          ['Konu ve takvim', 'Aylık planı hazırlarız', 'Öncelikli tedaviyi ve ülkeyi söyler'],
+          ['Metin ve tasarım', 'Hedef dilde yazar, görseli hazırlarız', 'Hekim tıbbi bilgiyi onaylar'],
+          ['Fotoğraf ve video', 'Çekim gerekiyorsa ayrıca planlarız', 'Hekimin ve mekânın uygun saatini verir'],
+          ['Hasta görseli', 'Tarih ve izin kaydını kontrol ederiz', 'İmzalı izni alır ve saklar'],
+          ['Gelen mesaj', 'Koordinatöre aktarırız', 'Hastaya yanıt verir'],
+          ['Reklam', 'Ayrı iş ve ayrı bütçe olarak planlarız', 'Reklam hesabının sahibi olur'],
+          ['Aylık rapor', 'Sonucu ve değişecekleri yazarız', 'Hangi mesajın görüşmeye döndüğünü bildirir'],
+        ],
+      },
+    },
+    {
+      id: 'mesaj-takibi',
+      kicker: 'Mesajlar',
+      title: 'Instagram’dan gelen mesaj başvuruya nasıl dönüşür?',
+      text: [
+        'İyi içerik mesaj getirir; hastayı kaybettiren ise çoğu zaman yanıtsız kalan mesajdır. Bu yüzden takvimden önce mesajı kimin, hangi dilde ve hangi saatlerde yanıtlayacağını belirleriz.',
+        'Fotoğraf, rapor ve tedavi sorusu sosyal medya mesajında değerlendirilmez. Hasta, kliniğin belirlediği güvenli kanala yönlendirilir ve soruyu yetkili sağlık çalışanı yanıtlar.',
+      ],
+      steps: [
+        ['Karşılayın', 'İlk yanıt hastanın dilinde olur; kiminle yazıştığını ve ne zaman dönüleceğini söyler.'],
+        ['Üç bilgi alın', 'İlgilendiği hizmet, yaşadığı ülke ve düşündüğü tarih ilk görüşme için yeter. Sağlık bilgisi istenmez.'],
+        ['Kaydedin', 'Başvuru, geldiği paylaşım veya hesapla birlikte [CRM kaydına](/hizmetler/saglik-turizmi-crm-yazilimi) girer.'],
+        ['Geri bildirin', 'Koordinatör sonucu yazar. Görüşmeye dönen sorular gelecek ayın içeriği olur.'],
       ],
     },
     {
