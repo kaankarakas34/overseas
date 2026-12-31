@@ -2,7 +2,7 @@
 // Kural kaynakları 31.12.2026'da okundu: ASA/CAP, GDC, Google Ads. GMC ve ICO sayfaları açılmadı; metin onlara dayanmaz.
 // Ofis İstanbul'dadır; İngiltere'de ofis, müşteri veya sonuç iddiası yazılmaz.
 
-import { UK_HUB } from './ukSchemas.mjs';
+import { UK_COSMETIC, UK_DENTAL, UK_HUB } from './ukSchemas.mjs';
 
 const ASA_POM = ['ASA and CAP: Botulinum toxin products (29 October 2025)', 'https://www.asa.org.uk/advice-online/beauty-and-cosmetics-botulinum-toxin-products.html'];
 const ASA_SURGERY = ['ASA and CAP: Cosmetic surgery (26 October 2023)', 'https://www.asa.org.uk/advice-online/cosmetic-surgery.html'];
@@ -12,8 +12,6 @@ const GOOGLE_HEALTH = ['Google Ads: Healthcare and medicines policy', 'https://s
 const GOOGLE_PERSONALISED = ['Google Ads: Personalised advertising policy', 'https://support.google.com/adspolicy/answer/143465'];
 
 const COMMON = { lang: 'en', market: 'GB', updated: '2026-12-31', sourcesTitle: 'Rules and guidance we used' };
-const DENTAL = '/en/dental-marketing-agency';
-const COSMETIC = '/en/cosmetic-surgery-marketing-agency';
 
 export const UK_PAGES = [
   {
@@ -113,7 +111,7 @@ export const UK_PAGES = [
   },
   {
     ...COMMON,
-    path: DENTAL,
+    path: UK_DENTAL,
     serviceName: 'Dental marketing for UK practices',
     serviceCategory: 'Dental marketing',
     title: 'Dental Marketing Agency for UK Practices | SEO & Google Ads',
@@ -206,7 +204,7 @@ export const UK_PAGES = [
   },
   {
     ...COMMON,
-    path: COSMETIC,
+    path: UK_COSMETIC,
     serviceName: 'Cosmetic surgery and aesthetics marketing in the UK',
     serviceCategory: 'Cosmetic surgery marketing',
     title: 'Cosmetic Surgery & Aesthetics Marketing Agency UK | Overseas',

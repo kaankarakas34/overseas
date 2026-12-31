@@ -9,6 +9,12 @@ import confetti from 'canvas-confetti';
 import { useLanguage } from '../context/LanguageContext';
 import { translations } from '../i18n/translations';
 import { sendLead } from '../lib/sendLead';
+import { useLocation } from 'react-router-dom';
+import { isUkPath } from '../data/ukSchemas.mjs';
+
+// İngiltere'deki klinik Türkiye'nin yetki belgesini ve hedef ülkeyi seçmez; kendi branşını ve sterlin bütçesini yazar.
+const UK_SPECIALTIES = ['Private clinic, several specialties', 'Dental practice', 'Cosmetic surgery or aesthetics', 'Hair restoration', 'Eye clinic', 'Fertility clinic', 'Other'];
+const UK_BUDGETS = ['Not sure yet', 'Under £2,000', '£2,000 to £5,000', '£5,000 to £10,000', 'Over £10,000'];
 
 interface ConsultationModalProps {
   isOpen: boolean;
@@ -18,6 +24,8 @@ interface ConsultationModalProps {
 export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, onClose }) => {
   const { language, isEn } = useLanguage();
   const t = translations[language];
+  const isUk = isUkPath(useLocation().pathname);
+  const [uk, setUk] = useState({ specialty: UK_SPECIALTIES[0], budget: UK_BUDGETS[0] });
 
   const [formData, setFormData] = useState({
     fullName: '',
@@ -67,15 +75,19 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
           email: formData.email,
           phone: formData.phone,
           // The API only mails the fields it knows, so the rest travels in the message.
-          targetCountries: formData.targetMarket,
-          message: [
+          targetCountries: isUk ? 'İngiltere (klinik İngiltere’de)' : formData.targetMarket,
+          message: isUk ? [
+            `Branş: ${uk.specialty}`,
+            `Aylık reklam bütçesi: ${uk.budget}`,
+            formData.notes && `Not: ${formData.notes}`
+          ].filter(Boolean).join('\n') : [
             `Kuruluş türü: ${formData.organizationType}`,
             `Yetki belgesi: ${formData.authorizationStatus}`,
             `Branş: ${formData.branch}`,
             `Aylık bütçe: ${formData.monthlyBudget}`,
             formData.notes && `Not: ${formData.notes}`
           ].filter(Boolean).join('\n'),
-          formType: isEn ? 'B2B Healthcare Strategy & Eligibility Review' : 'Sağlık Turizmi Yetki & Pazar Uygunluk Değerlendirmesi'
+          formType: isUk ? 'İngiltere kliniği başvurusu' : isEn ? 'B2B Healthcare Strategy & Eligibility Review' : 'Sağlık Turizmi Yetki & Pazar Uygunluk Değerlendirmesi'
       }, {
         event_category: 'ConsultationModal',
         service_group: 'Healthcare Strategy Review',
@@ -115,10 +127,10 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
               <CheckCircle2 className="w-8 h-8" />
             </div>
             <h3 className="text-2xl font-semibold text-om-navy">
-              {t.modal.successTitle}
+              {isUk ? 'Thank you, we have your details' : t.modal.successTitle}
             </h3>
             <p className="text-[16px] text-om-muted max-w-md mx-auto leading-relaxed">
-              {t.modal.successDesc}
+              {isUk ? 'We will look at your website and reply by email.' : t.modal.successDesc}
             </p>
             <button
               onClick={() => {
@@ -137,13 +149,13 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
             <div className="space-y-1 pr-10">
               <div className="flex items-center gap-2 text-[15px] font-semibold text-om-blue">
                 <Sparkles className="w-3 h-3 text-om-blue" />
-                {isEn ? 'Strategy & Eligibility Review' : 'Strateji & Uygunluk Değerlendirmesi'}
+                {isUk ? 'For UK clinics' : isEn ? 'Strategy & Eligibility Review' : 'Strateji & Uygunluk Değerlendirmesi'}
               </div>
               <h3 className="tracking-[-0.04em] text-[clamp(23px,2.6vw,30px)] font-bold leading-[1.15] text-om-navy text-balance">
-                {isEn ? 'Evaluate Your Clinic’s Market & Channel Eligibility' : 'Kliniğinizin Yetki, Hedef Ülke ve Kanal Uygunluğunu Değerlendirelim'}
+                {isUk ? 'Tell us about your clinic' : isEn ? 'Evaluate Your Clinic’s Market & Channel Eligibility' : 'Kliniğinizin Yetki, Hedef Ülke ve Kanal Uygunluğunu Değerlendirelim'}
               </h3>
               <p className="text-[16px] leading-[1.5] text-om-muted">
-                {isEn 
+                {isUk ? 'Leave your details and what you would like more of. We will look at your website before we reply.' : isEn 
                   ? 'Request a targeted 30-minute growth consultation for authorized healthcare providers, hospitals, and facilitators.'
                   : 'Yetkili sağlık tesisleri, hastaneler ve aracı kuruluşlar için hedef pazar, reklam kanalları ve hasta edinim modeli analizi.'}
               </p>
@@ -155,7 +167,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                 <input
                   type="text"
                   required
-                  placeholder={isEn ? "Dr. / Mgr. Full Name" : "Dr. / Ynt. Ad Soyad"}
+                  placeholder={isUk ? "Your name" : isEn ? "Dr. / Mgr. Full Name" : "Dr. / Ynt. Ad Soyad"}
                   value={formData.fullName}
                   onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
                   className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
@@ -167,7 +179,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                 <input
                   type="text"
                   required
-                  placeholder={isEn ? "Clinic or Hospital Name" : "Klinik veya Hastane Adı"}
+                  placeholder={isUk ? "Clinic or practice name" : isEn ? "Clinic or Hospital Name" : "Klinik veya Hastane Adı"}
                   value={formData.clinicName}
                   onChange={(e) => setFormData({ ...formData, clinicName: e.target.value })}
                   className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
@@ -181,7 +193,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                 <input
                   type="email"
                   required
-                  placeholder="contact@clinic.com"
+                  placeholder={isUk ? "you@yourclinic.co.uk" : "contact@clinic.com"}
                   value={formData.email}
                   onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                   className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
@@ -193,7 +205,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                 <input
                   type="tel"
                   required
-                  placeholder="+90 5XX / +44 7XX"
+                  placeholder={isUk ? "07… or 020…" : "+90 5XX / +44 7XX"}
                   value={formData.phone}
                   onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                   className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
@@ -201,6 +213,24 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
               </div>
             </div>
 
+            {isUk && (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                <div className="space-y-1">
+                  <label htmlFor="ukSpecialty" className="block text-[15px] font-semibold text-om-navy">Specialty *</label>
+                  <select id="ukSpecialty" value={uk.specialty} onChange={(e) => setUk({ ...uk, specialty: e.target.value })} className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue">
+                    {UK_SPECIALTIES.map(item => <option key={item}>{item}</option>)}
+                  </select>
+                </div>
+                <div className="space-y-1">
+                  <label htmlFor="ukBudget" className="block text-[15px] font-semibold text-om-navy">Monthly ad budget *</label>
+                  <select id="ukBudget" value={uk.budget} onChange={(e) => setUk({ ...uk, budget: e.target.value })} className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue">
+                    {UK_BUDGETS.map(item => <option key={item}>{item}</option>)}
+                  </select>
+                </div>
+              </div>
+            )}
+
+            {!isUk && <>
             {/* B2B Qualification Fields: Kuruluş Türü & Yetki Durumu */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               <div className="space-y-1">
@@ -354,12 +384,13 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                 )}
               </select>
             </div>
+            </>}
 
             <div className="space-y-1">
               <label className="block text-[15px] font-semibold text-om-navy">{t.modal.notes}</label>
               <textarea
                 rows={2}
-                placeholder={isEn ? "Target countries or specific requirements..." : "Hedef ülkeler veya merak ettiğiniz konular..."}
+                placeholder={isUk ? "Your website and the treatments you want more enquiries for" : isEn ? "Target countries or specific requirements..." : "Hedef ülkeler veya merak ettiğiniz konular..."}
                 value={formData.notes}
                 onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
                 className="w-full rounded-xl border border-om-border bg-white/80 px-4 py-3 text-[16px] text-om-navy focus:outline-none focus:ring-2 focus:ring-om-blue"
@@ -383,7 +414,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
                 className="mt-1 h-4 w-4 shrink-0 cursor-pointer accent-om-blue"
               />
               <label htmlFor="modalKvkk" className="cursor-pointer text-[15px] text-om-muted">
-                {t.modal.kvkk}
+                {isUk ? 'I agree that Overseas may use these details to reply to my enquiry.' : t.modal.kvkk}
               </label>
             </div>
 
@@ -393,10 +424,10 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({ isOpen, on
               className="om-btn om-btn-primary w-full cursor-pointer disabled:opacity-50"
             >
               {loading ? (
-                <span>{t.modal.submitting}</span>
+                <span>{isUk ? 'Sending…' : t.modal.submitting}</span>
               ) : (
                 <>
-                  <span>{t.modal.submit}</span>
+                  <span>{isUk ? 'Send' : t.modal.submit}</span>
                   <Send className="w-4 h-4 text-white" />
                 </>
               )}
