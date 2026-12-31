@@ -157,6 +157,7 @@ const SETUP_GUIDE = {
     ],
     faq: [
       ['Excel tablosu CRM yerine geçer mi?', 'Tek koordinatör, tek dil ve az başvuru varsa geçici olarak geçebilir. Birden fazla kişi aynı kayda yazıyorsa, WhatsApp geçmişi gerekiyorsa veya kimin neyi gördüğü izlenecekse CRM gerekir.'],
+      ['Hangi sağlık turizmi CRM yazılımı seçilmeli?', `Tek bir doğru ürün yoktur. Kendi başvurunuzla deneyin: iki dilde kayıt, WhatsApp bağlantısı, yetki ve veriyi geri alma. Denemelerin listesi [sağlık turizmi CRM](${CRM}#crm-secimi) sayfasında.`],
       ['CRM ile hasta takip sistemi aynı şey mi?', 'Sağlık turizminde “hasta takip sistemi” iki anlamda kullanılır. CRM, başvuru ve iletişimi izler. Muayene, tetkik ve tedavi kaydı ise sağlık kuruluşunun tıbbi kayıt sistemindedir. İkisini tek ekranda karıştırmayın. Hangi bilginin nereye girileceği [hasta kayıt ve takip sistemi](/blog/saglik-turizmi-hasta-kayit-ve-takip-sistemi) yazısında.'],
       ['CRM kurmak satışları artırır mı?', 'Kendiliğinden artırmaz. Unutulan başvuruyu ve geciken yanıtı görünür yapar. Sonuç, ekibin bu görevleri yapmasına ve gelen başvurunun niteliğine bağlıdır.'],
       ['Eski hastalara toplu mesaj gönderebilir miyiz?', 'Kişinin bu tür mesaja izni yoksa hayır. WhatsApp izin ister; ticari ileti ve kişisel veri kuralları ayrıca geçerlidir. Önce izin kaydını kontrol edin.'],

@@ -3,6 +3,7 @@
 // Kurallar: görünürlük garantisi yok, gizli algoritma puanı iddiası yok. Dayanak: OpenAI, Google, Perplexity ve Microsoft belgeleri (25.12.2026'da okundu).
 
 const S = {
+  genAi: ['Google: üretken yapay zekâ ile içerik hazırlama (İngilizce)', 'Google: using generative AI content', 'https://developers.google.com/search/docs/fundamentals/using-gen-ai-content'],
   gptSearch: ['OpenAI: ChatGPT araması (İngilizce)', 'OpenAI: ChatGPT search', 'https://help.openai.com/en/articles/9237897-chatgpt-search'],
   gptBots: ['OpenAI: tarayıcılar (İngilizce)', 'OpenAI: crawlers', 'https://developers.openai.com/api/docs/bots'],
   google: ['Google: aramadaki üretken yapay zekâ özellikleri (İngilizce)', 'Google: generative AI features in Search', 'https://developers.google.com/search/docs/appearance/ai-features'],
@@ -196,12 +197,13 @@ export const GEO_GUIDES = [
     cta: { title: 'Have you seen a wrong answer?', text: 'Bring the question and a screenshot. We will look for the source of the information together.' },
   }),
 
-  guide(GPT_SEO, ['gptSearch', 'gptBots', 'google'], {
+  guide(GPT_SEO, ['gptSearch', 'gptBots', 'google', 'genAi'], {
+    updated: '2026-12-31',
     serviceName: 'ChatGPT SEO',
-    title: 'ChatGPT SEO Nedir? Kapsamı ve Sınırları',
-    description: 'ChatGPT SEO nedir, neleri kapsar ve neleri kapsamaz? Tarayıcı izni, içerik, marka bilgisi, ölçüm ve gerçek dışı vaatleri ayırt etme yolları.',
-    h1: 'ChatGPT SEO nedir?',
-    lede: 'Aynı adla iki ayrı iş satılıyor: ChatGPT’de görünmek ve ChatGPT ile SEO metni yazmak. Bu yazı ilkini anlatıyor.',
+    title: 'ChatGPT SEO Nedir, Nasıl Yapılır? İki Anlamı ve Adımları',
+    description: 'ChatGPT SEO nedir, nasıl yapılır? ChatGPT aramasında görünmek için altı adım, ChatGPT’yi SEO işinde kullanma örnekleri ve inanmamanız gereken vaatler.',
+    h1: 'ChatGPT SEO nedir, nasıl yapılır?',
+    lede: 'Aynı ad iki ayrı iş için kullanılıyor: ChatGPT’de görünmek ve SEO işini ChatGPT yardımıyla yapmak. Bu yazı ikisini de sırasıyla anlatıyor.',
     answer: { title: 'Kısa cevap', text: 'ChatGPT SEO, bir sitenin ChatGPT aramasında bulunabilmesi ve yanıtta doğru anlatılması için yapılan çalışmadır. Resmî bir ürün veya kayıt sistemi değildir. Tarayıcı erişimi, açık cevap veren sayfalar, tutarlı marka bilgisi ve düzenli ölçümden oluşur. Geniş adıyla GEO’nun ChatGPT’ye bakan parçasıdır.' },
     sections: [
       { id: 'iki-anlam', title: 'İki ayrı iş, tek ad', outro: `Klinik sitesinde bu çalışmayı bir ekibe vermek isterseniz kapsamı [GEO ajansı](${GEO}) sayfasında bulabilirsiniz.`, table: { head: ['', 'ChatGPT’de görünmek', 'ChatGPT ile SEO yapmak'], rows: [
@@ -216,6 +218,21 @@ export const GEO_GUIDES = [
         'Marka, kişi ve hizmet bilgisinin aynı olması',
         'Aynı soruların düzenli olarak yeniden sorulması',
       ], outro: 'OAI-SearchBot ile GPTBot ayrı ayarlardır. İçeriğinizin model eğitiminde kullanılmasını istemiyorsanız GPTBot’u kapatıp aramayı açık bırakabilirsiniz.' },
+      { id: 'adimlar', title: 'ChatGPT için SEO nasıl yapılır?', intro: 'Sıra önemlidir. ChatGPT’nin açamadığı bir sayfada metni düzeltmek sonuç vermez.', steps: [
+        ['Erişimi açın', 'robots.txt dosyasında ve güvenlik duvarında OAI-SearchBot’a izin verin. OpenAI, bu botu engelleyen sitelerin ChatGPT arama yanıtlarında gösterilmediğini yazar.'],
+        ['Müşterinin sorularını toplayın', 'WhatsApp yazışmalarına ve telefon notlarına bakın. “Türkiye’de saç ekimi için kaç gün kalmalıyım?” gibi gerçek cümleleri yazın.'],
+        ['Her soruya bir sayfa seçin', 'Cevabı sayfanın başında iki üç cümleyle verin, ayrıntıyı altına ekleyin. Aynı soruyu üç ayrı sayfada yarım cevaplamayın.'],
+        ['Marka bilgisini eşitleyin', 'Ad, adres, hekim ve hizmet bilgisi sitede, rehber kayıtlarında ve sosyal hesaplarda aynı olsun.'],
+        ['Kaynağı gösterin', 'Yasa, belge ve sağlık bilgisinde asıl belgeye bağlantı verin. Yazarı ve güncelleme tarihini yazın.'],
+        ['Aynı soruları her ay yeniden sorun', `Yanıtı, doğruluğunu ve kaynağını kaydedin. Tablonun hazır hâli [yapay zekâ görünürlük analizi](${AUDIT}) yazısında.`],
+      ] },
+      { id: 'chatgpt-ile-seo', title: 'ChatGPT ile SEO çalışması nasıl yapılır?', intro: 'ChatGPT burada yardımcıdır, kaynak değildir. Klinik sitesinde işe yarayan beş kullanım şöyle:', table: { head: ['İş', 'Örnek istek', 'Siz neyi kontrol edersiniz?'], rows: [
+        ['Soru listesi', '“Almanya’dan diş implantı için gelecek bir hastanın sorabileceği 20 soruyu yaz.”', 'Gerçek hasta mesajlarıyla karşılaştırın'],
+        ['Eksik bulma', '“Bu sayfada hastanın hangi sorusu cevapsız kalmış?”', 'Önerinin sayfanın konusuna uyup uymadığı'],
+        ['Başlık ve açıklama', '“Bu sayfa için 60 karakteri geçmeyen beş başlık öner.”', 'Vaat ve abartı içermemesi'],
+        ['Sadeleştirme', '“Bu paragrafı tıp eğitimi olmayan birinin anlayacağı dilde yaz.”', 'Tıbbi anlamın değişmediği, hekim onayı'],
+        ['Tablo hazırlama', '“Bu metindeki kalış sürelerini tabloya çevir.”', 'Her sayının asıl metinle aynı olması'],
+      ] }, outro: 'Arama hacmi, sıra ve rakip verisini ChatGPT’nin tahminine bırakmayın; bunları Search Console’dan ve reklam hesabınızdan alın. Google, yapay zekâ kullanımını tek başına yasaklamaz. Okura değer katmadan çok sayıda sayfa üretmek ise spam kurallarına girebilir.' },
       { id: 'vaatler', title: 'Hangi vaatlere dikkat etmelisiniz?', table: { head: ['Vaat', 'Gerçek durum'], rows: [
         ['ChatGPT’de birinci sıra', 'OpenAI yerleşimi garanti etmez'],
         ['Markanızı modele öğretiriz', 'Bir ajans hangi içeriğin eğitime gireceğini belirleyemez'],
@@ -225,6 +242,7 @@ export const GEO_GUIDES = [
       { id: 'baslangic', title: 'Nereden başlanır?', intro: 'Üç müşteri sorusu seçin ve ChatGPT’de sorun. Sonra o soruların cevabını kendi sitenizde arayın. Cevap yoksa veya görselin içindeyse ilk iş budur. ChatGPT’nin cevabı nereden kurduğunu [ChatGPT klinik önerilerini nasıl oluşturur](/blog/chatgpt-klinik-onerilerini-nasil-olusturur) yazısında anlattık.', outro: `Klasik arama ile ilişkisini [GEO ile SEO arasındaki fark](${GEO_SEO}) yazısında karşılaştırdık.` },
     ],
     faq: [
+      ['ChatGPT SEO hizmeti neleri içermeli?', `Erişim kontrolü, başlangıç ölçümü, düzeltilecek sayfaların listesi, marka bilgisinin eşitlenmesi ve aynı sorularla yeniden ölçüm. Teklifte bu beş madde yazmıyorsa ne yapılacağını sorun. Biz bu işi [GEO hizmeti](${GEO}) içinde yürütüyoruz.`],
       ['ChatGPT için SEO, Google için yapılandan farklı mı?', 'Temeli aynıdır: açılan, okunabilen ve soruya açık cevap veren sayfa. Farkı, OAI-SearchBot erişiminin ayrıca kontrol edilmesi ve sonucun aynı sorular yeniden sorularak ölçülmesidir.'], ['ChatGPT SEO için ayrı bir site gerekir mi?', 'Hayır. Aynı sayfa hem insan hem arama motoru hem de yapay zekâ için açık olmalıdır.'],
       ['GPTBot’u engellersek ChatGPT aramasından çıkar mıyız?', 'OpenAI iki ayarın birbirinden bağımsız olduğunu yazar. Arama için belirleyici olan OAI-SearchBot iznidir.'],
       ['Küçük bir klinik de yapabilir mi?', 'Evet. Doğru iletişim bilgisi, tam hekim sayfası ve beş iyi cevap iyi bir başlangıçtır.'],
@@ -232,11 +250,12 @@ export const GEO_GUIDES = [
     related: { title: 'Sıradaki adım', text: `Klinikler için adımlar [ChatGPT’de klinik nasıl görünür](${HOW_CLINIC}) yazısında, hizmetin kapsamı [GEO ajansı](${GEO}) sayfasındadır.` },
     cta: { title: 'Aldığınız teklifi birlikte okuyalım', text: 'ChatGPT SEO teklifinizi getirin; hangi maddenin gerçek bir iş olduğunu konuşalım.' },
   }, {
+    updated: '2026-12-31',
     serviceName: 'ChatGPT SEO',
-    title: 'What Is ChatGPT SEO? Scope and Limits',
-    description: 'What ChatGPT SEO is, what it covers and what it does not: crawler access, content, brand details, measurement, and how to spot unrealistic promises.',
-    h1: 'What is ChatGPT SEO?',
-    lede: 'Two different services share this name: appearing in ChatGPT, and using ChatGPT to write SEO text. This guide is about the first.',
+    title: 'ChatGPT SEO: What It Means and How to Do It',
+    description: 'ChatGPT SEO explained for clinics: how to be found in ChatGPT search, where ChatGPT helps with everyday SEO work, and which sales promises to question.',
+    h1: 'What is ChatGPT SEO, and how do you do it?',
+    lede: 'People use the term for two jobs: getting found in ChatGPT, and getting SEO work done with its help. Here is what each one involves for a clinic.',
     answer: { title: 'Short answer', text: 'ChatGPT SEO is the work that helps a site be found in ChatGPT search and described correctly in answers. It is not an official product or registration system. It combines crawler access, pages with clear answers, consistent brand details and regular measurement. It is the ChatGPT part of a wider field called GEO.' },
     sections: [
       { id: 'iki-anlam', title: 'One name, two services', outro: `If you would like a team to do this work on your clinic site, the scope is on our [GEO agency](${GEO}) page.`, table: { head: ['', 'Appearing in ChatGPT', 'Using ChatGPT for SEO'], rows: [
@@ -251,6 +270,21 @@ export const GEO_GUIDES = [
         'Using the same brand, people and service details',
         'Asking the same questions again at regular intervals',
       ], outro: 'OAI-SearchBot and GPTBot are separate settings. If you do not want your content used to train models, you can block GPTBot and leave search open.' },
+      { id: 'adimlar', title: 'Where should a clinic focus first?', intro: 'Work from access to content to measurement. Better wording cannot help a page the crawler never reaches.', steps: [
+        ['Let the search crawler in', 'Check robots.txt and your firewall for OAI-SearchBot. OpenAI says sites that opt out are not shown in ChatGPT search answers, and that a robots.txt change takes about 24 hours to register.'],
+        ['Start from your inbox', 'The best questions are already in your emails and call notes: “Do I need to see the surgeon in person first?” is worth more than a keyword list.'],
+        ['Give each question a home', 'Pick one page, answer in the opening lines, then explain. Remove half-answers elsewhere on the site.'],
+        ['Make your details agree', 'Clinic name, address, clinicians and services should match on your site, in directories and on social profiles.'],
+        ['Show your evidence', 'Link to the original source for legal and medical statements, and name the author and review date.'],
+        ['Check again every month', `Ask the same questions and log the answer, its accuracy and its source. Our [AI visibility analysis](${AUDIT}) includes a table for this.`],
+      ] },
+      { id: 'chatgpt-ile-seo', title: 'What can ChatGPT do for your SEO work?', intro: 'Treat it as a quick assistant whose work always needs checking. These are the tasks where it saves a clinic team time:', table: { head: ['Task', 'Prompt to try', 'Check before publishing'], rows: [
+        ['Finding gaps', '“You are considering eyelid surgery. What does this page leave unanswered?”', 'Do real patients ask this?'],
+        ['Sorting enquiries', '“Group these anonymised questions by topic.”', 'Names and health details removed first'],
+        ['Page titles', '“Suggest five titles under 60 characters for this page.”', 'No claims you cannot support'],
+        ['Plain English', '“Rewrite this for a reader with no medical training.”', 'A clinician confirms the meaning'],
+        ['Structure', '“Turn the recovery times in this text into a table.”', 'Every figure matches the original'],
+      ] }, outro: 'Do not ask it for search volumes, rankings or competitor figures; take those from Search Console and your advertising account. Google does not ban AI-assisted writing, but producing many pages that add nothing for readers can break its spam policies.' },
       { id: 'vaatler', title: 'Which promises deserve caution?', table: { head: ['Promise', 'Reality'], rows: [
         ['First place in ChatGPT', 'OpenAI does not guarantee placement'],
         ['We will teach the model your brand', 'An agency cannot decide what goes into training'],
@@ -260,6 +294,7 @@ export const GEO_GUIDES = [
       { id: 'baslangic', title: 'Where do you start?', intro: 'Choose three customer questions and ask ChatGPT. Then look for the answers on your own site. If they are missing or only in an image, begin there. We explain where the answer comes from in [how ChatGPT forms clinic suggestions](/blog/chatgpt-klinik-onerilerini-nasil-olusturur).', outro: `We compare this work with traditional search in [GEO and SEO: the difference](${GEO_SEO}).` },
     ],
     faq: [
+      ['What should a ChatGPT SEO service include?', `An access check, a first measurement, a list of pages to fix, consistent business details and a repeat measurement using the same questions. If a proposal leaves these out, ask what the work will be. We do this as part of our [GEO service](${GEO}).`],
       ['Is SEO for ChatGPT different from SEO for Google?', 'The foundation is the same: a page that loads, can be read and answers the question clearly. The difference is that you also check OAI-SearchBot access and measure by asking the same questions again.'], ['Do we need a separate site for ChatGPT SEO?', 'No. The same page should be clear to people, search engines and AI tools.'],
       ['Does blocking GPTBot remove us from ChatGPT search?', 'OpenAI says the two settings are independent. Access for OAI-SearchBot is what matters for search.'],
       ['Can a small clinic do this?', 'Yes. Correct contact details, complete doctor pages and five good answers are a sound start.'],
@@ -269,9 +304,10 @@ export const GEO_GUIDES = [
   }),
 
   guide(GEO_SEO, ['google', 'gptSearch'], {
+    updated: '2026-12-31',
     serviceName: 'GEO ve SEO farkı',
-    title: 'GEO ile SEO Arasındaki Fark Nedir?',
-    description: 'GEO ile SEO arasındaki fark: hedef, içerik, ölçüm ve bütçe karşılaştırması. Hangisinden başlanır, hangi işler ortaktır ve kimin hangisine ihtiyacı var?',
+    title: 'GEO SEO Nedir? GEO ile SEO Arasındaki Fark',
+    description: 'GEO SEO nedir, GEO’nun SEO’dan farkı ne? Hedef, içerik ve ölçüm karşılaştırması, ortak işler ve ikisini tek sayfada yürütme örneği.',
     h1: 'GEO ile SEO arasındaki fark nedir?',
     lede: 'SEO sayfanızın aramada bulunmasını, GEO yapay zekâ yanıtında doğru anlatılmanızı hedefler. İşin büyük bölümü ortaktır.',
     answer: { title: 'Kısa cevap', text: 'SEO, sayfanızın arama sonuçlarında bulunup tıklanması için yapılır. GEO, ChatGPT, Gemini veya Google’ın yapay zekâ yanıtlarında markanızın doğru geçmesi ve kaynak gösterilmesi için yapılır. Google, kendi yapay zekâ özelliklerinde de temel SEO kurallarının geçerli olduğunu söyler. Bu yüzden önce SEO temeli kurulur.' },
@@ -296,6 +332,13 @@ export const GEO_GUIDES = [
         ['Marka biliniyor, sorular cevapsız', 'Cevap veren sayfalar'],
         ['Bütçe tek işe yetiyor', 'İkisine de yarayan içerik ve erişim işleri'],
       ] } },
+      { id: 'birlikte', title: 'GEO ve SEO aynı sayfada nasıl yürür?', intro: 'Örnek olarak bir kliniğin “yurt dışından gelen hasta için diş implantı” sayfasını alalım. İki iş için iki sayfa açılmaz; aynı sayfa sırayla düzeltilir.', steps: [
+        ['Aranan ifadeyi seçin', 'SEO işidir. Search Console’da sayfanın hangi aramalarda göründüğüne bakılır, başlık buna göre yazılır.'],
+        ['İlk paragrafta cevabı verin', 'İkisine de yarar. Kaç ziyaret gerektiği ve sürenin neye göre değiştiği hekimin onayladığı bir metinle açıklanır.'],
+        ['Uzun soruları ekleyin', 'GEO tarafında öne çıkar. “Kemik yetersizse iki kez mi gelmem gerekir?” gibi sorular ayrı başlık olur.'],
+        ['Bağlantıları kurun', 'SEO işidir. Fiyatı etkileyenler, hekim ve iletişim sayfaları birbirine bağlanır.'],
+        ['İki ayrı ölçüm yapın', 'Arama sırası Search Console’dan, yapay zekâ yanıtı aynı soruların kaydından okunur. Biri yükselirken öbürü yerinde kalabilir.'],
+      ] },
       { id: 'yanlis', title: 'Sık duyulan üç yanlış', bullets: [
         '“SEO bitti.” Google’ın yapay zekâ yanıtları kendi arama dizinindeki sayfalardan yararlanır.',
         '“GEO için özel kod gerekir.” Google özel bir şema veya yapay zekâ dosyası istemez.',
@@ -310,6 +353,7 @@ export const GEO_GUIDES = [
     related: { title: 'Uygulamaya geçin', text: `Yapay zekâ tarafı için [GEO hizmeti](${GEO}), arama tarafı için [sağlık turizmi SEO](/saglik-turizmi-seo) sayfasına bakın.` },
     cta: { title: 'Önce hangisi, birlikte bakalım', text: 'Site adresinizi yazın; dizin durumuna ve yapay zekâ yanıtlarına göre ilk işi önerelim.' },
   }, {
+    updated: '2026-12-31',
     serviceName: 'GEO and SEO compared',
     title: 'GEO vs SEO: What Is the Difference?',
     description: 'GEO vs SEO compared by goal, content, measurement and budget. See which to start with, which tasks are shared and which approach your business needs.',
@@ -337,6 +381,13 @@ export const GEO_GUIDES = [
         ['Known brand, unanswered questions', 'Pages that answer them'],
         ['Budget for one task only', 'Content and access work that helps both'],
       ] } },
+      { id: 'birlikte', title: 'What does doing both look like on one page?', intro: 'Take a clinic’s page on dental implants for patients travelling from abroad. You do not need a second page for AI; you improve the one you have.', steps: [
+        ['Look at the searches', 'SEO. Search Console shows which searches already bring the page up, and the title should reflect them.'],
+        ['Lead with the answer', 'Helps both. Say how many visits are usual and what changes that, in wording a dentist has approved.'],
+        ['Cover the longer questions', 'Mostly GEO. “Would I have to come twice if I need a bone graft?” deserves its own heading.'],
+        ['Connect related pages', 'SEO. Link the page to costs, the dentist’s profile and contact details.'],
+        ['Keep two scorecards', 'Read search positions in Search Console and AI answers in your question log. One can improve while the other stays still.'],
+      ] },
       { id: 'yanlis', title: 'Three common myths', bullets: [
         '“SEO is dead.” Google’s AI answers draw on pages in its own search index.',
         '“GEO needs special code.” Google asks for no special schema or AI file.',
@@ -953,14 +1004,20 @@ export const GEO_GUIDES = [
   }),
 
   guide(AUDIT, ['gscAi', 'bing', 'gptSearch', 'gemini'], {
-    updated: '2026-12-30',
+    updated: '2026-12-31',
     serviceName: 'Yapay zekâ görünürlük analizi',
-    title: 'Yapay Zekâ Görünürlük Analizi Nasıl Yapılır?',
-    description: 'ChatGPT, Gemini, Perplexity ve Copilot için yapay zekâ görünürlük analizi: soru listesi, kayıt tablosu, hazır raporlar ve sonucu doğru okuma.',
-    h1: 'Yapay zekâ görünürlük analizi nasıl yapılır?',
+    title: 'Yapay Zekâ Görünürlüğü Nedir? Analizi Nasıl Yapılır?',
+    description: 'Yapay zekâ görünürlüğü nedir, nasıl ölçülür ve artırılır? ChatGPT, Gemini, Perplexity ve Copilot için soru listesi, kayıt tablosu ve rapor okuma.',
+    h1: 'Yapay zekâ görünürlüğü nedir, analizi nasıl yapılır?',
     lede: 'Tek bir ekran görüntüsü rapor değildir. Bu rehber, aynı soruları düzenli sorup karşılaştırabileceğiniz basit bir yöntem verir.',
     answer: { title: 'Kısa cevap', text: 'Yirmi müşteri sorusu yazın, her birini ChatGPT, Gemini, Perplexity ve Copilot’ta yeni bir sohbette sorun. Markanın geçip geçmediğini, bilginin doğruluğunu ve kaynak adresini kaydedin. Bunu Search Console ve Bing Webmaster Tools’un yapay zekâ raporlarıyla birlikte okuyun. Her ay aynı yöntemi tekrarlayın.' },
     sections: [
+      { id: 'gorunurluk-nedir', title: 'Yapay zekâ görünürlüğü nedir?', intro: 'Yapay zekâ görünürlüğü, bir markanın ChatGPT, Gemini, Perplexity ve Copilot gibi araçların yanıtlarında ne sıklıkla ve ne kadar doğru yer aldığıdır. Tek bir puan değildir; dört ayrı soruyla okunur.', table: { head: ['Ölçü', 'Cevapladığı soru', 'Nasıl hesaplanır?'], rows: [
+        ['Anılma', 'Markanın adı geçiyor mu?', 'Adın geçtiği yanıt / bütün yanıtlar'],
+        ['Doğruluk', 'Söylenen bilgi doğru mu?', 'Doğru yanıt / adın geçtiği yanıtlar'],
+        ['Kaynak gösterilme', 'Sitenize bağlantı veriliyor mu?', 'Sitenizin kaynak olduğu yanıt / bütün yanıtlar'],
+        ['Rakiple karşılaştırma', 'Aynı soruda kim çıkıyor?', 'Her marka için aynı sorulardaki anılma sayısı'],
+      ] }, outro: 'Hazır araçların verdiği tek puan, o aracın kendi sorularına ve formülüne dayanır. İki aracın puanını yan yana koyup karşılaştırmayın.' },
       { id: 'soru-secimi', title: 'Yirmi soru nasıl seçilir?', table: { head: ['Grup', 'Sayı', 'Örnek'], rows: [
         ['Marka adıyla', '5', 'X Klinik hangi tedavileri yapıyor?'],
         ['Hizmet ve şehir', '5', 'İstanbul’da tüp bebek merkezi nasıl seçilir?'],
@@ -987,6 +1044,13 @@ export const GEO_GUIDES = [
         ['Kaynak hep başka site', 'Bilginizi başkaları anlatıyor', 'Kendi sayfanızı güçlendirin'],
         ['Sonuç sıfır', 'Soruldu ve çıkmadı', '“Ölçülmedi” ile karıştırmayın'],
       ] } },
+      { id: 'artirma', title: 'Yapay zekâ görünürlüğü nasıl artırılır?', intro: 'Önce ölçümde çıkan eksiği düzeltin. Aşağıdaki sıra, küçük bir ekibin de uygulayabileceği işlerden başlar.', steps: [
+        ['Yanlış bilgiyi kaldırın', 'Eski adres, ayrılmış hekim veya verilmeyen hizmet önce kendi sitenizden silinir.'],
+        ['Erişimi açın', 'Arama botları robots.txt veya güvenlik duvarında engellenmemelidir.'],
+        ['Cevapsız soruları yazın', 'Hiç anılmadığınız her soru için sitenizde açık bir cevap olup olmadığına bakın.'],
+        ['Asıl kaynağı siz olun', 'Kendi ölçümünüz, süreciniz ve hekim açıklamanız başka sitede bulunmayan bilgidir.'],
+        ['Dış kayıtları eşitleyin', 'Harita, rehber ve meslek kayıtlarında ad, adres ve hizmet aynı olsun.'],
+      ], outro: 'Bu işler görünmeyi garanti etmez. Bir ay sonra aynı yirmi soruyu yeniden sorarak neyin değiştiğine bakın.' },
       { id: 'kaynak-ornegi', title: 'Gerçek örnek: ChatGPT ajans sorusunda hangi sayfaları gösterdi?', intro: '26 Aralık 2026’da ChatGPT’ye sağlık turizmi ajansı arayan birinin sorabileceği altı soru sorduk. Yanıtlarda 23 farklı siteye giden 39 kaynak bağlantısı saydık. Bizim sitemiz bunların arasında yoktu.', items: [
         ['22 bağlantı bir iç sayfaya gitti', 'Adreslerine göre 21’i sağlık turizmi veya sağlık pazarlaması konusundaydı; biri “hakkımızda” sayfasıydı.'],
         ['17 bağlantı ana sayfaya gitti', 'Yani yalnız iç sayfalar değil, ajansların ana sayfaları da kaynak gösterildi.'],
@@ -1009,14 +1073,20 @@ export const GEO_GUIDES = [
     related: { title: 'Sonuçtan işe geçin', text: `Yanlış bilgi için [yapay zekânın kaynakları](${SOURCES}), hiç çıkmayan marka için [ChatGPT markamı neden tanımıyor](${UNKNOWN}) yazısını kullanın. Ölçümü bizim yapmamızı isterseniz [GEO hizmeti](${GEO}) sayfasına bakın.` },
     cta: { title: 'İlk yirmi sorunuzu yazalım', text: 'Müşterinizin sorularını getirin; ölçüm tablosunu birlikte kuralım.' },
   }, {
-    updated: '2026-12-30',
+    updated: '2026-12-31',
     serviceName: 'AI visibility analysis',
-    title: 'How to Do an AI Visibility Analysis',
+    title: 'AI Visibility: What It Is and How to Measure It',
     description: 'AI visibility analysis for ChatGPT, Gemini, Perplexity and Copilot: a list of questions, a record table, ready-made reports and how to read the results.',
-    h1: 'How do you do an AI visibility analysis?',
+    h1: 'What is AI visibility, and how do you measure it?',
     lede: 'One screenshot is not a report. This guide gives you a simple method for asking the same questions regularly and comparing the answers.',
     answer: { title: 'Short answer', text: 'Write twenty customer questions and ask each in a new chat in ChatGPT, Gemini, Perplexity and Copilot. Record whether your brand appears, whether the information is correct and which source is shown. Read this with the AI reports in Search Console and Bing Webmaster Tools. Repeat the same method every month.' },
     sections: [
+      { id: 'gorunurluk-nedir', title: 'What does AI visibility mean?', intro: 'AI visibility describes how often, and how accurately, tools such as ChatGPT, Gemini, Perplexity and Copilot talk about your organisation. Four simple ratios tell you more than one overall score.', table: { head: ['Measure', 'What it tells you', 'How to work it out'], rows: [
+        ['Mentions', 'Are you named at all?', 'Answers naming you ÷ all answers'],
+        ['Accuracy', 'Is the information right?', 'Correct answers ÷ answers naming you'],
+        ['Citations', 'Is your site linked as a source?', 'Answers citing your site ÷ all answers'],
+        ['Comparison', 'Who else comes up?', 'Mentions of each name for the same questions'],
+      ] }, outro: 'A single score from a tracking tool depends on the questions and formula that tool uses, so scores from two tools are not comparable.' },
       { id: 'soru-secimi', title: 'How do you choose twenty questions?', table: { head: ['Group', 'Number', 'Example'], rows: [
         ['With the brand name', '5', 'Which treatments does Clinic X offer?'],
         ['Service and city', '5', 'How do I choose an IVF centre in Istanbul?'],
@@ -1043,6 +1113,13 @@ export const GEO_GUIDES = [
         ['The source is always another site', 'Others tell your story', 'Strengthen your own page'],
         ['Zero', 'It was asked and you did not appear', 'Do not confuse this with “not measured”'],
       ] } },
+      { id: 'artirma', title: 'What can you do to improve it?', intro: 'Let the measurement choose the task. A small team can usually manage these in order.', steps: [
+        ['Fix what is wrong', 'Take old addresses, departed clinicians and discontinued services off your own site first.'],
+        ['Check crawler access', 'Make sure robots.txt and the firewall are not turning search crawlers away.'],
+        ['Fill the gaps', 'For every question where you were missing, look for a clear answer on your site. Often there is none.'],
+        ['Publish what only you know', 'Your own measurements, your process and your clinicians’ explanations cannot be copied from elsewhere.'],
+        ['Tidy outside listings', 'Maps, directories and professional registers should show the same name, address and services.'],
+      ], outro: 'None of this guarantees a mention. Ask the same twenty questions a month later and compare.' },
       { id: 'kaynak-ornegi', title: 'A real example: which pages did ChatGPT show for agency questions?', intro: 'On 26 December 2026 we asked ChatGPT six questions, in Turkish, that someone looking for a health tourism agency might ask. We counted 39 source links to 23 different sites. Ours was not among them.', items: [
         ['22 links led to an inner page', 'Judging by their addresses, 21 were about health tourism or healthcare marketing; one was an “about us” page.'],
         ['17 links led to a home page', 'So agencies’ home pages were cited too, not only their inner pages.'],

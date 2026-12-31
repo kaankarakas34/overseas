@@ -37,6 +37,8 @@ const EXPERIMENTS = [
   ['D18', 'Sağlık turizmi SEO sayfası', ['/saglik-turizmi-seo']],
   ['D19', 'Web sitesi sayfaları', ['/hizmetler/web-sitesi-landing-page', '/doktor-web-sitesi-tasarimi', '/saglik-turizmi-araci-kurulus-pazarlama']],
   ['D20', 'Dijital pazarlama ve uluslararası SEO', ['/saglik-turizmi-dijital-pazarlama', '/hizmetler/uluslararasi-seo-hizmeti']],
+  ['D21', 'ChatGPT SEO ve yapay zekâ görünürlüğü rehberleri', ['/blog/chatgpt-seo-nedir', '/blog/yapay-zeka-gorunurluk-analizi-nasil-yapilir', '/blog/geo-ile-seo-arasindaki-fark']],
+  ['D22', 'CRM hizmet sayfası', ['/hizmetler/saglik-turizmi-crm-yazilimi']],
   ['D9', 'Meta reklam sayfası', ['/saglik-turizmi-meta-reklamlari']],
   ['D10', 'Ana sayfa', ['/']],
   ['D11', 'Markalaşma rehberi', ['/blog/saglik-turizminde-markalasma']],

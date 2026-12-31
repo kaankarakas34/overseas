@@ -465,7 +465,7 @@ export const MASTER_SERVICES: ServiceItem[] = [
     category: 'Teknoloji',
     h1: 'Sağlık turizmi CRM yazılımı ve hasta takip sistemi',
     seoTitle: 'Sağlık Turizmi CRM Yazılımı ve Hasta Takip Sistemi | Overseas',
-    metaDesc: 'Klinik ve hastaneler için sağlık turizmi CRM yazılımı: form, WhatsApp ve telefon başvuruları tek listede, sorumlusu, aşaması ve kaynağıyla.',
+    metaDesc: 'Klinik, hastane ve acenteler için sağlık turizmi CRM yazılımı: form, WhatsApp ve telefon başvuruları tek listede, sorumlusu ve aşamasıyla.',
     fullDesc: 'Yurt dışından gelen başvuruların nerede beklediğini görmenizi sağlarız. Form, WhatsApp ve telefon kayıtlarını tek listede toplar, her başvuruya bir sorumlu ve sıradaki adımı ekleriz.',
     highlights: [
       'Bütün başvurular için tek liste',

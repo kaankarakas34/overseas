@@ -17,6 +17,38 @@ export const CRM_TR = {
       ],
     },
     {
+      id: 'crm-turleri',
+      kicker: 'Karşılaştırma',
+      title: 'Turizm CRM, sağlık CRM ve sağlık turizmi CRM farkı nedir?',
+      text: [
+        'Üçü de müşteri ilişkisini takip eder, ama takip edilen iş farklıdır. Turizm CRM’de iş rezervasyonla, sağlık CRM’de randevuyla ilerler. Sağlık turizminde ikisi birleşir ve araya hekim değerlendirmesi girer.',
+      ],
+      table: {
+        head: ['Tür', 'Takip ettiği iş', 'Sağlık turizminde eksik kalan'],
+        rows: [
+          ['Genel CRM', 'Teklif ve satış', 'Dil, ülke, hekim değerlendirmesi, sağlık verisi yetkisi'],
+          ['Turizm CRM', 'Rezervasyon, konaklama ve transfer', 'Tıbbi uygunluk adımı ve sağlık verisi yetkisi'],
+          ['Sağlık CRM', 'Yerel hastanın randevusu ve kontrolü', 'Ülke, saat farkı, seyahat tarihi ve aracı kuruluş kaydı'],
+          ['Sağlık turizmi CRM', 'Yurt dışından gelen başvuru, değerlendirme, teklif, seyahat ve kontrol', 'Tıbbi kayıt; bu bilgi hastane sisteminde kalır'],
+        ],
+      },
+    },
+    {
+      id: 'kurum-turu',
+      kicker: 'Kurum türü',
+      title: 'Klinik, hastane ve acente için CRM nasıl değişir?',
+      text: ['Aynı sağlık turizmi yazılımı her kuruma aynı kurulmaz. Kuruluma, en çok başvurunun kaybolduğu yerden başlarız.'],
+      table: {
+        head: ['Kurum', 'Sık görülen sorun', 'Önce kurulan düzen'],
+        rows: [
+          ['Klinik ve muayenehane', 'Yazışmalar bir kişinin telefonunda kalır', 'Tek liste, sorumlu kişi ve takip hatırlatması'],
+          ['Hastane', 'Başvuru birimler arasında bekler', 'Branşa ve dile göre dağıtım, göreve göre yetki'],
+          ['Sağlık turizmi acentesi', 'Hastanın hangi kuruma yönlendirildiği ayrı tablolarda durur', 'Yönlendirilen kurum, teklif ve seyahat tarihi aynı kayıtta'],
+          ['Şubeli grup', 'Aynı kişi iki şubeye birden yazar', 'Çift kayıt kontrolü ve şube ataması'],
+        ],
+      },
+    },
+    {
       id: 'asamalar',
       kicker: 'Lead yönetimi',
       title: 'Bir başvuru hangi aşamalardan geçer?',
@@ -91,6 +123,20 @@ export const CRM_TR = {
         ['Akışı çıkarırız', 'Başvurunun nereden geldiğini, kimden kime geçtiğini ve nerede beklediğini ekibinizle birlikte yazarız.'],
         ['Kurar ve bağlarız', 'Aşamaları, yetkileri, formu ve izin verilen mesaj kanallarını bağlarız. Eski kayıtları temizleyerek aktarırız.'],
         ['Küçük ekiple deneriz', 'Önce birkaç kişiyle kullanır, takılan yerleri düzeltir, sonra bütün ekibe açarız.'],
+      ],
+    },
+    {
+      id: 'crm-secimi',
+      kicker: 'Seçim',
+      title: 'Sağlık turizmi CRM yazılımı seçerken ne denenmeli?',
+      text: ['Tanıtım ekranı her yazılımda düzgün görünür. Karar vermeden önce kendi başvurunuzla şu denemeleri yapın; bize de aynı soruları sorabilirsiniz.'],
+      steps: [
+        ['Gerçek bir başvuru gönderin', 'Web formundan ve WhatsApp’tan birer deneme yazın. İkisi de kaynağı ve diliyle aynı listeye düşüyor mu?'],
+        ['İki dilde kayıt açın', 'Arapça veya Rusça bir isim ve mesaj bozulmadan görünüyor mu, aramada bulunuyor mu?'],
+        ['Yetkiyi sınayın', 'Pazarlama hesabıyla girin. Hastanın sağlık bilgisi görünmemeli.'],
+        ['Veriyi geri alın', 'Bütün kayıtları dışa aktarmayı deneyin. Sistemden ayrılırsanız verinizi hangi biçimde alacağınızı sözleşmeye yazdırın.'],
+        ['Sunucunun yerini sorun', 'Veri yurt dışında tutuluyorsa aktarım şartlarını hukuk danışmanınızla netleştirin.'],
+        ['Maliyeti ayırın', 'Kurulum, lisans, mesaj ücreti ve bakım ayrı satırlarda yazılsın.'],
       ],
     },
     {
