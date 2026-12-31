@@ -953,12 +953,6 @@ for (const path of EVIDENCE_PATHS) {
   route.content += serviceEvidenceHtml(path);
 }
 
-for (const path of TEAM_NOTE_PATHS) {
-  const route = ROUTES.find(item => item.path === path);
-  if (!route) throw new Error(`Ekip notu olan sayfa bulunamadı: ${path}`);
-  route.content += teamNoteHtml(path);
-}
-
 let generatedCount = 0;
 
 // Sayfanın kendi kodu ve metni, ana dosyanın çalışmasını beklemeden inmeye başlasın.
@@ -996,6 +990,13 @@ for (const [slug, { tr }] of Object.entries({ ...BRANCH_PAGES, ...PLACE_PAGES })
   route.h1 = tr.h1;
   route.description = tr.metaDesc;
   route.content = `<p>${tr.overview}</p>${serviceSectionsHtml(tr)}<section><h2>Sıkça Sorulan Sorular</h2>${tr.faq.map(({ q, a }) => `<h3>${q}</h3><p>${a}</p>`).join('')}</section>`;
+}
+
+// Branş metni yukarıda baştan yazıldığı için not en son eklenir.
+for (const path of TEAM_NOTE_PATHS) {
+  const route = ROUTES.find(item => item.path === path);
+  if (!route) throw new Error(`Ekip notu olan sayfa bulunamadı: ${path}`);
+  route.content += teamNoteHtml(path);
 }
 
 // Kısa hizmet adresleri kendi metnini taşımaz; asıl sayfanın statik metnini gösterir.
