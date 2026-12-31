@@ -5,7 +5,7 @@ export const HEALTH_SEO_PAGE = {
   path: '/saglik-turizmi-seo',
   serviceName: 'Sağlık Turizmi SEO Ajansı',
   serviceCategory: 'Sağlık turizmi SEO',
-  updated: '2026-12-30',
+  updated: '2026-12-31',
   title: 'Sağlık Turizmi SEO Ajansı | Klinik ve Hastaneler | Overseas',
   description: 'İstanbul merkezli Overseas, klinik ve hastanelerin hedef ülkelerdeki Google aramalarında bulunması için tedavi sayfası, çok dilli içerik ve teknik SEO çalışır.',
   h1: 'Sağlık turizmi SEO ajansı: klinik ve hastaneler için organik arama',
@@ -41,6 +41,20 @@ export const HEALTH_SEO_PAGE = {
         ['Teknik altyapı', 'Sayfaların taranmasını, dizine girmesini, hızını ve mobil kullanımını denetleriz. Site yenilenecekse eski adreslerin yönlendirme planını [web sitesi tasarımı](/hizmetler/web-sitesi-landing-page) aşamasında çıkarırız.'],
         ['Yapay zekâ aramaları', 'ChatGPT ve Google’ın yapay zekâ yanıtları da taranabilir ve kaynağı belli içeriğe dayanır. Bu ölçümü ayrı yürütürüz; ayrıntısı [sağlık turizmi GEO](/saglik-turizmi-geo) sayfasındadır.'],
       ],
+    },
+    {
+      id: 'kurum-turu',
+      title: 'Hastane, klinik ve doktor SEO çalışması nasıl ayrılır?',
+      intro: 'Üçünün de amacı aramada bulunmaktır, ancak başlangıç noktası farklıdır.',
+      table: {
+        head: ['Kim için?', 'Önce ne düzeltilir?', 'En sık karşılaşılan zorluk'],
+        rows: [
+          ['Hastane SEO', 'Bölüm, hekim ve şube sayfalarının birbirine bağlanması', 'Aynı tedavinin birkaç bölümde ayrı ayrı anlatılması'],
+          ['Klinik SEO', 'En çok başvuru istenen bir veya iki tedavinin sayfası', 'Az sayfada bütün hasta sorularına yer bulmak'],
+          ['Doktor SEO', 'Hekimin adı, uzmanlığı ve çalıştığı kurum bilgisi', 'Hekimin tanıtım kurallarına uyan bir dil kurmak'],
+        ],
+      },
+      outro: 'Birden çok şubeniz veya branşınız varsa [hastane SEO rehberindeki](/blog/hastane-seo-geo-stratejisi) sayfa planından başlayın.',
     },
     {
       id: 'seo-hatalari',

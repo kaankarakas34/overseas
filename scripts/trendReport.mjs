@@ -34,6 +34,7 @@ const EXPERIMENTS = [
   ['D7', 'İstanbul ve klinik ajans sayfaları', ['/istanbul-saglik-turizmi-reklam-ajansi', '/klinik-reklam-ajansi']],
   ['D15', 'GEO hizmet sayfası', ['/hizmetler/geo-generative-engine-optimization']],
   ['D17', 'Google Ads, hasta bulma ve reklam rehberleri', ['/saglik-turizmi-google-ads', '/blog/saglik-turizmi-icin-google-ads-nasil-yapilir', '/blog/saglik-turizminde-hasta-nasil-bulunur', '/saglik-turizmi-reklami-nasil-verilir']],
+  ['D18', 'Sağlık turizmi SEO sayfası', ['/saglik-turizmi-seo']],
   ['D9', 'Meta reklam sayfası', ['/saglik-turizmi-meta-reklamlari']],
   ['D10', 'Ana sayfa', ['/']],
   ['D11', 'Markalaşma rehberi', ['/blog/saglik-turizminde-markalasma']],

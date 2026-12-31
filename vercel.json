@@ -55,7 +55,7 @@
     { "source": "/bilgi-merkezi/sozluk", "destination": "/sozluk", "permanent": true },
     { "source": "/yazarlar/kaan-karakas", "destination": "/ekip/kaan-karakas", "permanent": true },
     { "source": "/rinoplasti-reklam-ajansi", "destination": "/plastik-cerrahi-reklam-ajansi", "permanent": true },
-    { "source": "/saglik-turizmi/seo-geo-stratejisi", "destination": "/blog/geo-ile-seo-arasindaki-fark", "permanent": true },
+    { "source": "/saglik-turizmi/seo-geo-stratejisi", "destination": "/saglik-turizmi-seo", "permanent": true },
     { "source": "/saglik-turizmi-yonetmeligi", "destination": "/uluslararasi-saglik-turizmi-yonetmeligi", "permanent": true },
     { "source": "/saglik-turizmi/google-ads", "destination": "/blog/saglik-turizmi-icin-google-ads-nasil-yapilir", "permanent": true },
     { "source": "/saglik-turizmi-isletmeciligi/nedir", "destination": "/saglik-turizmi-isletmeciligi", "permanent": true },
