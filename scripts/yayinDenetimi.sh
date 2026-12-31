@@ -10,7 +10,8 @@ CHECKS="verifyContentPackage.mjs verifySitemapCanonical.mjs verifyAliasCanonical
 if curl -s -o /dev/null "$BASE/"; then echo "4183 numaralı bağlantı noktası dolu; önce o sunucuyu kapatın"; exit 1; fi
 npm run build > "$O/build.log" 2>&1; echo $? > "$O/build.kod"
 if [ "$(cat "$O/build.kod")" = 0 ]; then
-  python -m http.server 4183 --bind 127.0.0.1 --directory dist > /dev/null 2>&1 & SERVER=$!
+  # Bağlantı sırası varsayılan 5 yerine 256: paralel denetimler yoksa ara sıra ECONNREFUSED alır.
+  python -c "import functools, http.server as h; h.ThreadingHTTPServer.request_queue_size = 256; h.ThreadingHTTPServer(('127.0.0.1', 4183), functools.partial(h.SimpleHTTPRequestHandler, directory='dist')).serve_forever()" > /dev/null 2>&1 & SERVER=$!
   trap 'kill $SERVER 2>/dev/null' EXIT
   for _ in 1 2 3 4 5 6 7 8 9 10; do curl -s -o /dev/null "$BASE/" && break; sleep 1; done
   P=""
