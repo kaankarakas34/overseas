@@ -6,7 +6,7 @@ export const HOSPITAL_AD_PAGE = {
   hasEnglish: true,
   serviceName: 'Hastane Reklam Ajansı',
   serviceCategory: 'Hastane dijital pazarlama',
-  updated: '2026-12-23',
+  updated: '2026-12-31',
   title: 'Hastane Reklam Ajansı | Hastane Dijital Pazarlama | Overseas',
   description: 'Çok branşlı hastaneler için branş önceliği, hastane SEO ve GEO, içerik onay düzeni, başvuru yönlendirme ve yetki belgesiyle yurt dışı reklam yönetimi.',
   h1: 'Hastaneler için reklam ajansı ve kurumsal dijital büyüme',
@@ -30,6 +30,36 @@ export const HOSPITAL_AD_PAGE = {
           ['Ayrılan hekim sitede kalır', 'Hasta yanlış bilgi alır', 'Hekim kadrosu için düzenli kontrol'],
         ],
       },
+    },
+    {
+      id: 'hastane-turu',
+      title: 'Hastanenin yapısına göre plan nasıl değişir?',
+      intro: 'Hastane pazarlama ajansı her kuruma aynı paketi sunmamalıdır. İlk iş, kurumun yapısına göre değişir.',
+      table: {
+        head: ['Kurum', 'İlk iş', 'Sık yapılan hata'],
+        rows: [
+          ['Tek yerleşkeli genel hastane', 'Bir iki öncelikli branşın sayfasını ve başvuru yolunu düzeltmek', 'Bütçeyi bütün branşlara eşit bölmek'],
+          ['Birden fazla şubesi olan grup', 'Hangi tedavinin hangi şubede yapıldığını netleştirmek', 'Aynı metni her şube sayfasına kopyalamak'],
+          ['Dal hastanesi', 'Uzmanlık konusunu derinlemesine anlatmak', 'Genel hastane gibi her konuda yazmak'],
+          ['Yurt dışına yeni açılan hastane', 'Yetki belgesini, dili ve uluslararası hasta birimini hazırlamak', 'Mesajı yanıtlayacak ekip olmadan reklam açmak'],
+        ],
+      },
+    },
+    {
+      id: 'brans-secimi',
+      title: 'Yurt dışından hasta için hangi branşla başlanır?',
+      intro: 'En çok istenen branş her zaman doğru başlangıç değildir. Her aday branş için bu beş soruyu yanıtlayın; çoğuna “evet” diyen branş öne geçer.',
+      table: {
+        head: ['Soru', 'Neden önemli?', 'Yanıtı kim verir?'],
+        rows: [
+          ['Yeni hasta için boş yer var mı?', 'Geç verilen tarih, gelen başvuruyu boşa çıkarır', 'Branş ve planlama birimi'],
+          ['Hastanın diliyle görüşülebiliyor mu?', 'İlk konuşma çeviriyle uzarsa hasta başka kuruma yazar', 'Uluslararası hasta birimi'],
+          ['Kalış süresi ve kontroller planlanabiliyor mu?', 'Hasta uçuşunu ve konaklamasını buna göre ayarlar', 'Hekim'],
+          ['Ülkesine dönen hasta nasıl izlenecek?', 'Kontrolü belirsiz tedavi güven vermez', 'Hekim ve koordinatör'],
+          ['Metni onaylayacak hekim belli mi?', 'Onaylayanı olmayan branşın sayfası yayına çıkamaz', 'Branş sorumlusu'],
+        ],
+      },
+      outro: 'Ülke seçimi ayrı bir karardır; onu [uluslararası hasta kazanımı](/uluslararasi-hasta-kazanimi) sayfasında anlattık.',
     },
     {
       id: 'kapsam',
@@ -70,6 +100,22 @@ export const HOSPITAL_AD_PAGE = {
       ],
     },
     {
+      id: 'performans',
+      title: 'Hastanede performans pazarlama nasıl ölçülür?',
+      intro: 'Sağlık sektöründe performans pazarlama, reklama tıklayan kişiyi değil, hastanenin gerçekten görüşebildiği başvuruyu sayar. Bunun için reklam verisi ile hasta biriminin kaydı yan yana gelmelidir.',
+      table: {
+        head: ['Aşama', 'Baktığımız sayı', 'Düşükse ilk kontrol'],
+        rows: [
+          ['Görünme', 'Hedef ülkede branşa ait aramalar', 'Sayfanın dili ve konusu'],
+          ['Başvuru', 'Form, telefon ve mesaj sayısı', 'Sayfanın hızı ve iletişim yolu'],
+          ['Görüşme', 'Ulaşılabilen ve branşa uygun başvuru', 'Yanıt süresi ve hedefleme'],
+          ['Teklif', 'Hekim değerlendirmesinden sonra gönderilen plan', 'Eksik belge ve bekleyen onay'],
+          ['Kabul', 'Hastaneye gelen hasta', 'Tarih, ulaşım ve bilgilendirme'],
+        ],
+      },
+      outro: 'Sağlık bilgisi reklam hesabına aktarılmaz; raporda yalnız aşama, ülke ve branş toplamları yer alır. Hesabın nasıl yapıldığını [hasta kazanma maliyeti](/blog/saglik-turizminde-hasta-kazanma-maliyeti) rehberinde gösterdik.',
+    },
+    {
       id: 'sinirlar',
       title: 'Hangi sınırlar içinde çalışırız?',
       bullets: [
@@ -85,6 +131,7 @@ export const HOSPITAL_AD_PAGE = {
   faq: [
     ['Hastane reklamları Türkiye’deki hastaya gösterilebilir mi?', 'Ücretli olarak hayır; Türkiye’de hastane bilgilendirme yapabilir. Yeni açılan tesisler için ilk bir aylık istisna bulunur. Sağlık turizmi yetki belgesi olan hastane, yurt dışına yönelik ayrı hesabından Türkçe dışındaki dillerde reklam verebilir.'],
     ['Hastanenin kendi pazarlama ekibi varken ajans ne ekler?', 'Kurum bilgisi ve onay ekibinizde kalır. Biz arama, içerik yapısı, yurt dışı kampanyası ve ölçüm gibi uzmanlık isteyen işleri üstleniriz. Görev paylaşımı başlangıçta yazılı hale gelir.'],
+    ['Hastane reklam ajansı fiyatı neye göre belirlenir?', 'Branş, şube ve dil sayısı, sitenin durumu, hazırlanacak içerik ve yönetilecek ülke sayısı belirler. Aylık çalışırız; reklam bütçesi hizmet bedelinden ayrı yazılır. Kapsamı pilot branşa göre çıkarırız.'],
     ['Bütün branşlar aynı anda tanıtılabilir mi?', 'Teknik olarak mümkündür, ama onay ve bütçe bölündüğü için çoğu branş yarım kalır. Bu nedenle bir iki branşla başlayıp düzeni genişletmeyi öneririz.'],
     ['Hastane grubunda her şube için ayrı site gerekir mi?', 'Her zaman gerekmez. Şubelerin branşı, hekimi ve adresi farklıysa tek sitede ayrı şube sayfaları çoğu zaman yeterlidir. Kararı mevcut adresleri ve içeriği inceledikten sonra veririz.'],
     ['Sigorta şirketleri ve aracı kuruluşlar için de çalışıyor musunuz?', 'Evet. Bu kurumlar hastadan farklı bilgi arar: kapasite, belgeler, süreç ve iletişim kişisi. Onlar için ayrı bir kurumsal bilgi sayfası hazırlarız.'],
