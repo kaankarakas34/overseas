@@ -14,6 +14,37 @@ export const PATIENT_ACQUISITION_TR = {
       ],
     },
     {
+      id: 'ajans-araci-farki',
+      kicker: 'Fark',
+      title: 'Hasta kazanımı ajansı ile hasta getiren aracı aynı şey mi?',
+      text: ['Hayır. Biz hastayı size yönlendirip komisyon almayız; hastanın kliniğinizi bulup doğrudan size yazacağı yolu kurarız. Aracı kuruluş ise hastayla kendisi görüşür ve bunun için yetki belgesi taşır.'],
+      table: {
+        head: ['Konu', 'Overseas ile', 'Aracı kuruluş ile'],
+        rows: [
+          ['Hasta ilk kime yazar?', 'Doğrudan kliniğinize', 'Çoğunlukla aracı kuruluşa'],
+          ['Başvuru kaydı kimde kalır?', 'Kliniğin kendi CRM’inde', 'Sözleşmeye bağlıdır'],
+          ['Ödeme neye göre yapılır?', 'Aylık hizmet bedeli; reklam bütçesi ayrıdır', 'Anlaşmaya göre değişir'],
+          ['Çalışma bitince ne kalır?', 'Site, içerik, hesap ve başvuru geçmişi', 'Sözleşmede yazan kadarı'],
+        ],
+      },
+    },
+    {
+      id: 'nereden-baslanir',
+      kicker: 'Başlangıç noktası',
+      title: 'Kliniğinizin durumuna göre nereden başlanır?',
+      text: ['Her klinik reklamla başlamaz. Size en yakın satır, ilk ayın işini gösterir.'],
+      table: {
+        head: ['Durumunuz', 'İlk iş', 'Şimdilik bekleyebilir'],
+        rows: [
+          ['Yurt dışından hiç başvuru yok', 'Tek ülke ve tek tedavi için sayfa ile [reklam planı](/hizmetler/performans-pazarlama)', 'İkinci dil ve ikinci ülke'],
+          ['Başvuru var, kişiye ulaşılamıyor', 'Yanıt saatleri, dil ve sorumlu kişi', 'Reklam bütçesini artırmak'],
+          ['Görüşme var, teklif geç çıkıyor', 'Ön değerlendirme formu ve hekimin yanıt süresi', 'Yeni kanal açmak'],
+          ['Teklif gidiyor, hasta susuyor', 'Teklifin açıklığı ve takip düzeni', 'Fiyat indirmek'],
+          ['Hastaların çoğu aracıdan geliyor', 'Kendi sitenizden gelen başvuruyu ayrı ölçmek', 'Çalışan aracı anlaşmasını bitirmek'],
+        ],
+      },
+    },
+    {
       id: 'asamalar',
       kicker: 'Hasta yolculuğu',
       title: 'Hasta nerede kayboluyor?',
@@ -43,6 +74,23 @@ export const PATIENT_ACQUISITION_TR = {
         ['CRM kaydı', 'Her başvurunun kaynağı, dili ve sıradaki adımı [CRM’de](/hizmetler/saglik-turizmi-crm-yazilimi) görünür.'],
         ['Aylık değerlendirme', 'Kaybın en çok olduğu aşama ve o ay yapılacak değişiklik yazılır.'],
       ],
+    },
+    {
+      id: 'on-degerlendirme',
+      kicker: 'Branşlar',
+      title: 'Branşa göre ön değerlendirme nasıl hazırlanır?',
+      text: ['Hastadan gereğinden fazla belge istemek başvuruyu yarıda bıraktırır. Listeyi hekim belirler, biz hastanın dilinde ve anlaşılır biçimde sorarız. Tablo örnektir; tedavi kararı muayenede verilir.'],
+      table: {
+        head: ['Branş', 'Hekimin isteyebileceği bilgi', 'Hastaya baştan söylenecek'],
+        rows: [
+          ['Diş', 'Ağız içi fotoğraf ve varsa röntgen', 'Planın muayeneden sonra değişebileceği'],
+          ['Saç ekimi', 'Farklı açılardan fotoğraf ve önceki işlemler', 'Uygunluğa hekimin karar vereceği'],
+          ['Estetik cerrahi', 'Beklenti, geçirilmiş ameliyatlar ve ilaçlar', 'Kalış süresi ve kontrol günleri'],
+          ['Yüz cerrahisi', 'Fotoğraf ve nefes şikâyeti bilgisi', 'Ameliyat kararının yüz yüze verileceği'],
+          ['Göz', 'Varsa son göz ölçümü ve lens kullanımı', 'Ön muayenede işlemin uygun bulunmayabileceği'],
+          ['Tüp bebek', 'Önceki tedavi özeti ve tetkikler', 'Türkiye’deki yasal şartlar'],
+        ],
+      },
     },
     {
       id: 'uygunluk',
