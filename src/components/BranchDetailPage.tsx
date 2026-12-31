@@ -147,7 +147,7 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
                 <div className="rounded-xl border border-om-glacier bg-om-arctic p-6 text-center text-om-navy">
                   <CheckCircle2 className="w-12 h-12 text-om-blue mx-auto mb-3" />
                   <h4 className="font-semibold text-lg mb-1">{isEn ? 'Request Received!' : 'Talebiniz Alındı!'}</h4>
-                  <p className="text-[15px]">{isEn ? 'Our medical marketing specialist will respond within 24 hours.' : 'Sağlık turizmi uzmanımız 24 saat içinde dönüş yapacaktır.'}</p>
+                  <p className="text-[15px]">{isEn ? 'Our medical marketing specialist will respond within 1 business day.' : 'Sağlık turizmi uzmanımız 1 iş günü içinde dönüş yapacaktır.'}</p>
                 </div>
               ) : (
                 <form onSubmit={handleFormSubmit} className="space-y-4">

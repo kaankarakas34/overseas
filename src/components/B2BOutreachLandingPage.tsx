@@ -303,7 +303,7 @@ export const B2BOutreachLandingPage: React.FC = () => {
               <div className="text-left mb-6">
                 <span className="text-xs font-bold uppercase tracking-wider text-[#38BDF8]">{t('Ücretsiz Ön Değerlendirme', 'Free initial assessment')}</span>
                 <h3 className="text-xl sm:text-2xl font-bold text-white mt-1">{t('LinkedIn B2B Büyüme Planınızı Alın', 'Get Your LinkedIn B2B Growth Plan')}</h3>
-                <p className="text-xs text-slate-400 mt-1">{t('Bilgilerinizi bırakın; sektörünüze uygun outreach potansiyelinizi ve örnek toplantı projeksiyonunu 24 saat içinde sunalım.', 'Leave your details. Within 24 hours, we will send you the outreach potential for your sector and a sample meeting projection.')}</p>
+                <p className="text-xs text-slate-400 mt-1">{t('Bilgilerinizi bırakın; sektörünüze uygun outreach potansiyelinizi ve örnek toplantı projeksiyonunu 1 iş günü içinde sunalım.', 'Leave your details. Within 1 business day, we will send you the outreach potential for your sector and a sample meeting projection.')}</p>
               </div>
 
               {submitted ? (

@@ -91,7 +91,7 @@ export const GetQuotePage: React.FC = () => {
         <p className="mx-auto max-w-2xl text-[18px] leading-[1.6] text-om-muted sm:text-[20px]">
           {isEn
             ? "Tell us your specialty and target countries. We will analyze your competitors, calculate realistic CPL ranges, and propose a full-funnel strategy."
-            : "Branşınızı ve hedef pazarınızı belirtin. Rakiplerinizi analiz edip hedef ülkedeki ortalama başvuru maliyetlerini (CPL) ve büyüme yol haritanızı 24 saatte iletelim."}
+            : "Branşınızı ve hedef pazarınızı belirtin. Rakiplerinizi analiz edip hedef ülkedeki ortalama başvuru maliyetlerini (CPL) ve büyüme yol haritanızı 1 iş günü içinde iletelim."}
         </p>
       </section>
 
@@ -107,8 +107,8 @@ export const GetQuotePage: React.FC = () => {
               </h2>
               <p className="mx-auto max-w-lg text-[17px] leading-[1.6] text-om-muted">
                 {isEn
-                  ? "Our medical growth director will compile your market report, CPL benchmarks, and send your proposal to your email within 24 hours."
-                  : "Strateji direktörümüz kliniğinizin hedef pazarına özel CPL tahminleri ve büyüme önerisini hazırlayarak 24 saat içinde sizinle paylaşacaktır."}
+                  ? "Our medical growth director will compile your market report, CPL benchmarks, and send your proposal to your email within 1 business day."
+                  : "Strateji direktörümüz kliniğinizin hedef pazarına özel CPL tahminleri ve büyüme önerisini hazırlayarak 1 iş günü içinde sizinle paylaşacaktır."}
               </p>
             </div>
           ) : (

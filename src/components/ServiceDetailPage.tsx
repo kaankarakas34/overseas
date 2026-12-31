@@ -693,8 +693,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
               </h3>
               <p className="text-[15px] text-white/80">
                 {isEn 
-                  ? <>Our <strong>{service.title}</strong> strategist will reach out within 24 hours with your preliminary roadmap.</>
-                  : <><strong>{service.title}</strong> koordinatörümüz 24 saat içinde sizinle ön değerlendirme linkini paylaşacaktır.</>}
+                  ? <>Our <strong>{service.title}</strong> strategist will reach out within 1 business day with your preliminary roadmap.</>
+                  : <><strong>{service.title}</strong> koordinatörümüz 1 iş günü içinde sizinle ön değerlendirme linkini paylaşacaktır.</>}
               </p>
             </div>
           ) : (

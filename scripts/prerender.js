@@ -555,7 +555,7 @@ const ROUTES = [
     h1: 'Kliniğinize Özel Sağlık Turizmi Pazarlama Teklifi ve Bütçe Planı',
     content: `
       <section>
-        <h2>24 Saatte Hazırlanan Kişiselleştirilmiş Büyüme Teklifi</h2>
+        <h2>1 İş Gününde Hazırlanan Kişiselleştirilmiş Büyüme Teklifi</h2>
         <p>Branşınızı ve hedef pazarınızı seçin; rakiplerinizi ve tahmini başvuru maliyetlerinizi analiz ederek özel büyüme yol haritanızı iletelim.</p>
       </section>
     `

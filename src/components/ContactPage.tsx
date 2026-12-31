@@ -97,7 +97,7 @@ export const ContactPage: React.FC = () => {
               {isEn ? "Request a Strategic Growth Meeting" : "Strateji Toplantısı Talep Edin"}
             </h2>
             <p className="text-[16px] text-om-muted mb-8">
-              {isEn ? "Fill out this brief form; our team will review your clinic and respond within 24 hours." : "Formu doldurduktan sonra 24 saat içinde kliniğinizin hedef pazar analiziyle dönüş sağlıyoruz."}
+              {isEn ? "Fill out this brief form; our team will review your clinic and respond within 1 business day." : "Formu doldurduktan sonra 1 iş günü içinde kliniğinizin hedef pazar analiziyle dönüş sağlıyoruz."}
             </p>
 
             {status === 'success' ? (
