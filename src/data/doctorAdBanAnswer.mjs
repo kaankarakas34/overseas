@@ -57,7 +57,7 @@ export const DOCTOR_AD_BAN_ANSWER = {
         table: {
           head: ['Yapmak istediğiniz', 'Cevap', 'Not'],
           rows: [
-            ['Kendi adıma web sitesi açmak', 'Evet', 'Güncelleme tarihi ve editör iletişimi görünmeli'],
+            ['Kendi adıma [doktor web sitesi](/doktor-web-sitesi-tasarimi) açmak', 'Evet', 'Güncelleme tarihi ve editör iletişimi görünmeli'],
             ['Hastalık belirtilerini anlatmak', 'Evet', 'Kendi uzmanlık alanınızda ve kaynağıyla'],
             ['Adres, telefon ve kabul saatini yazmak', 'Evet', 'Kampanya veya fiyat eklemeden'],
             ['Google’da ücretsiz aramada çıkmak', 'Evet', 'Başlık ve metin de kurala uymalı'],

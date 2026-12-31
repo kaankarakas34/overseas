@@ -299,7 +299,7 @@ const PRACTICE_GUIDE = {
             ['Hesapların sahibi ve yedeği', 'Yalnız kendi kaydınız'],
           ],
         },
-        outro: 'Önceki kurumun sayfasında adınız kalmışsa güncellemesini isteyin. İki ayrı adres gören hasta hangisinin doğru olduğunu bilemez.',
+        outro: 'Önceki kurumun sayfasında adınız kalmışsa güncellemesini isteyin. İki ayrı adres gören hasta hangisinin doğru olduğunu bilemez. Doğru bilginin asıl adresi kendi sitenizdir; kapsamını [doktor web sitesi tasarımı](/doktor-web-sitesi-tasarimi) sayfasında bulabilirsiniz.',
       },
       {
         id: 'google-profili',
@@ -525,7 +525,7 @@ const AUDIT_GUIDE = {
             ['Kişisel telefon veya ev adresi', 'Google’dan arama sonucunun kaldırılmasını isteyin'],
           ],
         },
-        outro: 'Google bir sonucu aramadan kaldırsa bile sayfa kendi sitesinde durur. Asıl düzeltme için o siteye de başvurun.',
+        outro: 'Google bir sonucu aramadan kaldırsa bile sayfa kendi sitesinde durur. Asıl düzeltme için o siteye de başvurun. Doğru bilgiyi kendi sitenizde de yayınlayın; siteniz yoksa [doktor web sitesi tasarımı](/doktor-web-sitesi-tasarimi) sayfasına bakın.',
       },
       {
         id: 'itibar',

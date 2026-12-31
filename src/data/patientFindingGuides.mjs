@@ -592,7 +592,7 @@ const PLAN_GUIDE = {
           head: ['Konu', 'B2C: hastaya', 'B2B: kuruma'],
           rows: [
             ['Kiminle konuşulur?', 'Tedavi arayan kişi ve ailesi', 'Yetkili aracı kuruluş, sigorta, yurt dışındaki kurum'],
-            ['Ana kanal', 'Arama, sosyal medya, web sitesi', 'Fuar, LinkedIn, birebir görüşme'],
+            ['Ana kanal', 'Arama, sosyal medya, [web sitesi](/hizmetler/web-sitesi-landing-page)', 'Fuar, LinkedIn, birebir görüşme'],
             ['Ne sorar?', 'Kim yapacak, kaç gün, ne kadar?', 'Kapasite, belge, sözleşme, şikâyet süreci'],
             ['Neyle ölçülür?', 'Nitelikli başvuru ve gelen hasta', 'İmzalanan anlaşma ve yönlendirilen hasta'],
           ],
@@ -850,7 +850,7 @@ const DIGITAL_GUIDE = {
           rows: [
             ['Ücretli reklam', 'Arayan veya uygun kişiye hızla ulaşmak', 'Yeni pazarda veri toplamak uzun sürer'],
             ['Organik görünürlük: SEO ve GEO', 'Arama ve yapay zekâ cevaplarında doğru bilgiyle yer almak', 'Reklam durunca görünürlük de biter'],
-            ['Web sitesi ve açılış sayfası', 'Soruyu cevaplamak ve iletişimi kolaylaştırmak', 'Reklam parası ziyarette kalır'],
+            ['[Sağlık turizmi web sitesi](/hizmetler/web-sitesi-landing-page) ve açılış sayfası', 'Soruyu cevaplamak ve iletişimi kolaylaştırmak', 'Reklam parası ziyarette kalır'],
             ['CRM ve takip', 'Her başvuruyu sonuca kadar izlemek', 'Hangi kanalın hasta getirdiği bilinmez'],
           ],
         },

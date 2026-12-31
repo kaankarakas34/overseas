@@ -95,7 +95,7 @@ const FAIRS_GUIDE = {
         title: 'Hangi fuara katılmalı?',
         items: [
           ['Hasta mı, iş ortağı mı?', 'Halka açık fuarda hastayla, sektör fuarında acente ve sigortayla konuşursunuz. İkisi ayrı hazırlık ister.'],
-          ['Önce hedef ülke', 'O ülkenin dilinde siteniz ve cevap verecek kişiniz yoksa fuarı bir yıl erteleyin.'],
+          ['Önce hedef ülke', 'O ülkenin dilinde [klinik web siteniz](/hizmetler/web-sitesi-landing-page) ve cevap verecek kişiniz yoksa fuarı bir yıl erteleyin.'],
           ['Katılımcı listesi', 'Geçen yılın listesini isteyin. Size benzeyen klinikler tekrar gelmişse iyi bir işarettir.'],
           ['Toplam maliyet', 'Stant, yol, konaklama, çevirmen ve klinikten uzak kalınan günler birlikte hesaplanır.'],
         ],

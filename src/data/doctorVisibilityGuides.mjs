@@ -256,7 +256,7 @@ export const DOCTOR_VISIBILITY_GUIDES = [
             ['Soruları not edin', 'Muayeneden çıkınca o gün duyduğunuz bir soruyu yazın. Hastanın adı ve bilgisi yazılmaz.'],
             ['Ayda bir gün ayırın', 'Dört soruyu arka arkaya sesli cevaplayın. Bir yardımcı bunu yazıya veya videoya çevirebilir.'],
             ['Tıbbi kontrolü siz yapın', 'Kaynak, tarih ve istisnalar eklenmeden yayın yok.'],
-            ['Tek yerde toplayın', 'Her içerik web sitenizdeki ilgili sayfaya bağlansın. Sosyal medya hesabı kapansa da bilgi kalır.'],
+            ['Tek yerde toplayın', 'Her içerik [doktor web sitenizdeki](/doktor-web-sitesi-tasarimi) ilgili sayfaya bağlansın. Sosyal medya hesabı kapansa da bilgi kalır.'],
             ['Üç ayda bir temizleyin', 'Eskiyen bilgiyi düzeltin, güncelliğini yitireni kaldırın.'],
           ],
         },

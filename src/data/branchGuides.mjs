@@ -65,7 +65,7 @@ const DENTAL = {
             ['Şikâyet düzeniniz var mı?', 'İletişim veya hasta hakları sayfası', 'Yalnız yorum sitelerine yönlendirmek'],
           ],
         },
-        outro: 'Bu cevapları klinik yönetimi ve hekim verir; metin yazarı tahmin etmez. İngiltere’ye özel hasta yolculuğunu [İngiltere’de diş hastasına ulaşma](/blog/ingilterede-dis-hastasina-nasil-ulasilir) rehberinde anlattık.',
+        outro: 'Bu cevapları klinik yönetimi ve hekim verir; metin yazarı tahmin etmez. İngiltere’ye özel hasta yolculuğunu [İngiltere’de diş hastasına ulaşma](/blog/ingilterede-dis-hastasina-nasil-ulasilir) rehberinde anlattık. Cevapların sayfadaki yerini [diş kliniği web sitesi](/hizmetler/web-sitesi-landing-page) hazırlarken birlikte planlıyoruz.',
       },
       {
         id: 'fiyat',
@@ -269,7 +269,7 @@ const HAIR = {
             ['Fiyat', 'Ücret neye göre değişiyor, neler dahil?', 'Her ülke için kopyalanmış paket sayfaları'],
           ],
         },
-        outro: 'Sakal, kaş veya kadınlarda saç ekimi yapıyorsanız ve hekiminiz bunu ayrı anlatabiliyorsa yeni sayfa açın. Yapmadığınız işlem için sayfa açmayın.',
+        outro: 'Sakal, kaş veya kadınlarda saç ekimi yapıyorsanız ve hekiminiz bunu ayrı anlatabiliyorsa yeni sayfa açın. Yapmadığınız işlem için sayfa açmayın. Sayfaları bizim kurmamızı isterseniz [klinik web sitesi tasarımı](/hizmetler/web-sitesi-landing-page) hizmetimize bakın.',
       },
       {
         id: 'iyilesme-takvimi',
@@ -545,7 +545,7 @@ const SURGERY = {
           ['Cerrah cevabı', 'Uygun, uygun değil veya ek tetkik gerekli. Temsilci bu cevabı kendi yorumuyla değiştirmez.'],
           ['Yazılı plan', 'Kalış süresi, kontrol günleri, dahil olmayan kalemler ve dönüşte aranacak kişi tek belgede gönderilir.'],
         ],
-        outro: 'Formun hangi alanlarının başvuruyu azalttığını tahmin etmeyin, ölçün. Genel düzen [sağlık turizmi landing page](/blog/saglik-turizmi-landing-page-nasil-olmali) rehberindedir.',
+        outro: 'Formun hangi alanlarının başvuruyu azalttığını tahmin etmeyin, ölçün. Genel düzen [sağlık turizmi landing page](/blog/saglik-turizmi-landing-page-nasil-olmali) rehberindedir. Siteyi baştan kuracaksanız [klinik web sitesi tasarımı](/hizmetler/web-sitesi-landing-page) sayfasında kapsamı yazdık.',
       },
       {
         id: 'kontrol-listesi',

@@ -47,7 +47,7 @@ export const SOCIAL_CONTENT_GUIDES = [
           title: 'İlk paylaşımdan önce ne hazır olmalı?',
           bullets: [
             'Hesapların sahibi klinik olsun; şifre tek kişide veya ajansta kalmasın.',
-            'Klinik adı, adres, telefon ve uzmanlık bilgisi web sitesiyle aynı yazsın.',
+            'Klinik adı, adres, telefon ve uzmanlık bilgisi [klinik web sitesiyle](/hizmetler/web-sitesi-landing-page) aynı yazsın.',
             'Türkiye’ye ve yurt dışına dönük hesapları ayırın. Kuralları farklıdır.',
             'Tıbbi metni kimin, son hâlini kimin onaylayacağını yazın.',
             'Hastanın göründüğü her çekim için izin formu ve saklama yeri belli olsun.',

@@ -27,7 +27,7 @@ export const AGENCY_GUIDE_PAGE = {
         head: ['Soru', 'Reklam ve pazarlama ajansı', 'Aracı kuruluş'],
         rows: [
           ['Müşterisi kim?', 'Klinik, hastane veya aracı kuruluş', 'Tedavi için gelen kişi ve yakınları'],
-          ['Ne yapar?', 'Web sitesi, arama görünürlüğü, reklam ve başvuru takibi', 'Danışmanlık, sağlık tesisi organizasyonu, konaklama, ulaşım ve transferin sağlanması'],
+          ['Ne yapar?', '[Klinik web sitesi](/hizmetler/web-sitesi-landing-page), arama görünürlüğü, reklam ve başvuru takibi', 'Danışmanlık, sağlık tesisi organizasyonu, konaklama, ulaşım ve transferin sağlanması'],
           ['Yetki belgesi gerekir mi?', 'Yalnız kuruluşa pazarlama hizmeti veriyorsa yönetmelikteki aracı kuruluş tanımına girmez', 'Evet, belgeyi USHAŞ düzenler'],
           ['Ne teslim eder?', 'Yayındaki sayfa ve kampanya, ölçüm, rapor', 'Hastaya sunulan organizasyon hizmeti'],
         ],

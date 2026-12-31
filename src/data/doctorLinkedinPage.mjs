@@ -33,7 +33,7 @@ export const DOCTOR_LINKEDIN_TR = {
           ['Hastane veya üniversiteyle çalışmak', 'Evet', 'Yönetici görevlerinizi ve yayınlarınızı tek yerde bulur'],
           ['Yabancı meslektaşlarla iletişim', 'Evet', 'Aynı alandaki hekimlere doğrudan ulaşırsınız'],
           ['Basına görüş vermek', 'Kısmen', 'Gazeteci uzmanlığınızı kontrol eder'],
-          ['Hasta sorularını cevaplamak', 'Hayır', 'Bunun yeri web siteniz ve videolardır'],
+          ['Hasta sorularını cevaplamak', 'Hayır', 'Bunun yeri [doktor web siteniz](/doktor-web-sitesi-tasarimi) ve videolardır'],
         ],
       },
       outro: 'Hastaya yönelik içerik için [YouTube ve Instagram](/doktorlar-icin-youtube-instagram-icerik-pazarlamasi), basın için [doktor PR ve medya](/doktor-pr-medya-tanitimi) sayfasına bakın.',
