@@ -34,6 +34,41 @@ export const CONTENT_PRODUCTION_TR = {
       },
     },
     {
+      id: 'tanitim-filmi',
+      kicker: 'Tanıtım filmi',
+      title: 'Klinik ve hastane tanıtım filminde neler olmalı?',
+      text: [
+        'Sağlık turizmi tanıtım filmi, binayı övmek için değil, yurt dışındaki hastanın “Nereye gidiyorum?” sorusunu yanıtlamak için çekilir. Hastane tanıtım filminde buna birimlerin nasıl birlikte çalıştığı da eklenir.',
+      ],
+      table: {
+        head: ['Bölüm', 'Ne gösterilir?', 'Nelerden kaçınılır?'],
+        rows: [
+          ['Açılış', 'Kurumun adı, şehri ve hangi alanda çalıştığı', 'Uzun logo ve boş bina görüntüsü'],
+          ['Ekip', 'Hekimin uzmanlığı ve hastayı karşılayan kişi', '“En iyi”, “lider” gibi sözler'],
+          ['Süreç', 'Karşılama, muayene, işlem sonrası kontrol', 'Tedavi sonucu veya iyileşme sözü'],
+          ['Mekân', 'Hastanın gerçekten göreceği alanlar', 'Kurumda olmayan cihaz veya oda'],
+          ['Kapanış', 'Nasıl ve hangi dilde ulaşılacağı', 'İndirim ve kampanya çağrısı'],
+        ],
+      },
+    },
+    {
+      id: 'doktor-video-cekimi',
+      kicker: 'Branşlar',
+      title: 'Doktor video çekiminde branşa göre ne anlatılır?',
+      text: ['Her videoda tek soru yanıtlanır. Hekim ilk cümlede cevabı verir, sonra kimler için uygun olmadığını ve riskleri söyler. Konu örnekleri:'],
+      table: {
+        head: ['Branş', 'İlk video', 'Çekimde yardımcı görüntü'],
+        rows: [
+          ['Diş', 'İmplant tedavisi hangi aşamalardan oluşur?', 'Model üzerinde anlatım'],
+          ['Saç ekimi', 'Kimler saç ekimine uygun değildir?', 'Çizimle ekim ve alım bölgesi'],
+          ['Estetik cerrahi', 'Ameliyattan önce hangi ilaçlar konuşulur?', 'Muayene odasında hekim anlatımı'],
+          ['Yüz cerrahisi', 'Burun ameliyatından sonra ilk hafta', 'Takvim ve basit çizim'],
+          ['Göz', 'Lazer öncesinde neler ölçülür?', 'Hasta olmadan cihaz tanıtımı'],
+          ['Tüp bebek', 'İlk görüşmede hangi belgeler gerekir?', 'Belge listesi; yayından önce hukuk görüşü'],
+        ],
+      },
+    },
+    {
       id: 'hasta-gorseli',
       kicker: 'Kurallar',
       title: 'Hasta görüntüsü kullanırken nelere dikkat edilir?',
@@ -55,6 +90,23 @@ export const CONTENT_PRODUCTION_TR = {
         ['Çekim günü', 'Hekime ezber metin vermeyiz; kısa sorularla kendi anlatımını kaydederiz. Hasta kabul alanlarını randevu saatlerine göre planlarız.'],
         ['Kurgu ve editoryal onay', 'Hekim tıbbi bilgiyi, kurum izinleri ve son hâlini kontrol eder. Onaysız parça yayına verilmez.'],
       ],
+    },
+    {
+      id: 'teslim',
+      kicker: 'Teklif',
+      title: 'Çekim teklifinde ve teslimde neler yazmalı?',
+      text: ['Klinik tanıtım filmi fiyatı; çekim yeri ve günü, konuşacak kişi, dil ve kurgu sayısına göre değişir. Aynı işi karşılaştırabilmek için şu maddeleri yazılı isteyin.'],
+      table: {
+        head: ['Madde', 'Yazılı olması gereken'],
+        rows: [
+          ['Parçalar', 'Ana film, kısa videolar, fotoğraf ve kapak görsellerinin ayrı ayrı sayısı'],
+          ['Biçim', 'Site için yatay, telefon için dikey kurgu'],
+          ['Dil', 'Hangi dillerde altyazı veya seslendirme yapılacağı ve kimin kontrol edeceği'],
+          ['Düzeltme', 'Kaç tur düzeltme yapılacağı ve onay süresi'],
+          ['Kullanım hakkı', 'Müzik, görsel ve ham görüntünün nerede, ne süreyle kullanılabileceği'],
+          ['İzinler', 'Görünen her kişinin imzalı izninin kimde saklanacağı'],
+        ],
+      },
     },
     {
       id: 'cok-dilli',
