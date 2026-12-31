@@ -1,6 +1,11 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "git": {
+    "deploymentEnabled": {
+      "redesign/ana-sayfa-arctic-glass": false
+    }
+  },
   "redirects": [
     { "source": "/bize-ulasin", "destination": "/iletisim", "permanent": true },
     { "source": "/home", "destination": "/", "permanent": true },
