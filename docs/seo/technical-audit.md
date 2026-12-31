@@ -65,6 +65,15 @@ Yöntem: Lighthouse 13.9.1, mobil, `--throttling-method=devtools` (yavaş ağ ve
 - Açık: canlı Lighthouse yinelenmedi, CrUX ve INP verisi yok. Mobil gösterim düşüşünün (SORGU-06) hızdan kaynaklandığı kanıtlanmadı.
 - Geri alma: `7207bc6` tek başına geri alınabilir.
 
+### Beşinci hız turu (31 Aralık 2026): değişiklik yapılmadı
+
+- Yöntem: yerel sunucu, 390 px, 4 kat yavaş işlemci, dış betikler kapalı. Hizmet, doktor ve SEO sayfaları.
+- Bulgu: yedi sayfada LCP ortancası 0,3–1,2 sn (yerel, ağ yavaşlatılmadı). Yük, bütün sayfanın yerleştirilmesi: `/hizmetler/performans-pazarlama` sayfasında yerleşim 850 ms, stil 209 ms.
+- Denenen: soru listesini sırası gelince yerleştirmek. İki turda da fark ölçüm oynaması içinde kaldı; geri alındı.
+- Tek tek kapatılan (beşer tur, yerleşim ortancası): başlık dengeleme 844 ms, cam efekti 833, harf aralığı 823, sistem yazı tipi 756. Tek başına büyük bir neden yok.
+- Alt bölümleri ertelemek 850 → 698 ms yapıyor, ama dördüncü turda içindekiler bağlantısını kaydırdığı için kullanılmıyor.
+- Açık: CrUX ve INP verisi. Site yeterli ziyaret almadan bu veri oluşmaz. Yeni tur, gerçek kullanıcı verisi veya belirgin bir yavaşlama görülünce açılır.
+
 ## TECH-05 · Ham ve işlenmiş HTML
 
 Yöntem: `scripts/auditRenderParity.mjs`. Sitemap'teki her adres bir kez JavaScript kapalı, bir kez açık okunur. Googlebot mobil kullanıcı adı kullanılır, Türkçe sürüm denetlenir.

@@ -2,7 +2,7 @@
 // Konu ayrımı: hizmet kapsamı /almanya-saglik-turizmi-reklamlari sayfasındadır. Burada dört ayrı soru cevaplanır:
 // hasta nasıl bulunur (pazar ve güven), Google Ads, SEO ve Almanca sayfa, Türkçe mi Almanca mı.
 // Dayanak (25.12.2026'da okundu): EVZ Almanya kontrol listesi, Verbraucherzentrale yazıları, DVKA Türkiye broşürü, Destatis 377/2026,
-// Google Ads ve Arama Merkezi yardım sayfaları, 33075 sayılı Resmî Gazete madde 8. HWG 3. ve 11. madde daha önce kanun sitesinden okundu.
+// Google Ads ve Arama Merkezi yardım sayfaları, 33075 sayılı Resmî Gazete madde 8. HWG 3. ve 11. madde 31.12.2026'da kanun sitesinden yeniden okundu.
 // Kaynağı belirtilmeyen düzenler Overseas önerisidir. Tıklama maliyeti ve hasta sayısı yazılmaz; elimizde ölçülmüş veri yoktur.
 
 const PROMOTION = 'https://www.resmigazete.gov.tr/eskiler/2025/11/20251112-2.htm';
