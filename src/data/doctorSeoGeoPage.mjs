@@ -13,6 +13,7 @@ const PAGE = { path: '/doktorlar-icin-seo-ve-geo', updated: '2026-12-25', hasEng
 
 export const DOCTOR_SEO_TR = {
   ...PAGE,
+  updated: '2026-12-31',
   lang: 'tr',
   serviceName: 'Doktorlar İçin SEO ve GEO',
   serviceCategory: 'SEO ve yapay zekâ görünürlüğü',
@@ -50,6 +51,39 @@ export const DOCTOR_SEO_TR = {
         ['Google kaydı', 'Muayenehane veya hekim profilindeki ad, adres ve saat siteyle aynı olur.'],
         ['Ölçüm', 'Search Console’da hangi aramada göründüğünüze bakar, sıradaki sayfayı buna göre seçeriz.'],
       ],
+    },
+    {
+      id: 'arama-turleri',
+      title: 'Doktor SEO çalışmasında hangi aramalar hedeflenir?',
+      intro: 'Hastanın yazdığı her kelime aynı sayfaya gitmez. Aramaları önce niyetine göre ayırır, her birine tek bir cevap sayfası veririz.',
+      table: {
+        head: ['Arama türü', 'Örnek', 'Cevap veren sayfa'],
+        rows: [
+          ['Hekimin adı', '“Dr. Ad Soyad”', 'Hekim sayfası'],
+          ['Uzmanlık ve şehir', '“İstanbul göz doktoru”', 'Hekim sayfası ve Google kaydı'],
+          ['Tedavi', '“katarakt ameliyatı nasıl yapılır”', 'Tedavi sayfası'],
+          ['Kaygı ve karşılaştırma', '“lazer mi lens mi”', 'Hekimin açıkladığı soru sayfası'],
+          ['Yabancı hastanın araması', '“eye surgeon in Istanbul”', 'O dilde baştan yazılmış sayfa'],
+        ],
+      },
+      outro: 'Uzmanlık ve şehir aramasında rekabet yüksektir. Yeni bir sitede önce adınızla ve belirli hasta sorularıyla görünmek daha gerçekçidir.',
+    },
+    {
+      id: 'brans-sayfalari',
+      title: 'Branşa göre hangi sayfalar birbirine bağlanır?',
+      intro: 'Tek bir uzun yazı yerine, bir ana tedavi sayfası ve onu tamamlayan kısa sayfalar kurarız. Aşağıdakiler başlangıç örnekleridir.',
+      table: {
+        head: ['Branş', 'Ana sayfa', 'Destekleyen sayfalar'],
+        rows: [
+          ['Göz', 'Katarakt ameliyatı', 'Mercek türleri, ön muayene, ameliyat sonrası kontrol'],
+          ['Diş', 'İmplant tedavisi', 'Kemik ekleme, geçici diş, bakım'],
+          ['Saç ekimi', 'Saç ekimi süreci', 'Kimlere uygun değil, ilk on gün, aylara göre değişim'],
+          ['Plastik cerrahi', 'Karın germe', 'Riskler, iyileşme, yağ alma ile farkı'],
+          ['Yüz cerrahisi', 'Burun ameliyatı', 'Nefes sorunu, ikinci ameliyat, şişliğin inmesi'],
+          ['Tüp bebek', 'Tüp bebek süreci', 'İlk görüşme, tetkikler, takvim'],
+        ],
+      },
+      outro: 'Tıbbi içeriği hekim verir ve onaylar. Aynı sayfayı ilçe adı değiştirerek çoğaltmayız.',
     },
     {
       id: 'yanlis-bilinen',
@@ -116,12 +150,29 @@ export const DOCTOR_SEO_TR = {
         ['Birkaç hafta bekleyip ölçeriz', 'Google da değişikliğin etkisini değerlendirmek için birkaç hafta beklemeyi önerir.'],
       ],
     },
+    {
+      id: 'aylik-teslim',
+      title: 'Doktor SEO hizmetinde her ay ne teslim edilir?',
+      intro: 'Yapılan işi yalnız sıralama tablosuyla anlatmayız. Her ay neyin değiştiğini ve bunun neden yapıldığını yazarız.',
+      table: {
+        head: ['Teslim', 'İçinde ne var?', 'Sizden beklenen'],
+        rows: [
+          ['Yapılanlar listesi', 'Yazılan, düzeltilen ve birleştirilen sayfalar', 'Tıbbi metne onay'],
+          ['Arama raporu', 'Görünen aramalar, tıklamalar ve değişen sıralar', 'Hastadan yeni duyduğunuz sorular'],
+          ['Yapay zekâ kontrolü', 'Aynı soruların yeni yanıtları ve gösterilen kaynaklar', 'Yanlış bilgi varsa doğrusunun teyidi'],
+          ['Kayıt kontrolü', 'Site, Google kaydı ve kurum sayfasındaki farklar', 'Saat, adres veya kurum değişikliği'],
+          ['Gelecek ayın işi', 'En çok üç öncelik ve gerekçesi', 'Sıranın onaylanması'],
+        ],
+      },
+      outro: 'Telefon ve randevu isteği de raporda yer alır, ama hastanın adı veya sağlık bilgisi yer almaz.',
+    },
   ],
   faqTitle: 'Sık sorulan sorular',
   faq: [
     ['SEO mu, GEO mu önce yapılmalı?', 'Önce hekim sayfası ve teknik sorunlar. Bunlar iki çalışma için de gereklidir. Yapay zekâ ölçümünü ise ilk günden yapmak gerekir, yoksa sonradan neyin değiştiği görülemez.'],
     ['Yapay zekâ beni hastalara önerir mi?', 'Bunu kimse garanti edemez. Cevabı araç oluşturur ve aynı soruya farklı günlerde farklı cevap verebilir. Doğru ve ulaşılabilir bilgi, hatalı anlatılma riskini azaltır.'],
     ['Hastanede çalışıyorum, kendi sitem yoksa SEO yapılabilir mi?', 'Kurumun izniyle hastane sitesindeki hekim sayfanız tamamlanabilir. Google kaydı ve mesleki profiller de düzeltilebilir. Kendi sitenizin farkı, kurum değiştirdiğinizde sizde kalmasıdır.'],
+    ['Yabancı hastalar için İngilizce sayfa yeterli mi?', 'Tek başına yetmez. Sayfa, hedef ülkedeki hastanın sorusuna göre baştan yazılmalı ve gelen mesaj o dilde yanıtlanabilmelidir. Yurt dışına yönelik ücretli tanıtım ise hekime değil, sağlık turizmi yetki belgesi olan kuruma tanınmıştır.'],
     ['Yazıları yapay zekâ yazabilir mi?', 'Taslakta yardımcı olabilir. Tıbbi doğruluk hekimin kontrolünden geçmeden yayımlanmamalıdır; hatalı sağlık bilgisi hem hastaya hem size zarar verir.'],
     ['Doktor SEO uzmanı seçerken ne sormalıyım?', 'Hangi sayfaları düzelteceğini, tıbbi metni kimin onaylayacağını ve sonucu hangi raporla göstereceğini sorun. Birinci sıra sözü verenden uzak durun; sıralamayı Google belirler. Sağlık tanıtımı kurallarını bildiğinden de emin olun.'], ['Doktor SEO fiyatı neye göre belirlenir?', 'Sitenin durumuna, yazılacak sayfa sayısına, dil sayısına ve ölçülecek araçlara göre. Teklifte teslim edilecek işlerin tek tek yazmasını isteyin.'],
   ],
