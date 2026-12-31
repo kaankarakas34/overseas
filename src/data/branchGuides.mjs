@@ -75,7 +75,7 @@ const DENTAL = {
           'Ücreti değiştiren kalemleri yazın: görüntüleme, çekim, kemik desteği, geçici diş, malzeme, tekrar ziyaret.',
           'Neyin dahil olmadığını da yazın. Sonradan çıkan kalem, düşük fiyattan daha çok şikâyet üretir.',
           'Kesin planın muayenede değişebileceğini saklamayın.',
-          'Türkiye’deki hastaya açık sayfalarda fiyat ve kampanya dili için önce hukuk danışmanınıza sorun; kurallar [sağlık turizmi reklam mevzuatı](/blog/saglik-turizmi-reklam-mevzuati-2026) rehberindedir.',
+          'Türkiye’deki hastaya açık sayfalarda fiyat ve kampanya dili için önce hukuk danışmanınıza sorun; kurallar [diş hekimi reklam yasağı](/dis-hekimi-reklam-yasagi) rehberindedir.',
         ],
       },
       {
@@ -296,7 +296,7 @@ const HAIR = {
           'Günde kaç hasta kabul ettiğinizi söyleyebiliyorsanız söyleyin; abartmayın.',
           '“İzsiz” veya “işlemi tamamen robot yapıyor” demeyin. ISHRS iki iddiayı da yanlış ve abartılı buluyor.',
         ],
-        outro: 'Reklam metnindeki sınırları [saç ekimi reklam ajansı](/sac-ekimi-reklam-ajansi) sayfasında ayrıca yazdık.',
+        outro: 'Reklam metnindeki sınırları [saç ekimi reklam ajansı](/sac-ekimi-reklam-ajansi) sayfasında ayrıca yazdık. Hangi aşamayı kimin yapabildiği [saç ekimi yönetmeliği](/sac-ekimi-yonetmeligi) rehberindedir.',
       },
       {
         id: 'gorseller',

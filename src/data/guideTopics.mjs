@@ -108,11 +108,13 @@ const TOPICS = [
     ['/saglik-turizmi/dis-klinikleri', '/dis-klinigi-reklam-ajansi'],
     ['/saglik-turizmi/dis-fiyatlari', '/dis-klinigi-reklam-ajansi'],
     ['/blog/dis-klinigi-seo-ve-geo-stratejisi', '/dis-klinigi-reklam-ajansi'],
+    ['/dis-hekimi-reklam-yasagi', '/dis-klinigi-reklam-ajansi', '/doktor-reklam-ajansi'],
     ['/blog/ingilterede-dis-hastasina-nasil-ulasilir', '/dis-klinigi-reklam-ajansi', '/ingiltere-saglik-turizmi-reklamlari'],
   ],
   // Saç ekimi, estetik, tüp bebek
   [
     ['/blog/sac-ekimi-seo-ve-geo-stratejisi', '/sac-ekimi-reklam-ajansi'],
+    ['/sac-ekimi-yonetmeligi', '/sac-ekimi-reklam-ajansi'],
     ['/blog/ingiltere-sac-ekimi-reklam-stratejisi', '/sac-ekimi-reklam-ajansi'],
     ['/blog/estetik-ameliyat-sayfasi-nasil-olmali', '/plastik-cerrahi-reklam-ajansi', '/yuz-cerrahisi-reklam-ajansi'],
     ['/blog/tup-bebek-hedef-ulke-arastirmasi', '/tup-bebek-reklam-ajansi'],
@@ -213,7 +215,7 @@ const TOPICS = [
 
 /** Bütün rehberlerin ilgili sayfaları: yol -> { tr, en } -> [başlık, yol][] */
 export function relatedPages(guides) {
-  const names = new Map(guides.map(({ path, tr, en }) => [path, [tr.serviceName, en.serviceName]]));
+  const names = new Map(guides.map(({ path, tr, en, nameEn }) => [path, [tr.serviceName, en?.serviceName ?? nameEn]]));
   const placed = TOPICS.flat().map(([path]) => path);
   const missing = [...names.keys()].filter(path => !placed.includes(path));
   const unknown = placed.filter((path, index) => !names.has(path) || placed.indexOf(path) !== index);

@@ -50,7 +50,8 @@ for (const guide of HEALTH_TOURISM_GUIDES) {
   const { path: page, tr, en } = guide;
   if (!live.has(page)) { problems.push(['HATA', page, 'rehber verisinde var, site haritasında yok']); continue; }
   if (!inbound.get(page)) add('HATA', page, 'hiçbir sayfanın ana bölümünden bağlantı almıyor');
-  for (const [lang, content] of [['tr', tr], ['en', en]]) {
+  const languages = en?.lang === 'tr' ? [['tr', tr]] : [['tr', tr], ['en', en]]; // İngilizcesi olmayan rehber yalnız Türkçe denetlenir
+  for (const [lang, content] of languages) {
     if (!content) { add('HATA', page, `${lang} metni yok`); continue; }
     const text = JSON.stringify(content);
     if (!content.answer) add('HATA', page, `${lang}: kısa cevap yok`);

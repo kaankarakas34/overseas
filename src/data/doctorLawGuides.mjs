@@ -487,7 +487,7 @@ export const DOCTOR_LAW_GUIDES = [
         },
       ],
       faq: [
-        ['Diş hekimleri de bu yasağa tabi mi?', 'Evet. Yönetmelik sağlık meslek mensubu tanımında diş hekimini de sayar.'],
+        ['Diş hekimleri de bu yasağa tabi mi?', 'Evet. Yönetmelik sağlık meslek mensubu tanımında diş hekimini de sayar. Kliniğe göre ayrıntı [diş hekimi reklam yasağı](/dis-hekimi-reklam-yasagi) sayfasında.'],
         ['Ajansla çalışmak yasak mı?', 'Hayır. Ajans içerik, site ve hesap düzeninde destek verebilir. Yasak olan, ajansa reklam yaptırmaktır.'],
         ['Doktorun kendi adıyla sitesi olabilir mi?', 'Evet. Bilgiler tanıtım kurallarına uymalı, güncelleme tarihi ve editör iletişimi görünmelidir.'],
         ['Bir gönderi şikâyet edilirse ne olur?', 'İl sağlık müdürlüğü inceler, dosya il komisyonunda en geç 45 günde karara bağlanır.'],

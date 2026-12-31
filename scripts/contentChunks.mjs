@@ -43,7 +43,7 @@ export async function loadContent(root = process.cwd()) {
   const listed = new Set(articles.map(article => article.url));
   // Eski makalesi olmayan yeni rehberler de listede görünür.
   const added = HEALTH_TOURISM_GUIDES.filter(guide => !listed.has(guide.path))
-    .map(({ path: url, tr }) => ({ id: url, url, category: url.startsWith('/doktor-') ? 'Doktor Reklam Mevzuatı' : url === '/saglik-turizmi-reklami-nasil-verilir' ? 'Performans Pazarlama' : 'Hastane & Klinik Yönetimi', primaryKeyword: tr.serviceName, funnel: 'MOFU', readTime: '6 dk okuma' }));
+    .map(({ path: url, tr }) => ({ id: url, url, category: url.startsWith('/doktor-') || ['/dis-hekimi-reklam-yasagi', '/sac-ekimi-yonetmeligi'].includes(url) ? 'Doktor Reklam Mevzuatı' : url === '/saglik-turizmi-reklami-nasil-verilir' ? 'Performans Pazarlama' : 'Hastane & Klinik Yönetimi', primaryKeyword: tr.serviceName, funnel: 'MOFU', readTime: '6 dk okuma' }));
   return { pages, cards: [...articles, ...added].filter(article => !moved.has(article.url)).map(card) };
 }
 
