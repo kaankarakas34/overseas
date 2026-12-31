@@ -376,7 +376,7 @@ const PERF_GUIDE = {
           rows: [
             ['Hedef', 'Kliniğin tanınması', 'Uygun başvuru ve gelen hasta'],
             ['Bakılan sayı', 'Gösterim, takipçi, beğeni', 'Nitelikli başvuru, görüşme, CAC'],
-            ['Reklam nereye gider?', 'Çoğu zaman ana sayfaya veya profile', 'Tek tedaviyi anlatan açılış sayfasına'],
+            ['Reklam nereye gider?', 'Çoğu zaman ana sayfaya veya profile', 'Tek tedaviyi anlatan [açılış sayfasına](/saglik-turizmi-landing-page)'],
             ['Bütçe nasıl değişir?', 'Takvime göre', 'Aşama verisine göre'],
             ['Reklam ekibi neyi bilir?', 'Panelde görüneni', 'CRM’de başvurunun ne olduğunu'],
           ],

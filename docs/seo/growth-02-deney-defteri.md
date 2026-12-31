@@ -42,6 +42,8 @@ Başlangıç rakamları 22–28.12.2026 haftalık raporundan, adres bazında (T�
 
 **Web sitesi bağlantıları (31.12, SIRA-08 ve SIRA-09):** Rehber ve doktor sayfalarına 13 metin içi bağlantı eklendi. Ana içerikte bağlantı veren sayfa sayısı `/hizmetler/web-sitesi-landing-page` için 22’den 30’a, `/doktor-web-sitesi-tasarimi` için 8’den 13’e çıktı. Ayrı deney değildir; D19 kararında dikkate alınır.
 
+**Diğer hizmet bağlantıları (31.12, NAV-07):** Landing page, yapay zekâ otomasyonu, sosyal medya ve hastane sayfalarına rehberlerden 11 metin içi bağlantı eklendi. Deney değildir.
+
 **Ekip notu (31.12, DENETIM-03):** 19 hizmet, doktor ve branş sayfasına “Bu işi kim yürütüyor?” kutusu eklendi (`src/data/teamNote.mjs`). Deney değildir; D19, D20 ve D22 kararında dikkate alınır. Süresi dolmayan D1, D3, D7, D9 ve D12 sayfalarına eklenmedi.
 
 **D6 ve D8 hakkında (31.12):** Kullanıcı başvuru getirecek sıralama işini öne aldı. Bu yüzden iki deney süresi dolmadan kapandı; sonuçları “ölçülemedi” sayılır, yerlerine D15, D16 ve D17 bakılır. Yardım kutusu bütün Türkçe rehberlere eklendiği için D2, D4, D11, D13 ve D14 kararında da bu tarih dikkate alınır.

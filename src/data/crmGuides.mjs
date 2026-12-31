@@ -404,7 +404,7 @@ const LEADS_GUIDE = {
           ['Üç zamanı kaydedin', 'Başvurunun geldiği an, otomatik mesajın gittiği an ve bir çalışanın soruya verdiği ilk yanıt.'],
           ['İnsan yanıtını esas alın', '“Mesajınızı aldık” yazısı yanıt sayılmaz.'],
           ['Ortancaya bakın', 'Süreleri sıralayıp ortadakini alın. Bir gece unutulan tek mesaj ortalamayı bozar, ortancayı bozmaz.'],
-          ['Gündüzü ve geceyi ayırın', 'Hastanın ülkesindeki saate göre bakın. Gece gelen başvuru birikiyorsa vardiyayı veya ilk mesajdaki süre bilgisini değiştirin.'],
+          ['Gündüzü ve geceyi ayırın', 'Hastanın ülkesindeki saate göre bakın. Gece gelen başvuru birikiyorsa vardiyayı veya ilk mesajdaki süre bilgisini değiştirin. İlk karşılamayı [yapay zekâ otomasyonu](/hizmetler/yapay-zeka-otomasyon) da yapabilir; tıbbi soru çalışana devredilir.'],
           ['Geciken payı izleyin', 'Kendi hedefinizi aşan başvuruların oranı, ortancanın gizlediği sorunu gösterir.'],
         ],
         outro: `USHAŞ, yetki belgeli kuruluşların yanıt süresini de izler. Eski EK-2’de “yeterli” sayılmak için taleplerin %90’ından fazlasının iki iş günü (48 saat) içinde yanıtlanması gerekiyordu; ek 29 Aralık 2026’da kalktı, yeni ölçütler portalda ilan edilecek. Ayrıntısı [uluslararası hasta departmanı rehberinde](${UNIT}). 48 saati hedef olarak almayın; kişi aynı gün başka kliniklere de yazıyor olabilir.`,

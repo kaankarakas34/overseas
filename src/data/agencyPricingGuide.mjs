@@ -61,7 +61,7 @@ const PRICING_GUIDE = {
             ['Birden çok ülke', 'Her ülkenin kuralı, kelimesi ve saati farklıdır', 'Tek ülkeyle başlayın'],
             ['Birden çok dil', 'Reklam, sayfa ve form her dilde ayrı hazırlanır', 'Ekibinizin cevap verebildiği dili seçin'],
             ['Çok sayıda tedavi', 'Her tedaviye ayrı sayfa ve kampanya gerekir', 'En hazır olduğunuz tedaviyi öne alın'],
-            ['Hazır olmayan site', 'Reklamdan önce sayfa yazılır ve kurulur', 'Önce tek bir açılış sayfası hazırlayın'],
+            ['Hazır olmayan site', 'Reklamdan önce sayfa yazılır ve kurulur', 'Önce tek bir [landing page](/saglik-turizmi-landing-page) hazırlayın'],
             ['Dağınık hesaplar', 'Eski kampanya ve ölçüm önce düzeltilir', 'Hesap erişimlerini baştan toplayın'],
             ['Yavaş onay', 'Aynı iş birkaç kez ele alınır', 'Tek bir onay sorumlusu belirleyin'],
           ],

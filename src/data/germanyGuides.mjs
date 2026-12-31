@@ -474,7 +474,7 @@ const SEO_GUIDE = {
       {
         id: 'almanca-sayfa',
         title: 'Almanca tedavi sayfasında neler bulunmalı?',
-        intro: 'Almanca açılış sayfasını, hastaya verilen tüketici öğütlerinin sırasıyla kurabilirsiniz.',
+        intro: 'Almanca [açılış sayfasını](/saglik-turizmi-landing-page), hastaya verilen tüketici öğütlerinin sırasıyla kurabilirsiniz.',
         steps: [
           ['İlk ekran', 'Tedavinin adı, yapıldığı şehir, hekim ve tek bir iletişim düğmesi. “En iyi” ve “garantili” gibi sözler kullanmayın.'],
           ['Uygunluk', 'Tedavinin kimler için uygun olmadığını da yazın. Kararı hekim muayenesine bırakın.'],
@@ -661,7 +661,7 @@ const LANGUAGE_GUIDE = {
         intro: '12 Kasım 2025 tarihli ve 33075 sayılı Resmî Gazete’de yayımlanan yönetmeliğin 8. maddesi, sağlık turizmi yetki belgesi olan tesis ve aracı kuruluşlara dört şart getiriyor:',
         items: [
           ['Dil', 'Sponsorlu tanıtım Türkçe dışındaki resmî dillerde yapılabilir (8/1-a).'],
-          ['Kanal', 'Yurt dışına yönelik ayrı bir site veya sosyal medya hesabı kullanılır ve sağlık turizmi hizmeti verildiği açıkça yazılır (8/1-a).'],
+          ['Kanal', 'Yurt dışına yönelik ayrı bir site veya [sosyal medya hesabı](/hizmetler/sosyal-medya-yonetimi) kullanılır ve sağlık turizmi hizmeti verildiği açıkça yazılır (8/1-a).'],
           ['Hedef', 'Türkiye’de yaşayanlarda talep oluşturmaya yönelik tanıtım yasaktır. Sosyal medyada yurt içi hedef seçilemez (8/1-c).'],
           ['Otomatik kitle', 'Sosyal medyada otomatik hedef kitle tanımları kapatılır (8/1-c).'],
         ],

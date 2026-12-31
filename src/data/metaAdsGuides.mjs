@@ -119,7 +119,7 @@ const INSTAGRAM_GUIDE = {
           ['Önce konu', 'Aynı biçimde iki farklı soru deneyin: örneğin süreç ve hekim.'],
           ['Sonra ilk cümle', 'İyi çalışan konunun açılışını değiştirin.'],
           ['Sonra biçim', 'Aynı içeriği video ve kaydırmalı görsel olarak karşılaştırın.'],
-          ['En son başvuru yolu', 'Form, WhatsApp ve açılış sayfasını aynı reklamla karşılaştırın.'],
+          ['En son başvuru yolu', 'Form, WhatsApp ve [açılış sayfasını](/saglik-turizmi-landing-page) aynı reklamla karşılaştırın.'],
         ],
         outro: `Hangi başvuru yolunun size uygun olduğunu [form mu, WhatsApp mı](${FORM}) rehberinde anlattık. Web sitesine yönlendirecekseniz [açılış sayfası rehberine](${LANDING}) bakın.`,
       },
@@ -316,7 +316,7 @@ const FORM_GUIDE = {
         bullets: [
           'Kişilerin o ülkede hangi iletişim yolunu kullandığını varsaymayın; gelen başvurulara tercih ettikleri yolu sorun.',
           'Saat farkını yazın. Sizin geceniz hedef ülkenin mesai saatine denk geliyorsa form daha düzenli ilerler.',
-          'WhatsApp’a yazan kişi hemen cevap bekler. Mesai dışı için ne zaman döneceğinizi söyleyen kısa bir mesaj hazırlayın.',
+          'WhatsApp’a yazan kişi hemen cevap bekler. Mesai dışı için ne zaman döneceğinizi söyleyen kısa bir mesaj hazırlayın. Bu mesajı hastanın dilinde göndermek için [yapay zekâ otomasyonu](/hizmetler/yapay-zeka-otomasyon) kurulabilir.',
           'Meta, Avrupa’ya verilen reklamlarda bazı mesajlaşma ölçülerinin ve kampanya özelliklerinin kullanılamayacağını yazıyor. Kampanyayı planlamadan önce hesabınızda neyin açık olduğuna bakın.',
         ],
       },

@@ -35,7 +35,7 @@ export const DOCTOR_BRAND_TR = {
           ['Web sitesi', 'Hekim, tedavi ve iletişim sayfalarını planlarız', 'Sayfa planı ve metinler'],
           ['SEO', 'Adınız ve uzmanlığınızla yapılan aramaları inceleriz', 'Öncelikli düzeltme listesi'],
           ['Doktor GEO', 'Yapay zekâ araçlarının sizi nasıl anlattığını ölçeriz', 'Soru, yanıt ve kaynak tablosu'],
-          ['Sosyal medya', 'Bilgilendirici konuları ve yayın takvimini hazırlarız', 'Onayınıza sunulan içerikler'],
+          ['[Sosyal medya yönetimi](/hizmetler/sosyal-medya-yonetimi)', 'Bilgilendirici konuları ve yayın takvimini hazırlarız', 'Onayınıza sunulan içerikler'],
           ['Video', 'Sizin anlatacağınız konuları ve soruları hazırlarız', 'Çekim planı ve kısa videolar'],
           ['Dijital itibar', 'Yanlış kayıtları ve yeni yorumları izleriz', 'Düzeltme ve başvuru kaydı'],
           ['Basın', 'Uzmanlığınıza uygun editoryal konu öneririz', 'Konu önerileri ve hekim bilgi notu'],

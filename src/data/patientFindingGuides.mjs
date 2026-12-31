@@ -592,7 +592,7 @@ const PLAN_GUIDE = {
           head: ['Konu', 'B2C: hastaya', 'B2B: kuruma'],
           rows: [
             ['Kiminle konuşulur?', 'Tedavi arayan kişi ve ailesi', 'Yetkili aracı kuruluş, sigorta, yurt dışındaki kurum'],
-            ['Ana kanal', 'Arama, sosyal medya, [web sitesi](/hizmetler/web-sitesi-landing-page)', 'Fuar, LinkedIn, birebir görüşme'],
+            ['Ana kanal', 'Arama, [sosyal medya](/hizmetler/sosyal-medya-yonetimi), [web sitesi](/hizmetler/web-sitesi-landing-page)', 'Fuar, LinkedIn, birebir görüşme'],
             ['Ne sorar?', 'Kim yapacak, kaç gün, ne kadar?', 'Kapasite, belge, sözleşme, şikâyet süreci'],
             ['Neyle ölçülür?', 'Nitelikli başvuru ve gelen hasta', 'İmzalanan anlaşma ve yönlendirilen hasta'],
           ],

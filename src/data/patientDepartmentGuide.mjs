@@ -90,7 +90,7 @@ export const PATIENT_DEPARTMENT_GUIDE = {
         'Her dil için bir asıl, bir yedek kişi yazın. İzin ve hastalık günleri böyle boş kalmaz.',
         'Hazır yanıtları önce Türkçe yazın, tıbbi kısmı hekime onaylatın, sonra çevirtin. Her çevirinin tarihini tutun.',
         'Tıbbi soruyu ayırın. Koordinatörün yanıtlayabileceği ve hekime gidecek soruların listesi duvarda değil, ekranda dursun.',
-        'Mesai dışını açıkça söyleyin. Otomatik mesaj, hastaya ne zaman yanıt alacağını yazsın. Bu işi [chatbot](/blog/saglik-turizminde-chatbot) da yapabilir, ama tıbbi yanıt vermemelidir.',
+        'Mesai dışını açıkça söyleyin. Otomatik mesaj, hastaya ne zaman yanıt alacağını yazsın. Bu işi [chatbot](/blog/saglik-turizminde-chatbot) da yapabilir, ama tıbbi yanıt vermemelidir. Kurulum adımları [sağlık turizmi yapay zekâ otomasyonu](/hizmetler/yapay-zeka-otomasyon) sayfasındadır.',
         'Ayda bir kez her dilden birkaç yazışmayı okuyun. Hata çoğu zaman çeviride değil, eksik bırakılan bilgidedir.',
       ],
     },

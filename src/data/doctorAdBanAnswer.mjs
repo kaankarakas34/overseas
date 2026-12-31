@@ -39,7 +39,7 @@ export const DOCTOR_AD_BAN_ANSWER = {
           rows: [
             ['Doktor reklam verebilir mi?', 'Hayır', `Kendi adına hayır. [Ayrıntı](${ABROAD})`],
             ['Diş hekimi reklam verebilir mi?', 'Hayır', 'Kendi adına hayır'],
-            ['Klinik veya hastane reklam verebilir mi?', 'Genel kural hayır; ilk açılış ayı gibi sınırlı istisna var', 'Sağlık turizmi yetki belgesi varsa, şartlara uyarak evet'],
+            ['Klinik veya hastane reklam verebilir mi?', 'Genel kural hayır; ilk açılış ayı gibi sınırlı istisna var', 'Sağlık turizmi yetki belgesi varsa, şartlara uyarak evet. Kurumsal kapsam: [hastane reklam ajansı](/hastane-reklam-ajansi)'],
             ['Aracı kuruluş reklam verebilir mi?', 'Hayır', 'Yetki belgesi varsa, kendi hizmetiyle sınırlı evet'],
             ['Ajans doktorun yerine verebilir mi?', 'Hayır; reklam yaptırmak da yasak', 'Yalnız yetkili kuruluş adına'],
           ],
