@@ -9,6 +9,7 @@ const PAGE = { path: '/doktor-reklam-ajansi', updated: '2026-12-25', hasEnglish:
 
 export const DOCTOR_AD_TR = {
   ...PAGE,
+  updated: '2026-12-31',
   lang: 'tr',
   serviceName: 'Doktor Reklam Ajansı',
   serviceCategory: 'Hekim tanıtımı ve bilgilendirme',
@@ -56,6 +57,38 @@ export const DOCTOR_AD_TR = {
       outro: 'Yetki belgeniz varsa [sağlık turizmi reklamı nasıl verilir](/saglik-turizmi-reklami-nasil-verilir) sayfasından devam edin. Hekim olarak yurt dışına reklam vermeyi düşünüyorsanız önce [bu yazıyı](/blog/doktor-yurt-disina-reklam-verebilir-mi) okuyun.',
     },
     {
+      id: 'calisma-sekli',
+      title: 'Hekimin çalıştığı yere göre plan nasıl değişir?',
+      intro: 'Aynı uzmanlıktaki iki hekimin işi aynı yerden başlamaz. Önce sitenin, hesabın ve hasta görüşmesinin kimin yönetiminde olduğuna bakarız.',
+      table: {
+        head: ['Durumunuz', 'İlk iş', 'Önce netleşmesi gereken'],
+        rows: [
+          ['Kendi muayenehaneniz var', 'Site, Google kaydı ve iletişim bilgilerini aynı hâle getirmek', 'Telefonu ve mesajı kim yanıtlıyor?'],
+          ['Hastanede çalışıyorsunuz', 'Kurum sayfanızdaki uzmanlık ve ilgi alanlarını düzeltmek', 'Kurum kişisel site ve hesap için ne istiyor?'],
+          ['Klinik ortağısınız', 'Hekim sayfası ile klinik sayfasının işini ayırmak', 'Ortaklık biterse içerik ve hesap kimde kalır?'],
+          ['Yurt dışından hasta kabul ediyorsunuz', 'Reklamı hekim adına değil, yetki belgeli kurum üzerinden planlamak', 'Kurumun sağlık turizmi yetki belgesi var mı?'],
+        ],
+      },
+      outro: 'Yabancı hasta için hekimin sayfası güven verir, reklamı ise yetkili kurum yürütür. Kurum tarafındaki iş [klinik reklam ajansı](/klinik-reklam-ajansi) ve [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama) sayfalarında.',
+    },
+    {
+      id: 'branslar',
+      title: 'Doktor tanıtımında branşa göre hangi konu seçilir?',
+      intro: 'Hasta genellikle hekimin adından önce kendi sorusunu arar. İlk içerikte, muayenede en çok duyduğunuz soruyu ele alırız.',
+      table: {
+        head: ['Uzmanlık', 'Hastanın sorusu', 'Yanıtta mutlaka olması gereken'],
+        rows: [
+          ['Plastik cerrahi', 'Ameliyattan sonra işe ne zaman dönerim?', 'Sürenin kişiye göre değiştiği ve olası riskler'],
+          ['Yüz ve burun cerrahisi', 'Nefes sorunu ile görünüm birlikte ele alınır mı?', 'Kararın muayenede verildiği'],
+          ['Saç ekimi', 'İşlemin hangi aşamasını hekim yapar?', 'Ekipteki herkesin görevi'],
+          ['Göz', 'Lazer tedavisi bana uygun mu?', 'Uygun olmayan durumlar ve ön muayene'],
+          ['Diş', 'İmplant kaç aşamada tamamlanır?', 'Kemik durumunun planı değiştirebileceği'],
+          ['Tüp bebek', 'İlk görüşmede ne konuşulur?', 'Başarı oranı yerine süreç; yayından önce hukuk görüşü'],
+        ],
+      },
+      outro: 'Tablodaki sorular örnektir. Yanıtı hekim verir; biz dili sadeleştirir ve doğru sayfaya yerleştiririz.',
+    },
+    {
       id: 'hizmetler',
       title: 'Doktorlar için hangi hizmetleri veriyoruz?',
       items: [
@@ -95,6 +128,24 @@ export const DOCTOR_AD_TR = {
       outro: 'Kısa cevaplar için [doktor reklamı yasak mı](/doktor-reklam-yasagi), madde madde anlatım için [doktor reklam yönetmeliği](/doktor-reklam-yonetmeligi), izin verilen adımlar için [doktor reklamı nasıl yapılır](/doktor-reklami-nasil-yapilir) sayfalarını kullanın.',
     },
     {
+      id: 'teklif',
+      title: 'Doktor reklam ajansı teklifinde neler yazmalı?',
+      intro: 'İki teklifi yalnız toplam tutarla karşılaştırmayın. Aşağıdaki maddeler yazılı değilse aynı işi satın aldığınızı bilemezsiniz.',
+      table: {
+        head: ['Madde', 'Teklifte görmeniz gereken'],
+        rows: [
+          ['Kapsam', 'Ayda kaç sayfa, video veya paylaşım hazırlanacağı'],
+          ['Hekimin ayıracağı zaman', 'Çekim, görüşme ve onay için sizden ne beklendiği'],
+          ['Ayrı ücretler', 'Çekim, çeviri, yazılım, alan adı ve barındırma bedelleri'],
+          ['Onay düzeni', 'Metnin size nasıl geleceği ve düzeltme hakkınız'],
+          ['Sahiplik', 'Site, metin, video ve hesapların iş bitince kimde kalacağı'],
+          ['Rapor', 'Hangi verinin, hangi sıklıkla paylaşılacağı'],
+          ['Ayrılma', 'Çalışmanın nasıl sona ereceği ve erişimlerin nasıl devredileceği'],
+        ],
+      },
+      outro: 'Biz aylık çalışırız ve kapsamı görüşmeden sonra yazılı veririz.',
+    },
+    {
       id: 'hazirlik',
       title: 'Görüşmeden önce neleri hazırlamalısınız?',
       bullets: [
@@ -111,6 +162,7 @@ export const DOCTOR_AD_TR = {
   faq: [
     ['Doktorlar Google’a reklam verebilir mi?', 'Yurt içindeki hastaya yönelik ücretli arama reklamı veremez; arama motorlarında ücretsiz yer alabilir. Yurt dışına yönelik ücretli reklam, sağlık turizmi yetki belgesi olan tesis ve aracı kuruluşlara tanınmıştır.'],
     ['Doktor reklam ajansı fiyatları neye göre değişir?', 'Kanal sayısı, yazılacak sayfa ve çekilecek video sayısı, sitenin yenilenip yenilenmeyeceği ve dil sayısı belirler. Bu bilgiler olmadan verilen fiyat sağlıklı karşılaştırılamaz.'],
+    ['Doktor YouTube reklam yönetimi yapıyor musunuz?', 'Yurt içindeki hastaya ücretli YouTube reklamı hazırlamayız. Hekimin kendi kanalında bilgilendirici video planlar, başlık ve açıklamaları düzenleriz. Yurt dışına ücretli video reklamı ise sağlık turizmi yetki belgesi olan kurum adına planlanır.'],
     ['SEO yapmak reklam yasağına girer mi?', 'Arama motorlarında ücretsiz yer almak serbesttir. Ancak sayfadaki metin ve anahtar kelimeler de kurala uymalıdır; fiyat, kampanya ve üstünlük sözü bulunmamalıdır.'],
     ['Hasta teşekkürünü paylaşabilir miyim?', 'Hekim hesabında reklam niteliğinde paylaşamazsınız. Hastanın kendiliğinden yazmış olması bunu değiştirmez.'],
     ['Basında çıkmak reklam sayılır mı?', 'Kamu sağlığına yönelik, uzmanlık alanınızdaki tarafsız görüş bilgilendirmedir. Haberde randevu çağrısı, övgü veya ticari yönlendirme varsa örtülü reklam sayılabilir.'],
