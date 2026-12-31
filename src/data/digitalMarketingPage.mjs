@@ -6,11 +6,11 @@ export const DIGITAL_MARKETING_PAGE = {
   path: '/saglik-turizmi-dijital-pazarlama',
   serviceName: 'Sağlık Turizmi Dijital Pazarlama',
   serviceCategory: 'Dijital pazarlama ve büyüme danışmanlığı',
-  updated: '2026-12-24',
+  updated: '2026-12-31',
   hasEnglish: true,
   title: 'Sağlık Turizmi Dijital Pazarlama Ajansı | Overseas',
   description: 'Klinik, hastane ve aracı kuruluşlar için pazar seçimi, reklam, SEO, web sitesi ve başvuru takibini tek planda yöneten sağlık turizmi pazarlama danışmanlığı.',
-  h1: 'Sağlık turizmi dijital pazarlama ve büyüme danışmanlığı',
+  h1: 'Sağlık turizmi dijital pazarlama ajansı ve büyüme danışmanlığı',
   lede: 'Hangi ülkeye, hangi branşla ve hangi kanaldan gideceğinize birlikte karar veririz. Sonra reklamı, siteyi, aramayı ve başvuru takibini aynı plana bağlayıp yürütürüz.',
   answer: {
     title: 'Sağlık turizmi dijital pazarlama ajansı ne yapar?',
@@ -98,6 +98,20 @@ export const DIGITAL_MARKETING_PAGE = {
       outro: 'Süreler tipik bir plandır. Onay geç gelirse veya site baştan kurulacaksa takvim uzar. Doksan gün organik aramanın sonucunu görmek için çoğu zaman kısadır.',
     },
     {
+      id: 'aylik-calisma',
+      title: 'Dijital pazarlama ajansı her ay ne yapar?',
+      intro: 'Kurulumdan sonra çalışma aylık yürür. Her ay aynı dört soruya cevap veririz; cevap yoksa yeni iş açmayız.',
+      table: {
+        head: ['Ayın sorusu', 'Yaptığımız iş', 'Elinize geçen'],
+        rows: [
+          ['Geçen ay ne değişti?', 'Arama, reklam ve başvuru kayıtlarını yan yana koyarız', 'Kısa durum raporu'],
+          ['Hangi kanal uygun başvuru getirdi?', 'Başvuruların sonucunu kaynağıyla eşleştiririz', 'Kanal karşılaştırması'],
+          ['Hangi sayfa veya reklam düzeltilecek?', 'Görünen ama başvuru getirmeyenleri seçeriz', 'Yapılacaklar listesi ve sorumlular'],
+          ['Neyi durduruyoruz?', 'Baştan yazdığımız durma koşuluna bakarız', 'Gerekçesiyle durdurma önerisi'],
+        ],
+      },
+    },
+    {
       id: 'olcum',
       title: 'Sonuç hangi göstergelerle izlenir?',
       table: {
@@ -125,6 +139,7 @@ export const DIGITAL_MARKETING_PAGE = {
   faqTitle: 'Sık sorulan sorular',
   faq: [
     ['Bu hizmetin reklam ajansı hizmetinden farkı nedir?', 'Reklam yönetimi yalnız ücretli kampanyaları kapsar. Bu hizmette pazar seçimi, site, organik arama, reklam ve başvuru takibi birlikte planlanır. Bizi tanımak için [sağlık turizmi reklam ajansı](/) sayfamızdan başlayabilirsiniz.'],
+    ['Medikal turizm pazarlama ile sağlık turizminde pazarlama farklı mı?', 'Günlük dilde aynı işi anlatırlar. “Medikal turizm” çoğunlukla tedavi için yapılan yolculuğu, “sağlık turizmi” ise termal ve ileri yaş turizmini de kapsar. Bu sayfadaki hizmet tedavi için gelen hastaya yöneliktir.'],
     ['Önce SEO mu, reklam mı yapılmalı?', 'Kısa sürede veri gerekiyorsa seçilen dilde küçük bir arama reklamıyla başlamak mantıklıdır. Reklamda işe yarayan konular sonra organik sayfaya dönüşür. Site hazır değilse ikisinden önce site düzeltilmelidir.'],
     ['SEO ile reklamı aynı ajanstan almak gerekir mi?', 'Şart değil. Aynı ekipte olursa reklamda başvuru getiren aramalar SEO sayfalarına daha kolay aktarılır. Ayrı ajanslarla çalışıyorsanız iki tarafın aynı başvuru kaydını görmesini ve kimin hangi sayfayı değiştireceğinin yazılmasını isteyin.'],
     ['Pazarlama bütçesi nasıl belirlenir?', 'Önce kabul edebileceğiniz hasta sayısından geriye doğru hesap yaparız: kaç uygun başvuru gerekir ve ekip kaçını karşılayabilir? Hazır bir oran vermeyiz, çünkü tıklama maliyeti ülkeye ve branşa göre değişir. İlk dönem bütçesi öğrenme amacıyla sınırlı tutulur. Ajansa ödenen aylık ücret bundan ayrıdır; [ajans fiyatları](/blog/saglik-turizmi-reklam-ajansi-fiyatlari) yazısında anlattık.'],

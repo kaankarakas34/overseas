@@ -7,7 +7,7 @@ const GUIDE = '/blog/doktor-web-sitesi-nasil-olmali';
 const CLINIC_SITE = '/hizmetler/web-sitesi-landing-page';
 
 const WEB = { name: 'web_landing_page_design', width: 1200, height: 670 };
-const PAGE = { path: '/doktor-web-sitesi-tasarimi', updated: '2026-12-27', hasEnglish: true };
+const PAGE = { path: '/doktor-web-sitesi-tasarimi', updated: '2026-12-31', hasEnglish: true };
 
 export const DOCTOR_WEBSITE_TR = {
   ...PAGE,
@@ -20,7 +20,7 @@ export const DOCTOR_WEBSITE_TR = {
   lede: 'Adınızı aratan kişi önce sizin yazdığınız bilgiyi görsün. Sayfaları birlikte planlar, metni onayınızla yazar, siteyi sizin adınıza kurarız.',
   answer: {
     title: 'Doktor web sitesi tasarımı neyi kapsar?',
-    text: 'Doktor web sitesi tasarımı; sayfa planını, hekim ve tedavi metinlerini, telefonda rahat okunan tasarımı, tanıtım kurallarına göre kontrolü ve yayından sonraki güncellemeyi kapsar. Overseas bu işi alan adı ve hesaplar hekimin adına olacak şekilde yürütür. Tıbbi bilgi hekimden gelir, son onay hekimindir.',
+    text: 'Doktor web tasarım hizmeti; sayfa planını, hekim ve tedavi metinlerini, telefonda rahat okunan tasarımı, tanıtım kurallarına göre kontrolü ve yayından sonraki güncellemeyi kapsar. Overseas bu işi alan adı ve hesaplar hekimin adına olacak şekilde yürütür. Tıbbi bilgi hekimden gelir, son onay hekimindir.',
   },
   sections: [
     {
@@ -32,6 +32,7 @@ export const DOCTOR_WEBSITE_TR = {
         rows: [
           ['Hastanede çalışıyorsunuz', 'Kişisel hekim sitesi', 'Kurum değişse de özgeçmişiniz ve yazılarınız sizde kalır'],
           ['Kendi muayenehaneniz var', 'Muayenehane web sitesi', 'Hekim bilgisi, adres ve hasta kabul saatleri tek yerde durur'],
+          ['Diş hekimisiniz', 'Diş hekimi web sitesi', 'Tedavi başına kısa sayfalar ve muayenehane bilgisi öne çıkar'],
           ['Akademisyensiniz', 'Yayın ağırlıklı akademik site', 'Yayın, ders ve kongre bilgisi hasta bilgisinden ayrı tutulur'],
           ['Birkaç hekimli bir kliniğiniz var', 'Klinik sitesi', 'Her hekime ayrı sayfa açılır, site kurumun adını taşır'],
           ['Yurt dışından hasta istiyorsunuz', 'Yetki belgeli tesisin ayrı sitesi', 'Yurt dışına tanıtım izni hekime değil, yetkili tesise verilir'],
@@ -116,6 +117,9 @@ export const DOCTOR_WEBSITE_TR = {
   faqTitle: 'Sık sorulan sorular',
   faq: [
     ['Doktor web sitesi yaptırmak zorunlu mu?', 'Hayır. Ancak siteniz yoksa adınızı aratan kişi yalnız başkalarının yazdığı bilgiyi görür. Tek sayfalık doğru bir hekim sayfası bile iyi bir başlangıçtır.'],
+    ['Hekim web sitesi ile muayenehane web sitesi arasındaki fark nedir?', 'Hekim web sitesi kişiyi anlatır; iş yeri değişse de yaşar. Muayenehane web sitesi yeri anlatır: adres, saat, ekip ve sunulan işlemler. Tek hekimli muayenehanede ikisi aynı sitede birleşebilir.'],
+    ['Diş hekimi web sitesi farklı mı hazırlanır?', 'Temel kurallar aynıdır. Dişte hasta çoğu zaman belirli bir işlemi arar; bu yüzden implant, ortodonti veya kanal tedavisi gibi gerçekten yaptığınız işlemlere ayrı sayfa açarız. Kampanya ve fiyat duyurusu kullanmayız; dayanağı [diş hekimi reklam yasağı](/dis-hekimi-reklam-yasagi) yazısında.'],
+    ['Doktor web sitesi yaptırırken önce ne hazırlamalıyım?', 'Uzmanlık belgenizdeki unvan, eğitim ve yayın listesi, çalıştığınız yerin adresi ve hastaların en çok sorduğu beş soru. Bunlar varsa ilk taslağı gerçek metinle hazırlarız.'],
     ['Site ne kadar sürede hazır olur?', 'Süreyi en çok sayfa sayısı ve metin onayı belirler. Kapsam netleşince aşamaları ve tarihleri teklifte yazarız.'],
     ['Eski sitemdeki yazılar kaybolur mu?', 'Hayır, önce listeleriz. İşe yarayanları taşır, adresi değişenleri yönlendiririz. Kurala aykırı görünen yazıların kararını sizinle veririz.'],
     ['Doktor sitesi birden çok dilde olabilir mi?', 'Yurt dışına yönelik tanıtım izni hekime değil, yetki belgeli tesise ve aracı kuruluşa tanınmıştır. Kişisel sitenize yabancı dil eklemeden önce hukuk danışmanınıza sorun. Yetkili bir tesisiniz varsa ayrı ve çok dilli bir site kurarız.'],

@@ -238,7 +238,7 @@ export const DOCTOR_RULE_GUIDES = [
             ['Meta’nın kuralını kontrol edin', 'Kozmetik işlem reklamı en az 18 yaşa gösterilir. Metin, kişinin sağlık sorununu bildiğinizi ima edemez.'],
             ['Kayıt tutun', 'Ayarların ekran görüntüsünü, metni ve yayın tarihini saklayın.'],
           ],
-          outro: 'Kurulumun ayrıntısı [Instagram reklamı rehberinde](' + I_GUIDE + ').',
+          outro: 'Kurulumun ayrıntısı [Instagram reklamı rehberinde](' + I_GUIDE + '). Yetkili klinikler için yönetimi [sağlık turizmi Meta reklam ajansı](/saglik-turizmi-meta-reklamlari) olarak üstleniyoruz.',
         },
         {
           id: 'gecmis',

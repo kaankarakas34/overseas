@@ -479,7 +479,7 @@ const COUNTRY_GUIDE = {
     sections: [
       {
         id: 'olcutler',
-        title: 'Hangi beş ölçüte bakılır?', outro: 'Konuya yeni başlıyorsanız önce [yurt dışı SEO nedir](/blog/yurtdisi-seo-nedir) yazısını okuyun.',
+        title: 'Hangi beş ölçüte bakılır?', outro: 'Konuya yeni başlıyorsanız önce [yurt dışı SEO nedir](/blog/yurtdisi-seo-nedir) yazısını okuyun. Seçimi birlikte yapmak isterseniz [uluslararası SEO danışmanlığı](/hizmetler/uluslararasi-seo-hizmeti) sayfasına bakın.',
         table: {
           head: ['Ölçüt', 'Sorulacak soru', 'Nereden bakılır?'],
           rows: [

@@ -866,7 +866,7 @@ const DIGITAL_GUIDE = {
           ['İçerik', 'En sık gelen soruları SEO sayfasına çevirin.'],
           ['Genişleme', 'İkinci dili veya ülkeyi, ilki ekibi doldurmadan önce değil, düzen oturduktan sonra ekleyin.'],
         ],
-        outro: 'Sağlık turizmi dijital pazarlama stratejisi yazarken dördüncü adımdan başlamak kolay görünür. O zaman reklam çalışır ama gelen başvurunun ne olduğu bilinmez.',
+        outro: 'Sağlık turizmi dijital pazarlama stratejisi yazarken dördüncü adımdan başlamak kolay görünür. O zaman reklam çalışır ama gelen başvurunun ne olduğu bilinmez. Sırayı dışarıdan bir ekiple kuracaksanız [sağlık turizmi dijital pazarlama ajansı](/saglik-turizmi-dijital-pazarlama) sayfasında ilk 90 günün planı var.',
       },
       {
         id: 'seo-geo',

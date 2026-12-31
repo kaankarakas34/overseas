@@ -53,6 +53,37 @@ export const WEB_DESIGN_TR = {
       },
     },
     {
+      id: 'kurum-turune-gore',
+      kicker: 'Kurum türü',
+      title: 'Diş, saç ekimi, estetik ve hastane sitesi nasıl farklılaşır?',
+      text: ['Aynı şablonu her kuruma giydirmeyiz. Hastanın ilk sorusu branşa göre değişir; ana sayfanın ve ilk tedavi sayfasının konusu da buna göre seçilir.'],
+      table: {
+        head: ['Site türü', 'Hastanın ilk sorusu', 'Önce hazırlanan sayfa'],
+        rows: [
+          ['Diş kliniği web sitesi', 'Kaç kez gelmem gerekiyor?', 'Ziyaret sayısını ve kontrolleri anlatan tedavi sayfası'],
+          ['Saç ekimi web sitesi', 'İşlemi kim yapıyor?', 'Ekibi, hekimin rolünü ve ilk ayları anlatan sayfa'],
+          ['Estetik klinik web sitesi', 'Cerrahım kim, riskler neler?', 'Hekim profili ile işlem sayfasının birlikte kurgusu'],
+          ['Göz kliniği web sitesi', 'Bana uygun mu?', 'Ön muayenede nelere bakıldığını anlatan sayfa'],
+          ['Tüp bebek merkezi web sitesi', 'Süreç kaç adım, bilgim gizli mi?', 'Takvim ve mahremiyet sayfası'],
+          ['Hastane web sitesi', 'Hangi bölüme başvuracağım?', 'Bölüm, hekim ve başvuru yönlendirmesi'],
+          ['Aracı kuruluş ve acente sitesi', 'Tedaviyi kim veriyor?', '[Acente web sitesi](/saglik-turizmi-araci-kurulus-pazarlama) için rol ve anlaşmalı tesis sayfası'],
+        ],
+      },
+    },
+    {
+      id: 'web-tasarim-ajansi-secimi',
+      kicker: 'Ajans seçimi',
+      title: 'Sağlık turizmi web tasarım ajansı seçerken ne sorulmalı?',
+      text: ['Güzel görünen örnekler ajansı tanımaya yetmez. Teklif almadan önce şu soruların yazılı cevabını isteyin; aynı soruları bize de sorun.'],
+      steps: [
+        ['Site kimin olacak?', 'Alan adı, barındırma, site yönetimi ve ölçüm hesapları kurumunuzun adına açılmalıdır. Ajans değişince site sizde kalır.'],
+        ['Metni kim yazacak, kim onaylayacak?', 'Tasarım boş metinle biter, site ise bitmez. Her dilin yazarı ve tıbbi onayı veren hekim teklifte görünsün.'],
+        ['Eski adresler ne olacak?', 'Yenilenen sitede kapanan her sayfanın nereye yönleneceği listelenmelidir.'],
+        ['Tanıtım kurallarına kim bakacak?', 'Yurt dışına dönük site ile Türkiye’deki hastaya dönük site aynı kurala bağlı değildir. Ajans bu ayrımı bilmelidir.'],
+        ['Yayından sonra ne kadar ilgilenecek?', 'Güncelleme, yedek ve arıza işlerinin kimde olduğu yazılsın.'],
+      ],
+    },
+    {
       id: 'cok-dilli-site',
       kicker: 'Dil ve ülke',
       title: 'Klinik ve hastaneler için çok dilli web sitesi',

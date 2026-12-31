@@ -37,6 +37,25 @@ export const FACILITATOR_TR = {
       sources: [['Resmî Gazete 33075, madde 8: yurt dışına yönelik tanıtım', REG_PROMOTION]],
     },
     {
+      id: 'acente-web-sitesi',
+      kicker: 'Web sitesi',
+      title: 'Sağlık turizmi acentesi web sitesinde ne olmalı?',
+      text: [
+        'Aracı kuruluş web sitesi klinik sitesinin kopyası olmamalıdır. Ziyaretçi önce kiminle konuştuğunu, tedaviyi kimin vereceğini ve sizin hangi işi üstlendiğinizi anlamak ister.',
+        'Tasarım, çok dilli yapı ve form tarafını [sağlık turizmi web sitesi tasarımı](/hizmetler/web-sitesi-landing-page) hizmetimizle birlikte yürütürüz.',
+      ],
+      table: {
+        head: ['Sayfa', 'Ne anlatır?', 'Sık yapılan hata'],
+        rows: [
+          ['Biz kimiz', 'Aracı kuruluş olduğunuzu, unvanınızı ve belgenizi', 'Klinikmiş gibi “hastanemiz” demek'],
+          ['Hizmetlerimiz', 'Danışmanlık, konaklama, transfer, tercüme ve takip', 'Tedaviyi kendi hizmetiniz gibi yazmak'],
+          ['Anlaşmalı tesisler', 'Protokolü süren tesislerin adı ve resmî sitesi', 'Protokolü biten tesisi yayında bırakmak'],
+          ['Süreç', 'İlk mesajdan eve dönüşe kadar kimin ne yaptığını', 'Tıbbi soruya acente adına cevap vermek'],
+          ['Başvuru', 'Ülke, dil ve ilgilenilen alanı soran kısa form', 'Açık formda sağlık raporu istemek'],
+        ],
+      },
+    },
+    {
       id: 'baslamadan-once',
       kicker: 'Hazırlık',
       title: 'Reklamdan önce hangi bilgiler gerekir?',

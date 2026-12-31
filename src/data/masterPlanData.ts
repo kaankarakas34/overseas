@@ -326,6 +326,8 @@ export const MASTER_SERVICES: ServiceItem[] = [
     ],
     subChannels: ['Google Search', 'Technical SEO', 'International SEO', 'Hreflang', 'Search Console'],
     faq: [
+      { q: 'Yurtdışı SEO ile uluslararası SEO aynı şey mi?', a: 'Günlük kullanımda evet; ikisi de sitenin başka ülkelerdeki aramalarda bulunmasını anlatır. İngilizcede “international SEO” denir. Tek ülkeye çalışıyorsanız iş daha dardır: bir dil, bir pazar ve o ülkenin aramaları.' },
+      { q: 'Yalnız uluslararası SEO danışmanlığı alabilir miyiz?', a: 'Evet. Yazarı ve yazılımcısı olan ekiplere ülke, dil ve sayfa planını çıkarır, yapılan işi kontrol ederiz. Ekibiniz yoksa içerik ve teknik uygulamayı da üstleniriz.' },
       { q: 'Kaç dille başlamalıyız?', a: 'Güncel tutabileceğiniz kadar. Çoğu kurum için bir veya iki dil iyi bir başlangıçtır. O dilde gelen soruya cevap verecek biri yoksa sayfayı açmak için erken olabilir.' },
       { q: 'İçerikleri çevirmek yeterli mi?', a: 'Çoğu zaman hayır. Çeviri, Türkçedeki aramayı başka dile taşır; o ülkede insanlar farklı kelimeler yazıyor olabilir. Metin yerel aramaya göre düzenlenmelidir.' },
       { q: 'Her ülke için ayrı alan adı almak gerekir mi?', a: 'Hayır. Tek alan adı altında dil klasörleri birçok kurum için yeterlidir. Ülke alan adı, o pazara ayrı ekip ve bütçe ayrılabiliyorsa düşünülür.' },
@@ -445,6 +447,8 @@ export const MASTER_SERVICES: ServiceItem[] = [
     faq: [
       { q: 'Hastane web sitesi tasarımı klinik sitesinden nasıl ayrılır?', a: 'Hastanede branş, hekim ve birim sayfaları çoktur. Bu yüzden önce site haritası ve onay sırası belirlenir: hangi branşın metnini kim onaylar, ayrılan hekimin sayfası ne olur, başvuru hangi birime düşer? Tasarım bundan sonra başlar.' },
       { q: 'Sağlık turizmi web sitesi fiyatları neye göre değişir?', a: 'Sayfa ve dil sayısı, metinlerin hazır olup olmaması, CRM bağlantısı ve eski siteden taşınacak içerik fiyatı belirler. Bunları görmeden rakam vermeyiz; teklifi kalem kalem yazarız.' },
+      { q: 'Sağlık turizmi sitesi kurmak için önce ne gerekir?', a: 'Hedef ülke, ilk dil, öne çıkaracağınız tedavi ve metinleri onaylayacak hekim. Yurt dışına reklam verecekseniz yetki belgesi de gerekir. Alan adını kurumunuzun adıyla uyumlu seçin; tasarım bunlardan sonra başlar.' },
+      { q: 'Medikal turizm web sitesi ile klinik web tasarım aynı iş mi?', a: 'Hayır. Klinik web tasarım, çevredeki hastaya adres, hekim ve saat bilgisini verir. Medikal turizm web sitesi ise başka dilde arayan kişiye yolculuğu, kalış süresini ve dönüş sonrası takibi de anlatır.' },
       { q: 'Site ne kadar sürede hazır olur?', a: 'Süreyi en çok sayfa sayısı, dil sayısı ve metin onayı etkiler. Kapsam netleşince aşamaları ve tarihleri teklifte yazarız.' },
       { q: 'Mevcut sitemizi yenilersek Google’daki yerimizi kaybeder miyiz?', a: 'Her yenilemede dalgalanma olabilir. Riski azaltmak için ziyaret alan sayfaları korur, değişen her adresi yeni karşılığına yönlendirir ve yayından sonra hataları izleriz.' },
       { q: 'Sitenin içeriğini kim yazıyor?', a: 'Taslağı biz hazırlayabiliriz. Tıbbi bilgiyi hekiminiz, tanıtım kurallarına uygunluğu kurumunuzun sorumlusu onaylar.' },
@@ -1167,8 +1171,8 @@ export const MASTER_BRANCHES: BranchItem[] = [
     slug: 'saglik-turizmi-araci-kurulus-pazarlama',
     title: 'Sağlık Turizmi Aracı Kuruluş Pazarlama',
     h1: 'Sağlık turizmi aracı kuruluşları için pazarlama ve CRM',
-    seoTitle: 'Sağlık Turizmi Aracı Kuruluş Pazarlama ve Acente CRM | Overseas',
-    metaDesc: 'Yetki belgeli sağlık turizmi aracı kuruluşları için web sitesi, yurt dışı reklam ve acente CRM: tanıtım kuralları, tesis yönlendirmesi ve başvuru takibi.',
+    seoTitle: 'Sağlık Turizmi Acentesi Web Sitesi, Pazarlama ve CRM | Overseas',
+    metaDesc: 'Yetki belgeli sağlık turizmi acentesi ve aracı kuruluşlar için web sitesi, yurt dışı reklam ve CRM: tanıtım kuralları, tesis yönlendirmesi, başvuru takibi.',
     shortDesc: 'Yetkili aracı kuruluşlar için web sitesi, yurt dışı reklam ve tesis yönlendirmeli CRM.',
     heroBadge: 'Yetkili Aracı Kuruluşlar',
     overview: 'Yetkili aracı kuruluşun ne yaptığını açıkça anlatır, yurt dışındaki kişiye ulaştırır ve her başvuruyu doğru tesise yönlendiren takibi kurarız.',
@@ -1176,6 +1180,7 @@ export const MASTER_BRANCHES: BranchItem[] = [
     faq: [
       { q: 'Aracı kuruluş, çalıştığı klinikleri sitesinde gösterebilir mi?', a: 'Protokol imzaladıysanız bilgi amacıyla gösterebilirsiniz. Sağlık hizmetini o tesisin verdiğini ve kendinizin sağlık tesisi olmadığını belirtmeniz gerekir.' },
       { q: 'Yetki belgemiz çıkmadan başlayabilir miyiz?', a: 'Web sitesini ve başvuru takibini planlayabiliriz. Sağlık turizmi reklamını yetki belgesi çıkmadan başlatmayız.' },
+      { q: 'Acentemizin web sitesini siz mi hazırlıyorsunuz?', a: 'Evet. Sayfa planını, metni, tasarımı ve başvuru formunu birlikte kurarız. Alan adı ve hesaplar sizin adınıza açılır; anlaşmalı tesis bilgilerini siz doğrularsınız.' },
       { q: 'Bize hasta veya anlaşmalı hastane bulur musunuz?', a: 'Hayır. Pazarlamanızı ve başvuru takibinizi yönetiriz. Tesislerle anlaşma ve hasta koordinasyonu sizde kalır.' }
     ]
   }

@@ -303,6 +303,7 @@ const SITE_GUIDE = {
           ['Formu ve ölçümü deneyin', 'Her dilde gerçek bir deneme başvurusu gönderin.'],
           ['Yayından sonra izleyin', 'İlk haftalarda bulunamayan sayfaları ve düşen başvuruları kontrol edin.'],
         ],
+        outro: `Yenilemeyi bir ajansa verecekseniz [sağlık turizmi web sitesi tasarımı](${WEB_SERVICE}) sayfasındaki beş soruyla başlayın.`,
       },
       {
         id: 'bakim',
