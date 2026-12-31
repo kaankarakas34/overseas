@@ -850,6 +850,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.overseas.marketing/blog/saglik-turizmi-kdv-istisnasi</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.overseas.marketing/blog/saglik-turizmi-sozlesme-ornegi</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.overseas.marketing/blog/saglik-turizmi-hasta-kayit-ve-takip-sistemi</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.overseas.marketing/blog/saglik-turizmi-komplikasyon-sigortasi</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.overseas.marketing/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir</loc>
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.overseas.marketing/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.overseas.marketing/blog/ingiltereden-turkiyeye-hasta-nasil-getirilir?lang=en" />
@@ -1457,7 +1481,7 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.overseas.marketing/uluslararasi-saglik-turizmi-yonetmeligi" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.overseas.marketing/uluslararasi-saglik-turizmi-yonetmeligi?lang=en" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.overseas.marketing/uluslararasi-saglik-turizmi-yonetmeligi" />
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

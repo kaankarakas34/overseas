@@ -2,11 +2,14 @@
 // Konu ayrımı: başvuru belgeleri ve ücret /saglik-turizmi-yetki-belgesi, tanıtım kuralları /blog/saglik-turizmi-reklam-mevzuati-2026 sayfasınındır.
 // Dayanak: 26.04.2025 tarihli ve 32882 sayılı Resmî Gazete metni ile Lexpera konsolide metni (ikisi de 27.12.2026'da okundu).
 // Konsolide metindeki yürütmeyi durdurma notu: Danıştay 10. Daire, 25.12.2025, E. 2025/3198, madde 6/3 "komplikasyon ve" ibaresi.
+// İDDK 21.05.2026, YD İtiraz 2026/286: 6/1-c (sigorta) ve geçici 1/2 için durdurma kaldırıldı, 6/3 ibaresi durdurulmuş kaldı.
 
 const REGULATION = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm';
 const AMENDMENT = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-3.htm';
 const INSPECTION = 'https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-2.htm';
 const CONSOLIDATED = 'https://www.lexpera.com.tr/mevzuat/yonetmelikler/uluslararasi-saglik-turizmi-ve-turistin-sagligi-hakkinda-yonetmelik-4';
+
+const COURT = 'https://ozelhastaneler.org.tr/wp-content/uploads/2026/09/2YDItiraz_6624365485770459499.pdf';
 
 const CERTIFICATE = '/saglik-turizmi-yetki-belgesi';
 const RULES = '/blog/saglik-turizmi-reklam-mevzuati-2026';
@@ -17,7 +20,7 @@ const PARTNERS = '/saglik-turizmi/araci-kurumlar';
 export const REGULATION_GUIDE = {
   path: '/uluslararasi-saglik-turizmi-yonetmeligi',
   tr: {
-    guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-30',
+    guide: true, hasEnglish: true, lang: 'tr', serviceCategory: 'Rehber', updated: '2026-12-31',
     faqTitle: 'Sık sorulan sorular', sourcesTitle: 'Kaynaklar',
     serviceName: 'Sağlık turizmi yönetmeliği rehberi',
     title: 'Sağlık Turizmi Yönetmeliği: Madde Madde Rehber',
@@ -75,7 +78,7 @@ export const REGULATION_GUIDE = {
           ['Hastaya sorumlu kişi', 'Her sağlık turisti için bir personel belirlenir ve Portal’a kaydedilir.'],
           ['Kayıt sistemi', 'Bakanlıkta kayıtlı bir sağlık bilgi yönetim sistemi kullanılır. Hasta verisi [KVKK’ya uygun](/blog/saglik-turizminde-kvkk-gdpr) işlenir.'],
           ['Yetkili iş ortağı', 'Aracılık işi, yetki belgesi olmayan kişi veya kuruluştan alınamaz.'],
-          ['Komplikasyon sigortası', 'Metinde, ameliyathanede yapılan cerrahi ve girişimsel işlemler için yer alır. Uygulamadan önce güncel durumu İl Sağlık Müdürlüğü’ne sorun.'],
+          ['Komplikasyon sigortası', 'Ameliyathanede yapılan cerrahi ve girişimsel işlemler için zorunludur. Danıştay kararlarını ve cezayı [komplikasyon sigortası](/blog/saglik-turizmi-komplikasyon-sigortasi) yazısında anlattık.'],
         ],
         outro: `Birimi kurmak için [uluslararası hasta departmanı](${UNIT}), başvuru belgeleri için [yetki belgesi](${CERTIFICATE}) rehberine bakın.`,
       },
@@ -130,7 +133,7 @@ export const REGULATION_GUIDE = {
       {
         id: 'danistay',
         title: 'Yargı kararıyla değişen bir yer var mı?',
-        intro: 'Evet. Yönetmeliğin 6. maddesi, tesis ve aracı kuruluşu verdiği hizmetten sorumlu tutar. Danıştay Onuncu Dairesi 25 Aralık 2025’te bu maddedeki “komplikasyon ve” ifadesinin yürütmesini durdurdu (E. 2025/3198). Tıbbi kötü uygulamayla ilgili bölüm metinde duruyor.',
+        intro: 'Evet. Yönetmeliğin 6. maddesi, tesis ve aracı kuruluşu verdiği hizmetten sorumlu tutar. Danıştay Onuncu Dairesi 25 Aralık 2025’te bu maddedeki “komplikasyon ve” ifadesinin yürütmesini durdurdu (E. 2025/3198); üst kurul 21 Mayıs 2026’da bu bölümü değiştirmedi. Tıbbi kötü uygulamayla ilgili bölüm metinde duruyor.',
         outro: 'Yürütmeyi durdurma kesin karar değildir. Sözleşme ve sigorta metninizi hazırlarken güncel durumu hukuk danışmanınızla kontrol edin. Bu sayfa hukuki görüş yerine geçmez.',
       },
     ],
@@ -145,12 +148,13 @@ export const REGULATION_GUIDE = {
       ['Resmî Gazete 33475, 29 Aralık 2026: yönetmelikte değişiklik yapan metin', AMENDMENT],
       ['Resmî Gazete 33475, 29 Aralık 2026: Sağlık Hizmetlerinin Denetimine İlişkin Usul ve Esaslar Hakkında Yönetmelik', INSPECTION],
       ['Lexpera: yönetmelik metni ve Danıştay notu', CONSOLIDATED],
+      ['Danıştay İdari Dava Daireleri Kurulu, 21 Mayıs 2026, YD İtiraz No 2026/286', COURT],
     ],
     related: { title: 'Bundan sonra', text: `Kapsama kimin girdiğini örneklerle görmek için [sağlık turizmi nedir](${WHAT}) sayfasına, hasta hakları ve sorumluluk için [sağlık turizmi hukuku](/saglik-turizmi-hukuku) rehberine bakın.` },
     cta: { title: 'Sitenizi bu kurallarla karşılaştıralım', text: 'İnternet sitenizi ve kurum türünüzü yazın. Unvan, dil ve belge alanlarını birlikte kontrol edelim.', button: 'Ön Görüşme Al' },
   },
   en: {
-    guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-30',
+    guide: true, hasEnglish: true, lang: 'en', serviceCategory: 'Guide', updated: '2026-12-31',
     faqTitle: 'Frequently asked questions', sourcesTitle: 'Sources',
     serviceName: 'Turkey’s health tourism regulation',
     title: 'Turkey’s Health Tourism Regulation, Explained',
@@ -208,7 +212,7 @@ export const REGULATION_GUIDE = {
           ['A person responsible for each patient', 'A staff member is named for every health tourist and registered on the Portal.'],
           ['Record system', 'The facility uses a health information system registered with the Ministry. Patient data is processed under [Turkey’s data protection law](/blog/saglik-turizminde-kvkk-gdpr).'],
           ['Authorised partners', 'Facilitation may not be bought from a person or company without an authorisation.'],
-          ['Complication insurance', 'The text asks for it for surgical and interventional procedures in an operating theatre. Check the current position with the provincial health directorate first.'],
+          ['Complication insurance', 'Mandatory for surgical and interventional procedures in an operating theatre. The rule was stayed in December 2025; the Council of State’s higher board lifted the stay on 21 May 2026.'],
         ],
         outro: `See our guides to the [international patient department](${UNIT}) and to [authorisation](${CERTIFICATE}) for the application documents.`,
       },
@@ -263,7 +267,7 @@ export const REGULATION_GUIDE = {
       {
         id: 'danistay',
         title: 'Has a court changed any part of it?',
-        intro: 'Yes. Article 6 makes the facility and the facilitator liable for the services they provide. On 25 December 2025 the Tenth Chamber of the Council of State stayed the words “complications and” in that article (E. 2025/3198). The part on medical malpractice remains in the text.',
+        intro: 'Yes. Article 6 makes the facility and the facilitator liable for the services they provide. On 25 December 2025 the Tenth Chamber of the Council of State stayed the words “complications and” in that article (E. 2025/3198), and the higher board left that part unchanged on 21 May 2026. The part on medical malpractice remains in the text.',
         outro: 'A stay is not a final judgment. Check the current position with your legal adviser when you prepare contracts and insurance. This page is not legal advice.',
       },
     ],
@@ -278,6 +282,7 @@ export const REGULATION_GUIDE = {
       ['Official Gazette 33475, 29 December 2026: amendment to the regulation (Turkish)', AMENDMENT],
       ['Official Gazette 33475, 29 December 2026: regulation on the inspection of health services (Turkish)', INSPECTION],
       ['Lexpera: text with the Council of State note (Turkish)', CONSOLIDATED],
+      ['Council of State higher board, 21 May 2026, no. 2026/286 (Turkish)', COURT],
     ],
     related: { title: 'What comes next', text: `See [what health tourism is](${WHAT}) for examples of who falls within the scope.` },
     cta: { title: 'Let us compare your website with these rules', text: 'Send us your website and type of institution. We will check the name, language and document sections with you.', button: 'Request a Consultation' },

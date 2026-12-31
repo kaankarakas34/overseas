@@ -43,6 +43,7 @@ import { INCENTIVE_GUIDES } from './incentiveGuide.mjs';
 import { UK_GUIDES } from './ukGuides.mjs';
 import { BRANCH_GUIDES } from './branchGuides.mjs';
 import { DENTAL_HAIR_RULE_GUIDES } from './dentalHairRuleGuides.mjs';
+import { OPERATIONS_GUIDES } from './operationsGuides.mjs';
 import { META_ADS_GUIDES } from './metaAdsGuides.mjs';
 import { HOSPITAL_SEO_GUIDE } from './hospitalSeoGuide.mjs';
 
@@ -509,7 +510,7 @@ const FACILITATORS = {
       {
         id: 'sozlesme',
         title: 'Sözleşmede hangi maddeler bulunmalı?',
-        intro: 'Yönetmelik hazır bir sözleşme metni vermez. Aşağıdaki liste, avukatınızla görüşürken kullanabileceğiniz bir hazırlıktır.',
+        intro: 'Yönetmelik hazır bir sözleşme metni vermez. Aşağıdaki liste, avukatınızla görüşürken kullanabileceğiniz bir hazırlıktır. Cümle hâlinde yazılmış maddeler [sözleşme örneği](/blog/saglik-turizmi-sozlesme-ornegi) yazısında.',
         bullets: [
           'İki tarafın yetki belgesi numarası, unvanı ve belge değişirse bildirme süresi.',
           'Hangi hizmetin kimde olduğu ve başka bir firmaya devredilip devredilemeyeceği.',
@@ -524,7 +525,7 @@ const FACILITATORS = {
       {
         id: 'sorumluluk',
         title: 'Sorun çıkarsa kim sorumlu?',
-        intro: 'Yönetmeliğe göre sağlık tesisi ve aracı kuruluş, sundukları hizmetin türüne bağlı olarak sorumludur (madde 6/3). Bu fıkranın komplikasyona ilişkin bölümü Danıştay’da dava konusu oldu; güncel durumu avukatınıza sorun.',
+        intro: 'Yönetmeliğe göre sağlık tesisi ve aracı kuruluş, sundukları hizmetin türüne bağlı olarak sorumludur (madde 6/3). Bu fıkradaki “komplikasyon ve” ibaresinin yürütmesi durduruldu; Danıştay’ın üst kurulu 21 Mayıs 2026’da bu durdurmayı korudu. [Komplikasyon sigortası](/blog/saglik-turizmi-komplikasyon-sigortasi) zorunluluğu ise yeniden uygulanıyor.',
         outro: 'İki taraf da şikâyetleri değerlendirip düzeltici işlem yapmak zorundadır (madde 6/4). Bu yüzden şikâyetin hangi tarafa, kaç gün içinde iletileceğini sözleşmeye yazın.',
       },
       {
@@ -607,7 +608,7 @@ const FACILITATORS = {
       {
         id: 'sorumluluk',
         title: 'Who is responsible if something goes wrong?',
-        intro: 'Under the regulation, facility and facilitator are responsible according to the type of service each provides (Article 6/3). The part of this paragraph on complications has been challenged before the Council of State, so ask your lawyer for the current position.',
+        intro: 'Under the regulation, facility and facilitator are responsible according to the type of service each provides (Article 6/3). The words “complications and” in this paragraph remain stayed; the Council of State’s higher board confirmed that on 21 May 2026. The duty to buy complication insurance for operating-theatre procedures applies again.',
         outro: 'Both sides must assess complaints and take corrective action (Article 6/4). Write into the contract who receives a complaint and within how many days.',
       },
       {
@@ -636,7 +637,7 @@ const FACILITATORS = {
   },
 };
 
-const GUIDES = [HOW_TO, AGENCIES, FACILITATORS, ...DOCTOR_AD_HOW_TO_GUIDES, DOCTOR_AD_BAN_ANSWER, ...AD_HOWTO_GUIDES, ...PLACE_OVERVIEW_GUIDES, ...CHATBOT_GUIDES, ...PATIENT_DATA_GUIDES, ...COST_GUIDES, ...PATIENT_FINDING_GUIDES, ...OFFICIAL_LIST_GUIDES, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...DENTAL_HAIR_RULE_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...CITY_GUIDES, ...BASICS_GUIDES, ...FAIR_GUIDES, CAREER_GUIDE, ...MARKET_GUIDES, ...COUNTRY_GUIDES, REGULATION_GUIDE, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES];
+const GUIDES = [HOW_TO, AGENCIES, FACILITATORS, ...DOCTOR_AD_HOW_TO_GUIDES, DOCTOR_AD_BAN_ANSWER, ...AD_HOWTO_GUIDES, ...PLACE_OVERVIEW_GUIDES, ...CHATBOT_GUIDES, ...PATIENT_DATA_GUIDES, ...COST_GUIDES, ...PATIENT_FINDING_GUIDES, ...OFFICIAL_LIST_GUIDES, HOSPITAL_SEO_GUIDE, ...GERMANY_GUIDES, ...GOOGLE_ADS_GUIDES, ...META_ADS_GUIDES, ...BRANCH_GUIDES, ...DENTAL_HAIR_RULE_GUIDES, ...OPERATIONS_GUIDES, ...UK_GUIDES, ...INCENTIVE_GUIDES, ...PARTNERSHIP_GUIDES, ...CLINIC_BRAND_GUIDES, ...AUTHORISATION_GUIDES, ...SOCIAL_CONTENT_GUIDES, ...CHATGPT_AD_GUIDES, ...DOCTOR_LAW_GUIDES, ...DOCTOR_RULE_GUIDES, ...DOCTOR_VISIBILITY_GUIDES, ...DOCTOR_GUIDES, ...CRM_GUIDES, ...WHATSAPP_GUIDES, ...AGENCY_PRICING_GUIDES, ...SUPPORT_GUIDES, ...CITY_GUIDES, ...BASICS_GUIDES, ...FAIR_GUIDES, CAREER_GUIDE, ...MARKET_GUIDES, ...COUNTRY_GUIDES, REGULATION_GUIDE, ...GEO_GUIDES, ...SEO_GUIDES, ...WEB_GUIDES];
 const RELATED = relatedPages(GUIDES);
 
 // İngilizcesi olmayan rehber iki dilde de Türkçe metni gösterir; çeviri yazılmaz (AGENTS.md, Dil sürümleri).

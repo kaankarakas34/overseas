@@ -1,5 +1,9 @@
 // scripts/buildFirstPublished.mjs üretir; elle değiştirmeyin.
 export const FIRST_PUBLISHED = {
+  '/blog/saglik-turizmi-kdv-istisnasi': '2026-12-31',
+  '/blog/saglik-turizmi-sozlesme-ornegi': '2026-12-31',
+  '/blog/saglik-turizmi-hasta-kayit-ve-takip-sistemi': '2026-12-31',
+  '/blog/saglik-turizmi-komplikasyon-sigortasi': '2026-12-31',
   '/amerika-saglik-turizmi': '2026-09-15',
   '/ankara-saglik-turizmi': '2026-09-15',
   '/antalya-saglik-turizmi': '2026-09-15',

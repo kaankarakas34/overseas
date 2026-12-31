@@ -3,7 +3,7 @@
 // dental kavramı ve kliniğin hazırlığını, dis-saglik-turizmi diş hastasının yolculuğunu, termal-turizm tedavi ile konaklama ayrımını anlatır.
 // Yapılış adımları /saglik-turizmi/nasil-yapilir, diş teklifinin içeriği /saglik-turizmi/dis-fiyatlari sayfasınındır.
 // Dayanak: 26.04.2025 tarihli ve 32882 sayılı yönetmelik (madde 1, 4, 5, 6 ve 10; 27.12.2026'da okundu) ve GDC hasta soruları.
-// Komplikasyon sigortası maddesi dava konusu olduğu için zorunluluk olarak yazılmaz.
+// Komplikasyon sigortası zorunluluğu 21.05.2026 tarihli İDDK kararıyla yeniden uygulanıyor; ayrıntı operationsGuides.mjs.
 
 const REGULATION = 'https://www.resmigazete.gov.tr/eskiler/2025/04/20250426-2.htm';
 const GDC = 'https://www.gdc-uk.org/standards-guidance/information-for-patients-public/going-abroad-for-dental-treatment';

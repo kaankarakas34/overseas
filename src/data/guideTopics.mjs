@@ -68,6 +68,8 @@ const TOPICS = [
     ['/blog/saglik-bakanligi-saglik-turizmi-mevzuati-2026', '/saglik-reklam-ajansi'],
     ['/saglik-turizmi-hukuku', '/saglik-reklam-ajansi'],
     ['/saglik-turizmi-tesvikleri', '/saglik-turizmi-dijital-pazarlama'],
+    ['/blog/saglik-turizmi-kdv-istisnasi', '/saglik-turizmi-dijital-pazarlama'],
+    ['/blog/saglik-turizmi-komplikasyon-sigortasi', '/klinik-reklam-ajansi'],
     ['/blog/saglik-turizmi-reklam-mevzuati-2026', '/saglik-reklam-ajansi'],
     ['/blog/saglik-turizminde-kvkk-gdpr', '/hizmetler/crm-otomasyon'],
   ],
@@ -82,6 +84,7 @@ const TOPICS = [
     ['/blog/saglik-turizmi-sirketi-kurmak', '/saglik-turizmi-araci-kurulus-pazarlama'],
     ['/saglik-turizmi/seyahat-acentalari', '/b2b-linkedin-outreach'],
     ['/saglik-turizmi/araci-kurumlar', '/hastane-reklam-ajansi'],
+    ['/blog/saglik-turizmi-sozlesme-ornegi', '/saglik-turizmi-araci-kurulus-pazarlama'],
     ['/blog/saglik-turizminde-is-ortakligi', '/b2b-linkedin-outreach'],
     ['/saglik-turizmi/firmalari', '/saglik-turizmi-ajansi'],
     ['/saglik-turizmi-danismanlik', '/saglik-turizmi-ajansi'],
@@ -196,6 +199,7 @@ const TOPICS = [
   // Başvuru takibi
   [
     ['/blog/saglik-turizmi-crm-nasil-kurulur', '/hizmetler/saglik-turizmi-crm-yazilimi', '/hizmetler/crm-otomasyon'],
+    ['/blog/saglik-turizmi-hasta-kayit-ve-takip-sistemi', '/hizmetler/saglik-turizmi-crm-yazilimi', '/hizmetler/crm-otomasyon'],
     ['/blog/saglik-turizminde-lead-kalitesi', '/hizmetler/saglik-turizmi-crm-yazilimi'],
     ['/blog/saglik-turizmi-nitelikli-lead-olcumu', '/hizmetler/saglik-turizmi-crm-yazilimi'],
     ['/blog/saglik-turizminde-hasta-kazanma-maliyeti', '/hizmetler/performans-pazarlama'],
