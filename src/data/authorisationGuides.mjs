@@ -141,7 +141,7 @@ export const AUTHORISATION_GUIDES = [
       ],
       faq: [['EK-3 formunu nereden indirip doldururum?', 'Doldurmanız gerekmez. EK-3, size verilecek belgenin örneğidir.'], ['Başvuru elden mi yapılır?', 'Sağlık tesisi EKİP üzerinden başvurur. Aracı kuruluş USHAŞ’a başvurur; güncel teslim yolunu USHAŞ’tan öğrenin.'], ['Eski yönetmeliğin formları geçerli mi?', 'Hayır. 2017 yönetmeliği 26 Nisan 2025’te yürürlükten kalktı. EK-1/A ve EK-1/B listeleri de 29 Aralık 2026’da yenilendi; 2025 listesini kullanmayın.']],
       sources: src('tr', 'annex26', 'amend', 'rule'),
-      related: { title: 'İlgili rehberler', text: `Başvurunun bütün adımları [sağlık turizmi yetki belgesi nasıl alınır](${CERT}) rehberinde. ${NOTE_TR}` }, cta: CTA_TR,
+      related: { title: 'İlgili rehberler', text: `Belgeniz çıkınca sıradaki konu [sağlık turizmi hasta bulma](/blog/saglik-turizminde-hasta-nasil-bulunur). Başvurunun bütün adımları [sağlık turizmi yetki belgesi nasıl alınır](${CERT}) rehberinde. ${NOTE_TR}` }, cta: CTA_TR,
     },
     en: {
       ...EN, path: FORMS, serviceName: 'Health tourism application documents',
@@ -179,7 +179,7 @@ export const AUTHORISATION_GUIDES = [
       ],
       faq: [['Yetki belgesi için her yıl ücret ödenir mi?', 'Yönetmelikte yıllık yenileme bedeli yazmıyor. Bakanlık bedeli yıl belirterek duyuruyor. Aracı kuruluş belgesi ise beş yıl geçerlidir ve süre dolmadan yenilenir; yenileme bedelini USHAŞ’a sorun.'], ['Şube için teminat gerekir mi?', 'Seyahat acentasının her şubesi için teminatın yüzde 25’i istenir. Sağlık turizmi tarafında ayrı belge gerekmez; aracı kuruluşun belgesi 29 Aralık 2026’dan beri şubelerinde de geçerlidir.'], ['Teminat harç gibi harcanmış mı sayılır?', 'Teminat bir harç değildir, güvence olarak yatırılır. İade koşullarını Kültür ve Turizm Bakanlığı’na sorun.']],
       sources: src('tr', 'fee', 'amend', 'ktb', 'tursab', 'rule'),
-      related: { title: 'İlgili rehberler', text: `Ücretten önce şartlara bakın: [sağlık tesisi için yetki belgesi](${CERT}) ve [aracı kuruluş için yetki belgesi](${BROKER}). ${NOTE_TR}` }, cta: CTA_TR,
+      related: { title: 'İlgili rehberler', text: `Belgeden sonraki adım için [sağlık turizmi hasta bulma](/blog/saglik-turizminde-hasta-nasil-bulunur) rehberini okuyun. Ücretten önce şartlara bakın: [sağlık tesisi için yetki belgesi](${CERT}) ve [aracı kuruluş için yetki belgesi](${BROKER}). ${NOTE_TR}` }, cta: CTA_TR,
     },
     en: {
       ...EN, path: FEE, serviceName: 'Health tourism certificate fee',

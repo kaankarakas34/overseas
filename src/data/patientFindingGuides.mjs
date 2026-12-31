@@ -313,7 +313,8 @@ const FIND_GUIDE = {
   path: FIND,
   tr: {
     ...TR,
-    serviceName: 'Hasta bulma yöntemleri',
+    updated: '2026-12-31',
+    serviceName: 'Sağlık turizmi hasta bulma yöntemleri',
     title: 'Sağlık Turizmi Hasta Bulma: Kendi Kanalınız mı, Acente mi?',
     description: 'Sağlık turizmi hasta bulma yöntemleri: kendi reklamınız, acente anlaşmaları, lead satışı ve eski hastalar. Farkları, riskleri ve sözleşmede sorulacaklar.',
     h1: 'Sağlık turizminde hasta nasıl bulunur: kendi kanalınız mı, acente mi?',
@@ -357,6 +358,19 @@ const FIND_GUIDE = {
           ['Dil bilen bir çalışanınız var', 'Tek ülkede küçük reklam denemesi yapın, acente anlaşmasını da sürdürün.'],
           ['Başvuru çok, gelen az', `Yeni kanal aramayın. Önce [başvuru kalitesine](${LEADS}) ve takibe bakın.`],
           ['Hastaların çoğu tek acenteden geliyor', 'O acente giderse ne olacağını hesaplayın; ikinci kanalı şimdi kurun.'],
+        ],
+      },
+      {
+        id: 'nereden-baslanir',
+        title: 'Yabancı hasta bulmak için nereden başlanır?',
+        intro: 'Hiç yabancı hastanız yoksa her kanalı aynı anda açmayın. Bu sıra, önce başvuruyu karşılayabildiğinizi görmenizi sağlar.',
+        steps: [
+          ['Yetkinizi kontrol edin', 'Yurt dışına sponsorlu tanıtım için [sağlık turizmi yetki belgesi](/saglik-turizmi-yetki-belgesi) gerekir. Belge yoksa reklam bütçesi ayırmayın.'],
+          ['Tek ülke ve tek tedavi seçin', 'Ekibinizin dilini konuştuğu ülkeyle, hekiminizin sık yaptığı tedaviyi eşleştirin.'],
+          ['Hastanın okuyacağı sayfayı hazırlayın', 'Hekim, süreç, kalış süresi ve fiyata nelerin dahil olduğu o dilde tek sayfada yazsın.'],
+          ['Cevap verecek kişiyi belirleyin', 'İlk mesaja kimin, hangi saatlerde döneceği belli olmadan hiçbir kanalı açmayın.'],
+          ['Tek kanalla deneyin', 'Hastanız tedaviyi arıyorsa [Google Ads](/saglik-turizmi-google-ads), önce sizi tanıması gerekiyorsa [Meta reklamları](/saglik-turizmi-meta-reklamlari) veya bir aracı kuruluşla başlayın.'],
+          ['Gelmeyen hastayı da yazın', 'Ulaşılamayan, vazgeçen ve başka klinik seçen kişilerin nedenini kaydedin. İkinci kanal kararını bu kayıt verir.'],
         ],
       },
       {

@@ -4,12 +4,12 @@
 
 const TR = {
   guide: true, hasEnglish: true, lang: 'tr',
-  serviceName: 'Sağlık turizmi reklamı verme',
+  serviceName: 'Sağlık turizmi reklamları nasıl verilir',
   serviceCategory: 'Rehber',
-  updated: '2026-12-30',
-  title: 'Sağlık Turizmi Reklamı Nasıl Verilir? Adım Adım Rehber',
-  description: 'Sağlık turizmi reklamı nasıl yapılır? Yetki kontrolü, ülke seçimi, Google Ads ve Meta kurulumu, eşleme türleri, form soruları ve ölçüm adımları.',
-  h1: 'Sağlık turizmi reklamı nasıl verilir?',
+  updated: '2026-12-31',
+  title: 'Sağlık Turizmi Reklamları Nasıl Verilir? Adım Adım',
+  description: 'Sağlık turizmi reklamları nasıl yapılır? Reklam türleri, yetki kontrolü, ülke seçimi, Google Ads ve Meta kurulumu, eşleme türleri, form soruları ve ölçüm adımları.',
+  h1: 'Sağlık turizmi reklamları nasıl verilir?',
   lede: 'Yurt dışından hasta kabul eden klinik ve hastaneler için uygulama rehberi. Reklamı kendiniz de yönetseniz, ajansla da çalışsanız aynı sırayı izleyebilirsiniz.',
   answer: {
     title: 'Kısa cevap',
@@ -46,6 +46,22 @@ const TR = {
         ['Cevap düzenini belirleyin', 'Hangi dilde kimin cevap vereceğini ve mesai dışında ne olacağını yazın. Cevap verecek kimse yoksa reklamı açmayın.'],
         ['Küçük bütçeyle başlayın', 'İlk dönemin amacı hasta sayısı değil, hangi arama ve görselin işe yaradığını öğrenmektir.'],
       ],
+    },
+    {
+      id: 'turler',
+      title: 'Sağlık turizmi reklamları hangi türlerden oluşur?',
+      intro: 'Türü platform değil, hastanın bulunduğu aşama belirler. Çoğu klinik bir veya iki türle başlar.',
+      table: {
+        head: ['Reklam türü', 'Kime ulaşır?', 'Ne zaman seçilir?'],
+        rows: [
+          ['Google arama reklamı', 'Tedaviyi veya kliniği o anda arayan kişi', 'Hedef dilde tedaviniz aranıyorsa ilk sırada'],
+          ['Instagram ve Facebook reklamı', 'Henüz arama yapmayan kişi', 'Hekimi ve süreci tanıtmanız gerekiyorsa'],
+          ['YouTube videosu', 'Tedaviyi araştıran veya hekimi tanımak isteyen kişi', 'Hedef dilde anlatım videonuz varsa'],
+          ['Yeniden pazarlama', 'Sitenizi ziyaret etmiş kişi', 'Site yeterli ziyaret alıyorsa ve izin ayarları doğruysa'],
+          ['Sektörel iş birliği tanıtımı', 'Aracı kuruluş ve kurumlar', 'Hastaya değil, iş ortağına ulaşmak istiyorsanız'],
+        ],
+      },
+      outro: 'Yeniden pazarlamada hastalık veya tedavi bilgisine göre kitle oluşturmayın. Bütçenin türlere nasıl bölüneceğini [reklam bütçesi rehberinde](/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir) anlattık.',
     },
     {
       id: 'platform',
@@ -145,7 +161,7 @@ const TR = {
   ],
   related: {
     title: 'Uygulamayı bize bırakmak isterseniz',
-    text: 'Bütün reklam platformları için [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama), yalnız arama için [Google Ads yönetimi](/saglik-turizmi-google-ads), yalnız Instagram ve Facebook için [Meta reklamları](/saglik-turizmi-meta-reklamlari) sayfasına bakabilirsiniz.',
+    text: 'Bütün reklam platformları için [sağlık turizmi reklam yönetimi](/hizmetler/performans-pazarlama), yalnız arama için [sağlık turizmi Google Ads yönetimi](/saglik-turizmi-google-ads), yalnız Instagram ve Facebook için [Meta reklamları](/saglik-turizmi-meta-reklamlari) sayfasına bakabilirsiniz.',
   },
   cta: {
     title: 'İlk kampanyanızı birlikte planlayalım',

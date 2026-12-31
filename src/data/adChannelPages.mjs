@@ -70,6 +70,37 @@ export const GOOGLE_ADS_TR = {
       ],
     },
     {
+      id: 'ajans-mi-ekip-mi',
+      kicker: 'Karar',
+      title: 'Google Ads yönetimini ajansa mı vermeli, ekibiniz mi yapmalı?',
+      text: ['Doğru cevap hesabın büyüklüğünden çok, işe her hafta kimin bakacağına bağlıdır.'],
+      table: {
+        head: ['Durumunuz', 'Uygun yol', 'Neden?'],
+        rows: [
+          ['Tek ülke, tek tedavi ve hedef dili bilen bir çalışan var', 'Kendi ekibiniz', 'Arama terimlerini kendisi okuyup hızlı karar verebilir'],
+          ['Hesap açık ama başvurular uygun değil', 'Google Ads danışmanlığı', 'Önce konum, ölçüm ve arama terimleri incelenir; uygulamayı ekibiniz yapabilir'],
+          ['Birden çok ülke, dil veya tedavi var', 'Google Ads yönetimi', 'Kampanya, metin ve açılış sayfası her dil için ayrı izlenmelidir'],
+          ['Başvuruya aynı gün dönecek kimse yok', 'Reklamı bekletmek', 'Gelen başvuru karşılanmazsa bütçe boşa gider'],
+        ],
+      },
+    },
+    {
+      id: 'rapor',
+      kicker: 'Rapor',
+      title: 'Google Ads ajansından hangi raporu istemelisiniz?',
+      text: ['Tıklama sayısı tek başına yeterli değildir. Raporda en az şu beş bilgi bulunmalıdır.'],
+      table: {
+        head: ['Raporda ne olmalı?', 'Size ne gösterir?'],
+        rows: [
+          ['Reklamın çıktığı gerçek aramalar ve çıkarılanlar', 'Bütçenin ilgisiz kişilere gidip gitmediğini'],
+          ['Ülke ve dile göre harcama', 'Hangi pazarın ne kadar tükettiğini'],
+          ['Form, telefon ve WhatsApp sayıları, ayrı ayrı', 'Kişilerin size hangi yoldan ulaştığını'],
+          ['Ulaşılan ve uygun bulunan başvuru', 'Sayının gerçek görüşmeye dönüşüp dönüşmediğini'],
+          ['O ay yapılan değişiklik ve sonraki adım', 'Yönetim ücretinin karşılığını'],
+        ],
+      },
+    },
+    {
       id: 'butce-ve-lead',
       kicker: 'Bütçe ve sonuç',
       title: 'Google Ads bütçesi neye göre artırılır?',

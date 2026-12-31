@@ -4,6 +4,7 @@
 // Mevzuat cümlelerinin dayanağı: 26.04.2025 tarihli ve 32882 sayılı Resmî Gazete ile ekleri; reklam cümleleri 12.11.2025 tarihli ve 33075 sayılı Resmî Gazete, madde 8.
 // Madde numarası verilmeyen öneriler Overseas'ın çalışma önerisidir.
 
+import { guideOffer } from './guideOffers.mjs';
 import { relatedPages } from './guideTopics.mjs';
 import { GERMANY_GUIDES } from './germanyGuides.mjs';
 import { GOOGLE_ADS_GUIDES } from './googleAdsGuides.mjs';
@@ -643,7 +644,7 @@ const RELATED = relatedPages(GUIDES);
 // İngilizcesi olmayan rehber iki dilde de Türkçe metni gösterir; çeviri yazılmaz (AGENTS.md, Dil sürümleri).
 export const HEALTH_TOURISM_GUIDES = GUIDES.map(({ path, tr: turkish, en: english }) => ({
   path,
-  tr: { path, ...turkish, relatedPages: RELATED.get(path).tr },
+  tr: { path, ...turkish, relatedPages: RELATED.get(path).tr, offer: guideOffer({ path, ...turkish }) },
   en: english ? { path, ...english, relatedPages: RELATED.get(path).en } : { path, ...turkish, relatedPages: RELATED.get(path).tr },
 }));
 

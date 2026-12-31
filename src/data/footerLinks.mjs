@@ -10,7 +10,7 @@ export const FOOTER_GROUPS = [
       ['/saglik-turizmi-dijital-pazarlama', 'Sağlık Turizmi Dijital Pazarlama', 'Health Tourism Digital Marketing'],
       ['/hizmetler/performans-pazarlama', 'Performans Pazarlama', 'Performance Marketing'],
       ['/hizmetler/uluslararasi-seo-hizmeti', 'Uluslararası SEO', 'International SEO'],
-      ['/hizmetler/geo-generative-engine-optimization', 'GEO & AI Görünürlüğü', 'GEO & AI Visibility'],
+      ['/hizmetler/geo-generative-engine-optimization', 'GEO Hizmeti', 'GEO & AI Visibility'],
       ['/hizmetler/web-sitesi-landing-page', 'Web & Landing Page', 'Web & Landing Pages'],
       ['/hizmetler/crm-otomasyon', 'CRM & Otomasyon', 'CRM & Automation'],
       ['/hizmetler/icerik-marka-yonetimi', 'İçerik & Marka', 'Content & Brand'],

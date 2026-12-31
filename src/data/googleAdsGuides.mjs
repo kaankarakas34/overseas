@@ -42,9 +42,10 @@ const SETUP_GUIDE = {
   path: SETUP,
   tr: {
     ...TR,
+    updated: '2026-12-31',
     serviceName: 'Sağlık turizmi için Google Ads kurulumu',
     title: 'Sağlık Turizmi İçin Google Ads Nasıl Yapılır?',
-    description: 'Klinikler için Google Ads kurulumu: ülke, dil ve tedaviye göre kampanya yapısı, konum ayarı, Search ve Performance Max farkı, ölçüm ve ilk dört hafta.',
+    description: 'Sağlık turizmi Google reklamları kurulumu: ülke, dil ve tedaviye göre kampanya yapısı, konum ayarı, Search ve Performance Max farkı, ölçüm ve ilk dört hafta.',
     h1: 'Sağlık turizmi için Google Ads nasıl yapılır?',
     lede: 'Hesabı kendi kuracak klinik ekipleri için adım adım anlatım. Ajansla çalışıyorsanız hesabınızı aynı sırayla kontrol edebilirsiniz.',
     answer: {
@@ -137,6 +138,8 @@ const SETUP_GUIDE = {
       ['Sağlık turizmi pazarlamasında Google Ads kullanımı ne zaman doğru?', 'Kişi tedaviyi zaten arıyorsa. Henüz aramayan kitle için başka kanallar daha uygundur; kanalların tamamını [sağlık turizmi reklamı nasıl verilir](/saglik-turizmi-reklami-nasil-verilir) rehberinde karşılaştırdık.'],
       ['Google Ads’te Türkiye’deki kişiler hedeflenebilir mi?', 'Yurt dışı tanıtımı için hayır. Kampanyada Türkiye’yi hariç tutun ve yalnız hedef ülkede bulunan kişileri seçin.'],
       ['Performans Maksimum (PMax) kampanyaları sağlık turizminde kullanılır mı?', 'Yeterli negatif kelime kontrolü ve hasta hedefleme hassasiyeti sunmadığı için başlangıçta önerilmez. Temel arama ağı (Search) oturduktan sonra remarketing amacıyla sınırlı kullanılabilir.'],
+      ['Sağlık turizmi Google reklamları ne kadar tutar?', `Sabit bir tutar yoktur. Tıklama fiyatını ülke, tedavi ve rekabet belirler. Kaç başvuruyu karşılayabildiğinizden geriye giderek hesaplayın; örnek hesap [reklam bütçesi rehberinde](${BUDGET}).`],
+      ['Google Ads hesabı kimin adına açılmalı?', `Kliniğin adına. Ajansla çalışsanız da yönetici erişimi sizde kalmalı; böylece ajans değiştiğinde arama geçmişi ve ölçüm kaybolmaz. Ajanstan isteyeceğiniz rapor [Google Ads ajansı](${SERVICE}) sayfasında.`],
       ['Google Ads için kaç kelimeyle başlamalıyım?', 'Belirli bir sayı yoktur. Bir tedaviyi ve Türkiye’yi birlikte anlatan küçük bir grupla başlayın, listeyi arama terimleri raporuna göre büyütün.'],
       ['Reklamı ana sayfaya yönlendirebilir miyim?', 'Önermeyiz. İmplant arayan kişi ana sayfada aradığını yeniden bulmak zorunda kalır. Reklamdaki tedaviyi anlatan, aynı dildeki sayfaya yönlendirin.'],
       ['Google Ads reklamı ne zaman sonuç verir?', 'İlk tıklamalar reklam onaylandıktan sonra gelebilir. Başvurunun hastaya dönüşmesi tedavinin karar süresine bağlıdır; kesin bir süre söylenemez.'],

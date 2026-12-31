@@ -185,7 +185,7 @@ const COST_GUIDE = {
       ['Google Ads: müşteri verisi politikaları (İngilizce)', ADS_DATA],
       ['Google Analytics: kişisel bilgi göndermeme kuralı (İngilizce)', PII],
     ],
-    related: { title: 'Hesabı tamamlayın', text: `ROAS, ROI ve rapor sütunları [nitelikli lead ölçümü](${MEASURE}) yazısında. Reklam, sayfa ve takibin birlikte nasıl yönetildiğini [performans pazarlama](${PERF}) rehberinde okuyun.` },
+    related: { title: 'Hesabı tamamlayın', text: `ROAS, ROI ve rapor sütunları [nitelikli lead ölçümü](${MEASURE}) yazısında. Reklam, sayfa ve takibin birlikte nasıl yönetildiğini [performans pazarlama](${PERF}) rehberinde okuyun. Kanalların maliyet dışındaki farkları [sağlık turizmi hasta bulma](/blog/saglik-turizminde-hasta-nasil-bulunur) rehberinde.` },
     cta: { title: 'Kendi CAC hesabınızı birlikte çıkaralım', text: 'Son üç ayın harcamasını, başvuru ve hasta sayısını getirin; eksik kalemi bulalım.', button: 'Strateji görüşmesi planla' },
   },
   en: {
@@ -478,7 +478,7 @@ const PERF_GUIDE = {
       ['Google Ads: müşteri verisi politikaları (İngilizce)', ADS_DATA],
       ['Resmî Gazete 33075: Sağlık Hizmetlerinde Tanıtım ve Bilgilendirme Yönetmeliği, madde 5 ve 8', RULE],
     ],
-    related: { title: 'Devamını okuyun', text: `Önce kendi [hasta kazanma maliyetinizi](${COST}) hesaplayın, sonra [reklam bütçenizi](${BUDGET}) belirleyin.` },
+    related: { title: 'Devamını okuyun', text: `Önce kendi [hasta kazanma maliyetinizi](${COST}) hesaplayın, sonra [reklam bütçenizi](${BUDGET}) belirleyin. Kampanyayı ilk kez açacaksanız [sağlık turizmi reklamları](/saglik-turizmi-reklami-nasil-verilir) rehberindeki sırayı izleyin.` },
     cta: { title: 'Kampanyanızın hangi aşamada takıldığını bulalım', text: 'Reklam hesabınızı ve son ayın başvuru listesini kişisel bilgiler olmadan getirin; ilk düzeltilecek yeri birlikte seçelim.', button: 'Strateji görüşmesi planla' },
   },
   en: {

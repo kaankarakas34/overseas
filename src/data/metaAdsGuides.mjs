@@ -152,7 +152,7 @@ const INSTAGRAM_GUIDE = {
       ['Meta: Reklam Standartları, inceleme ve itiraz', STANDARDS],
       ['Meta: paylaşılması yasak bilgiler (İngilizce)', PROHIBITED],
     ],
-    related: { title: 'Bundan sonra', text: `Reklamı bizim yönetmemizi isterseniz [sağlık turizmi Meta reklamları](${SERVICE}) sayfasına bakın. Tutarı hesaplamak için [reklam bütçesi rehberini](${BUDGET}) kullanabilirsiniz. Hekimin kendi hesabı için kurallar farklıdır: [doktorlar Instagram’da reklam verebilir mi](/blog/doktor-instagram-reklami-verebilir-mi).` },
+    related: { title: 'Bundan sonra', text: `Reklamı bizim yönetmemizi isterseniz [sağlık turizmi Meta reklamları](${SERVICE}) sayfasına bakın. Tutarı hesaplamak için [reklam bütçesi rehberini](${BUDGET}) kullanabilirsiniz. Google tarafıyla birlikte bütün sıra [sağlık turizmi reklamları](/saglik-turizmi-reklami-nasil-verilir) rehberinde. Hekimin kendi hesabı için kurallar farklıdır: [doktorlar Instagram’da reklam verebilir mi](/blog/doktor-instagram-reklami-verebilir-mi).` },
     cta: { title: 'İlk videonuzun konusunu birlikte seçelim', text: 'Hedef ülkenizi ve tedavinizi yazın; hangi soruyla başlayacağınızı ve başvuruyu nasıl karşılayacağınızı konuşalım.', button: 'Ön Görüşme Al' },
   },
   en: {

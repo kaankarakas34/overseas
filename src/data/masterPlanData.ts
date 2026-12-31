@@ -598,8 +598,8 @@ export const MASTER_SERVICES: ServiceItem[] = [
     shortDesc: 'Yurt dışında tedavi arayan kişiler için ülkeye, dile ve arama niyetine göre kurulan arama ağı ve remarketing reklamları.',
     iconName: 'Search',
     category: 'Görünürlük',
-    h1: 'Sağlık turizmi Google Ads ajansı ve reklam danışmanlığı',
-    seoTitle: 'Sağlık Turizmi Google Ads Ajansı | Overseas',
+    h1: 'Sağlık turizmi Google Ads ajansı: reklam yönetimi ve danışmanlık',
+    seoTitle: 'Sağlık Turizmi Google Ads Ajansı ve Yönetimi | Overseas',
     metaDesc: 'Yetkili klinik ve hastaneler için sağlık turizmi Google Ads: arama niyeti, negatif kelimeler, konum kuralları, açılış sayfası ve lead takibi.',
     fullDesc: 'Google Ads, tedaviyi zaten arayan kişiye ulaşır. Kampanyayı ülkeye, dile ve arama niyetine göre kurar, ilgisiz aramaları çıkarır, gelen başvuruyu CRM kaydına kadar izleriz.',
     highlights: [

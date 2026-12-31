@@ -6,20 +6,20 @@ export const GEO_AGENCY_PAGE = {
   path: '/hizmetler/geo-generative-engine-optimization',
   serviceName: 'GEO (Generative Engine Optimization)',
   serviceCategory: 'GEO ve yapay zekâ görünürlüğü',
-  updated: '2026-12-30',
+  updated: '2026-12-31',
   hasEnglish: true,
-  title: 'GEO Ajansı | Yapay Zekâ Arama Optimizasyonu | Overseas',
-  description: 'GEO danışmanlığı: ChatGPT, Gemini, Perplexity ve Google yapay zekâ yanıtlarında markanızı ölçer, erişim ve içerik eksiklerini giderir, sonucu raporlarız.',
-  h1: 'GEO ajansı ve yapay zekâ arama optimizasyonu danışmanlığı',
-  lede: 'Yapay zekâ araçlarının markanız hakkında ne söylediğini kayıt altına alırız. Yanlış veya eksik olanın nedenini bulur, düzeltilebilecek olanı düzeltir ve aynı soruları yeniden sorarız.',
+  title: 'GEO Hizmeti ve Danışmanlığı | GEO Ajansı Overseas',
+  description: 'GEO hizmeti ve danışmanlığı: ChatGPT, Gemini, Perplexity ve Google yapay zekâ yanıtlarında markanızı ölçer, erişim ve içerik eksiklerini giderir, sonucu raporlarız.',
+  h1: 'GEO hizmeti ve danışmanlığı: yapay zekâ arama optimizasyonu',
+  lede: 'GEO ajansı olarak yapay zekâ araçlarının markanız hakkında ne söylediğini kayıt altına alırız. Yanlış veya eksik olanın nedenini bulur, düzeltilebilecek olanı düzeltir ve aynı soruları yeniden sorarız.',
   answer: {
-    title: 'Generative Engine Optimization nedir?',
-    text: 'Generative Engine Optimization (GEO), bir markanın yapay zekâ ile oluşturulan yanıtlarda doğru anlatılması ve kaynak gösterilebilmesi için yürütülen çalışmadır. Teknik erişim, açık yazılmış içerik ve tutarlı marka bilgisi üzerine kurulur. Cevap motoru optimizasyonu (AEO), LLM optimizasyonu ve ChatGPT optimizasyonu aynı işin farklı adlarıdır.',
+    title: 'GEO (Generative Engine Optimization) hizmeti nedir?',
+    text: 'GEO hizmeti, bir markanın yapay zekâ ile oluşturulan yanıtlarda doğru anlatılması ve kaynak gösterilebilmesi için yürütülen çalışmadır. Yanıtların ölçülmesini, site erişiminin açılmasını, eksik cevapların yazılmasını ve aynı soruların yeniden sorulmasını kapsar. Teknik erişim, açık yazılmış içerik ve tutarlı marka bilgisi üzerine kurulur. Cevap motoru optimizasyonu (AEO), LLM optimizasyonu ve ChatGPT optimizasyonu aynı işin farklı adlarıdır.',
   },
   sections: [
     {
       id: 'teslim',
-      title: 'GEO danışmanlığında ne teslim edilir?',
+      title: 'GEO hizmeti kapsamında ne teslim edilir?',
       intro: 'Her aşamanın sonunda elinizde inceleyebileceğiniz bir belge olur.',
       image: { name: 'geo_ai_search', width: 1200, height: 670, alt: 'Yapay zekâ aramalarında ülkelere göre görünürlüğü gösteren örnek GEO paneli', caption: 'Temsilî panel görselidir, müşteri verisi içermez.' },
       items: [
@@ -169,6 +169,9 @@ export const GEO_AGENCY_PAGE = {
   ],
   faqTitle: 'Sık sorulan sorular',
   faq: [
+    ['GEO hizmeti ile GEO danışmanlığı aynı şey mi?', 'Ölçüm ve düzeltme listesi ikisinde de aynıdır. Fark, düzeltmeyi kimin yaptığıdır: kendi yazılım veya içerik ekibiniz varsa listeyi onlar uygulayabilir, yoksa uygulamayı biz üstleniriz. Hangisinin geçerli olduğunu teklifte ayrı yazarız.'],
+    ['GEO çalışması ne zaman sonuç verir?', 'Kesin tarih veremeyiz. Tarayıcı engeli gibi teknik hatalar hemen düzeltilebilir. Yanıtın değişmesi ise aracın sayfayı yeniden okumasına ve başka kaynaklarda ne yazdığına bağlıdır. İlk ölçümü başlangıç sayar, gelişmeyi aynı soruları yeniden sorarak izleriz.'],
+    ['GEO hizmeti her işletme için gerekli mi?', 'Hayır. Siteniz Google’da dizine girmiyorsa veya hizmetiniz sayfada açıkça yazmıyorsa önce bunlar düzelmelidir. Müşteriniz karar vermeden önce yapay zekâya soru soruyorsa GEO ayrı bir iş olarak anlam kazanır.'],
     ['GEO hizmeti fiyatları nasıl belirlenir?', 'Fiyatı soru sayısı, ölçülecek araç ve dil sayısı, düzeltilecek sayfa miktarı ve ölçüm sıklığı belirler. Bu dördünü görmeden rakam vermeyiz. İlk görüşmede kapsamı daraltacak bilgileri alır, teklifi kalem kalem yazarız.'],
     ['SEO ve GEO ajansı ayrı mı olmalı?', 'Gerekmez. SEO ile Generative Engine Optimization hizmeti çoğu zaman aynı sayfaları değiştirir. İkisini tek planda yürütürüz; böylece bir çalışmanın düzelttiğini öteki bozmaz.'], ['GEO, AEO ve LLM optimizasyonu farklı işler mi?', 'Uygulamada büyük ölçüde aynı iştir. AEO daha çok doğrudan cevap veren arama sonuçları, LLM optimizasyonu ise dil modelleri için kullanılır. SEO ile ayrımı [GEO ile SEO arasındaki fark](/blog/geo-ile-seo-arasindaki-fark) yazısında bulabilirsiniz.'],
     ['ChatGPT’ye reklam vererek organik yanıtta çıkabilir miyiz?', 'Hayır. Reklam ile organik yanıt ayrı şeylerdir. Biz bu hizmette organik yanıtta doğru yer almanız için çalışırız. Konunun temelini [ChatGPT SEO nedir](/blog/chatgpt-seo-nedir) yazısında anlattık.'],

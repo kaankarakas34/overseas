@@ -2,7 +2,7 @@
 // Bir kümede her sayfa kendisinden sonraki üç sayfaya bağlanır (liste başa döner); böylece her rehber en az üç rehberden bağlantı alır.
 // Satır: [rehber yolu, ...ilgili hizmet sayfaları]. Yeni rehber hangi kümeye uygunsa oraya eklenir; eklenmezse derleme hata verir.
 
-const SERVICES = {
+export const SERVICES = {
   '/saglik-turizmi-dijital-pazarlama': ['Sağlık turizmi dijital pazarlama hizmeti', 'Health tourism digital marketing service'],
   '/uluslararasi-hasta-kazanimi': ['Uluslararası hasta kazanımı hizmeti', 'International patient acquisition service'],
   '/saglik-turizmi-araci-kurulus-pazarlama': ['Aracı kuruluş pazarlama hizmeti', 'Marketing service for facilitators'],
@@ -216,6 +216,9 @@ const TOPICS = [
     ['/blog/saglik-turizminde-markalasma', '/hizmetler/icerik-marka-yonetimi'],
   ],
 ];
+
+/** Rehberin bağlandığı ilk hizmet sayfası. */
+export const serviceOf = path => TOPICS.flat().find(([guide]) => guide === path)?.[1];
 
 /** Bütün rehberlerin ilgili sayfaları: yol -> { tr, en } -> [başlık, yol][] */
 export function relatedPages(guides) {

@@ -76,6 +76,24 @@ function DataTable({ head, rows, label }: { head: string[]; rows: string[][]; la
   );
 }
 
+/** Okur sorusunun cevabını aldıktan sonra, sayfanın sonuna inmeden ulaşabileceği yardım kutusu (SIRA-02). */
+function GuideOffer({ offer, path, onOpenConsultation }: { offer: { title: string; text: string; whatsapp: string }; path: string; onOpenConsultation: () => void }) {
+  const open = () => {
+    (window as any).gtag?.('event', 'growth_analysis_open', { source: 'guide_offer', page_path: path, language: 'tr' });
+    onOpenConsultation();
+  };
+  return (
+    <aside aria-label="Yardım" className="rounded-3xl bg-[var(--om-arctic)] p-7 sm:p-10">
+      <p className="text-[22px] font-semibold leading-tight text-[var(--om-navy)] sm:text-[26px]">{offer.title}</p>
+      <p className="mt-3 max-w-[640px] text-[17px] leading-[1.7] text-[var(--om-navy)]"><Rich text={offer.text} /></p>
+      <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-4">
+        <button type="button" onClick={open} className="om-btn om-btn-primary">Görüşme planla <ArrowRight size={18} aria-hidden="true" /></button>
+        <a href={offer.whatsapp} target="_blank" rel="noopener noreferrer" data-cta="guide_offer" className="om-focus text-[17px] font-medium text-[var(--om-blue)] underline underline-offset-4 hover:text-[var(--om-blue-deep)]">WhatsApp’tan yazın</a>
+      </div>
+    </aside>
+  );
+}
+
 const PAGES = { seo: HEALTH_SEO_PAGE, geo: HEALTH_GEO_PAGE, ad: HEALTH_AD_PAGE, clinic: CLINIC_AD_PAGE, hospital: HOSPITAL_AD_PAGE, geoAgency: GEO_AGENCY_PAGE, guide: AGENCY_GUIDE_PAGE, digital: DIGITAL_MARKETING_PAGE, patientUnit: PATIENT_DEPARTMENT_GUIDE, patientUnitEn: PATIENT_DEPARTMENT_GUIDE_EN };
 
 /** Kendi metni olan hizmet sayfaları ve ajans seçimi rehberi aynı düzeni kullanır; rehber Service yerine Article olarak işaretlenir. */
@@ -85,6 +103,7 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
   const contents = lang === 'en' ? 'Contents' : 'İçindekiler';
   const sources = 'sources' in page ? page.sources : [];
   const relatedPages: string[][] = 'relatedPages' in page ? page.relatedPages as string[][] : [];
+  const offer = 'offer' in page ? page.offer as { title: string; text: string; whatsapp: string } | null : null;
   const url = `https://www.overseas.marketing${page.path}`;
   const service = {
     id: page.path.slice(1),
@@ -139,8 +158,9 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
           <PageContents sidebar label={contents} items={[...page.sections, { id: 'sorular', title: page.faqTitle }]} />
 
           <div className="min-w-0 space-y-20">
-            {page.sections.map((section: any) => (
-              <section key={section.id} id={section.id} className="scroll-mt-32">
+            {page.sections.map((section: any, index: number) => (
+              <React.Fragment key={section.id}>
+              <section id={section.id} className="scroll-mt-32">
                 <h2 className={H2}>{section.title}</h2>
                 {section.intro && <p className={`mt-5 ${BODY}`}><Rich text={section.intro} /></p>}
                 {section.image && (
@@ -180,6 +200,8 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
                 )}
                 {section.outro && <p className={`mt-6 ${BODY}`}><Rich text={section.outro} /></p>}
               </section>
+              {offer && index === Math.min(1, page.sections.length - 1) && <GuideOffer offer={offer} path={page.path} onOpenConsultation={onOpenConsultation} />}
+              </React.Fragment>
             ))}
 
             <EvidenceBox path={page.path} lang={lang} />

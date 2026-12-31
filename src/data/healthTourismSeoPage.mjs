@@ -142,12 +142,14 @@ const rich = text => splitLinks(text)
 export function healthSeoPageHtml(page = HEALTH_SEO_PAGE) {
   const table = data => `<table><thead><tr>${data.head.map(cell => `<th scope="col">${escapeHtml(cell)}</th>`).join('')}</tr></thead><tbody>${
     data.rows.map(row => `<tr>${row.map(cell => `<td>${rich(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  const offer = page.offer; // guideOffers.mjs
+  const offerHtml = offer && `<aside aria-label="Yardım"><p><strong>${escapeHtml(offer.title)}</strong></p><p>${rich(offer.text)}</p><p><a href="${escapeHtml(offer.whatsapp)}" rel="noopener">WhatsApp’tan yazın</a></p></aside>`;
   const pairs = list => list.map(([title, text]) => `<h3>${escapeHtml(title)}</h3><p>${rich(text)}</p>`).join('');
   return [
     `<p>${escapeHtml(page.lede)}</p>`,
     `<section><h2>${escapeHtml(page.answer.title)}</h2><p>${rich(page.answer.text)}</p></section>`,
     `<nav aria-label="İçindekiler"><ul>${page.sections.map(s => `<li><a href="#${s.id}">${escapeHtml(s.title)}</a></li>`).join('')}<li><a href="#sorular">${escapeHtml(page.faqTitle)}</a></li></ul></nav>`,
-    ...page.sections.map(s => `<section id="${s.id}"><h2>${escapeHtml(s.title)}</h2>${[
+    ...page.sections.map((s, index) => `<section id="${s.id}"><h2>${escapeHtml(s.title)}</h2>${[
       s.intro && `<p>${rich(s.intro)}</p>`,
       s.image && `<figure><img src="/images/${s.image.name}-1200.webp" alt="${escapeHtml(s.image.alt)}" width="${s.image.width}" height="${s.image.height}" loading="lazy"><figcaption>${escapeHtml(s.image.caption)}</figcaption></figure>`,
       s.table && table(s.table),
@@ -155,7 +157,7 @@ export function healthSeoPageHtml(page = HEALTH_SEO_PAGE) {
       s.steps && `<ol>${s.steps.map(([title, text]) => `<li><h3>${escapeHtml(title)}</h3><p>${rich(text)}</p></li>`).join('')}</ol>`,
       s.bullets && `<ul>${s.bullets.map(item => `<li>${rich(item)}</li>`).join('')}</ul>`,
       s.outro && `<p>${rich(s.outro)}</p>`,
-    ].filter(Boolean).join('')}</section>`),
+    ].filter(Boolean).join('')}</section>${offerHtml && index === Math.min(1, page.sections.length - 1) ? offerHtml : ''}`),
     `<section id="sorular"><h2>${escapeHtml(page.faqTitle)}</h2>${pairs(page.faq)}</section>`,
     page.sources && `<section><h2>${escapeHtml(page.sourcesTitle)}</h2><ul>${page.sources.map(([label, url]) => `<li><a href="${escapeHtml(url)}" rel="noopener">${escapeHtml(label)}</a></li>`).join('')}</ul></section>`,
     `<section><h2>${escapeHtml(page.related.title)}</h2><p>${rich(page.related.text)}</p></section>`,

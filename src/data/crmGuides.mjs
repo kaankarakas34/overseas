@@ -460,7 +460,7 @@ const LEADS_GUIDE = {
       ['Google Analytics: kişisel bilgi göndermeme (İngilizce)', PII],
       ['KVKK: 6698 sayılı Kanun, madde 6 ve 11 (İngilizce metin)', KVKK],
     ],
-    related: { title: 'Bundan sonra', text: `Aşamaları ve görevleri kurmak için [CRM kurulum rehberine](${SETUP}), kampanya ile sonucu birleştirmek için [nitelikli lead ölçümüne](${MEASURE}) geçin. Hazır destek için [sağlık turizmi CRM yazılımı](${CRM}) sayfası var.` },
+    related: { title: 'Bundan sonra', text: `Başvuru kaynağını değiştirmeyi düşünüyorsanız [sağlık turizmi hasta bulma](/blog/saglik-turizminde-hasta-nasil-bulunur) yollarını karşılaştırın. Aşamaları ve görevleri kurmak için [CRM kurulum rehberine](${SETUP}), kampanya ile sonucu birleştirmek için [nitelikli lead ölçümüne](${MEASURE}) geçin. Hazır destek için [sağlık turizmi CRM yazılımı](${CRM}) sayfası var.` },
     cta: { title: 'Kaybın yerini birlikte bulalım', text: 'Son ayın başvuru sayısını ve en sık kapanış nedenlerini getirin; önce neyi düzelteceğinizi konuşalım.', button: 'Ön Görüşme Al' },
   },
   en: {
