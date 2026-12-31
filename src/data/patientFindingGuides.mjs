@@ -475,6 +475,19 @@ const FIND_GUIDE = {
         ],
       },
       {
+        id: 'nereden-baslanir',
+        title: 'Where should a clinic with no foreign patients start?',
+        intro: 'Opening every channel at once hides the real problem. Prove that you can handle a handful of enquiries first.',
+        steps: [
+          ['Authorisation first', 'Sponsored promotion aimed abroad requires the Turkish [health tourism authorisation certificate](/saglik-turizmi-yetki-belgesi). Without it, do not set aside an ad budget.'],
+          ['One country, one treatment', 'Match a language your team speaks with a procedure your doctor performs often.'],
+          ['A page worth landing on', 'Put the doctor, the process, the length of stay and what the price covers on a single page in the patient’s language.'],
+          ['A named person to reply', 'Decide who answers the first message and during which hours before any channel goes live.'],
+          ['One channel as a test', 'Use [Google Ads](/saglik-turizmi-google-ads) where people already search for the treatment. Use [Meta ads](/saglik-turizmi-meta-reklamlari) or a facilitator where they need to get to know you first.'],
+          ['A record of those who did not come', 'Note why people dropped out or chose another clinic. That list tells you which channel to add next.'],
+        ],
+      },
+      {
         id: 'anlasma',
         title: 'What should an agency agreement say?',
         intro: 'Anyone who organises treatment must hold an authorisation certificate. Do not take patient referrals from someone without one.',

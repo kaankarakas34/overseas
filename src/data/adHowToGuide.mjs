@@ -216,6 +216,22 @@ const EN = {
       ],
     },
     {
+      id: 'turler',
+      title: 'Which types of health tourism ads are there?',
+      intro: 'Choose by how close the patient is to a decision, not by platform. One or two types are enough for most clinics at the start.',
+      table: {
+        head: ['Ad type', 'Who sees it?', 'When does it fit?'],
+        rows: [
+          ['Google search ads', 'Someone searching for the treatment right now', 'People already search for your treatment in that language'],
+          ['Instagram and Facebook ads', 'Someone who has not searched yet', 'The doctor and the process need introducing'],
+          ['YouTube video', 'Someone researching the treatment or the doctor', 'You have an explanatory video in the target language'],
+          ['Remarketing', 'Someone who has visited your site', 'The site has enough visits and consent is set up correctly'],
+          ['Trade promotion', 'Facilitators and institutions', 'You are looking for partners rather than patients'],
+        ],
+      },
+      outro: 'Do not build remarketing audiences from health conditions or treatments. Our [budget guide](/blog/saglik-turizmi-reklam-butcesi-nasil-belirlenir) covers how to divide the spend.',
+    },
+    {
       id: 'platform',
       title: 'Google Ads or Meta Ads?',
       intro: 'If people search for your treatment in the target language, Google Ads is an easier start, because they have stated their need themselves. If they do not search, or you need to introduce the doctor, Meta Ads comes first.',
