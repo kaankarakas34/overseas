@@ -24,6 +24,7 @@ import { PLACE_PAGES } from '../src/data/placePages.mjs';
 import { FOOTER_GROUPS, FOOTER_LEGAL } from '../src/data/footerLinks.mjs';
 import { PATIENT_ACQUISITION_TR } from '../src/data/patientAcquisitionPage.mjs';
 import { EVIDENCE_PATHS, serviceEvidenceHtml } from '../src/data/serviceEvidence.mjs';
+import { TEAM_NOTE_PATHS, teamNoteHtml } from '../src/data/teamNote.mjs';
 import { FACILITATOR_TR } from '../src/data/facilitatorPage.mjs';
 import { CRM_TR } from '../src/data/crmPage.mjs';
 import { DOCTOR_BRAND_TR } from '../src/data/doctorBrandPage.mjs';
@@ -950,6 +951,12 @@ for (const path of EVIDENCE_PATHS) {
   const route = ROUTES.find(item => item.path === path);
   if (!route) throw new Error(`Kanıt kutusu olan sayfa bulunamadı: ${path}`);
   route.content += serviceEvidenceHtml(path);
+}
+
+for (const path of TEAM_NOTE_PATHS) {
+  const route = ROUTES.find(item => item.path === path);
+  if (!route) throw new Error(`Ekip notu olan sayfa bulunamadı: ${path}`);
+  route.content += teamNoteHtml(path);
 }
 
 let generatedCount = 0;

@@ -15,6 +15,7 @@ import { PATIENT_DEPARTMENT_GUIDE, PATIENT_DEPARTMENT_GUIDE_EN } from '../data/p
 import { ukSchemas, ukTrail } from '../data/ukSchemas.mjs';
 import type { ServiceItem } from '../data/masterPlanData';
 import { EvidenceBox } from './EvidenceBox';
+import { TeamNote } from './TeamNote';
 import { JsonLdSchema } from './JsonLdSchema';
 import { SEOHead } from './SEOHead';
 import { FIRST_PUBLISHED } from '../data/firstPublished.mjs';
@@ -205,6 +206,7 @@ export function HealthTourismSeoPage({ topic = 'seo', guide, onOpenConsultation,
             ))}
 
             <EvidenceBox path={page.path} lang={lang} />
+            <TeamNote path={page.path} lang={lang} />
 
             <section id="sorular" className="scroll-mt-32">
               <h2 className={H2}>{page.faqTitle}</h2>

@@ -39,6 +39,8 @@ import { GEO_SERVICE_EN } from '../data/geoServiceEn.mjs';
 import { INTERNATIONAL_SEO_EN, INTERNATIONAL_SEO_TR } from '../data/internationalSeoPage.mjs';
 import { WEB_DESIGN_EN, WEB_DESIGN_TR } from '../data/webDesignPage.mjs';
 import { EvidenceBox } from './EvidenceBox';
+import { TeamNote } from './TeamNote';
+import { TEAM_NOTE_PATHS } from '../data/teamNote.mjs';
 import { EVIDENCE_PATHS } from '../data/serviceEvidence.mjs';
 import { PATIENT_ACQUISITION_EN, PATIENT_ACQUISITION_TR } from '../data/patientAcquisitionPage.mjs';
 import { ServiceSections } from './ServiceSections';
@@ -401,6 +403,8 @@ export const ServiceDetailPage: React.FC<ServiceDetailPageProps> = ({
         )}
 
         <EvidenceBox path={service.id === 'geo-generative-engine-optimization' ? '/saglik-turizmi-geo' : EVIDENCE_PATHS.find(path => path.split('/').pop() === service.id) ?? ''} lang={isEn ? 'en' : 'tr'} />
+
+        <TeamNote path={TEAM_NOTE_PATHS.find(path => path.split('/').pop() === service.id) ?? ''} lang={isEn ? 'en' : 'tr'} className="mt-8" />
 
         {/* 3. Deep-Dive SSS (Search & Filter System for 32 FAQs) */}
         <div className="max-w-4xl mx-auto space-y-8 pt-8">

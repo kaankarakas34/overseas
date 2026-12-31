@@ -20,6 +20,7 @@ import { branchFor } from '../i18n/extraBranches.en';
 import { FACILITATOR_EN, FACILITATOR_TR } from '../data/facilitatorPage.mjs';
 import { branchPage } from '../data/branchPages.mjs';
 import { ServiceSections } from './ServiceSections';
+import { TeamNote } from './TeamNote';
 import { useLanguage } from '../context/LanguageContext';
 import { sourcedTable } from '../data/sourcedTables.mjs';
 import { ArcticBackdrop } from './ui/arctic-backdrop';
@@ -325,6 +326,10 @@ export const BranchDetailPage: React.FC<BranchDetailPageProps> = ({
           </div>
         </div>
       </section>
+
+      <div className="mx-auto w-full max-w-[1320px] px-5 sm:px-8">
+        <TeamNote path={`/${slug}`} lang={isEn ? 'en' : 'tr'} />
+      </div>
 
       {/* 5. FAQ ACCORDION */}
       {branch.faq && branch.faq.length > 0 && (
