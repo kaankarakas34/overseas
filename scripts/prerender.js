@@ -904,16 +904,6 @@ console.log('🚀 2026 Statik Pre-rendering (Zengin Retrieval & Mesh Katmanı) B
 
 // Navigation Header HTML for rich discovery
 const headerNavigation = JSON.parse(fs.readFileSync(new URL('../src/data/headerNavigation.json', import.meta.url), 'utf8'));
-const navHeaderHtml = `
-  <header style="padding:16px 24px;border-bottom:1px solid #dde2e8;background:white">
-    <a href="/">Overseas Marketing</a>
-    <nav aria-label="Ana navigasyon" style="display:flex;flex-wrap:wrap;gap:16px;margin-top:12px">
-      ${headerNavigation.map(group => `<div><a href="${group.url}">${navEscape(group.label.tr)}</a><details><summary>${navEscape(group.label.tr)} alt menüsü</summary><ul>${group.links.map(item => `<li><a href="${item.url}">${navEscape(item.label.tr)}</a></li>`).join('')}</ul></details></div>`).join('')}
-    </nav>
-    <a href="/teklif-al">Büyüme Analizi Al</a>
-  </header>
-`;
-
 function profileHeaderHtml(language) {
   const label = language === 'en' ? 'Main navigation' : 'Ana navigasyon';
   return `
@@ -1010,22 +1000,12 @@ for (const [alias, main] of Object.entries(SERVICE_ALIASES)) {
 // Statik HTML'in başlığı, açıklaması, robots etiketi ve schema verisi ekrandaki sayfadan okunur (src/entry-static.tsx).
 const ssrDir = path.resolve(__dirname, '../dist-ssr');
 const { renderPage } = await import(pathToFileURL(path.resolve(ssrDir, 'entry-static.js')).href);
-const KEEP_ATTRS = /\s(?:href|id|lang|datetime|scope|colspan|rowspan|start)="[^"]*"/g;
-
-// Tasarım sınıflarını, simgeleri ve düğmeleri atar; metin, başlık, liste, tablo ve bağlantılar kalır.
-const plainMarkup = html => html
-  .replace(/<!--[\s\S]*?-->/g, '')
-  .replace(/<(script|style|svg|form|noscript|template|iframe|video)\b[\s\S]*?<\/\1>/g, '')
-  .replace(/<(?:img|input|link|meta|source)\b[^>]*>/g, '')
-  .replace(/<\/?(?:button|main|picture)\b[^>]*>/g, ' ')
-  .replace(/<([a-z][a-z0-9]*)(\s[^>]*)>/g, (_, tag, attrs) => `<${tag}${(attrs.match(KEEP_ATTRS) || []).join('')}>`)
-  .replace(/<\/span></g, '</span> <');
-
-// Resmi veya simgesi atılınca boş kalan etiketleri içten dışa siler.
-const dropEmpty = html => {
-  const next = html.replace(/<(li|ul|div|span|p|a)(?:\shref="[^"]*")?>\s*<\/\1>/g, '');
-  return next === html ? html : dropEmpty(next);
-};
+// Ekrandaki sayfanın tasarımıyla birlikte tamamı: ilk çizim son görünümle aynıdır, betikler inene kadar sade metin görünmez.
+// Başlık etiketleri ve schema zaten <head> içinde yazılır. Form, betik hazır olana kadar kilitlidir; yoksa bilgiler adres satırına düşer.
+const screenMarkup = html => html
+  .slice(html.indexOf('<div'))
+  .replace(/<script\b[\s\S]*?<\/script>|<!--[\s\S]*?-->/g, '')
+  .replace(/<form\b/g, '<form inert');
 
 async function readPage(route) {
   const html = await renderPage(route.path, route.isUk ? 'en' : 'tr');
@@ -1041,43 +1021,9 @@ async function readPage(route) {
     alternates: [...html.matchAll(/<link[^>]*rel="alternate"[^>]*hreflang="([^"]+)"[^>]*href="([^"]+)"/gi)].map(m => [m[1], m[2]]),
     canonical: first(/<link[^>]*rel="canonical"[^>]*href="([^"]+)"/, 'canonical'),
     schemas: [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m => JSON.stringify(JSON.parse(m[1])).replaceAll('<', '\\u003c')),
-    body: dropEmpty(plainMarkup(html.slice(html.indexOf('<main'), html.lastIndexOf('</main>')))),
+    markup: screenMarkup(html),
   };
 }
-
-// Metni ekranla aynı veri dosyasından yazılan sayfalar kendi statik gövdesini korur (kapalı soru yanıtları da içindedir).
-const hasOwnBody = route => contentPages.has(route.path) || route.schemas || ['/sektorler', '/ulkeler'].includes(route.path)
-  || BRANCH_PAGES[route.path.slice(1)] || PLACE_PAGES[route.path.slice(1)];
-
-// Sayfa yüklenene kadar görünen metnin biçimi; React sayfayı çizince #root içeriğiyle birlikte kalkar.
-// Puntolar asıl sayfayla aynı: metin yer değiştirirken sıçramaz ve en büyük içerik ilk çizimde sayılır.
-// Giriş paragrafı bir punto büyük: yedek yazı tipi Inter'den dar, böylece satırlar asıl sayfadaki kadar yer tutar.
-// Ekranın altında kalan bölümlerin yerleşimi ertelenir; metin HTML'de durur (TECH-09).
-const STATIC_STYLE = '<style>#root>main h1{font-size:clamp(40px,5vw,68px);line-height:1.2;font-weight:700;color:#16202E;margin:0 0 16px}#root>main h2{font-size:24px;line-height:1.3;font-weight:700;color:#16202E;margin:28px 0 10px}#root>main h3{font-size:18px;line-height:1.4;font-weight:600;color:#16202E;margin:18px 0 6px}#root>main p,#root>main ul,#root>main ol,#root>main table{margin:0 0 12px}#root>main ul{list-style:disc;padding-left:20px}#root>main ol{list-style:decimal;padding-left:20px}#root>main td,#root>main th{padding:6px 12px 6px 0;text-align:left;vertical-align:top}#root>main p{font-size:18px;line-height:1.75}#root>main.rehber h1{font-size:clamp(36px,5vw,56px);line-height:1.08}#root>main.rehber h1+p{font-size:clamp(19px,2.4vw,21px)}#root>main.rehber h1~div{margin-top:-4px}#root>main.rehber h1~div h2{margin-top:16px}#root>main.rehber h1~div section:first-of-type p{font-size:18.5px;line-height:1.6}#root>main section~section{content-visibility:auto;contain-intrinsic-size:auto 480px}</style>';
-
-// Görünen sayfa yolu: basamaklar sayfanın kendi BreadcrumbList verisinden gelir (NAV-08).
-const breadcrumbHtml = page => {
-  const list = (page?.schemas ?? []).map(json => JSON.parse(json)).find(schema => schema['@type'] === 'BreadcrumbList')?.itemListElement ?? [];
-  const parents = list.slice(0, -1);
-  if (!parents.length) return '';
-  return `<nav aria-label="Breadcrumb">${parents.map(({ name, item }) => `<a href="${navEscape(item.replace(BASE_DOMAIN, '') || '/')}">${navEscape(name)}</a>`).join(' / ')}</nav>`;
-};
-
-// Rehberin yazar ve tarih satırı; değerler sayfanın kendi Article verisinden gelir (TECH-15).
-const bylineHtml = (page, legalReview) => {
-  const article = (page?.schemas ?? []).map(json => JSON.parse(json)).find(schema => schema['@type'] === 'Article');
-  if (!article?.dateModified) return '';
-  const day = iso => `<time datetime="${iso}">${new Intl.DateTimeFormat('tr-TR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso))}</time>`;
-  return `<p>Hazırlayan: <a href="${AUTHOR_PATHS.tr}">${navEscape(article.author.name)}</a>${legalReview ? ` · Hukuki inceleme: ${navEscape(legalReview)}` : ''} · Yayın: ${day(article.datePublished)}${article.dateModified === article.datePublished ? '' : ` · Son güncelleme: ${day(article.dateModified)}`}</p>`;
-};
-
-// Rehberin metni asıl sayfayla aynı sırada durur: başlık, giriş, yazar satırı, bölümler. Sıra farklı olunca
-// giriş paragrafı yer değiştiriyor ve en büyük içerik geç sayılıyordu (TECH-09). Açıklama metni sonda kalır.
-const guideBody = (route, page) => {
-  const byline = bylineHtml(page, HEALTH_TOURISM_GUIDES.find(guide => guide.path === route.path)?.tr.legalReview);
-  const [, lede, rest] = ((byline || route.path.startsWith('/doktor')) && !route.article && route.content.match(/^\s*(<p>[\s\S]*?<\/p>)([\s\S]*)$/)) || [];
-  return lede && { lede, byline, rest };
-};
 
 const renderedPages = new Map(await Promise.all(ROUTES.filter(route => !route.isAuthorProfile)
   .map(async route => [route.path, await readPage(route)])));
@@ -1090,7 +1036,6 @@ for (const route of ROUTES) {
     route.noindex = /noindex/.test(page.robots);
   }
   const isNoindex = route.noindex ?? false;
-  const guide = guideBody(route, page);
   const canonicalPath = SERVICE_ALIASES[route.path] ?? route.path;
   const canonicalUrl = `${BASE_DOMAIN}${canonicalPath}`;
   const title = route.isAuthorProfile ? navEscape(route.title) : route.title;
@@ -1180,11 +1125,9 @@ for (const route of ROUTES) {
   }
 
   // Inject Static Machine-Scannable Crawl Body inside <div id="root">
-  const staticCrawlBody = `
+  const staticCrawlBody = route.isAuthorProfile ? `
     <div id="root">
-      ${route.isAuthorProfile ? '' : STATIC_STYLE}
-      ${route.isAuthorProfile || route.isUk ? profileHeaderHtml(route.language) : navHeaderHtml}
-      ${route.isAuthorProfile ? `
+      ${profileHeaderHtml(route.language)}
       <main>
         <article class="author-profile" lang="${route.language}">
           <header class="author-profile__intro">
@@ -1196,31 +1139,13 @@ for (const route of ROUTES) {
           <div class="author-profile__content"><p><a href="${PROFILE_OTHER_LANGUAGE[route.language].to}" lang="${PROFILE_OTHER_LANGUAGE[route.language].language}" hreflang="${PROFILE_OTHER_LANGUAGE[route.language].language}">${PROFILE_OTHER_LANGUAGE[route.language].label}</a></p></div>
         </article>
       </main>
-      ` : page && !hasOwnBody(route) ? `
-      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 16px; line-height: 1.6; color: #222222; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;"${route.isUk ? ' class="rehber" lang="en"' : ''}>
-        ${page.body}
-      </main>
-      ` : `
-      <main style="max-width: 1200px; margin: 0 auto; padding: 40px 16px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;"${guide ? ' class="rehber"' : ''}>
-        ${breadcrumbHtml(page)}
-        <h1>${route.h1}</h1>
-        ${guide ? guide.lede : `<p style="color: #595F69; margin-bottom: 24px;">${route.description}</p>`}
-        <div style="${guide ? '' : 'margin-top: 24px; '}line-height: 1.6; color: #222222;">
-          ${route.article ? `<p>Hazırlayan: <a href="${AUTHOR_PATHS.tr}">${navEscape(route.article.author)}</a>${route.article.reviewer ? ` · İnceleyen: ${navEscape(route.article.reviewer)}` : ''} · Yayın: ${navEscape(route.article.publishedDate)}</p>` : ''}
-          ${guide ? `${guide.byline}${guide.rest}<p style="color: #595F69;">${route.description}</p>` : `${bylineHtml(page)}${route.content}`}
-          ${route.article ? `<section><h2>Kaynaklar</h2><ul>${route.article.officialSources
-            .filter(source => /^https?:\/\//i.test(source.url))
-            .map(source => `<li><a href="${navEscape(source.url)}">${navEscape(source.title)}</a></li>`).join('')}</ul></section>` : ''}
-        </div>
-      </main>
-      `}
-      ${route.isUk ? footerHtml(true) : navFooterHtml}
+      ${navFooterHtml}
     </div>
-  `.trim();
+  `.trim() : `<div id="root">${page.markup}</div>`;
 
   pageHtml = pageHtml.replace(
     /<div id="root"><\/div>/i,
-    staticCrawlBody
+    () => staticCrawlBody
   );
 
   // Target directory & file
@@ -1238,6 +1163,7 @@ for (const route of ROUTES) {
 }
 
 // Generate 404.html for Vercel and web servers
+const notFoundMarkup = screenMarkup(await renderPage('/404', 'tr'));
 const notFoundHtml = templateHtml
   .replace(/<title.*?>.*?<\/title>/i, '<title data-rh="true">404 - Sayfa Bulunamadı | Overseas Marketing</title>')
   .replace(/<meta[^>]*?name=["']description["'][^>]*?>/i, '<meta data-rh="true" name="description" content="Aradığınız sayfa bulunamadı. Overseas Marketing ana sayfasına dönerek sağlık turizmi büyüme çözümlerini inceleyebilirsiniz." />')
@@ -1245,18 +1171,7 @@ const notFoundHtml = templateHtml
   .replace(/<link[^>]*?rel=["']canonical["'][^>]*?>/i, `<link data-rh="true" rel="canonical" href="${BASE_DOMAIN}/404" />`)
   .replace(
     /<div id="root"><\/div>/i,
-    `
-    <div id="root">
-      ${navHeaderHtml}
-      <main style="max-width: 800px; margin: 0 auto; padding: 60px 20px; text-align: center; font-family: sans-serif;">
-        <h1 style="font-size: 56px; color: #16202E; margin-bottom: 8px;">404</h1>
-        <h2 style="font-size: 24px; color: #16202E; margin-bottom: 16px;">Sayfa Bulunamadı</h2>
-        <p style="color: #595F69; font-size: 16px; margin-bottom: 24px;">Aradığınız sayfa taşınmış veya silinmiş olabilir. Aşağıdaki bağlantıları kullanarak ana sayfaya dönebilirsiniz.</p>
-        <a href="/" style="display: inline-block; padding: 12px 24px; background: #446CB5; color: #ffffff; text-decoration: none; border-radius: 8px; font-weight: bold;">Ana Sayfaya Dön</a>
-      </main>
-      ${navFooterHtml}
-    </div>
-    `.trim()
+    () => `<div id="root">${notFoundMarkup}</div>`
   );
 
 fs.writeFileSync(path.resolve(distDir, '404.html'), notFoundHtml, 'utf-8');

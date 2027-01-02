@@ -24,7 +24,7 @@ async function renderApp() {
 
   document.documentElement.dataset.firstView = '';
 
-  // Sayfa hazır olana kadar statik HTML ekranda kalır (PageLoadingFallback ilk açılışta bekletir).
+  // Sayfa hazır olana kadar hazır HTML ekranda kalır (PageLoadingFallback ilk açılışta bekletir).
   const root = ReactDOM.createRoot(document.getElementById('root')!);
   startTransition(() => root.render(
     <React.StrictMode>

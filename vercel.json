@@ -6,6 +6,9 @@
       "redesign/ana-sayfa-arctic-glass": false
     }
   },
+  "headers": [
+    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+  ],
   "redirects": [
     { "source": "/bize-ulasin", "destination": "/iletisim", "permanent": true },
     { "source": "/home", "destination": "/", "permanent": true },

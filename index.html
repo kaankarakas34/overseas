@@ -1,7 +1,25 @@
 <!doctype html>
-<html lang="tr" class="scroll-smooth">
+<html lang="tr" class="scroll-smooth" data-first-view>
   <head>
     <meta charset="UTF-8" />
+    <!-- Sitenin bir dosyası inemezse (örneğin o sırada yeni sürüm yayına alındıysa) sayfa dakikada en çok bir kez yenilenir. -->
+    <script>
+      (function () {
+        function retry() {
+          try {
+            var last = +sessionStorage.getItem('om-reload') || 0;
+            if (Date.now() - last < 60000) return;
+            sessionStorage.setItem('om-reload', Date.now());
+          } catch (e) { return; }
+          location.reload();
+        }
+        addEventListener('error', function (event) {
+          var url = event.target && (event.target.src || event.target.href);
+          if (typeof url === 'string' && url.indexOf(location.origin + '/assets/') === 0 && event.target.rel !== 'modulepreload') retry();
+        }, true);
+        addEventListener('vite:preloadError', retry);
+      })();
+    </script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VT6D7HPR64"></script>
     <script>

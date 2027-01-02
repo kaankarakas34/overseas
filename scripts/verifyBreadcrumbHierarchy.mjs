@@ -32,7 +32,7 @@ assert(jsonLdContent.includes('customBreadcrumbs'), 'customBreadcrumbs desteği 
 // 2. Doktor Reklam Ajansı: görünen sayfa yolu ile BreadcrumbList aynı üst basamağı göstermeli
 const doctorAdHtml = fs.readFileSync(path.resolve(rootDir, 'dist/doktor-reklam-ajansi/index.html'), 'utf8');
 assert(/"position":2,"name":"Hizmetler","item":"[^"]*\/hizmetler"/.test(doctorAdHtml), 'Doktor Reklam Ajansı BreadcrumbList Hizmetler basamağını içeriyor');
-assert(/<nav><a href="\/">Ana Sayfa<\/a><span>\/<\/span> <a href="\/hizmetler">Hizmetler<\/a><\/nav>/.test(doctorAdHtml), 'Doktor Reklam Ajansı görünen sayfa yolu Hizmetler bağlantısını içeriyor');
+assert(/<nav aria-label="Breadcrumb"[^>]*><a [^>]*href="\/"[^>]*>Ana Sayfa<\/a><span[^>]*>\/<\/span><a [^>]*href="\/hizmetler"[^>]*>Hizmetler<\/a><\/nav>/.test(doctorAdHtml), 'Doktor Reklam Ajansı görünen sayfa yolu Hizmetler bağlantısını içeriyor');
 
 // 3. ServicesDirectoryPage.tsx kontrolleri
 const servicesDirPath = path.resolve(rootDir, 'src/components/ServicesDirectoryPage.tsx');

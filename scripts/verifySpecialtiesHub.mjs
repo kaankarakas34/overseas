@@ -22,7 +22,7 @@ for (const branch of hub.branches) {
   assert.ok(main.includes(escape(branch.summary.tr)), 'Shared static summary: ' + branch.slug);
 }
 for (const url of [...hub.branches.map(b => '/' + b.slug), ...families.map(f => f.url), '/teklif-al']) {
-  assert.ok(main.includes(`href="${url}"`), 'Crawlable link ' + url);
+  assert.ok((url === '/teklif-al' ? html : main).includes(`href="${url}"`), 'Crawlable link ' + url); // gövdedeki teklif düğmesi form açar; bağlantı menüde ve altta
   const target = fs.readFileSync('dist' + url + '/index.html', 'utf8');
   assert.ok(!/<title[^>]*>404|Sayfa Bulunamadı/.test(target), 'Real target ' + url);
   assert.equal((target.match(/rel="canonical"/g) || []).length, 1, 'Single target canonical ' + url);
