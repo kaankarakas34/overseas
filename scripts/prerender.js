@@ -1005,7 +1005,8 @@ const { renderPage } = await import(pathToFileURL(path.resolve(ssrDir, 'entry-st
 const screenMarkup = html => html
   .slice(html.indexOf('<div'))
   .replace(/<script\b[\s\S]*?<\/script>|<!--[\s\S]*?-->/g, '')
-  .replace(/<form\b/g, '<form inert');
+  .replace(/<form\b/g, '<form inert')
+  .replace('<div', '<div data-static');
 
 async function readPage(route) {
   const html = await renderPage(route.path, route.isUk ? 'en' : 'tr');

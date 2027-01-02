@@ -423,6 +423,11 @@
   .om-btn:hover, .om-btn:active, .om-lift:hover, .group:hover .om-zoom { transform: none; }
 }
 
+/* Hazır HTML (data-static) ile React'in çizdiği sayfa aynı görünür. Giriş animasyonu ilk açılışta oynarsa React gelince
+   bir kez daha oynar ve sayfa titrer; site içinde gezerken oynamaya devam eder. */
+html[data-first-view] .om-enter { animation: none; }
+[data-static] main section ~ section ~ section, [data-static] footer { content-visibility: auto; contain-intrinsic-size: auto 480px; }
+
 /* Telefonda uzun kart listeleri ve sayfa altı sırası gelince yerleştirilir (TECH-09). Metin HTML'de durur.
    Yalnız ilk açılışta (data-first-view); sayfa değişince kapanır ki geri dönüşte kaydırma yeri tutsun.
    Sayfa içi bağlantısı olan bölümlere ekleme: yükseklik tahmini tutmayınca bağlantı yanlış yerde duruyor. */
