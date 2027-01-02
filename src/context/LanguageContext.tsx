@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
+import React, { createContext, startTransition, useContext, useEffect, useState } from 'react';
 
 import { Helmet } from 'react-helmet-async';
 import { PROFILE_PAGES } from '../data/kaanProfile.mjs';
@@ -67,15 +67,17 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode; /** Yalnız
       return;
     }
     let cancelled = false;
-    fetch('/api/geo', { headers: { Accept: 'application/json' } })
-      .then(res => (res.ok ? res.json() : null))
+    // İstek index.html'de, betikler inmeden başlar.
+    const early = (window as { omGeo?: Promise<{ country?: string | null } | null> }).omGeo;
+    (early ?? fetch('/api/geo', { headers: { Accept: 'application/json' } }).then(res => (res.ok ? res.json() : null)))
       .then((data: { country?: string | null } | null) => {
         const lang = languageFor(data?.country ?? null);
         if (!lang || cancelled) return;
         try { localStorage.setItem(GEO_KEY, lang); } catch { /* Storage write may be restricted */ }
         // A choice made while the request ran wins.
         try { if (localStorage.getItem(STORAGE_KEY)) return; } catch { /* ignore */ }
-        setLanguageState(lang);
+        // İngilizce sayfanın dosyaları inene kadar Türkçesi ekranda kalır; yoksa sayfa boşalır ve altı yukarı sıçrar.
+        startTransition(() => setLanguageState(lang));
       })
       .catch(() => { /* No country (local dev, network): keep Turkish. */ });
     return () => { cancelled = true; };

@@ -20,6 +20,15 @@
         addEventListener('vite:preloadError', retry);
       })();
     </script>
+    <!-- Ziyaretçinin ülkesi erkenden sorulur; cevabı LanguageContext.tsx kullanır. Dili belli olana sorulmaz. -->
+    <script>
+      try {
+        if (!localStorage.getItem('overseas_language') && !localStorage.getItem('overseas_geo_language') &&
+            !/[?&]lang=/.test(location.search) && location.pathname.indexOf('/en/') !== 0) {
+          window.omGeo = fetch('/api/geo').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
+        }
+      } catch (e) {}
+    </script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VT6D7HPR64"></script>
     <script>
